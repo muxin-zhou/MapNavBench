@@ -62,6 +62,110 @@
   "inLanguage": "en"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "MapNavBench",
+  "description": "MapNavBench is a benchmark for map-guided navigation with vision-language models that makes the map-to-world gap measurable: a map ladder redraws one place as five simpler maps, a world ladder keeps one map while the building changes over time, and one MCP harness runs every model in the same way. The dataset holds 75 ladder maps of 15 indoor and outdoor areas, each area drawn as five maps M1 to M5, and 68 worlds of four building storeys at their construction stages and after earthquakes, with walkable grids and ground truth for five robot bodies.",
+  "url": "https://huggingface.co/datasets/MuxinZhou/MapNavBench",
+  "identifier": "https://huggingface.co/datasets/MuxinZhou/MapNavBench",
+  "sameAs": [
+    "https://muxin-zhou.github.io/MapNavBench/"
+  ],
+  "license": "https://huggingface.co/datasets/MuxinZhou/MapNavBench/blob/main/LICENSE.md",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Muxin Zhou",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Lechen Zhang",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Dezhen Song",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    }
+  ],
+  "keywords": [
+    "map-guided navigation",
+    "vision-language models",
+    "VLM agents",
+    "sketch maps",
+    "floor plans",
+    "visitor maps",
+    "self-localization",
+    "map-to-world gap",
+    "Model Context Protocol",
+    "MCP",
+    "embodied navigation"
+  ],
+  "isAccessibleForFree": true,
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://huggingface.co/datasets/MuxinZhou/MapNavBench"
+    }
+  ],
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/datasets"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "MapNavBench",
+  "description": "Code of MapNavBench: the map-ladder drawing engine, one MCP harness for vision-language model agents, evaluation, scoring and analysis.",
+  "codeRepository": "https://github.com/muxin-zhou/MapNavBench",
+  "url": "https://github.com/muxin-zhou/MapNavBench",
+  "license": "https://opensource.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Muxin Zhou",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Lechen Zhang",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Dezhen Song",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+      }
+    }
+  ],
+  "isPartOf": "https://muxin-zhou.github.io/MapNavBench/"
+}
+</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/SourceSerif4-500.woff2" as="font" type="font/woff2" crossorigin>
