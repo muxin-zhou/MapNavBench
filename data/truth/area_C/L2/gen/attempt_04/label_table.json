@@ -1,0 +1,148 @@
+{
+ "title": "Visitor Guide: the Roundabout and the Large Lawn",
+ "labels": [
+  {
+   "text": "Long white-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    106,
+    590
+   ],
+   "object_ids": [
+    "B01"
+   ],
+   "feature_ids": [
+    "B01"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large car park",
+   "kind": "area",
+   "anchor_px": [
+    245,
+    276
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Bus stop shelter",
+   "kind": "place",
+   "anchor_px": [
+    290,
+    1037
+   ],
+   "object_ids": [
+    "L01"
+   ],
+   "feature_ids": [
+    "L01"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Walled yard",
+   "kind": "area",
+   "anchor_px": [
+    580,
+    950
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "OG1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Roundabout",
+   "kind": "area",
+   "anchor_px": [
+    821,
+    1164
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "IS1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Red-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    1216,
+    969
+   ],
+   "object_ids": [
+    "B04"
+   ],
+   "feature_ids": [
+    "B04"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large lawn",
+   "kind": "area",
+   "anchor_px": [
+    1166,
+    1299
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "GR1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Tall sculptures",
+   "kind": "place",
+   "anchor_px": [
+    1381,
+    1328
+   ],
+   "object_ids": [
+    "L02",
+    "L03",
+    "L04",
+    "L05"
+   ],
+   "feature_ids": [
+    "L02",
+    "L03",
+    "L04",
+    "L05"
+   ],
+   "basis": "metadata"
+  }
+ ],
+ "legend": [
+  "red numbered badge 1-8: labelled place, named in the place list (1 Long white-roofed building, 2 Large car park, 3 Bus stop shelter, 4 Walled yard, 5 Roundabout, 6 Red-roofed building, 7 Large lawn, 8 Tall sculptures)",
+  "small red ring: arrival point at the front of a labelled place",
+  "light grey band: road carriageway",
+  "grey band with white bay lines: car parking bays",
+  "salmon band: sidewalk or kerb",
+  "black-and-white striped block: zebra crossing",
+  "solid brown line: walkway along a sidewalk",
+  "dashed brown line: way over a marked crossing",
+  "dotted green line: way across open ground or lawn",
+  "pale beige: open paved or bare ground",
+  "hatched area with heavy brown edge: walled yard enclosed by high walls",
+  "block with coloured roof: building drawn in perspective",
+  "tan band beside the long building: raised platform with stepped edges",
+  "green: grass or lawn",
+  "green circles: trees",
+  "white or dark grey column: tall sculpture",
+  "small white box: bus stop shelter",
+  "thin orange line: fence or garden wall",
+  "grey arrow at the map edge: road continues beyond the map",
+  "brown arrow at the map edge: walkway continues beyond the map",
+  "N arrow: north, approximate",
+  "Not to scale: no scale bar"
+ ],
+ "notes": "Level L2 guide map. Everything is drawn at the package coordinates. There is no scale bar and no distances are written. Every way e000-e037 is drawn in its category style on top of all other drawing, so no building, tree or symbol interrupts a way. Long white-roofed building (B01): drawn about 1.08x along its length and 1.3x across, centred on (331,415), with a raised perspective roof. It is not drawn at the full 1.4x because a larger footprint would cover the open-ground ways e034/e035 and the building's front point P01 (106,590) at its west end. Large car park (PK1): drawn at 1.2x about (190,290) beneath the sidewalk layer, so sidewalk SW3 and walkways e000/e033 stay uncovered. Tall sculptures: drawn as columns about 1.4x their true width at their four positions. The group anchor is the front point P11 of the tallest sculpture. Walled yard: the measured access note says no public approach reaches it. It is shown as a hatched area with a heavy wall edge, and its anchor is the front point P05 at the wall between two houses. Large lawn anchor: P10, where the open-ground way enters the lawn. Two extra labels were added for spread and orientation: Roundabout (round traffic island; anchor on the walkway on its north side) and Red-roofed building (B04, the only dark red roof; anchor at its front point P03). The numbered badges are drawn as paths, not text, and key to the place list in the side panel. Signs, street lights, bollards, bins, the island signboard and small shrubs are left out as clutter. Building roof colours follow the object list, except B10, B17, B16 and B19, which are tinted toward the green-teal seen in the RGB mosaic. Frame-exit arrows sit at the edge of the surveyed ground, which lies inside the frame on the bottom and left sides."
+}

@@ -1,0 +1,328 @@
+{
+ "tolerance_rgb": 40.0,
+ "classes": {
+  "buildings": {
+   "pixels": 369084,
+   "dominant_rgb": [
+    140,
+    140,
+    140
+   ],
+   "share": 0.25
+  },
+  "roads": {
+   "pixels": 189857,
+   "dominant_rgb": [
+    196,
+    199,
+    206
+   ],
+   "share": 0.96
+  },
+  "grass": {
+   "pixels": 388723,
+   "dominant_rgb": [
+    191,
+    223,
+    156
+   ],
+   "share": 0.684
+  },
+  "sidewalks": {
+   "pixels": 42507,
+   "dominant_rgb": [
+    244,
+    210,
+    122
+   ],
+   "share": 0.988
+  },
+  "parking": {
+   "pixels": 54532,
+   "dominant_rgb": [
+    169,
+    185,
+    216
+   ],
+   "share": 0.861
+  }
+ },
+ "buildings_low_share": [
+  {
+   "id": "B01",
+   "share": 0.002
+  },
+  {
+   "id": "B02",
+   "share": 0.0
+  },
+  {
+   "id": "B04",
+   "share": 0.006
+  },
+  {
+   "id": "B05",
+   "share": 0.001
+  },
+  {
+   "id": "B06",
+   "share": 0.0
+  },
+  {
+   "id": "B07",
+   "share": 0.0
+  },
+  {
+   "id": "B08",
+   "share": 0.01
+  },
+  {
+   "id": "B09",
+   "share": 0.021
+  },
+  {
+   "id": "B12",
+   "share": 0.0
+  },
+  {
+   "id": "B13",
+   "share": 0.0
+  },
+  {
+   "id": "B14",
+   "share": 0.003
+  },
+  {
+   "id": "B15",
+   "share": 0.0
+  },
+  {
+   "id": "B18",
+   "share": 0.002
+  },
+  {
+   "id": "B20",
+   "share": 0.0
+  },
+  {
+   "id": "B21",
+   "share": 0.001
+  },
+  {
+   "id": "B23",
+   "share": 0.0
+  },
+  {
+   "id": "B24",
+   "share": 0.001
+  },
+  {
+   "id": "B25",
+   "share": 0.0
+  },
+  {
+   "id": "B26",
+   "share": 0.0
+  }
+ ],
+ "labels": [
+  {
+   "text": "Crag building",
+   "ids": [
+    "B01",
+    "B01"
+   ],
+   "anchor_px": [
+    175,
+    320
+   ],
+   "anchor_to_feature_px": 50.7,
+   "unknown_ids": []
+  },
+  {
+   "text": "Car park",
+   "ids": [
+    "PK1"
+   ],
+   "anchor_px": [
+    105,
+    400
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Bus station",
+   "ids": [
+    "L01",
+    "L01"
+   ],
+   "anchor_px": [
+    162,
+    1018
+   ],
+   "anchor_to_feature_px": 13.3,
+   "unknown_ids": []
+  },
+  {
+   "text": "Paper bins",
+   "ids": [
+    "M32",
+    "M33",
+    "M32",
+    "M33"
+   ],
+   "anchor_px": [
+    326,
+    1203
+   ],
+   "anchor_to_feature_px": 3.4,
+   "unknown_ids": []
+  },
+  {
+   "text": "Parking bays (west)",
+   "ids": [
+    "PK2"
+   ],
+   "anchor_px": [
+    425,
+    1107
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Roundabout",
+   "ids": [
+    "IS1",
+    "GR2"
+   ],
+   "anchor_px": [
+    745,
+    1370
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "UAB panel",
+   "ids": [
+    "L06",
+    "L06"
+   ],
+   "anchor_px": [
+    796,
+    1586
+   ],
+   "anchor_to_feature_px": 7.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Park lawn",
+   "ids": [
+    "GR1"
+   ],
+   "anchor_px": [
+    1052,
+    1418
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Tallest sculpture (dark grey)",
+   "ids": [
+    "L02",
+    "L02"
+   ],
+   "anchor_px": [
+    1442,
+    1457
+   ],
+   "anchor_to_feature_px": 16.6,
+   "unknown_ids": []
+  },
+  {
+   "text": "White sculpture (north)",
+   "ids": [
+    "L03",
+    "L03"
+   ],
+   "anchor_px": [
+    1491,
+    1352
+   ],
+   "anchor_to_feature_px": 17.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "White sculpture (south)",
+   "ids": [
+    "L04",
+    "L04"
+   ],
+   "anchor_px": [
+    1468,
+    1577
+   ],
+   "anchor_to_feature_px": 17.2,
+   "unknown_ids": []
+  },
+  {
+   "text": "Dark grey sculpture (east)",
+   "ids": [
+    "L05",
+    "L05"
+   ],
+   "anchor_px": [
+    1618,
+    1345
+   ],
+   "anchor_to_feature_px": 18.8,
+   "unknown_ids": []
+  },
+  {
+   "text": "Parking bays (east)",
+   "ids": [
+    "PK3"
+   ],
+   "anchor_px": [
+    1239,
+    1290
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Red-roofed building",
+   "ids": [
+    "B04",
+    "B04"
+   ],
+   "anchor_px": [
+    1395,
+    912
+   ],
+   "anchor_to_feature_px": 31.2,
+   "unknown_ids": []
+  },
+  {
+   "text": "Glass and plastic bins",
+   "ids": [
+    "M28",
+    "M29",
+    "M31",
+    "M28",
+    "M29",
+    "M31"
+   ],
+   "anchor_px": [
+    1554,
+    792
+   ],
+   "anchor_to_feature_px": 3.0,
+   "unknown_ids": []
+  }
+ ],
+ "min_colour_distance_between_classes": 32.0
+}

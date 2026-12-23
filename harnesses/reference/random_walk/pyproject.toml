@@ -1,0 +1,20 @@
+[project]
+name = "random_walk"
+version = "0.2.0"
+description = "Reference lower bound: a seeded random walk under the shared point controller's own steps; no model, no truth"
+requires-python = ">=3.10"
+dependencies = ["map2world-agent", "map2world-toolkit"]
+
+# the runner finds a harness by this group (mapnav_runner.designs; mapnav_eval.extensions)
+[project.entry-points."map2world.harnesses"]
+random_walk = "random_walk"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

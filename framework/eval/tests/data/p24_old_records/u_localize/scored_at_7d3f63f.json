@@ -1,0 +1,183 @@
+{
+ "schema_version": "mapnav-episode-6",
+ "ids": {
+  "method": "mip_nav",
+  "method_commit": null,
+  "code_sha256": null,
+  "harness_version": null,
+  "harness_tag": null,
+  "episode_set_key": null,
+  "episode_id": "area_C-L1-dev-00010",
+  "seed": null,
+  "repeat": null,
+  "setting": "U",
+  "area": "C",
+  "body": "point",
+  "map_level": "L1",
+  "trip_sequence_id": null,
+  "trip_index": null,
+  "memory_mode": "none",
+  "models": {},
+  "run_id": "old-u_localize",
+  "t_start": null,
+  "t_end": null,
+  "oracle_channels": [],
+  "row_label": null
+ },
+ "outcome": {
+  "declared_arrival": false,
+  "end_reason": "gave_up",
+  "rescues": 0,
+  "rerun": false,
+  "supersedes": null,
+  "success": false,
+  "false_arrival": false,
+  "success_middle_zone": false,
+  "success_outer_zone": false,
+  "success_zones": {
+   "scale": "outdoor",
+   "headline_m": 3.0,
+   "middle_m": 5.0,
+   "outer_m": 10.0
+  },
+  "success_goal_node": false,
+  "d_footprint_m": 29.0,
+  "d_goal_node_m": 28.5,
+  "spl": 0.0,
+  "path_length_m": 60.0,
+  "ref_length_m": 49.0,
+  "success_oracle_autostop": false,
+  "carriageway_off_crossing_m": null,
+  "unmarked_crossings": null
+ },
+ "localization": {
+  "initial": {
+   "committed_node": null,
+   "true_nearest_node": "c",
+   "hops": null,
+   "graph_error_m": null,
+   "gate": {
+    "pass": null,
+    "rule": null,
+    "share": null,
+    "nodes": null,
+    "allowed_nodes": null,
+    "radius_m": null,
+    "predicted_m": null,
+    "hops": null,
+    "setting": "U",
+    "given": false,
+    "status": "not_applicable",
+    "reason": "localization optional and recorded, fw-19: no start check"
+   }
+  },
+  "moving_steps": {
+   "n": 1,
+   "node_acc": 0.0,
+   "nbr_acc": 0.0,
+   "err_m_mean": 11.333,
+   "per_metre": {
+    "bin_m": 25.0,
+    "basis": "true distance walked at the localization",
+    "bins": [
+     {
+      "from_m": 0.0,
+      "to_m": 25.0,
+      "n": 1,
+      "node_acc": 0.0,
+      "nbr_acc": 0.0,
+      "err_m_mean": 11.333
+     }
+    ]
+   }
+  }
+ },
+ "cost": {
+  "calls": null,
+  "tokens_in": null,
+  "tokens_out": null,
+  "latency_s": null,
+  "sim_time_s": null,
+  "wall_time_s": null,
+  "usd_list_equiv": null
+ },
+ "identity": {
+  "config_sha256": null,
+  "perception_sha256": null,
+  "skill_bundle_sha256": null,
+  "rig_sha256": null,
+  "robot_told": null,
+  "robot_executed": null,
+  "world_sha256": null,
+  "sandbox_level": null,
+  "harness_version": null
+ },
+ "integrity": {
+  "leak_scan": null,
+  "leak_hits": null,
+  "pictures": null,
+  "channel_reads": null
+ },
+ "failure_class": null,
+ "failure": null,
+ "metrics": {
+  "schema": "mapnav.metrics/1",
+  "values": {
+   "start_check_passed": {
+    "version": 1,
+    "value": null
+   },
+   "reached_zone": {
+    "version": 1,
+    "value": false
+   },
+   "blind_arrival": {
+    "version": 1,
+    "value": null
+   },
+   "progress": {
+    "version": 1,
+    "value": 0.0
+   },
+   "cost_per_metre": {
+    "version": 1,
+    "value": null
+   },
+   "calls_per_metre": {
+    "version": 1,
+    "value": null
+   },
+   "geodesic_progress_m": {
+    "version": 1,
+    "value": null
+   },
+   "excess_walked_m": {
+    "version": 1,
+    "value": null
+   },
+   "correct_cant": {
+    "version": 1,
+    "value": null
+   },
+   "false_cant": {
+    "version": 1,
+    "value": null
+   }
+  },
+  "failure_reason": {
+   "version": 2,
+   "reason": "localized_wrong"
+  },
+  "goal": {
+   "sha256": "8f86135ccd9171d58fe46a83838815cd9bb87d84617cc5aa87c076edf7702066",
+   "declared": false,
+   "success": false,
+   "progress": 0.0,
+   "stages_done": 0,
+   "stages_total": 1,
+   "option": 0,
+   "avoid_entered": false,
+   "in_order": true
+  }
+ }
+}

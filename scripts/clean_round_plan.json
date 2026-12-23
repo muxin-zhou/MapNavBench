@@ -1,0 +1,617 @@
+{
+ "schema": "clean_round.plan/3",
+ "about": "The clean round's plan: scripts/clean_round.py turns it into the schedule (see scripts/clean_round_README.md). The lead of the repair approves it by its sha256 (dry-run prints it) in the file state_dir/APPROVED, after the report on the status page and within the money limit the owner set (at most $1,200, 17 Dec 2026). An arm is one line: switch it on or off or change its options here, never in the driver. Groups run in the order listed, each in blocks of its own (one trip, every arm of the group, both models), so the money limit cuts the groups listed last. A changed plan is a new plan (new sha256, new state_dir). Paths: ~ and ${CLEAN_ROUND} (each machine sets it to its clean-round folder) keep machine facts out of the repository.",
+ "about_split": "Each cell once (the blocked ways' cells twice), in this order of spending (decided by the lead of the repair, 18 Dec 2026; W8's analysis plan, reports/W8_scores.md section 5): a. the check trips, $60, never analysed (money.other_expected_usd); b. group main, one trip a block, 26 runs: none (withheld), U L0-L4, oracle-pose L0-L4 and the choice block_b on L3 and L4, both models; c. group closures, one mlN02 closure pair a block, 8 runs: M0 and its silent map in W0 and W_c, the position told; each cell twice (the coordinator, 18 Dec 2026: W8's chance to confirm B1 or B2 at the pilot's gain, 54 % with one run, 73 % with two, for 10 pairs): every pair's run 1 (cell id r0), then every pair's run 2 (r1), before group d; d. group start: the other arm of the choice on L3 and L4, 4 runs a block, as far as the money goes; e. group start-L0: K on L0, only if $90 is left when it is reached.",
+ "seed": 20261218,
+ "passes": [
+  "astra",
+  "opus"
+ ],
+ "halves_alone": [
+  "main"
+ ],
+ "about_passes": "Two passes (the coordinator, 18 Dec 2026, with the stage-2 review's five points): the schedule runs Astra's half of every group (main, the blocked ways, K on L3/L4, K on L0, in that order), then Opus's half of the same groups in the same order; a block is one model's half of a trip (13, 4, 2 and 1 runs), its twin the other model's half of the same trip. An Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and a margin of one reservation (K on L0 also only with start_if_left_usd left after everything owed); else it waits (G6), holding every later block's start but never an owed run, and it is cut when money spent alone leaves too little, or at Astra's last day. An Opus half-block runs once its twin has finished (every cell done or lost: a lost cell holds nothing back), within each group the paired blocks first; in halves_alone (main) also when its twin was cut by Astra's last day (such trips count per model only), never when it was cut for the money: then the pair is cut, in every group (the coordinator, 18 Dec 2026); elsewhere such a pair is cut; from the last day the journal's row last_day keeps each cut's kind. The money rule is the driver's Count (its README, 'The money rule'). Every planned contrast compares arms within one model, block-paired within each pass; a comparison between the two models carries a calendar-day caveat, for Astra's runs come days before Opus's. The results file says each cell's pass, twin block and twin state. The pooled rule (the coordinator, 18 Dec 2026, as W8's tables read it): a trip enters the pooled numbers when both its halves have ended, that is, every cell of both is done, void or lost (block state complete or with_losses); a trip with a void or lost cell is left out of the comparisons that need that cell, and that cell is a failure in the missing-as-failures table.",
+ "state_dir": "${CLEAN_ROUND}/run_state",
+ "checkout": "${CLEAN_ROUND}/official/round",
+ "area_manifests": "data/mapladder",
+ "runner": [
+  "./mapnav",
+  "run"
+ ],
+ "run_flags": [
+  "--harness",
+  "mip_nav",
+  "--body",
+  "capsule",
+  "--mode",
+  "full",
+  "--purpose",
+  "comparison"
+ ],
+ "choices": {
+  "block_b": "ask_where"
+ },
+ "about_choices": "block_b: the arm block b holds on L3 and L4 beside the main arms, ask_where (W6's skill) or K (the start told once); the other one runs in group start (d). The check trips decide it before the plan is frozen: if a model never asks, write K here (decided by the lead of the repair).",
+ "trip_sets": {
+  "main": {
+   "episode": "area_ml{area}-{level}-test-{slot}",
+   "trips": [
+    "I13-0006",
+    "I24-0001",
+    "D-0008",
+    "I36-0009",
+    "BUDAPEST1-0001",
+    "T1-0009",
+    "I13-0005",
+    "I24-0008",
+    "D-0009",
+    "I36-0001",
+    "BUDAPEST1-0005",
+    "T1-0007",
+    "I13-0002",
+    "I24-0007",
+    "D-0004",
+    "I36-0008",
+    "BUDAPEST1-0002",
+    "I13-0004",
+    "D-0007",
+    "I36-0007",
+    "I13-0001",
+    "D-0012",
+    "I13-0003",
+    "I36-0011",
+    "BUDAPEST1-0003",
+    "T1-0010",
+    "I24-0012",
+    "I36-0012",
+    "BUDAPEST1-0006",
+    "T1-0008",
+    "I24-0010"
+   ],
+   "order_file": {
+    "file": "analysis/clean_round/trip_order.csv",
+    "column": "trip",
+    "by": "block"
+   },
+   "about": "The final set (the lead of the repair, 21 Dec 2026): the trips the checkout's pinned judgment derives by the trip set's rule (analysis.trip_rule; data/clean_round/judgment.json: final, every trip that passes the rules has its judged free walk of the official pass, whose marker gates.walks_marker_sha256 pins): 31 trips and 22 goals (BUDAPEST1 5, D 5, I13 6, I24 5, I36 6, T1 4), in the order of analysis/clean_round/trip_order.csv (cr_goals.py choose --judgment, seed 20261218). The gate derives the set again from the judgment in the checkout and refuses a list that differs from it, or from that file's order"
+  },
+  "N02-closures": {
+   "episode": "area_ml{area}-{level}-dev-{slot}",
+   "closures": "N02",
+   "with_silent_map": true,
+   "order": "closure_rounds",
+   "trip_ids": [
+    "n69-n89",
+    "n8-n89",
+    "n88-n89",
+    "n52-n89",
+    "n15-n89",
+    "n22-n89",
+    "n67-n89",
+    "n34-n89"
+   ],
+   "about": "mlN02's closure record (data/mapladder/closure_trips_mlN02.json, pinned by its manifest). The cell key is the pair (its start and goal, and its closure): each pair gets its own run of each of its four cells (the way drawn, M0, or left out, its silent map M0-; the world open or blocked), per model, oracle-pose (the position told always), map_reader drawn; a plan in which two pairs share a run is refused unless this set says \"shared_runs\": \"on purpose\". Rounds of one pair per closure. The final pairs (the lead of the repair, 18 Dec 2026): the 8 pairs of the final record on its four closures (e21: three, g203: two, g54_3: two, g146: one), chosen by the gated draw on the final drawn texts; each cell run twice (the arms' repeats); no trip under two closures. trip_ids names them by their record ids, in the record's order"
+  }
+ },
+ "groups": [
+  {
+   "name": "main",
+   "trips": "main",
+   "order": "listed",
+   "about": "b: 26 runs a trip, 13 a half-block (one model's)"
+  },
+  {
+   "name": "closures",
+   "trips": "N02-closures",
+   "order": "listed",
+   "about": "c: 8 runs a pair and run, 4 a half-block; each cell twice (the arms' repeats 2): the rounds of run 1 (r0), then the same rounds again (r1), each run's halves twins of each other"
+  },
+  {
+   "name": "start",
+   "trips": "main",
+   "order": "listed",
+   "about": "d: 4 runs a trip, 2 a half-block; each Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and the margin (about_passes)"
+  },
+  {
+   "name": "start-L0",
+   "trips": "main",
+   "order": "listed",
+   "start_if_left_usd": 90,
+   "about": "e: 2 runs a trip, 1 a half-block; each Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and the margin, the group's first only with $90 left after everything owed (decided by the lead of the repair)"
+  }
+ ],
+ "arms": [
+  {
+   "id": "none",
+   "group": "main",
+   "setting": "U",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_condition": "withheld"
+   },
+   "repeats": 1,
+   "note": "no map: the no-map briefing, no map tool, no map read (W4)"
+  },
+  {
+   "id": "U-L0",
+   "group": "main",
+   "setting": "U",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L1",
+   "group": "main",
+   "setting": "U",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L2",
+   "group": "main",
+   "setting": "U",
+   "level": "L2",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L3",
+   "group": "main",
+   "setting": "U",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L4",
+   "group": "main",
+   "setting": "U",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L0",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L1",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L2",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L2",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L3",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L4",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "ask-L3",
+   "site": "desktop1",
+   "group": {
+    "by": "block_b",
+    "ask_where": "main",
+    "K": "start"
+   },
+   "setting": "oracle-ask-where",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn",
+    "ask_where": "1"
+   },
+   "repeats": 1,
+   "note": "W6's skill: the robot may ask a person where it is (its labelled row oracle-ask-where, cr/skills 32bb3220)"
+  },
+  {
+   "id": "ask-L4",
+   "site": "desktop1",
+   "group": {
+    "by": "block_b",
+    "ask_where": "main",
+    "K": "start"
+   },
+   "setting": "oracle-ask-where",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn",
+    "ask_where": "1"
+   },
+   "repeats": 1,
+   "note": "W6's skill: the robot may ask a person where it is (its labelled row oracle-ask-where, cr/skills 32bb3220)"
+  },
+  {
+   "id": "K-L3",
+   "group": {
+    "by": "block_b",
+    "ask_where": "start",
+    "K": "main"
+   },
+   "setting": "K",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1,
+   "note": "the start told once"
+  },
+  {
+   "id": "K-L4",
+   "group": {
+    "by": "block_b",
+    "ask_where": "start",
+    "K": "main"
+   },
+   "setting": "K",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1,
+   "note": "the start told once"
+  },
+  {
+   "id": "N02-M0-open",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "world": "open",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-M0-closed",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "world": "closure",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-silent-open",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "silent",
+   "world": "open",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-silent-closed",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "silent",
+   "world": "closure",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "K-L0",
+   "group": "start-L0",
+   "setting": "K",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  }
+ ],
+ "models": [
+  {
+   "key": "opus",
+   "model": "claude-opus-5-5",
+   "backend": "claude",
+   "effort": "xhigh",
+   "program": "claude"
+  },
+  {
+   "key": "astra",
+   "model": "gpt-6-astra",
+   "backend": "codex",
+   "effort": "xhigh",
+   "program": "codex",
+   "available_until": "2026-12-28",
+   "about": "GPT-6 Astra's access ends on 28 December: its pass runs first (passes); from that day none of its cells starts and its half-blocks not finished are cut; an Opus half whose Astra half was cut by that day runs only in main (halves_alone, counted per model only), elsewhere the pair is cut; a pair whose Astra half was cut for the money is cut in every group"
+  }
+ ],
+ "money": {
+  "limit_usd": 1200,
+  "reserve_per_run_usd": 7.5,
+  "about_reserve": "a run's cost cap is $5 (list price), checked by the run's ledger at each call's start: on the Claude seat a run ends at most one call past $5, on the Codex seat at most three (its usage rows come one response late, two after a row written twice; W6, 18 Dec 2026: in round 1 5 runs passed $5, all on the Codex seat, at $5.02 to $5.08). The largest old single calls, Opus $0.80 at up to 170,000 context tokens and Astra $0.45 at up to 141,110, scaled to the new 231,200 are about $1.09 and $0.74: a run costs at most about $6.09 (Opus) and $7.22 (Astra). A running try is counted at $7.50 (or its cell's high guess, if larger); a run that costs more than its reservation is charged its cost and stops its lane (exit 7)",
+  "price_table": "framework/agent/src/mapnav_agent/seats/models.json",
+  "about_prices": "the repository's one pinned table, read in the checkout: MIP prices its calls by it and the run ledger's $5 cap counts them; a finished run is charged the larger of its report's cost and its tokens at these prices",
+  "old_costs": "clean_round_old_costs.csv",
+  "other_expected_usd": 30,
+  "about_other": "the first paid check trips, at most $30, never analysed, on the practice area only (no trip of the six test areas) (the coordinator of the clean round, 18 Dec 2026; the list: reports/W5/check_trips.csv); new map texts are expected to cost nothing (W7 writes them with our own program); book each with guard or charge",
+  "previous_journals": [],
+  "about_previous_journals": "the round's earlier journals, whose money counts against this limit: the check trips' (run through guard in a state folder of their own; then other_expected_usd is 0) and a plan's before it changed; the gate refuses a journal beside the state folder that is not named here"
+ },
+ "retry": {
+  "technical_max": 2,
+  "technical_wait_s": 300,
+  "busy_wait_s": 60,
+  "busy_max_in_a_row": 30,
+  "idle_wait_s": 30,
+  "about": "class D (the provider's or the simulator's failure, a run its lane lost) is never run again by a lane: its cell is parked with its cause named from its records, and the lane goes on; a second class D within class_d_window_runs runs of the lane, or a cause not named, stops the lane (exit 12); the coordinator writes his line (cause) and rerun-parked runs each parked cell once, a provider's failure with --rerun-of (RUNS.md 4; the coordinator's standing decision of 18 Dec 2026); other technical failures and void runs of this run only: at most 2 more tries (decided by the lead of the repair); a run with a result or the method's own failure never again",
+  "class_d_window_runs": 10
+ },
+ "watch": {
+  "bad_in_a_row": 3,
+  "min_path_m": 0.5,
+  "dark_mean": 8,
+  "dark_std": 3,
+  "pictures_max": 48,
+  "model_reported_backends": [
+   "claude"
+  ],
+  "model_in_session": {
+   "codex": {
+    "provider": "openai"
+   }
+  },
+  "about_model_in_session": "decision 51 (19 Dec 2026): the Codex client names no model in its calls (a run's report shows models.navigator.reported empty), so a run of a backend named here is held to the planned model by the client's own record of the session, the one rollout file under the run's private home (method/mip/run/codex_home/*/sessions/): one file; a turn at least; every turn names the planned model and the planned effort, and so do the turn's collaboration settings, the thread's settings (model, effort, provider, and the thread's own collaboration settings: model and effort) and the session's state (the model, in two places) where they name one (a text that is not empty); the session names this provider; every response whose usage the record holds belongs to a turn it names. Else the run is void (session_model) and its lane stops at once, as for a provider that reported another model. What the record cannot show: the model name in the provider's own replies (the client does not write it down). A plan with a model whose backend neither model_reported_backends nor this key names is refused",
+  "map_reading_must_be_cached": true,
+  "rescore": true,
+  "coordinate_rule": 2,
+  "about_coordinate_rule": "the leak scan's coordinate rule (cr/score: two numbers written as one point, COORD_RULE = 2 in framework/runner/src/mapnav_runner/leak_scan.py): the gate reads it in the checkout; a run whose record was scanned by another rule is void (leak_rule) and stops the lane",
+  "check_python": ".venv/bin/python",
+  "check_timeout_s": 900,
+  "sim_code_must_match": true,
+  "gpu_used_mib_max": 2048,
+  "about_gpu_used_mib_max": "decision 44 (19 Dec 2026): a run on a GPU other work already uses never counts. A run whose report shows more than 2048 MiB in use on its job's GPU when the job started (sim.site.job.gpus; a free card shows 35 to 362 MiB) is void (gpu_in_use) and tried again within its tries; its node, or the node of a busy try the site's start wrapper refused, goes on the list of a lane with nodes, whose later launches leave it out (MAPNAV_SIM_EXCLUDE); a lane with local_gpu reads its own GPU before each start and starts nothing above the limit",
+  "about": "The class of every finished run (a result or the method's own failure), decided before any outcome is read (the coordinator's final rule, 18 Dec 2026): void for a reason of this run only (client text not pinned, manifest not finalized, map reading changed, no session inputs, no record, cannot be scored again): kept and tried again within the same tries; void for a fault that would hit other runs too (every other reason: the framework's integrity_refusal, e.g. a leak-scan hit, channel reads, pictures; its like_key, e.g. another stage, scorer or commit; the plan's trip, setting, repeat, options, model, effort, provider's model (a seat that names none in its calls: its own session record, about_model_in_session), program, map, map text, world, words, simulator code): kept, and the lane stops at once; the score computed again differs: never run again, the lane stops; else it counts, with notes (moved little, dark pictures), which count for bad_in_a_row as void runs and failures do",
+  "scene_pins": {
+   "BUDAPEST1": {
+    "stage_sha256": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+    "backend": "isaac_capsule"
+   },
+   "D": {
+    "stage_sha256": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+    "backend": "isaac_capsule"
+   },
+   "I13": {
+    "stage_sha256": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+    "backend": "isaac_capsule"
+   },
+   "I24": {
+    "stage_sha256": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+    "backend": "isaac_capsule"
+   },
+   "I36": {
+    "stage_sha256": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+    "backend": "isaac_capsule"
+   },
+   "T1": {
+    "stage_sha256": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+    "backend": "isaac_capsule"
+   },
+   "N02": {
+    "stage_sha256": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+    "backend": "isaac_capsule"
+   }
+  },
+  "about_scene_pins": "the loaded scene each run's like key must name (pairing.like_key: stage_sha256, backend). The six test areas: round 1's, one per area at every site (1,601 runs: desktop1, lab, desktop2 agree), the same on desktop1 on 18 Dec (scripts/clean_round_stages.py: the prepared manifests' stage_identity, the transplants hashed again). N02: the practice building's stage identity since its doors were opened (framework/eval/tests/test_isaac_envs.py, OFFICE_IDENTITY; a test holds this pin to it), which its runs of 19 Dec 2026 loaded on desktop1 and at the lab (until the freeze this pin held the hash from before the doors were opened). The sites' copies are checked with the same script before the round",
+  "looks": {
+   "folder": "${CLEAN_ROUND}/reference_looks",
+   "limits": {},
+   "refs": {}
+  },
+  "about_looks": "The look check (fw-68, scripts/clean_round_pictures.py): every finished run's first look (the trip's first capture, every camera once at the start, before the model's first call) is compared by numbers with the reference look of its trip and world: (a) the mean over its pictures of their mean absolute difference (of 255), (b) the largest single picture's, (c) the largest single picture's share of pixels off by more than 24. A run with one of them above its limit, or with no usable reference, is void (look) and stops its lane; one whose first look cannot be compared is a note (look_not_comparable); every run's numbers go into its end row. The references: one free stand-in per trip and world on the pinned commit, added by 'pin RUN... --plan' (each picture by its sha256; the pictures in the folder, outside every checkout: a sealed area's are private). The limits: per area, or per trip (AREA-SLOT, before its area's), set at the plan freeze from the noise measured between free stand-ins of different sites ('compare RUNS_FOLDER'); none has a default. The gates refuse the plan until every planned trip and world has its reference and its limits"
+ },
+ "gates": {
+  "commit": "TO-BE-PINNED",
+  "approval_files": [
+   "APPROVED"
+  ],
+  "programs": {
+   "claude": {
+    "path": "~/.local/share/claude/versions/2.1.339",
+    "version": "2.1.339",
+    "sha256": "d75a18d2410ad9e4975803acf90135def745fa25a676baf84387265e82254bfe"
+   },
+   "codex": {
+    "path": "~/.codex/packages/standalone/releases/0.172.0-x86_64-unknown-linux-musl/bin/codex",
+    "version": "0.172.0",
+    "sha256": "ad83b94c093f0cdd8176a6bc8005a461bdf23a759863e157d40f562b8a9d664d"
+   }
+  },
+  "disk_free_gb": {
+   "/": 2.5,
+   "/data": 20
+  },
+  "tmpdir_must_not_name": [
+   "map",
+   "nav",
+   "robot",
+   "clean",
+   "round",
+   "stage",
+   "study",
+   "bench",
+   "claude",
+   "codex",
+   "gpt",
+   "opus",
+   "anthropic",
+   "openai",
+   "owner-given",
+   "owner-surname"
+  ],
+  "map_texts": {
+   "N02": {
+    "L0": "6b382fc602176a250af4dd011f89188a1513307ff84974ac7d3bbc9a1dd05114",
+    "L0s7": "0eedf12a6f7dbb211229a074e4231dca142fd356c963e29b7eab68e6c1c88779",
+    "L0s8": "ebb2001cb8e109b390d366baf6e578fbe905730ba668f977e0c7b8300df3ad06",
+    "L0s9": "59be9f92aa2eeec854472b9718de6c5dec2215fcf8be10b3c9ca76f05e878db5",
+    "L0s10": "fe1d89de931552ea5dfcf1021c35527b465fcefc66c559a8b9b4af981e537aa3"
+   },
+   "about": "the map texts the blocked-way rows read, as their owner (W9) names them: {area: {level: the drawn text's topology_sha256}}; the full map (M0, L0) and each closure's silent map (M0-, L0sN). Every drawn cell of a named area must read exactly that text (the gate, and the watcher on the run's planned reading); null: not given yet, the gate refuses; a drawn text that is one of the area's model-made readings (parses) is refused. the final record (the lead of the repair, 18 Dec 2026; rule v5.1, 8 trips on 4 detours): the full map L0 and the silent levels L0s7 (closure e21), L0s8 (g203), L0s9 (g54_3), L0s10 (g146); their drawn texts are the entries ./mapnav area drawn-text wrote from N02's marks of record and the manifest pins (drawn_parses), byte for byte the texts the join gate was decided on"
+  },
+  "walks_marker_sha256": "43e3c0a79cf7c74385871820ab4071565513932786431af932dffab1b99455fe",
+  "about_walks_marker_sha256": "the official walks the checkout's judgment read (the lead of the repair, 19 Dec 2026; plan.md 7.3, decisions 43 and 45): the sha256 of the marker the first walks command wrote beside the tables (walks_marker.json). The gate reads the checkout's judgment (data/clean_round/judgment.json), holds the import record beside it to the sha256 the judgment names, and holds the marker that record names (walks.records.marker_sha256) to this value; null, another value, a missing or changed import record, or a judgment of the rules alone refuse the start. Set at the freeze, from the pass the lead pinned",
+  "static_leak_scan": null,
+  "about_static_leak_scan": "the free check before the round (the coordinator, 18 Dec 2026; W8 scans): {kind, file, sha256} of the scan's result {kind, coordinate_rule, commit, hits, and the list its kind makes whole}; exactly one of two kinds, named here, so that no partial scan passes: rendered, the decided input (every cell's rendered start texts, made without a run by W4's renderer, ready 19 December midday; cells: the static_key of every cell), or sources, the named fallback (the pinned sources: every level text by its pinned reading, every request sentence and request form, every K start text; sources: every static_sources key of every cell; the rendered prompts are then scanned run by run by the watcher's leak scan); the gate wants the plan's coordinate rule, the pinned commit, the whole list and 0 hits; null: not done yet (the gate refuses)"
+ },
+ "analysis": {
+  "trip_rule": "The trips draft's 36 are the candidates (slots 1 to 6 on BUDAPEST1 and I13, 7 to 12 on T1, D, I24 and I36; the other 24 slots are the framework's own draw). A trip is in when it is sound: the three rules of docs/CLEAN_ROUND_TRIP_SET.md hold for it on the exact maps (L0 and L1; on the sketches, L2 to L4, a rule that fails is a property of the row and puts no trip out), and a free walk of its true route in the simulator with the repaired body arrives. At most two trips per goal, lowest slots first. A sound goal that no draft trip reaches, or whose draft trips are all unsound, gets one trip of the framework's own draw, its lowest sound slot. T1-0001's goal (a hub goal, DECISIONS O110) stays out. The blocks' order: one trip of every goal first, then the second trips, the areas taking turns (cr_goals.py order, seed 20261218).",
+  "main_tests": {
+   "procedure": "main family, fixed order, 5 %: each step at 5 % with the t test and the sign flip (two-sided, over goals, both models together), stopping at the first that does not read difference; every later step is not tested (gated). Secondary family, Holm over nine, 5 %, secondary claims only: S1 to S7, B1, B2, not gated by the main family.",
+   "order": [
+    "M1 the ladder: position not told, detailed (L0,L1) - sketch (L3,L4)",
+    "F the finding: position told always (oracle-pose) - not told (U), on sketches (L3,L4)",
+    "C the cause probe: the skill arm (may ask once where it is, oracle-ask-where; or told once at the start, K, by the swap rule) - not told (U), on sketches (L3,L4)",
+    "I the interaction: (detailed - sketch) not told - (detailed - sketch) told"
+   ]
+  },
+  "closure_runs_per_cell": 2,
+  "about": "written by the analysis (W8; Gemini's note 25), copied word for word from reports/W8/plan_analysis_fields.json (sha256 4a98183a...; on cr/score b339496b cr_goals.TRIP_RULE and cr_plan.PLAN_MAIN_TESTS): trip_rule, the trip set's rule, and main_tests, the order of the main tests (a fixed sequence), so that the approval of the plan's sha256 covers both; null: not written yet (the gate refuses). No list of cells: every cell of the set's trips runs and is in every number (the trip rule of 18 Dec 2026, docs/CLEAN_ROUND_TRIP_SET.md; the key rule1_l2_told_not_used of the rule before is gone, and the gate refuses a plan that carries it). closure_runs_per_cell (W8, 18 Dec 2026, cr/score 771bb036): the runs of each blocked-way cell as the tables read them (run index 0 and 1, the cell ids' r0 and r1; without the key they read one run and refuse every r1 line), a count of 1 or more that the gate checks against the closure arms' repeats"
+ },
+ "lanes": {
+  "desktop1": {
+   "machine": "${CLEAN_ROUND}/ops/machine_desktop1_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any",
+    "desktop1"
+   ],
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "local_gpu": true,
+   "needs": "Isaac Sim on desktop1's GPU (one simulator at a time: the runner's GPU lock); the profile names the pinned programs (cli, cli_pins), the sealed area store, the Isaac interpreter and method_python = <checkout>/.venv-method; both logins on desktop1; /var/tmp/cw made (mkdir -p). The lane reads desktop1's GPU (nvidia-smi) before each start and starts nothing while other work has more than watch.gpu_used_mib_max in use on it (local_gpu; decision 44)."
+  },
+  "lab": {
+   "machine": "${CLEAN_ROUND}/ops/machine_lab_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "nodes": "lab",
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lane runs on desktop1; its simulator runs on the lab cluster through the profile's sim_site (transport ssh+srun; one lane: one job at a time, one node, 12 CPUs, one GPU: srun --nodes=1 --cpus-per-task=12 --gres=gpu:...:1, gpu_cap max_gpus 1). On the login node nothing runs but srun, squeue, scancel and file transfers: the site's file tests run inside the job's step (remote/shim.py job_checks), the launch's folders are made by rsync (make_folders), the preflight is rsync alone (transfer_preflight). The lab's stage files must have the stage hashes the runs pin (on 10 Dec the lab loaded another T1 stage). A node whose GPU other work uses (the site's start wrapper refused it, or a run's job saw more than watch.gpu_used_mib_max in use) goes on the list lanes/busy_nodes_lab.txt in the state folder, and the lane's later jobs leave it out (nodes; decision 44). Two lanes run at the lab, lab and lab2 (decision 55, 19 Dec 2026): each one job at a time; two jobs at once is what the lab's QOS gives one user, so no other job of ours runs there during the round; both read and write the one list of busy nodes."
+  },
+  "lab2": {
+   "machine": "${CLEAN_ROUND}/ops/machine_lab_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "nodes": "lab",
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lab's second lane (decision 55, 19 Dec 2026): as lane lab in everything (its machine profile, its site, its list of busy nodes); see lane lab's needs."
+  },
+  "desktop2": {
+   "machine": "${CLEAN_ROUND}/ops/machine_desktop2_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "not_areas": [
+    "I24"
+   ],
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lane runs on desktop1; its simulator runs on desktop2 through the profile's sim_site, with the same stage files as desktop1. It runs no cell of area I24 (not_areas; decision 42, 19 Dec 2026: desktop2's simulator needs 916 s to be ready on I24, the runner's limit is 750 s): desktop1 and lab run them, and desktop2 starts no later block before one of them has started an I24 block, so the blocks start in order. A spare (decision 55, 19 Dec 2026): it is in the plan and is not started, unless a lab lane is down for hours or Astra's pass would not end by 27 Dec."
+  }
+ },
+ "quiet_time": {
+  "before_midnight_min": 100,
+  "backends": [
+   "claude"
+  ],
+  "about": "no Claude run starts in the last 100 minutes of the lane's local day (its TZ, else the driver's): the Claude program writes a line of its own into a run that crosses local midnight, which makes the run unpinned (7 of round 1's 710); 100 minutes is a run's wall limit, the cap's 90 and the runner's margin of 10 (70 until fw-70 raised the cap, 19 Dec 2026). The lane takes the block's next GPT run instead, or waits"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "mapnav.map_parse/1",
+  "key": {
+    "map_image_sha256": "e10f012007893c2fde160b945607f60806c106c38831efa11a428e65d01b1f9e",
+    "prompt_sha256": "d3dc0c53439cf6f3f0921dbd26cf428341b095133e7ba7e4319b2763e7665405",
+    "schema_sha256": "935ee35ec28ca1d34787f621b0d8c4fa3b4413a3d125258e0acc0f94a3070826",
+    "model": "claude-opus-5-5",
+    "effort": "max"
+  },
+  "key_id": "39b92b935319c19df776059f615a319f6aaabf3cb20a3210c409e65395bbad39",
+  "topology_sha256": "83f47e711dfdee3dab79ec3ffe7ed7ed1a52fd002601fb7d973b11929769e461",
+  "provenance": {
+    "prompt_id": "P-parse",
+    "template_sha256": "2d80afcf407e7db4b22589a5d86686d50b6de8b8bd5792e14670da9d0c0fdfcc",
+    "model_reported": [
+      "claude-opus-5-5"
+    ],
+    "made_utc": {
+      "started": "2026-10-13T21:05:01.340780+00:00",
+      "ended": "2026-10-13T21:23:08.238261+00:00"
+    },
+    "calls": 1,
+    "repair_calls": 0,
+    "tokens_in": 20169,
+    "tokens_out": 128065,
+    "cost_usd_reported": 2.6429044,
+    "seeded_from": {
+      "parse_record": "areas/area_C/L2/prior/parse_record.json",
+      "parse_record_sha256": "83540608d08d973b57ba222a1c0fe5cffaa4f3ef6ef933eded597d034a6fe473"
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+ "attempt": 1,
+ "reason": "first attempt (P-gen v2; package from the regenerated L1 labels; construction params sha256 171dfbb3...)",
+ "created_utc": "2026-10-13T16:26:44.409469+00:00",
+ "package_dir": "truth/area_C/L2/gen/package",
+ "call_id": "20261013T155338069Z_P-gen_ecf650",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T155338069Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 118265,
+ "tokens_out": 212100,
+ "thinking_tokens": 196326,
+ "latency_s": 1986.327,
+ "cost_usd_reported": 4.6750978,
+ "prompt_template_sha256": "bd1668d39c10d299c627ec894897829db783cfb185afd9d647043ca76aac97e3",
+ "rendered_prompt_sha256": "5355501f884c1c309aedfddfb2d4a234677f392ed1241a59af0ab5e3e58e21dc",
+ "status": "superseded",
+ "svg_stats": {
+  "bytes": 24619,
+  "elements": 204,
+  "by_tag": {
+   "circle": 64,
+   "clipPath": 1,
+   "defs": 1,
+   "g": 12,
+   "line": 6,
+   "path": 18,
+   "pattern": 2,
+   "polygon": 7,
+   "rect": 34,
+   "svg": 1,
+   "text": 58
+  }
+ },
+ "svg_texts": [
+  {
+   "text": "Guide map: roundabout, houses and park",
+   "x": 40.0,
+   "y": 56.0,
+   "transforms": []
+  },
+  {
+   "text": "Not to scale - shapes simplified - north approximately up",
+   "x": 40.0,
+   "y": 88.0,
+   "transforms": []
+  },
+  {
+   "text": "Crag building",
+   "x": 250.0,
+   "y": 447.0,
+   "transforms": []
+  },
+  {
+   "text": "Car park",
+   "x": 88.0,
+   "y": 426.0,
+   "transforms": [
+    "rotate(-67 88 420)"
+   ]
+  },
+  {
+   "text": "Bus station",
+   "x": 122.0,
+   "y": 1078.0,
+   "transforms": []
+  },
+  {
+   "text": "Paper bins",
+   "x": 255.0,
+   "y": 1264.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays (west)",
+   "x": 425.0,
+   "y": 1113.0,
+   "transforms": [
+    "rotate(45.6 425 1107)"
+   ]
+  },
+  {
+   "text": "Roundabout",
+   "x": 765.0,
+   "y": 1484.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 796.0,
+   "y": 1574.0,
+   "transforms": []
+  },
+  {
+   "text": "Park lawn",
+   "x": 1120.0,
+   "y": 1462.0,
+   "transforms": []
+  },
+  {
+   "text": "Tallest sculpture (dark grey)",
+   "x": 1442.0,
+   "y": 1480.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (north)",
+   "x": 1491.0,
+   "y": 1302.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (south)",
+   "x": 1468.0,
+   "y": 1600.0,
+   "transforms": []
+  },
+  {
+   "text": "Dark grey sculpture (east)",
+   "x": 1626.0,
+   "y": 1382.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays (east)",
+   "x": 1239.0,
+   "y": 1296.0,
+   "transforms": [
+    "rotate(-39.8 1239 1290)"
+   ]
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1345.0,
+   "y": 807.0,
+   "transforms": []
+  },
+  {
+   "text": "Glass and plastic bins",
+   "x": 1490.0,
+   "y": 727.0,
+   "transforms": []
+  },
+  {
+   "text": "Crag building",
+   "x": 250.0,
+   "y": 447.0,
+   "transforms": []
+  },
+  {
+   "text": "Car park",
+   "x": 88.0,
+   "y": 426.0,
+   "transforms": [
+    "rotate(-67 88 420)"
+   ]
+  },
+  {
+   "text": "Bus station",
+   "x": 122.0,
+   "y": 1078.0,
+   "transforms": []
+  },
+  {
+   "text": "Paper bins",
+   "x": 255.0,
+   "y": 1264.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays (west)",
+   "x": 425.0,
+   "y": 1113.0,
+   "transforms": [
+    "rotate(45.6 425 1107)"
+   ]
+  },
+  {
+   "text": "Roundabout",
+   "x": 765.0,
+   "y": 1484.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 796.0,
+   "y": 1574.0,
+   "transforms": []
+  },
+  {
+   "text": "Park lawn",
+   "x": 1120.0,
+   "y": 1462.0,
+   "transforms": []
+  },
+  {
+   "text": "Tallest sculpture (dark grey)",
+   "x": 1442.0,
+   "y": 1480.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (north)",
+   "x": 1491.0,
+   "y": 1302.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (south)",
+   "x": 1468.0,
+   "y": 1600.0,
+   "transforms": []
+  },
+  {
+   "text": "Dark grey sculpture (east)",
+   "x": 1626.0,
+   "y": 1382.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays (east)",
+   "x": 1239.0,
+   "y": 1296.0,
+   "transforms": [
+    "rotate(-39.8 1239 1290)"
+   ]
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1345.0,
+   "y": 807.0,
+   "transforms": []
+  },
+  {
+   "text": "Glass and plastic bins",
+   "x": 1490.0,
+   "y": 727.0,
+   "transforms": []
+  },
+  {
+   "text": "Legend",
+   "x": 1675.0,
+   "y": 148.0,
+   "transforms": []
+  },
+  {
+   "text": "Open paved ground",
+   "x": 1726.0,
+   "y": 182.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled enclosure",
+   "x": 1726.0,
+   "y": 214.0,
+   "transforms": []
+  },
+  {
+   "text": "(no public access)",
+   "x": 1726.0,
+   "y": 233.0,
+   "transforms": []
+  },
+  {
+   "text": "Road (carriageway)",
+   "x": 1726.0,
+   "y": 267.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays",
+   "x": 1726.0,
+   "y": 307.0,
+   "transforms": []
+  },
+  {
+   "text": "Sidewalk / kerb",
+   "x": 1726.0,
+   "y": 347.0,
+   "transforms": []
+  },
+  {
+   "text": "Zebra crossing",
+   "x": 1726.0,
+   "y": 387.0,
+   "transforms": []
+  },
+  {
+   "text": "Grass / lawn",
+   "x": 1726.0,
+   "y": 427.0,
+   "transforms": []
+  },
+  {
+   "text": "Tree canopy",
+   "x": 1726.0,
+   "y": 467.0,
+   "transforms": []
+  },
+  {
+   "text": "Building (fill shows",
+   "x": 1726.0,
+   "y": 499.0,
+   "transforms": []
+  },
+  {
+   "text": "roof colour)",
+   "x": 1726.0,
+   "y": 518.0,
+   "transforms": []
+  },
+  {
+   "text": "Raised platform with",
+   "x": 1726.0,
+   "y": 549.0,
+   "transforms": []
+  },
+  {
+   "text": "0.8 m step edge, no ramp",
+   "x": 1726.0,
+   "y": 568.0,
+   "transforms": []
+  },
+  {
+   "text": "Wall of the enclosure",
+   "x": 1726.0,
+   "y": 606.0,
+   "transforms": []
+  },
+  {
+   "text": "Fence / garden wall",
+   "x": 1726.0,
+   "y": 641.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus shelter",
+   "x": 1726.0,
+   "y": 675.0,
+   "transforms": []
+  },
+  {
+   "text": "Tall sculpture",
+   "x": 1726.0,
+   "y": 716.0,
+   "transforms": []
+  },
+  {
+   "text": "Information panel",
+   "x": 1726.0,
+   "y": 757.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling / waste bins",
+   "x": 1726.0,
+   "y": 792.0,
+   "transforms": []
+  },
+  {
+   "text": "Road or sidewalk continues",
+   "x": 1726.0,
+   "y": 818.0,
+   "transforms": []
+  },
+  {
+   "text": "beyond the map edge",
+   "x": 1726.0,
+   "y": 837.0,
+   "transforms": []
+  },
+  {
+   "text": "Not to scale: no distances.",
+   "x": 1675.0,
+   "y": 885.0,
+   "transforms": []
+  },
+  {
+   "text": "Shapes simplified.",
+   "x": 1675.0,
+   "y": 907.0,
+   "transforms": []
+  },
+  {
+   "text": "N",
+   "x": 1825.0,
+   "y": 952.0,
+   "transforms": []
+  },
+  {
+   "text": "north (approximate)",
+   "x": 1825.0,
+   "y": 1034.0,
+   "transforms": []
+  }
+ ],
+ "problems": [],
+ "review": "Visual check of map.png and an overlay of the warped package outlines (attempt_01/overlay_check.png): a guide map drawn at the warped coordinates. Colour share inside the warped true footprints: roads 0.960, sidewalks 0.988, parking 0.861, grass 0.684; buildings are filled with their roof colours (legend), hence a low single-colour share. Label anchors are arrival points within 0-51 px of their features. Not to scale, no scale bar, approximate north arrow, as L2 specifies. Map-text lint detector: 0 violations; the walled enclosure is hatched and described ('no public access'). Accepted at the first call.",
+ "reviewed_utc": "2026-10-13T21:04:56.252384+00:00",
+ "superseded_by": 4
+}

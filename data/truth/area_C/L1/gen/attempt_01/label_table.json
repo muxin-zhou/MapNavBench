@@ -1,0 +1,237 @@
+{
+ "labels": [
+  {
+   "text": "Crag (long white building)",
+   "kind": "place",
+   "anchor_px": [
+    372,
+    527
+   ],
+   "object_ids": [
+    "B01"
+   ],
+   "feature_ids": [
+    "B01"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Large paved plaza",
+   "kind": "area",
+   "anchor_px": [
+    960,
+    500
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "OG1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "North-west car park",
+   "kind": "area",
+   "anchor_px": [
+    197,
+    330
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Bus station",
+   "kind": "place",
+   "anchor_px": [
+    192,
+    1011
+   ],
+   "object_ids": [
+    "L01"
+   ],
+   "feature_ids": [
+    "L01"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Paper recycling bins",
+   "kind": "place",
+   "anchor_px": [
+    360,
+    1163
+   ],
+   "object_ids": [
+    "M32",
+    "M33"
+   ],
+   "feature_ids": [
+    "M32",
+    "M33"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Roundabout island",
+   "kind": "area",
+   "anchor_px": [
+    788,
+    1446
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "IS1",
+    "GR2",
+    "SW10"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "UAB panel",
+   "kind": "place",
+   "anchor_px": [
+    802,
+    1580
+   ],
+   "object_ids": [
+    "L06"
+   ],
+   "feature_ids": [
+    "L06"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Park lawn with trees",
+   "kind": "area",
+   "anchor_px": [
+    1400,
+    1250
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "GR1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Tallest sculpture (dark grey)",
+   "kind": "place",
+   "anchor_px": [
+    1392,
+    1413
+   ],
+   "object_ids": [
+    "L02"
+   ],
+   "feature_ids": [
+    "L02"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "White sculpture, north",
+   "kind": "place",
+   "anchor_px": [
+    1444,
+    1314
+   ],
+   "object_ids": [
+    "L03"
+   ],
+   "feature_ids": [
+    "L03"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "White sculpture, south",
+   "kind": "place",
+   "anchor_px": [
+    1423,
+    1527
+   ],
+   "object_ids": [
+    "L04"
+   ],
+   "feature_ids": [
+    "L04"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Red-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    1330,
+    962
+   ],
+   "object_ids": [
+    "B04"
+   ],
+   "feature_ids": [
+    "B04"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Recycling bins (glass, plastic)",
+   "kind": "place",
+   "anchor_px": [
+    1533,
+    835
+   ],
+   "object_ids": [
+    "M28",
+    "M29",
+    "M31"
+   ],
+   "feature_ids": [
+    "M28",
+    "M29",
+    "M31"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Electric box",
+   "kind": "place",
+   "anchor_px": [
+    1308,
+    1013
+   ],
+   "object_ids": [
+    "M27"
+   ],
+   "feature_ids": [
+    "M27"
+   ],
+   "basis": "metadata"
+  }
+ ],
+ "title": "Walking map: paved plaza, houses, roundabout and park",
+ "legend": [
+  "beige fill: open paved ground (walkable)",
+  "light orange band: sidewalk (walkable)",
+  "light green fill: grass / lawn (walkable)",
+  "pale beige fill with dashed outline: low terrace / ramp around the Crag (walkable)",
+  "grey fill: road carriageway (cross at zebra crossings)",
+  "blue-grey hatched fill: car parking bays (part of the road)",
+  "pink-brown fill: road median / splitter island (pedestrian refuge between paired crossings)",
+  "white block with black outline: zebra crossing",
+  "dark grey fill: building",
+  "orange line: fence / garden wall",
+  "translucent green circle: tree canopy",
+  "white or dark grey circle with black ring: sculpture (tall column)",
+  "white bar with red outline: bus station shelter",
+  "small red square: small named object (recycling bins, electric box, UAB panel)",
+  "grey triangle at frame edge: road continues beyond the map",
+  "orange triangle at frame edge: sidewalk continues beyond the map",
+  "black and white bar: scale 0-20-40 m (6.4 px = 1 m)",
+  "arrow N: north is up",
+  "bold text: place label; italic text: area label"
+ ],
+ "notes": "Level L1: everything is drawn at the given canvas coordinates through the fixed similarity. The only generalisation is dropping outline jogs smaller than about 2 m on buildings, sidewalks and grass. Open paved ground is the frame background, as the package specifies. B02 (Crag Ramp, a low structure about 0 m tall) is drawn as a walkable low terrace around B01. The roundabout island IS1 is drawn as a circle of radius 145 px plus a 5 px kerb ring at (788,1446); this matches the IS1 outline, which measures 147 px. Kerb SW10 is drawn as that kerb ring, and GR2 is shown as island lawn. Medians SW5 and SW7 are drawn as solid medians, and they act as refuges between crossing pairs X3/X5 and X4/X6. The planting beds GR4, GR5, GR6, GR8, GR9, GR11 and GR12 (each under 35 m2) are left out and show as paved or terrace ground. Only trees with a canopy radius of 4 m or more are drawn. Signs, street lights, posts, bollards, splines and wall fillers are left out. Of the small objects, only the named recycling bins, the electric box and the UAB panel are kept. Sculpture L05 sits partly outside the east frame edge, so it is drawn but not labelled. L03 and L04 are both white and are told apart by their north/south position on either side of the tallest dark-grey sculpture L02. The paper bins M32/M33 are labelled by type; the other paper bin and trash can M34/M30 near the north-west car park are not drawn. Frame-exit triangles sit just outside the frame edge on the margin, so no ground is drawn outside the frame. 14 of the 16 allowed labels are used."
+}

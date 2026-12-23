@@ -1,0 +1,52 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "mip_nav",
+  "variant": null,
+  "setting": "U",
+  "roles": {
+    "navigator": {
+      "model": "claude-opus-5-5",
+      "backend": "claude",
+      "effort": "xhigh",
+      "timeout_s": 1500.0
+    }
+  },
+  "tools": {
+    "navigator": [
+      "observe",
+      "step"
+    ]
+  },
+  "prompts": {
+    "name": "mip_nav/mip_code",
+    "sha256": "c76dcc2bc1a5cd4c856418c1ac20ba619e010c9dc5db8f27db5960230e0dde71"
+  },
+  "budgets": {
+    "longest_walk_m": 20.0,
+    "max_step_actions": 10,
+    "session_percent": 85
+  },
+  "options": {
+    "map_condition": "shown",
+    "view_size": "640x360",
+    "navigator_cameras": "all",
+    "cell": "map2world_minimal",
+    "tool_input": "rgb",
+    "robot_words": "card",
+    "show_limits": "no",
+    "localize": "yes",
+    "declare_unreachable": "yes",
+    "map_text": "parse",
+    "open_door": "no",
+    "working_map": "off",
+    "position": "off",
+    "odometry": "off",
+    "go_to": "off",
+    "arrival_mark": "off",
+    "map_gap": "off",
+    "trip_rules": "untold",
+    "route_form": "list",
+    "ask_where": "0",
+    "map_reader": "model"
+  }
+}

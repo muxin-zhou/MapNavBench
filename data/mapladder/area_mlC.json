@@ -1,0 +1,254 @@
+{
+ "schema_version": "mapnav.mapladder_area/1",
+ "area": "mlC",
+ "split": "dev",
+ "dataset": {
+  "name": "MapLadder",
+  "version": "2.5.0",
+  "hub_tag": "v2.5.0",
+  "area": "area_C",
+  "config": "outdoor_carla_town15",
+  "engine": "1.7.1",
+  "valid": {
+   "L0": true,
+   "L1": true,
+   "L2": true,
+   "L3": true,
+   "L4": true
+  },
+  "source_scene": "CARLA 0.9.15 tiled capture of Town15, transplanted into Isaac Sim 5.1 (transplant_manifest.json)",
+  "license": "cc-by-4.0"
+ },
+ "scene": null,
+ "files": {
+  "truth/area.json": {
+   "from": "data/outdoor_carla_town15/area_C/area.json",
+   "sha256": "a88e020105ed9d43c01a064a793e2351990d08075704eac6c49e9c0a249cf394",
+   "bytes": 156510
+  },
+  "truth/gt_graph/gt_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/gt_graph/gt_graph.json",
+   "sha256": "1ab38eac5f2f11081595bb283beabd978cd8719f2ee6084ae94b0716eb1452aa",
+   "bytes": 27555
+  },
+  "truth/r_star/r_star.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/r_star/r_star.json",
+   "sha256": "4ffd85b62f8022fda171b85f9cd7b95eb67aa120075bb384fafa1b6e1e66b612",
+   "bytes": 10776
+  },
+  "maps/L0/map.png": {
+   "from": "data/outdoor_carla_town15/area_C/L0/map_2000.png",
+   "sha256": "6d1b709febcca9eece60323df9f17956108572fd9348e45d5572b0209003fad6",
+   "bytes": 6415339
+  },
+  "maps/L1/map.png": {
+   "from": "data/outdoor_carla_town15/area_C/L1/map_2000.png",
+   "sha256": "9e1d139c6086dba44f4a8df9927edd470781387de26dd7b2d78ea3d363663d61",
+   "bytes": 2050633
+  },
+  "maps/L2/map.png": {
+   "from": "data/outdoor_carla_town15/area_C/L2/map_2000.png",
+   "sha256": "4153650629609bdf13c84fcc57e2064a27fb6326c8a6dec444d0b15c53349491",
+   "bytes": 1171864
+  },
+  "maps/L3/map.png": {
+   "from": "data/outdoor_carla_town15/area_C/L3/map_2000.png",
+   "sha256": "979130a69e83b90170bf58f229d366f544f56e1a27fbdaafa99b083d74f13d28",
+   "bytes": 3341019
+  },
+  "maps/L4/map.png": {
+   "from": "data/outdoor_carla_town15/area_C/L4/map_2000.png",
+   "sha256": "4068af4a83d9bcd1480ca39ef893889c39e43ed08401483ec542bd8f49ef90ff",
+   "bytes": 3400823
+  },
+  "truth/L0/warp.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L0/warp.json",
+   "sha256": "19426e7d6633421be4328efb0e2e7739eb803d2623c6f02091c992fe7b6b19b8",
+   "bytes": 768
+  },
+  "truth/L1/warp.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L1/warp.json",
+   "sha256": "2ef7e18f38047a4981df75a9d54388c3faab4f5fde29c5a562d0239b39385493",
+   "bytes": 795
+  },
+  "truth/L2/warp.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L2/warp.json",
+   "sha256": "63487d85e9ec883952514c8ac9a7c12a123e479082c2c76e7312799eea1459e9",
+   "bytes": 722742
+  },
+  "truth/L3/warp.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L3/warp.json",
+   "sha256": "4e6ed6748e24d1acdf4095ce4a224de8dfedb8d789efa405b250bf6fb58ccdf4",
+   "bytes": 821284
+  },
+  "truth/L4/warp.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L4/warp.json",
+   "sha256": "ae27b680159dde172c6401f63f67374cf464a1e6c339f73f7a0642b28d1d075c",
+   "bytes": 788678
+  },
+  "truth/L0/labels.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L0/labels_PRIVATE.json",
+   "sha256": "bfd73f772a3b7d9c9ca7c5c4b806975cbae066bdb010a5e8fd6a7c75780bf389",
+   "bytes": 19078
+  },
+  "truth/L1/labels.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L1/labels_PRIVATE.json",
+   "sha256": "896e584c9ef148932b44af5cb14eb23d1ad6c253dac1e994e2a20b0dc1efe172",
+   "bytes": 19088
+  },
+  "truth/L2/labels.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L2/labels_PRIVATE.json",
+   "sha256": "a505f067cc93ec910a1133dcd4de5aff09bcdd5f67906b9da2c871e2f439c200",
+   "bytes": 20394
+  },
+  "truth/L3/labels.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L3/labels_PRIVATE.json",
+   "sha256": "621fd89bf0b625023010228503db199030bb31170fef8b78518492c5248a005b",
+   "bytes": 20373
+  },
+  "truth/L4/labels.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L4/labels_PRIVATE.json",
+   "sha256": "3b246bc123dbbb5df5f24fd6e051b8447d9c341fbac4c28230a908936230e593",
+   "bytes": 16298
+  },
+  "truth/L0/drawn_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L0/drawn_graph_PRIVATE.json",
+   "sha256": "8e3cf36cc14521a0165ce9b1e23ec168d57736a2f7b651cead35cdefaf8d33cf",
+   "bytes": 22243
+  },
+  "truth/L1/drawn_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L1/drawn_graph_PRIVATE.json",
+   "sha256": "6fb310410734c68e6affe717ede819635e6070f88d12d8f46dce1302ba6b208f",
+   "bytes": 22332
+  },
+  "truth/L2/drawn_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L2/drawn_graph_PRIVATE.json",
+   "sha256": "19fb69f9ae0ad28f3af25ce414f0b4c290e0586e385752d23bb7c2e45046026d",
+   "bytes": 215720
+  },
+  "truth/L3/drawn_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L3/drawn_graph_PRIVATE.json",
+   "sha256": "b8e9ade6cb7acf04bf6002d2c7056e36087b244d39a6f351022134fd3875d515",
+   "bytes": 63594
+  },
+  "truth/L4/drawn_graph.json": {
+   "from": "data/outdoor_carla_town15/area_C/truth/L4/drawn_graph_PRIVATE.json",
+   "sha256": "55ae07794d803800bf2116f5fbb4639ce0ec701526dfe7165f9da049a8bae5d3",
+   "bytes": 40970
+  }
+ },
+ "derived": {
+  "truth/area_frame.json": {
+   "sha256": "05f933ec4a06e3ea909f08d4caf9e19366416db9028aef113c2294a2668e666c",
+   "bytes": 669,
+   "rule": "the frame of truth/area.json (x0, y0, extent_m; its world frame is the Isaac frame, so the transform is the identity) with the out-of-area rule's margin (mapnav_eval.provenance.DEFAULT_AREA_MARGIN_M)"
+  }
+ },
+ "episodes": {
+  "file": "truth/episodes/dev/episodes.jsonl",
+  "sha256": "8981546100699478af078d80fbf4d3feba39c134be30e1dea20ffecf023135b7",
+  "rows": 30,
+  "generator": "mapnav_runner.episode_draw/1",
+  "seed": 20261026,
+  "summary": [
+   {
+    "ladder_episode": "area_mlC-dev-0001",
+    "cell": "short/landmark",
+    "goal": "Roundabout",
+    "goal_kind": "hub",
+    "length_m": 49.654,
+    "ref_length_m": 45.982,
+    "walk_cap_m": 145.982,
+    "bits": 0.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 47.864
+   },
+   {
+    "ladder_episode": "area_mlC-dev-0002",
+    "cell": "short/general",
+    "goal": "Bus shelter",
+    "goal_kind": "landmark",
+    "length_m": 72.637,
+    "ref_length_m": 65.618,
+    "walk_cap_m": 165.618,
+    "bits": 1.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 68.618
+   },
+   {
+    "ladder_episode": "area_mlC-dev-0003",
+    "cell": "mid/landmark",
+    "goal": "Bus shelter",
+    "goal_kind": "landmark",
+    "length_m": 169.435,
+    "ref_length_m": 162.415,
+    "walk_cap_m": 324.83,
+    "bits": 4.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 142.581
+   },
+   {
+    "ladder_episode": "area_mlC-dev-0004",
+    "cell": "mid/general",
+    "goal": "Lawn",
+    "goal_kind": "landmark",
+    "length_m": 103.945,
+    "ref_length_m": 97.903,
+    "walk_cap_m": 197.903,
+    "bits": 0.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 19.673
+   },
+   {
+    "ladder_episode": "area_mlC-dev-0005",
+    "cell": "long/landmark",
+    "goal": "Sculptures",
+    "goal_kind": "landmark",
+    "length_m": 219.089,
+    "ref_length_m": 219.043,
+    "walk_cap_m": 438.086,
+    "bits": 4.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 197.153
+   },
+   {
+    "ladder_episode": "area_mlC-dev-0006",
+    "cell": "long/general",
+    "goal": "Sculptures",
+    "goal_kind": "landmark",
+    "length_m": 233.283,
+    "ref_length_m": 233.238,
+    "walk_cap_m": 466.476,
+    "bits": 4.0,
+    "start_more_than_m": 11.0,
+    "d_start_goal_footprint_m": 210.329
+   }
+  ]
+ },
+ "requests": {
+  "sha256": "329ad201bcbbb5af3dc3bf629e3478baf7fff30dbce0ad9a674d7ae406967b41",
+  "approved": "O54"
+ },
+ "parses": {
+  "L0": {
+   "key": "38c35804ac2240cfa5b169e0901e3824993ef6089de892a60f3b7d95f6824a6f",
+   "topology_sha256": "4bc8f5cf6e658a0da2a2bc0b844994fdeef45a8bef3bf37e18ef571c5a2ceb9c"
+  },
+  "L1": {
+   "key": "7637ae96520aced4746b29e510c298b44a9a88d314091406143c71bdc3fe774d",
+   "topology_sha256": "dc0142dc2c57592b016b15a40c382de660daead6a41c708f98105ffe0cbe96e7"
+  },
+  "L2": {
+   "key": "39f9776f3719c05f2755c94f9641f22ce2797a739a8850d23da3deca6ac89b86",
+   "topology_sha256": "d1731d1f0650bd75212ce43f463daa525cb33a49ceb79c3ca5c7ae5819c2339c"
+  },
+  "L3": {
+   "key": "8dbec03fc5f9eb46ce13d3f098993c575a070dc877dc141b72c748bc3d2dc252",
+   "topology_sha256": "2482eba7f8e04c595c0cf75b4a85f5b743533555a53d320fc75733ea51e23c13"
+  },
+  "L4": {
+   "key": "43a99b38933e8244401214b237dd3092ab324f6a3000bf77fc297ebbc8863212",
+   "topology_sha256": "10ddfbe954c4852c59f701a4240c1993301eb3af68d33c2be98f67b96e2f8da0"
+  }
+ }
+}

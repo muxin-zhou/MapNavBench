@@ -1,0 +1,21 @@
+{
+  "schema": "mapnav.body/1",
+  "body": "go2",
+  "summary": "mapnav_eval's Unitree Go2 in Isaac Sim, walking with the policy model_2298 (Isaac Lab, trained with extra kerbs), camera 0.325 m above the ground; it walks, collides and can fall",
+  "kind": "measured",
+  "records": {
+    "geometry": {
+      "file": "geometry-record.json",
+      "schema": "hmrd.body_geometry_record/1"
+    },
+    "limits": {
+      "file": "step-record-locomotion.json",
+      "schema": "hmrd.body_step_record/1"
+    },
+    "as_run": {
+      "file": "step-record.json",
+      "schema": "hmrd.body_step_record/1"
+    }
+  },
+  "records_note": "measured on 2026-10-19 in Isaac Sim 5.1 (harness 0.2.15) by hm_rd's body probe, whose schema ids the records keep; the probe course and rules are in data/robots/README.md. limits is measured with mapnav_eval's fall height rule off (its 45 degree tilt rule kept): the legs' own limits. as_run keeps the fall detector as it is, which reports a fall while the trunk passes over a step edge; it is cited, not used"
+}

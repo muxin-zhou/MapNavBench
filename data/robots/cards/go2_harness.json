@@ -1,0 +1,30 @@
+{
+  "schema": "mapnav.robot_card/1",
+  "id": "go2_harness",
+  "name": "Unitree Go2",
+  "kind": "legged",
+  "summary": "Unitree's Go2, a small quadruped, driven by the walking policy the simulator harness ships for it.",
+  "environments": {"value": ["simulation"], "source": "mapnav_eval's simulated Go2 with the policy model_2298; the simulation roster is Spot, Go2 and G1 (owner, 2026-10-19)"},
+  "body": [
+    {"text": "About 0.7 m long, 0.31 m wide and 0.4 m tall when standing.", "source": "Unitree, https://www.unitree.com/go2/ ('Dimension of standing 70cm x 31cm x 40cm', all models), fetched 2026-10-19"},
+    {"text": "It weighs about 15 kg.", "source": "Unitree Go2 page: 'Weight (with battery) About 15kg'"},
+    {"text": "It has four legs with three joints each, and no arm.", "source": "mapnav_eval's Go2 (NVIDIA's Isaac Lab asset) under policy model_2298: 48 policy inputs = 12 body and command values + 3 x 12 joint values (framework/eval/src/mapnav_eval/sim/isaac/backend.py, module docstring)"},
+    {"text": "Under its maker's own controller, the real Go2 climbs or drops about 15 to 16 cm and walks slopes of 30 to 40 degrees, depending on the model.", "source": "Unitree Go2 page: 'Max Climb Drop Height About 15cm' (AIR) / 'About 16cm' (PRO, X, EDU); 'Max Climb Angle 30°' (AIR) / '40°' (PRO, X, EDU)"}
+  ],
+  "policy": {
+    "name": "an Isaac Lab rough-terrain policy trained with extra kerbs",
+    "facts": [
+      {"text": "It was trained in simulation on kerbs up and down of 5 to 22 cm, on stairs up and down with steps of 5 to 23 cm on 0.3 m treads, on slopes up to about 22 degrees, on small blocks up to 10 cm, and on uneven ground with 1 to 6 cm bumps.", "source": "data/assets/policies/go2_upright_curb_isaaclab/params/env.yaml:206-320 (the training configuration saved with model_2298: curb_up pit_depth_range and curb_down box_height_range 0.05-0.22, pyramid stairs 0.05-0.23 on step_width 0.3, slope_range up to 0.4 = 21.8 degrees, boxes 0.025-0.1, random_rough 0.01-0.06)"},
+      {"text": "In simulation tests it walked up single steps of up to 26 cm and down steps of up to 38 cm every time, from nine different approaches at each height; it managed a 28 cm step up once in nine tries and nothing higher.", "source": "the body probe, 2026-10-19: data/robots/bodies/go2/step-record-locomotion.json (sha256 f8b289d700c7a5da6bda4b8cc3127be78221b6b72f5bc7e911d86334c1f6dda5), heights 0.06-0.40 m, 9 starts each, the harness's executor walk at 0.6 m/s with the fall detector's height rule off (its 45 degree tilt rule kept); above 26 cm the walks up stopped at the step face, and one walk off 40 cm fell. With the harness's detector as it is, walks are cut by false falls from 12 cm up and 24 cm down (data/robots/bodies/go2/step-record.json; data/robots/README.md)"},
+      {"text": "It senses the shape of the ground around it.", "source": "framework/eval/src/mapnav_eval/sim/isaac/backend.py, module docstring: the policy reads a 187-ray height scan, the low-level controller's own terrain sensor"}
+    ]
+  },
+  "limits": {
+    "max_step_up_m": {"value": 0.26, "source": "measured: every trial up to 0.26 m succeeded, 1/9 at 0.28 m, 0/9 from 0.30 to 0.40 m (data/robots/bodies/go2/step-record-locomotion.json)"},
+    "max_step_down_m": {"value": 0.38, "source": "measured: every trial up to 0.38 m succeeded, 8/9 at 0.40 m, the highest tested (data/robots/bodies/go2/step-record-locomotion.json)"},
+    "max_slope_deg": {"value": 21.8, "source": "the steepest training slope (params/env.yaml:264-295: slope_range up to 0.4)"},
+    "rough_ground": {"value": true, "source": "trained on uneven ground with 1-6 cm bumps and on blocks up to 10 cm (params/env.yaml:235-263)"},
+    "doors": {"value": "open_doorways_only", "source": "no arm (12 leg joints)"},
+    "lift": {"value": false, "source": "inference: no arm to call a lift (12 leg joints)"}
+  }
+}

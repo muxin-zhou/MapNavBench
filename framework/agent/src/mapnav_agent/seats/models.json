@@ -1,0 +1,15 @@
+{
+  "schema": "mapnav.models/1",
+  "note": "The framework's one price table: each row a model on the seats it runs on, with its list price in USD per million tokens and the source. A price no source states stays null: such calls are unpriced unless their client reports its own cost. It is the one pinned table of a run: MIP prices its calls from it (mip_nav hands MIP its path, MIP_PRICE_TABLE, and keeps litellm's price map off the network), the run ledger's money cap counts those prices, and the clean round's driver (scripts/clean_round.py) books its money limit from it; no price is fetched at run time.",
+  "rows": [
+    {"id": "claude-opus-5-5", "model": "claude-opus-5-5", "seats": ["claude", "anthropic_api", "mip:cc"],
+     "usd_per_mtok": {"input": 4.0, "cache_read": 0.2, "cache_write": 8.0, "output": 20.0},
+     "source": "measured: the rates the Claude CLI 2.1.339 bills, which its own cost figure of every one of the 543 Opus 5.5 sessions of Stage 4 round 1 that reported one equals to the cent (input $4/M, cache read $0.20/M, one-hour cache write $8/M, output $20/M; the CLI writes the one-hour tier only, so this one cache-write rate prices every write); the core fixture claude_safety_refusal.jsonl agrees (34,353 one-hour cache-write tokens billed $0.27484). The Claude CLI reports its own cost, which a call records first. (Before 18 Dec 2026 the row said cache read $0.40/M, as harnesses/baselines/mapgpt/tests/cost_estimate.py states it: no session was billed so.)"},
+    {"id": "jev-1.14.0", "model": "jev-1.14.0", "seats": ["jev"],
+     "usd_per_mtok": {"input": 0.042, "output": 0.0},
+     "source": "TypeSafe's list price, docs.typesafe.ai read 1 Nov 2026: $42 per billion input tokens, output free; a picture's tokens are not published"},
+    {"id": "gpt-6-astra", "model": "gpt-6-astra", "seats": ["codex", "openai_api", "mip:codex"],
+     "usd_per_mtok": {"input": 10.0, "cache_read": 1.0, "output": 50.0},
+     "source": "the rates litellm's price map gave GPT-6 Astra in Stage 4 round 1, input $10/M, cached input $1/M, output $50/M: so every round-1 GPT-6 Astra run that recorded a price records them (775 of 891; method/mip/run/summary.json, cost.price gpt-6-astra, 1e-05, 1e-06 and 5e-05 per token, e.g. run r1_w1b_L0_astra_area_mlBUDAPEST1-L0-test-0001_r0; the other 116 record the source unmetered and no price); decided by the lead of the repair; no cache-write price (the Codex CLI reports no cache-write tokens: none in 891 sessions). The Codex CLI reports no cost, so its calls are priced from this row"}
+  ]
+}

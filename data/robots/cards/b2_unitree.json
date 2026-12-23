@@ -1,0 +1,29 @@
+{
+  "schema": "mapnav.robot_card/1",
+  "id": "b2_unitree",
+  "name": "Unitree B2",
+  "kind": "legged",
+  "summary": "Unitree's B2 industrial quadruped, with the walking abilities Unitree publishes for its own controller.",
+  "environments": {"value": ["real_world"], "source": "owner, 2026-10-19: the B2 is for real-world experiments only; no simulated B2 is planned (harnesses/ours/hm_rd/EMBODIMENT.md)"},
+  "body": [
+    {"text": "About 1.1 m long and 0.45 m wide, standing about 0.65 m tall.", "source": "Unitree, https://www.unitree.com/b2/ ('Size(Standing) ≈ 1098mm×450mm×645mm'; the order is not labelled and is read as length × width × height), fetched 2026-10-19"},
+    {"text": "It weighs about 60 kg.", "source": "Unitree B2 page: '≈ 60kg Total weight (battery included)'"},
+    {"text": "It has four legs with three joints each, and no arm.", "source": "Isaac Sim 5.1 asset Robots/Unitree/B2/b2.usd, 12 DOF (https://docs.isaacsim.omniverse.nvidia.com/5.1.0/assets/usd_assets_robots.html)"}
+  ],
+  "policy": {
+    "name": "Unitree's own B2 controller",
+    "facts": [
+      {"text": "It climbs and descends flights of stairs with 20 to 25 cm steps.", "source": "Unitree B2 page: 'Continuous Stair Climbing: Stairs of 20~25cm'. This card describes the controller inside the real B2: unitree_sdk2 only calls it remotely (b2 sport client: Move, SwitchGait, BodyHeight, FootRaiseHeight, SpeedLevel) and ships no controller code or weights, and unitree_mujoco 'only supports low-level development'. No learned B2 policy is released (searched 2026-10-19); the model-based Quadruped-PyMPC (IIT DLS Lab, BSD-3) supports B2 in MuJoCo (flat, boxes, pyramids, perlin; no stairs)"},
+      {"text": "Only a special crossing mode, not its normal walking, climbs up or down a single 40 cm step, facing forward.", "source": "Unitree B2 page: 'Climb up and down stairs of 40cm in forward direction', 'Obstacle crossing: Max 40cm'; the MYBOTSHOP B2 user manual (a distributor, not Unitree) puts 40 cm crossing in a separate 'Crossing Mode' that needs app authorization each time"},
+      {"text": "It walks on slopes steeper than 45 degrees.", "source": "Unitree B2 page: 'Climbing Angle > 45°', 'Slope angle > 45°'"}
+    ]
+  },
+  "limits": {
+    "stairs": {"value": true, "source": "Unitree B2 page: 'Continuous Stair Climbing: Stairs of 20~25cm'"},
+    "max_step_up_m": {"value": 0.25, "source": "normal walking: stairs of 20-25 cm (Unitree); 0.40 m only in a special crossing mode"},
+    "max_step_down_m": {"value": 0.25, "source": "as max_step_up_m"},
+    "max_slope_deg": {"value": 45.0, "source": "Unitree: 'Climbing Angle > 45°' (a lower bound)"},
+    "doors": {"value": "open_doorways_only", "source": "no arm (b2.usd, 12 DOF)"},
+    "lift": {"value": false, "source": "inference: no arm to call a lift (b2.usd, 12 DOF)"}
+  }
+}

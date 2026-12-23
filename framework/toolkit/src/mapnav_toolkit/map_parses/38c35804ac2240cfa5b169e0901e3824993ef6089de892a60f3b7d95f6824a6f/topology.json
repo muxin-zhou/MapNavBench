@@ -1,0 +1,1629 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Top-down render of a small town area drawn to a metric scale. It looks like an aerial photo of a 3D model. Large black labels with white outlines, white arrows at the frame and white dots on point features are added on top. Grey asphalt with white markings shows roads, roadside parking bays and zebra crossings. Pinkish-beige paving shows pavements and the Square. The large grey-brown dotted surface is the Yard. Olive and green ground with trees is the Lawn and planted strips. Coloured roofs (white, green, brown, red, grey, teal) are buildings and are not walkable.",
+  "scale_bar": {
+   "present": true,
+   "text": "0 10 20 30 40 m",
+   "units": "m",
+   "meters_per_image_width": 252
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "White arrows at the frame mark ways that continue beyond the image. One points up at the top edge, on the strip between the Large car park and the White-roofed building. Three point left at the left edge: on the car park asphalt, on the pavement south of the car park, and on the pavement on the south-west side of the main road. One points right at the right edge, on the pavement along the north-east road. Three point down at the bottom edge: one at the bottom-left corner by the brown-roofed buildings, and one on each pavement of the road leaving the roundabout southwards. Roads, the Yard (top and right edges), the Lawn and the Square also run into the frame without arrows. The site continues beyond the image there, but no walking route is shown.",
+  "floors": [],
+  "distortion_warnings": [
+   "Aerial-style render: roofs, tree crowns and long shadows hide the ground next to buildings, so pavement edges and gaps between buildings are hard to judge.",
+   "Large labels and frame arrows cover the ground beneath them. 'White-roofed building' covers the building and its walkway, 'Bus shelter' covers the main road and its parking, 'Roundabout' covers the ring, and 'Lawn' and 'Sculptures' cover the lawn.",
+   "The image is stitched from tiles with visible seams, for example a horizontal seam at about 60% of the height and vertical seams near 40% and 80% of the width. Edges can be slightly offset at the seams.",
+   "The scale bar was read by eye (40 m is about 0.16 of the image width), so all lengths are approximate."
+  ],
+  "other": "There is no legend. White dots mark point features: the Bus shelter symbol, and four objects on the Lawn grouped under the 'Sculptures' label (one is cut by the right edge). Zebra crossings are drawn in five places: (1) over the main road near the left edge, in two parts; (2) over the main road at the roundabout, in two parts with an island; (3) over the north-east road at the roundabout, in two parts with an island; (4) over the south-west road at the roundabout; (5) over the south road at the bottom edge. The roundabout's central island has no crossing to it. The building rows around the Yard show no clear openings. These links are guesses and marked uncertain: into the Yard beside the White-roofed building; into the Square between buildings near the Bus shelter; and towards the bottom-left arrow. Roadside parking bays line the north-east side of the main road and the south-east side of the north-east road. The map gives no written distances or walking times."
+ },
+ "nodes": [
+  {
+   "id": "ex_top",
+   "label": "Walkway north (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.2055,
+   "fy": 0.008,
+   "names": [],
+   "description": "White up-arrow at the top edge on the strip between the Large car park and the White-roofed building. The walkway continues north beyond the map.",
+   "visible_landmarks": [
+    "white up arrow",
+    "trees along the car park",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_top",
+   "label": "North end of walkway beside White-roofed building",
+   "kind": "junction",
+   "fx": 0.2,
+   "fy": 0.05,
+   "names": [],
+   "description": "On the strip near the top edge beside a round tree. The walkway along the building meets the open ground at the north end of the White-roofed building here, and that ground leads east to the Yard.",
+   "visible_landmarks": [
+    "round tree",
+    "north end of White-roofed building",
+    "Yard"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard_n",
+   "label": "Yard, north-west corner",
+   "kind": "junction",
+   "fx": 0.3,
+   "fy": 0.05,
+   "names": [],
+   "description": "North-west corner of the Yard's grey-brown paving, east of the north end of the White-roofed building's grounds.",
+   "visible_landmarks": [
+    "Yard",
+    "White-roofed building",
+    "trees at the top edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_strip",
+   "label": "Walkway beside White-roofed building (north)",
+   "kind": "waypoint",
+   "fx": 0.177,
+   "fy": 0.11,
+   "names": [],
+   "description": "Walkway on the strip between the car park's tree line and the north-west side of the White-roofed building.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "trees",
+    "Large car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wrb_nw",
+   "label": "White-roofed building, north-west side",
+   "kind": "place",
+   "fx": 0.107,
+   "fy": 0.207,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "Walkway along the long north-west side of the white roof, under the big label, opposite the Large car park. No door is marked.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "Large car park",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cp",
+   "label": "Large car park",
+   "kind": "place",
+   "fx": 0.055,
+   "fy": 0.2,
+   "names": [
+    "Large car park"
+   ],
+   "description": "Dark asphalt of the car park among white-lined parking stalls, by the 'Large car park' label.",
+   "visible_landmarks": [
+    "parking stalls",
+    "white left arrow",
+    "row of trees",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_cp_w",
+   "label": "Car park west (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.004,
+   "fy": 0.2,
+   "names": [],
+   "description": "White left-arrow on the car park asphalt at the left edge. The car park continues west.",
+   "visible_landmarks": [
+    "white left arrow",
+    "parking stalls"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_strip_s",
+   "label": "South end of car park",
+   "kind": "junction",
+   "fx": 0.062,
+   "fy": 0.27,
+   "names": [],
+   "description": "Where the car park asphalt ends on pale paving and the walkway along the White-roofed building arrives from the north-east.",
+   "visible_landmarks": [
+    "Large car park",
+    "White-roofed building",
+    "small trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_wcorner",
+   "label": "Pavement at south-west end of White-roofed building",
+   "kind": "junction",
+   "fx": 0.026,
+   "fy": 0.322,
+   "names": [],
+   "description": "Pale pavement just west of the south-west end of the white roof. One branch runs west to the left edge (white arrow) and another runs south to the main road.",
+   "visible_landmarks": [
+    "white left arrow",
+    "White-roofed building",
+    "small yellow-green tree"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_w2",
+   "label": "Pavement west, south of car park (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.004,
+   "fy": 0.325,
+   "names": [],
+   "description": "White left-arrow at the left edge on the pavement south of the car park. The way continues west.",
+   "visible_landmarks": [
+    "white left arrow",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wrb_sw",
+   "label": "White-roofed building, south-west end",
+   "kind": "place",
+   "fx": 0.035,
+   "fy": 0.36,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "Pavement in front of the narrow south-west end of the white roof, among small trees, facing the main road.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "trees",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_main_nw",
+   "label": "Main road north-east pavement, west end",
+   "kind": "junction",
+   "fx": 0.05,
+   "fy": 0.415,
+   "names": [],
+   "description": "Corner of the pavement on the north-east side of the main road near the left edge. The zebra crossings over the main road start here, and the pavement runs south-east towards the roundabout.",
+   "visible_landmarks": [
+    "zebra crossings",
+    "white lane arrows",
+    "White-roofed building",
+    "green-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_yard_pass",
+   "label": "Opening towards the Yard",
+   "kind": "junction",
+   "fx": 0.11,
+   "fy": 0.405,
+   "names": [],
+   "description": "Pavement between the south corner of the White-roofed building and the first green-roofed building. A gap with trees leads north-east to the Yard.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "green-roofed building",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard_sw",
+   "label": "Yard, south-west corner",
+   "kind": "junction",
+   "fx": 0.165,
+   "fy": 0.35,
+   "names": [],
+   "description": "South-west corner of the Yard's paving, just inside the gap beside the south-east side of the White-roofed building.",
+   "visible_landmarks": [
+    "Yard",
+    "White-roofed building",
+    "green-roofed building",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard_c",
+   "label": "Yard",
+   "kind": "place",
+   "fx": 0.56,
+   "fy": 0.355,
+   "names": [
+    "Yard"
+   ],
+   "description": "Middle of the large grey-brown paved Yard, just below its label. Open in all directions.",
+   "visible_landmarks": [
+    "Yard label",
+    "building rows to the south-west and south-east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav1",
+   "label": "Main road north-east pavement (west part)",
+   "kind": "waypoint",
+   "fx": 0.15,
+   "fy": 0.495,
+   "names": [],
+   "description": "Pavement on the north-east side of the main road beside the green- and brown-roofed buildings.",
+   "visible_landmarks": [
+    "green-roofed building",
+    "brown-roofed building",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav2",
+   "label": "Main road north-east pavement (middle)",
+   "kind": "waypoint",
+   "fx": 0.27,
+   "fy": 0.575,
+   "names": [],
+   "description": "Pavement between the dark-brown-roofed building and the roadside parking bays, partly under the 'Bus shelter' label.",
+   "visible_landmarks": [
+    "parking bays",
+    "dark-brown-roofed building",
+    "orange-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav3",
+   "label": "Main road north-east pavement (east part)",
+   "kind": "waypoint",
+   "fx": 0.335,
+   "fy": 0.63,
+   "names": [],
+   "description": "Pavement in front of the orange-brown-roofed building beside the parking bays, approaching the roundabout.",
+   "visible_landmarks": [
+    "orange-brown-roofed building",
+    "parking bays",
+    "zebra crossing"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_w_x",
+   "label": "Roundabout west arm, north-east end of crossing",
+   "kind": "junction",
+   "fx": 0.37,
+   "fy": 0.7,
+   "names": [],
+   "description": "Pavement corner north-west of the roundabout. The main-road pavement, the pavement along the roundabout's north side and the zebra crossing over the main road meet here.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "traffic island",
+    "Roundabout",
+    "tan-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_pav0",
+   "label": "Main road south-west pavement, west end",
+   "kind": "junction",
+   "fx": 0.021,
+   "fy": 0.503,
+   "names": [],
+   "description": "Pavement on the south-west side of the main road at the left edge, where the zebra crossings arrive. It continues west past the edge.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "white left arrow",
+    "brown-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_w3",
+   "label": "Main road south-west pavement (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.004,
+   "fy": 0.5,
+   "names": [],
+   "description": "White left-arrow at the left edge on the pavement south-west of the main road. The pavement continues west.",
+   "visible_landmarks": [
+    "white left arrow",
+    "zebra crossing"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bus",
+   "label": "Bus shelter",
+   "kind": "place",
+   "fx": 0.095,
+   "fy": 0.569,
+   "names": [
+    "Bus shelter"
+   ],
+   "description": "South-west pavement of the main road at the white bus-shelter symbol with a white dot.",
+   "visible_landmarks": [
+    "bus shelter symbol",
+    "main road",
+    "grey-roofed buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_sq",
+   "label": "Pavement by passage to the Square",
+   "kind": "junction",
+   "fx": 0.125,
+   "fy": 0.596,
+   "names": [],
+   "description": "South-west pavement just south-east of the Bus shelter, at a narrow gap between two grey-roofed buildings that seems to lead to the Square.",
+   "visible_landmarks": [
+    "Bus shelter",
+    "grey-roofed buildings",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_pav2",
+   "label": "Main road south-west pavement (middle)",
+   "kind": "waypoint",
+   "fx": 0.21,
+   "fy": 0.671,
+   "names": [],
+   "description": "Pavement on the south-west side of the main road in front of grey-roofed buildings.",
+   "visible_landmarks": [
+    "grey-roofed buildings",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_w_x",
+   "label": "Roundabout west arm, south-west end of crossing",
+   "kind": "junction",
+   "fx": 0.31,
+   "fy": 0.761,
+   "names": [],
+   "description": "Pavement where the zebra crossing over the main road arrives on the south-west side, beside teal-roofed buildings. The pavement turns south along the roundabout.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "teal-roofed buildings",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_n",
+   "label": "Square, north entrance",
+   "kind": "junction",
+   "fx": 0.07,
+   "fy": 0.69,
+   "names": [],
+   "description": "North part of the pale paved Square, where the assumed passage from the main-road pavement comes in between grey-roofed buildings.",
+   "visible_landmarks": [
+    "grey-roofed buildings",
+    "Square"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_c",
+   "label": "Square",
+   "kind": "place",
+   "fx": 0.095,
+   "fy": 0.745,
+   "names": [
+    "Square"
+   ],
+   "description": "Open pale paving of the Square just above its label, at the left edge.",
+   "visible_landmarks": [
+    "Square label",
+    "grey-roofed buildings",
+    "teal-roofed buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_s",
+   "label": "Square, south end",
+   "kind": "junction",
+   "fx": 0.045,
+   "fy": 0.875,
+   "names": [],
+   "description": "South end of the Square in front of the brown- and grey-roofed buildings in the bottom-left corner.",
+   "visible_landmarks": [
+    "brown-roofed buildings",
+    "grey-roofed building with teal trim"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_bl",
+   "label": "Way south at bottom-left (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.046,
+   "fy": 0.992,
+   "names": [],
+   "description": "White down-arrow at the bottom edge by the brown-roofed corner buildings. A way continues south. The roofs hide how it links to the Square or to the road pavement.",
+   "visible_landmarks": [
+    "white down arrow",
+    "brown-roofed buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_rb",
+   "label": "Pavement west of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.33,
+   "fy": 0.83,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Pale pavement between the teal-roofed buildings and the west side of the roundabout, under the start of the 'Roundabout' label.",
+   "visible_landmarks": [
+    "Roundabout",
+    "teal-roofed buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_sw_x_n",
+   "label": "Roundabout south-west arm, north end of crossing",
+   "kind": "junction",
+   "fx": 0.31,
+   "fy": 0.91,
+   "names": [],
+   "description": "Pavement south-west of the roundabout, where the zebra over the south-west road starts and a pavement runs south-west along that road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "grey-roofed buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_sw_x_s",
+   "label": "Roundabout south-west arm, south end of crossing",
+   "kind": "junction",
+   "fx": 0.322,
+   "fy": 0.947,
+   "names": [],
+   "description": "Pavement south of the south-west road at the end of the zebra, beside a grassy patch with trees.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "grass with trees",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_road_pav",
+   "label": "Pavement along south-west road",
+   "kind": "waypoint",
+   "fx": 0.2,
+   "fy": 0.945,
+   "names": [],
+   "description": "Pale pavement on the north side of the road leaving the roundabout to the south-west, below grey-roofed buildings.",
+   "visible_landmarks": [
+    "grey-roofed buildings",
+    "south-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s_rb",
+   "label": "Pavement south-west of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.38,
+   "fy": 0.94,
+   "names": [],
+   "description": "Pavement curving round the south-west side of the roundabout above a grassy patch with trees.",
+   "visible_landmarks": [
+    "Roundabout",
+    "grass with trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_s_w",
+   "label": "South road west pavement (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.439,
+   "fy": 0.99,
+   "names": [],
+   "description": "White down-arrow at the bottom edge on the west side of the road leaving the roundabout southwards. This is also the west end of the zebra at the frame.",
+   "visible_landmarks": [
+    "white down arrow",
+    "zebra crossing",
+    "grass with trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_s_e",
+   "label": "South road east pavement (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.531,
+   "fy": 0.99,
+   "names": [],
+   "description": "White down-arrow at the bottom edge on the east side of the south road. This is also the east end of the zebra at the frame.",
+   "visible_landmarks": [
+    "white down arrow",
+    "zebra crossing",
+    "Lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e_rb2",
+   "label": "Pavement south-east of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.565,
+   "fy": 0.925,
+   "names": [],
+   "description": "Pavement east of the south road between the roundabout and the lawn, near the start of the 'Sculptures' label.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Sculptures label",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e_rb",
+   "label": "Pavement east of Roundabout",
+   "kind": "junction",
+   "fx": 0.6,
+   "fy": 0.85,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Pavement on the east side of the roundabout at the edge of the Lawn, near the end of the 'Roundabout' label.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Lawn",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "se_ne_x",
+   "label": "Roundabout north-east arm, south-east end of crossing",
+   "kind": "junction",
+   "fx": 0.648,
+   "fy": 0.778,
+   "names": [],
+   "description": "Corner of the Lawn by the roundabout, where the zebra over the north-east road arrives. Small grey stones lie nearby.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Lawn",
+    "parking bays",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_x_nw",
+   "label": "Roundabout north-east arm, north-west end of crossing",
+   "kind": "junction",
+   "fx": 0.597,
+   "fy": 0.718,
+   "names": [],
+   "description": "Pavement north-east of the roundabout, where the zebra over the north-east road starts. Pavements run west round the roundabout and north-east along the road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "traffic island",
+    "brown-roofed building",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ne",
+   "label": "Pavement north-east of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.54,
+   "fy": 0.729,
+   "names": [],
+   "description": "Narrow pavement between the large brown-roofed building and the roundabout.",
+   "visible_landmarks": [
+    "brown-roofed building",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_n",
+   "label": "Pavement north of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.465,
+   "fy": 0.695,
+   "names": [],
+   "description": "Pavement north of the roundabout in front of the orange-roofed building, which has a teal edge and a small dark structure at its front.",
+   "visible_landmarks": [
+    "orange-roofed building",
+    "small dark structure",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav_b",
+   "label": "North-east road pavement (south part)",
+   "kind": "waypoint",
+   "fx": 0.69,
+   "fy": 0.639,
+   "names": [],
+   "description": "Pavement on the north-west side of the road from the roundabout to the right edge, in front of grey-roofed buildings.",
+   "visible_landmarks": [
+    "grey-roofed buildings",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav_a",
+   "label": "North-east road pavement (middle)",
+   "kind": "waypoint",
+   "fx": 0.8,
+   "fy": 0.546,
+   "names": [],
+   "description": "Pavement in front of the red-roofed building on the north-west side of the north-east road.",
+   "visible_landmarks": [
+    "red-roofed building",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_pav_c",
+   "label": "North-east road pavement (north part)",
+   "kind": "waypoint",
+   "fx": 0.9,
+   "fy": 0.46,
+   "names": [],
+   "description": "Pavement in front of the dark- and green-roofed buildings along the north-east road.",
+   "visible_landmarks": [
+    "dark-roofed building",
+    "green-roofed building",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_e",
+   "label": "North-east road pavement (map edge)",
+   "kind": "boundary_exit",
+   "fx": 0.996,
+   "fy": 0.379,
+   "names": [],
+   "description": "White right-arrow at the right edge on the pavement north-west of the north-east road. The pavement continues east.",
+   "visible_landmarks": [
+    "white right arrow",
+    "green-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_c",
+   "label": "Lawn",
+   "kind": "place",
+   "fx": 0.78,
+   "fy": 0.79,
+   "names": [
+    "Lawn"
+   ],
+   "description": "Open grass with scattered trees south-east of the north-east road, below and left of the 'Lawn' label.",
+   "visible_landmarks": [
+    "Lawn label",
+    "trees",
+    "parking bays",
+    "sculptures"
+   ],
+   "floor": null
+  },
+  {
+   "id": "scul_1",
+   "label": "Sculpture below Lawn label",
+   "kind": "place",
+   "fx": 0.88,
+   "fy": 0.765,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "Beside a pale square object marked with a white dot, just below the 'Lawn' label.",
+   "visible_landmarks": [
+    "white-dot sculpture",
+    "Lawn label",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "scul_2",
+   "label": "Sculpture (grey object)",
+   "kind": "place",
+   "fx": 0.84,
+   "fy": 0.825,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "Beside a grey object marked with a white dot, south-west of the first sculpture.",
+   "visible_landmarks": [
+    "white-dot sculpture",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "scul_3",
+   "label": "Sculpture (pale round object)",
+   "kind": "place",
+   "fx": 0.86,
+   "fy": 0.9,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "Beside a pale round object marked with a white dot, just right of the end of the 'Sculptures' label.",
+   "visible_landmarks": [
+    "white-dot sculpture",
+    "Sculptures label",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "scul_4",
+   "label": "Sculpture at right edge",
+   "kind": "place",
+   "fx": 0.98,
+   "fy": 0.79,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "Beside an object with a white dot that is cut by the right edge of the map.",
+   "visible_landmarks": [
+    "white-dot sculpture",
+    "trees"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "ex_top",
+   "v": "j_top",
+   "kind": "walkway",
+   "length": {
+    "value": 10.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Strip between the car park trees and the White-roofed building's grounds, up to the top-edge arrow."
+  },
+  {
+   "id": "e02",
+   "u": "j_top",
+   "v": "w_strip",
+   "kind": "walkway",
+   "length": {
+    "value": 16.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Strip along the north-west side of the White-roofed building."
+  },
+  {
+   "id": "e03",
+   "u": "j_top",
+   "v": "yard_n",
+   "kind": "open_area",
+   "length": {
+    "value": 25.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the open ground at the north end of the White-roofed building into the Yard. No path is drawn."
+  },
+  {
+   "id": "e04",
+   "u": "w_strip",
+   "v": "wrb_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 30.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Strip between the tree line and the long north-west side of the white roof, partly under the big label."
+  },
+  {
+   "id": "e05",
+   "u": "wrb_nw",
+   "v": "j_strip_s",
+   "kind": "walkway",
+   "length": {
+    "value": 19.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Strip continuing south-west beside the White-roofed building."
+  },
+  {
+   "id": "e06",
+   "u": "j_strip_s",
+   "v": "j_wcorner",
+   "kind": "walkway",
+   "length": {
+    "value": 15.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pale paving past small trees to the south-west end of the building."
+  },
+  {
+   "id": "e07",
+   "u": "j_wcorner",
+   "v": "ex_w2",
+   "kind": "walkway",
+   "length": {
+    "value": 5.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement west to the left-edge arrow."
+  },
+  {
+   "id": "e08",
+   "u": "j_wcorner",
+   "v": "wrb_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 9.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement round the south-west end of the white roof."
+  },
+  {
+   "id": "e09",
+   "u": "wrb_sw",
+   "v": "j_main_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 14.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pale paving with small trees down to the main-road pavement."
+  },
+  {
+   "id": "e10",
+   "u": "cp",
+   "v": "ex_cp_w",
+   "kind": "open_area",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the car park asphalt to the left-edge arrow."
+  },
+  {
+   "id": "e11",
+   "u": "cp",
+   "v": "wrb_nw",
+   "kind": "open_area",
+   "length": {
+    "value": 13.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "From the car park through a gap in the row of trees to the walkway beside the White-roofed building. Not drawn as a path."
+  },
+  {
+   "id": "e12",
+   "u": "cp",
+   "v": "j_strip_s",
+   "kind": "open_area",
+   "length": {
+    "value": 17.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South through the car park to where its asphalt meets the pale pavement."
+  },
+  {
+   "id": "e13",
+   "u": "j_main_nw",
+   "v": "j_yard_pass",
+   "kind": "walkway",
+   "length": {
+    "value": 15.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement at the corner below the south end of the White-roofed building."
+  },
+  {
+   "id": "e14",
+   "u": "j_yard_pass",
+   "v": "yard_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 19.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Through the tree-lined gap between the White-roofed building and the green-roofed building into the Yard. The gap is not clearly drawn."
+  },
+  {
+   "id": "e15",
+   "u": "yard_sw",
+   "v": "yard_c",
+   "kind": "open_area",
+   "length": {
+    "value": 99.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight across the paved Yard."
+  },
+  {
+   "id": "e16",
+   "u": "yard_n",
+   "v": "yard_c",
+   "kind": "open_area",
+   "length": {
+    "value": 100.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the paved Yard."
+  },
+  {
+   "id": "e17",
+   "u": "j_main_nw",
+   "v": "ne_pav1",
+   "kind": "walkway",
+   "length": {
+    "value": 32.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east pavement of the main road past the green-roofed building."
+  },
+  {
+   "id": "e18",
+   "u": "ne_pav1",
+   "v": "ne_pav2",
+   "kind": "walkway",
+   "length": {
+    "value": 36.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the building fronts beside the roadside parking."
+  },
+  {
+   "id": "e19",
+   "u": "ne_pav2",
+   "v": "ne_pav3",
+   "kind": "walkway",
+   "length": {
+    "value": 21.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement beside the parking bays."
+  },
+  {
+   "id": "e20",
+   "u": "ne_pav3",
+   "v": "ne_w_x",
+   "kind": "walkway",
+   "length": {
+    "value": 19.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement to the corner at the roundabout."
+  },
+  {
+   "id": "e21",
+   "u": "j_main_nw",
+   "v": "sw_pav0",
+   "kind": "crossing",
+   "length": {
+    "value": 27.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Two zebra crossings near the left edge, one over each carriageway of the main road, with the central strip between them."
+  },
+  {
+   "id": "e22",
+   "u": "sw_pav0",
+   "v": "ex_w3",
+   "kind": "walkway",
+   "length": {
+    "value": 4.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement west to the left-edge arrow."
+  },
+  {
+   "id": "e23",
+   "u": "sw_pav0",
+   "v": "bus",
+   "kind": "walkway",
+   "length": {
+    "value": 24.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west pavement of the main road to the Bus shelter."
+  },
+  {
+   "id": "e24",
+   "u": "bus",
+   "v": "j_sq",
+   "kind": "walkway",
+   "length": {
+    "value": 10.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement south-east from the Bus shelter."
+  },
+  {
+   "id": "e25",
+   "u": "j_sq",
+   "v": "sw_pav2",
+   "kind": "walkway",
+   "length": {
+    "value": 28.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the grey-roofed buildings."
+  },
+  {
+   "id": "e26",
+   "u": "sw_pav2",
+   "v": "sw_w_x",
+   "kind": "walkway",
+   "length": {
+    "value": 33.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement to the corner at the roundabout's west arm."
+  },
+  {
+   "id": "e27",
+   "u": "ne_w_x",
+   "v": "sw_w_x",
+   "kind": "crossing",
+   "length": {
+    "value": 21.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing in two parts over the main road at the roundabout, via the triangular traffic island."
+  },
+  {
+   "id": "e28",
+   "u": "j_sq",
+   "v": "sq_n",
+   "kind": "walkway",
+   "length": {
+    "value": 27.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed passage between two grey-roofed buildings into the Square. Not clearly drawn."
+  },
+  {
+   "id": "e29",
+   "u": "sq_n",
+   "v": "sq_c",
+   "kind": "open_area",
+   "length": {
+    "value": 15.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the paved Square."
+  },
+  {
+   "id": "e30",
+   "u": "sq_c",
+   "v": "sq_s",
+   "kind": "open_area",
+   "length": {
+    "value": 35.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the paved Square to its south end."
+  },
+  {
+   "id": "e31",
+   "u": "sq_s",
+   "v": "ex_bl",
+   "kind": "walkway",
+   "length": {
+    "value": 29.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed narrow way between the brown-roofed corner buildings to the bottom-edge arrow. The roofs hide it."
+  },
+  {
+   "id": "e32",
+   "u": "sw_w_x",
+   "v": "w_rb",
+   "kind": "walkway",
+   "length": {
+    "value": 18.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement down the west side of the roundabout."
+  },
+  {
+   "id": "e33",
+   "u": "w_rb",
+   "v": "w_sw_x_n",
+   "kind": "walkway",
+   "length": {
+    "value": 20.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement continuing south round the roundabout."
+  },
+  {
+   "id": "e34",
+   "u": "w_sw_x_n",
+   "v": "w_sw_x_s",
+   "kind": "crossing",
+   "length": {
+    "value": 9.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the south-west road next to the roundabout."
+  },
+  {
+   "id": "e35",
+   "u": "w_sw_x_n",
+   "v": "sw_road_pav",
+   "kind": "walkway",
+   "length": {
+    "value": 29.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the north side of the south-west road."
+  },
+  {
+   "id": "e36",
+   "u": "sw_road_pav",
+   "v": "ex_bl",
+   "kind": "walkway",
+   "length": {
+    "value": 40.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Pavement continuing towards the bottom-left corner below the buildings. Its link to the arrow is not clearly drawn."
+  },
+  {
+   "id": "e37",
+   "u": "w_sw_x_s",
+   "v": "s_rb",
+   "kind": "walkway",
+   "length": {
+    "value": 14.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement curving round the south side of the roundabout."
+  },
+  {
+   "id": "e38",
+   "u": "s_rb",
+   "v": "ex_s_w",
+   "kind": "walkway",
+   "length": {
+    "value": 19.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement round the grassy corner to the bottom-edge arrow."
+  },
+  {
+   "id": "e39",
+   "u": "ex_s_w",
+   "v": "ex_s_e",
+   "kind": "crossing",
+   "length": {
+    "value": 23.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the south road at the bottom edge, partly cut by the frame."
+  },
+  {
+   "id": "e40",
+   "u": "ex_s_e",
+   "v": "e_rb2",
+   "kind": "walkway",
+   "length": {
+    "value": 18.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement on the east side of the south road."
+  },
+  {
+   "id": "e41",
+   "u": "e_rb2",
+   "v": "e_rb",
+   "kind": "walkway",
+   "length": {
+    "value": 20.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the east side of the roundabout."
+  },
+  {
+   "id": "e42",
+   "u": "e_rb",
+   "v": "se_ne_x",
+   "kind": "walkway",
+   "length": {
+    "value": 21.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the roundabout to the north-east crossing."
+  },
+  {
+   "id": "e43",
+   "u": "se_ne_x",
+   "v": "ne_x_nw",
+   "kind": "crossing",
+   "length": {
+    "value": 19.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing in two parts over the north-east road beside the roundabout, via the traffic island."
+  },
+  {
+   "id": "e44",
+   "u": "ne_x_nw",
+   "v": "rb_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 14.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Narrow pavement along the north-east side of the roundabout."
+  },
+  {
+   "id": "e45",
+   "u": "rb_ne",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 20.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the north side of the roundabout."
+  },
+  {
+   "id": "e46",
+   "u": "rb_n",
+   "v": "ne_w_x",
+   "kind": "walkway",
+   "length": {
+    "value": 23.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement in front of the buildings north of the roundabout."
+  },
+  {
+   "id": "e47",
+   "u": "ne_x_nw",
+   "v": "ne_pav_b",
+   "kind": "walkway",
+   "length": {
+    "value": 30.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement on the north-west side of the north-east road."
+  },
+  {
+   "id": "e48",
+   "u": "ne_pav_b",
+   "v": "ne_pav_a",
+   "kind": "walkway",
+   "length": {
+    "value": 36.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the building fronts of the north-east road."
+  },
+  {
+   "id": "e49",
+   "u": "ne_pav_a",
+   "v": "ne_pav_c",
+   "kind": "walkway",
+   "length": {
+    "value": 33.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement past the red- and dark-roofed buildings."
+  },
+  {
+   "id": "e50",
+   "u": "ne_pav_c",
+   "v": "ex_e",
+   "kind": "walkway",
+   "length": {
+    "value": 31.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement to the right-edge arrow."
+  },
+  {
+   "id": "e51",
+   "u": "se_ne_x",
+   "v": "lawn_c",
+   "kind": "open_area",
+   "length": {
+    "value": 33.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn behind the parking bays."
+  },
+  {
+   "id": "e52",
+   "u": "e_rb",
+   "v": "lawn_c",
+   "kind": "open_area",
+   "length": {
+    "value": 47.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn among trees."
+  },
+  {
+   "id": "e53",
+   "u": "lawn_c",
+   "v": "scul_1",
+   "kind": "open_area",
+   "length": {
+    "value": 25.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the sculpture below the Lawn label."
+  },
+  {
+   "id": "e54",
+   "u": "lawn_c",
+   "v": "scul_2",
+   "kind": "open_area",
+   "length": {
+    "value": 17.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the grey sculpture."
+  },
+  {
+   "id": "e55",
+   "u": "scul_2",
+   "v": "scul_3",
+   "kind": "open_area",
+   "length": {
+    "value": 19.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the round sculpture."
+  },
+  {
+   "id": "e56",
+   "u": "scul_1",
+   "v": "scul_4",
+   "kind": "open_area",
+   "length": {
+    "value": 25.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the sculpture at the right edge."
+  }
+ ],
+ "places": [
+  {
+   "name": "Large car park",
+   "nodes": [
+    "cp"
+   ],
+   "description": "Asphalt car park with white-lined stalls in the top-left corner. It continues past the left edge."
+  },
+  {
+   "name": "White-roofed building",
+   "nodes": [
+    "wrb_nw",
+    "wrb_sw",
+    "yard_sw"
+   ],
+   "description": "Long white-roofed building between the car park and the Yard. No entrance is marked. Nodes are on its north-west side, its south-west end and its Yard side."
+  },
+  {
+   "name": "Yard",
+   "nodes": [
+    "yard_sw",
+    "yard_n",
+    "yard_c"
+   ],
+   "description": "Large grey-brown paved open area in the upper middle, ringed by buildings. It is reached only through assumed openings beside the White-roofed building and runs off the top and right edges."
+  },
+  {
+   "name": "Bus shelter",
+   "nodes": [
+    "bus"
+   ],
+   "description": "Shelter symbol with a white dot on the south-west pavement of the main road, left side of the map."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "sq_c",
+    "sq_n",
+    "sq_s"
+   ],
+   "description": "Pale paved open area at the left edge, behind the buildings south-west of the main road."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_n",
+    "w_rb",
+    "s_rb",
+    "e_rb"
+   ],
+   "description": "Road roundabout with a planted central island that cannot be reached on foot. Pavements and zebra crossings run round it."
+  },
+  {
+   "name": "Lawn",
+   "nodes": [
+    "lawn_c",
+    "se_ne_x",
+    "e_rb"
+   ],
+   "description": "Grass with trees in the lower right, south-east of the north-east road."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "scul_1"
+   ],
+   "description": "Pale square object with a white dot just below the 'Lawn' label."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "scul_2"
+   ],
+   "description": "Grey object with a white dot in the middle of the lawn, south-west of the first."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "scul_3"
+   ],
+   "description": "Pale round object with a white dot just right of the 'Sculptures' label."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "scul_4"
+   ],
+   "description": "Object with a white dot cut by the right edge, east of the first."
+  }
+ ]
+}

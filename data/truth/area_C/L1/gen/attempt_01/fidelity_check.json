@@ -1,0 +1,245 @@
+{
+ "tolerance_rgb": 40.0,
+ "classes": {
+  "buildings": {
+   "pixels": 325183,
+   "dominant_rgb": [
+    119,
+    113,
+    107
+   ],
+   "share": 0.898
+  },
+  "roads": {
+   "pixels": 184749,
+   "dominant_rgb": [
+    169,
+    174,
+    182
+   ],
+   "share": 0.951
+  },
+  "grass": {
+   "pixels": 427241,
+   "dominant_rgb": [
+    185,
+    220,
+    149
+   ],
+   "share": 0.592
+  },
+  "sidewalks": {
+   "pixels": 41901,
+   "dominant_rgb": [
+    243,
+    198,
+    165
+   ],
+   "share": 0.96
+  },
+  "parking": {
+   "pixels": 58106,
+   "dominant_rgb": [
+    184,
+    192,
+    210
+   ],
+   "share": 0.59
+  }
+ },
+ "buildings_low_share": [
+  {
+   "id": "B02",
+   "share": 0.005
+  }
+ ],
+ "labels": [
+  {
+   "text": "Crag (long white building)",
+   "ids": [
+    "B01",
+    "B01"
+   ],
+   "anchor_px": [
+    372,
+    527
+   ],
+   "anchor_to_feature_px": 29.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Large paved plaza",
+   "ids": [
+    "OG1"
+   ],
+   "anchor_px": [
+    960,
+    500
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "North-west car park",
+   "ids": [
+    "PK1"
+   ],
+   "anchor_px": [
+    197,
+    330
+   ],
+   "anchor_to_feature_px": 8.5,
+   "unknown_ids": []
+  },
+  {
+   "text": "Bus station",
+   "ids": [
+    "L01",
+    "L01"
+   ],
+   "anchor_px": [
+    192,
+    1011
+   ],
+   "anchor_to_feature_px": 9.3,
+   "unknown_ids": []
+  },
+  {
+   "text": "Paper recycling bins",
+   "ids": [
+    "M32",
+    "M33",
+    "M32",
+    "M33"
+   ],
+   "anchor_px": [
+    360,
+    1163
+   ],
+   "anchor_to_feature_px": 8.3,
+   "unknown_ids": []
+  },
+  {
+   "text": "Roundabout island",
+   "ids": [
+    "IS1",
+    "GR2",
+    "SW10"
+   ],
+   "anchor_px": [
+    788,
+    1446
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "UAB panel",
+   "ids": [
+    "L06",
+    "L06"
+   ],
+   "anchor_px": [
+    802,
+    1580
+   ],
+   "anchor_to_feature_px": 9.8,
+   "unknown_ids": []
+  },
+  {
+   "text": "Park lawn with trees",
+   "ids": [
+    "GR1"
+   ],
+   "anchor_px": [
+    1400,
+    1250
+   ],
+   "anchor_to_feature_px": 0.0,
+   "unknown_ids": []
+  },
+  {
+   "text": "Tallest sculpture (dark grey)",
+   "ids": [
+    "L02",
+    "L02"
+   ],
+   "anchor_px": [
+    1392,
+    1413
+   ],
+   "anchor_to_feature_px": 16.9,
+   "unknown_ids": []
+  },
+  {
+   "text": "White sculpture, north",
+   "ids": [
+    "L03",
+    "L03"
+   ],
+   "anchor_px": [
+    1444,
+    1314
+   ],
+   "anchor_to_feature_px": 16.5,
+   "unknown_ids": []
+  },
+  {
+   "text": "White sculpture, south",
+   "ids": [
+    "L04",
+    "L04"
+   ],
+   "anchor_px": [
+    1423,
+    1527
+   ],
+   "anchor_to_feature_px": 16.8,
+   "unknown_ids": []
+  },
+  {
+   "text": "Red-roofed building",
+   "ids": [
+    "B04",
+    "B04"
+   ],
+   "anchor_px": [
+    1330,
+    962
+   ],
+   "anchor_to_feature_px": 11.7,
+   "unknown_ids": []
+  },
+  {
+   "text": "Recycling bins (glass, plastic)",
+   "ids": [
+    "M28",
+    "M29",
+    "M31",
+    "M28",
+    "M29",
+    "M31"
+   ],
+   "anchor_px": [
+    1533,
+    835
+   ],
+   "anchor_to_feature_px": 7.9,
+   "unknown_ids": []
+  },
+  {
+   "text": "Electric box",
+   "ids": [
+    "M27",
+    "M27"
+   ],
+   "anchor_px": [
+    1308,
+    1013
+   ],
+   "anchor_to_feature_px": 7.8,
+   "unknown_ids": []
+  }
+ ],
+ "min_colour_distance_between_classes": 36.7
+}

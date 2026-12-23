@@ -1,0 +1,1312 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Top-down, aerial-style 3D-rendered plan of a street segment, apparently to scale (it has a scale bar), with large bold white labels. Dark grey with white markings: roads, the roundabout and the car parks. Pinkish-beige brick texture: paved pedestrian areas (roadside pavements, plaza islands, the Square). Olive green with trees: lawns. Coloured roofs with shadows: buildings, not walkable. Zebra stripes: pedestrian crossings. A main road runs diagonally from the top-left to the bottom-right through the Roundabout.",
+  "scale_bar": {
+   "present": true,
+   "text": "0 10 20 30 40 m",
+   "units": "m",
+   "meters_per_image_width": 251
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "White arrows at the frame mark roads that continue beyond the image. Three arrows point left on the left edge near the top, at about 5%, 9% and 17% of the image height: the roads at the turning circle and the main road. Four arrows point right on the right edge, at about 64%, 82%, 89% and 96% of the height: compact car park lanes and the main road. One arrow points down at the bottom edge near the right corner: the SW side of the main road. Pavements, the Square and the lawns also run into the frame, but without arrows, so whether they continue is not shown.",
+  "floors": [],
+  "distortion_warnings": [
+   "Perspective/3D rendering: buildings are drawn as roofs with long shadows, and trees as large canopies that overhang roads and paths. Footprints and path edges are approximate.",
+   "Large labels and frame arrows hide parts of the drawing. 'Advertising panels' covers the access road north of the plaza. 'Roundabout' covers shop roofs and pavement SW of the roundabout. 'Compact car park' and 'Small lawn' cover parking bays and the lawn edge.",
+   "No building entrances are marked. Building places are placed on the pavement or square that faces them.",
+   "Road and pavement widths and all node positions were estimated by eye. Lengths are approximate even though there is a scale bar."
+  ],
+  "other": "Scale: the 40 m bar covers about 16% of the image width (about 7.7 px per metre at 1932 px), so the image is about 251 m wide. Only two pedestrian crossings are drawn as zebra stripes: one on the roundabout's north arm and one across the main road SE of the roundabout. Every other crossing in this graph is assumed and marked uncertain. Car parks and lawns are treated as walkable open ground. Car-park access roads with no drawn pavement are included as walkways. Small white circles with black outlines appear at about (0.175,0.171), (0.477,0.43), (0.608,0.525) and (0.736,0.653); their meaning is not explained (possibly label anchor points). A 'STOP' road marking is painted in the compact car park. The passages from the roadside pavement into the Square beside the Large building are partly blocked by small structures and are uncertain."
+ },
+ "nodes": [
+  {
+   "id": "ex_l1",
+   "label": "Left edge, road above turning circle (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0,
+   "fy": 0.051,
+   "names": [],
+   "description": "Road leaving the left edge above the turning circle, marked by a white arrow pointing left.",
+   "visible_landmarks": [
+    "turning circle",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_l2",
+   "label": "Left edge, turning circle road (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0,
+   "fy": 0.093,
+   "names": [],
+   "description": "Road leaving the left edge from the west side of the turning circle, marked by a white arrow pointing left.",
+   "visible_landmarks": [
+    "turning circle",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tc",
+   "label": "Turning circle at NW end of Long car park",
+   "kind": "junction",
+   "fx": 0.049,
+   "fy": 0.109,
+   "names": [],
+   "description": "Dark asphalt loop around a small round island at the top-left, where the long car park aisle starts.",
+   "visible_landmarks": [
+    "round island",
+    "parking bays"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_mid",
+   "label": "Long car park",
+   "kind": "place",
+   "fx": 0.175,
+   "fy": 0.171,
+   "names": [
+    "Long car park"
+   ],
+   "description": "Asphalt car park with white-striped bays NE of the main road. A small white circle is drawn here.",
+   "visible_landmarks": [
+    "parking bays",
+    "Large lawn trees",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_se",
+   "label": "SE end of Long car park",
+   "kind": "junction",
+   "fx": 0.316,
+   "fy": 0.336,
+   "names": [],
+   "description": "Here the car park narrows into the access road toward the plaza. Lawn lies to the NE.",
+   "visible_landmarks": [
+    "parking bays",
+    "access road",
+    "lawn trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_strip",
+   "label": "Paved strip NE of main road",
+   "kind": "waypoint",
+   "fx": 0.331,
+   "fy": 0.374,
+   "names": [],
+   "description": "Narrow paved strip between the main road and the access road, leading SE to the plaza.",
+   "visible_landmarks": [
+    "main road",
+    "access road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "adv",
+   "label": "Advertising panels",
+   "kind": "place",
+   "fx": 0.477,
+   "fy": 0.43,
+   "names": [
+    "Advertising panels"
+   ],
+   "description": "Paved plaza island with trees between the main road, the access road and the roundabout. The panels themselves are not drawn distinctly. A small white circle is drawn here.",
+   "visible_landmarks": [
+    "orange-leaved tree",
+    "shrubs",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "plaza_e",
+   "label": "Plaza edge at north-arm zebra",
+   "kind": "junction",
+   "fx": 0.536,
+   "fy": 0.461,
+   "names": [],
+   "description": "East edge of the plaza, at the west end of the zebra crossing over the roundabout's north arm.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "orange tree"
+   ],
+   "floor": null
+  },
+  {
+   "id": "isl_e",
+   "label": "East island at north-arm zebra",
+   "kind": "junction",
+   "fx": 0.572,
+   "fy": 0.497,
+   "names": [],
+   "description": "Paved island with trees east of the north arm, at the east end of the zebra crossing.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "island trees",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_isl_s",
+   "label": "South tip of east island",
+   "kind": "junction",
+   "fx": 0.613,
+   "fy": 0.6,
+   "names": [],
+   "description": "South end of the paved island, beside the main road and the curved road toward the compact car park.",
+   "visible_landmarks": [
+    "tree",
+    "main road",
+    "Compact car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_curvy",
+   "label": "Curved road junction W of Small lawn",
+   "kind": "junction",
+   "fx": 0.66,
+   "fy": 0.553,
+   "names": [],
+   "description": "Where the curved road east of the island meets the road around the Small lawn and the compact car park lane.",
+   "visible_landmarks": [
+    "Small lawn",
+    "lane arrows",
+    "east island"
+   ],
+   "floor": null
+  },
+  {
+   "id": "upper_bend",
+   "label": "Bend of road north of Small lawn",
+   "kind": "junction",
+   "fx": 0.802,
+   "fy": 0.474,
+   "names": [],
+   "description": "Top bend of the car park access road, with Large lawn to the north and Small lawn to the south.",
+   "visible_landmarks": [
+    "Large lawn",
+    "Small lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "small_lawn",
+   "label": "Small lawn",
+   "kind": "place",
+   "fx": 0.766,
+   "fy": 0.559,
+   "names": [
+    "Small lawn"
+   ],
+   "description": "Grass area with trees, enclosed by compact car park roads.",
+   "visible_landmarks": [
+    "trees",
+    "Compact car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "large_lawn",
+   "label": "Large lawn",
+   "kind": "place",
+   "fx": 0.621,
+   "fy": 0.29,
+   "names": [
+    "Large lawn"
+   ],
+   "description": "Wide grass area with scattered trees and bushes.",
+   "visible_landmarks": [
+    "trees",
+    "Long car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_s",
+   "label": "South edge of Large lawn by access road",
+   "kind": "junction",
+   "fx": 0.455,
+   "fy": 0.357,
+   "names": [],
+   "description": "Lawn edge with trees, just north of the access road and the plaza.",
+   "visible_landmarks": [
+    "access road",
+    "Advertising panels plaza"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_nw",
+   "label": "NW end of Compact car park",
+   "kind": "junction",
+   "fx": 0.673,
+   "fy": 0.621,
+   "names": [],
+   "description": "Start of the car park lane beside the main road, east of the curved road.",
+   "visible_landmarks": [
+    "lane arrows",
+    "main road",
+    "east island"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_c",
+   "label": "Compact car park",
+   "kind": "place",
+   "fx": 0.736,
+   "fy": 0.653,
+   "names": [
+    "Compact car park"
+   ],
+   "description": "Asphalt car park with bays and lane arrows NE of the main road. A small white circle is drawn here.",
+   "visible_landmarks": [
+    "parking bays",
+    "Small lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_stop",
+   "label": "STOP marking in Compact car park",
+   "kind": "junction",
+   "fx": 0.88,
+   "fy": 0.621,
+   "names": [
+    "STOP"
+   ],
+   "description": "Car park lane junction with a STOP road marking, west of a large green island.",
+   "visible_landmarks": [
+    "STOP marking",
+    "green island",
+    "Small lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_r1",
+   "label": "Right edge, car park road (arrow)",
+   "kind": "boundary_exit",
+   "fx": 1.0,
+   "fy": 0.644,
+   "names": [],
+   "description": "Car park road leaving the right edge, marked by a white arrow pointing right.",
+   "visible_landmarks": [
+    "green island",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_se",
+   "label": "SE lane of Compact car park",
+   "kind": "junction",
+   "fx": 0.947,
+   "fy": 0.823,
+   "names": [],
+   "description": "Lane below the large green island, leading to the right edge.",
+   "visible_landmarks": [
+    "green island",
+    "parking bays"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_r2",
+   "label": "Right edge, car park lane (arrow)",
+   "kind": "boundary_exit",
+   "fx": 1.0,
+   "fy": 0.816,
+   "names": [],
+   "description": "Car park lane leaving the right edge, marked by a white arrow pointing right.",
+   "visible_landmarks": [
+    "green island",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "zebra_se_n",
+   "label": "NE end of zebra across main road",
+   "kind": "junction",
+   "fx": 0.765,
+   "fy": 0.731,
+   "names": [],
+   "description": "Edge of the car park at the NE end of the zebra crossing over the main road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "parking bays"
+   ],
+   "floor": null
+  },
+  {
+   "id": "zebra_se_s",
+   "label": "SW end of zebra across main road",
+   "kind": "junction",
+   "fx": 0.717,
+   "fy": 0.797,
+   "names": [],
+   "description": "Roadside pavement in front of the shop row, at the SW end of the zebra crossing.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "shop roofs"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_se",
+   "label": "NE side of main road near right edge",
+   "kind": "junction",
+   "fx": 0.958,
+   "fy": 0.88,
+   "names": [],
+   "description": "Edge of the compact car park along the main road.",
+   "visible_landmarks": [
+    "main road",
+    "parking bays"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_r3",
+   "label": "Right edge, NE side of main road (arrow)",
+   "kind": "boundary_exit",
+   "fx": 1.0,
+   "fy": 0.886,
+   "names": [],
+   "description": "NE side of the main road leaving the right edge, marked by a white arrow pointing right.",
+   "visible_landmarks": [
+    "main road",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_r4",
+   "label": "Right edge, main road (arrow)",
+   "kind": "boundary_exit",
+   "fx": 1.0,
+   "fy": 0.956,
+   "names": [],
+   "description": "Main road carriageway leaving the right edge, marked by a white arrow pointing right.",
+   "visible_landmarks": [
+    "main road",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_br",
+   "label": "SW pavement near bottom-right corner",
+   "kind": "junction",
+   "fx": 0.95,
+   "fy": 0.986,
+   "names": [],
+   "description": "Roadside pavement at the end of the shop row, near the bottom-right corner.",
+   "visible_landmarks": [
+    "main road",
+    "shop roofs",
+    "arrows at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_b1",
+   "label": "Bottom edge, SW side of main road (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.962,
+   "fy": 1.0,
+   "names": [],
+   "description": "White arrow pointing down: the SW side of the main road continues below the frame.",
+   "visible_landmarks": [
+    "main road",
+    "white arrow at frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_a",
+   "label": "SW pavement in front of shops SE of roundabout",
+   "kind": "waypoint",
+   "fx": 0.564,
+   "fy": 0.675,
+   "names": [],
+   "description": "Paved strip between the main road and the row of shop buildings.",
+   "visible_landmarks": [
+    "shop roofs",
+    "main road",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_rb_s",
+   "label": "Pavement SW of roundabout",
+   "kind": "waypoint",
+   "fx": 0.44,
+   "fy": 0.613,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Pavement between the roundabout and the red-roofed shop.",
+   "visible_landmarks": [
+    "Roundabout",
+    "red-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_rb_w",
+   "label": "Pavement W of roundabout",
+   "kind": "junction",
+   "fx": 0.38,
+   "fy": 0.518,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Roadside pavement where the main road meets the roundabout, near the Large building's east corner.",
+   "visible_landmarks": [
+    "Roundabout",
+    "orange tree",
+    "dark structure"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_gap",
+   "label": "Gap between Large building and shops",
+   "kind": "junction",
+   "fx": 0.295,
+   "fy": 0.559,
+   "names": [],
+   "description": "Paved passage between the Large building and the red-roofed shop, leading to the Square.",
+   "visible_landmarks": [
+    "Large building",
+    "red-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lb_ne",
+   "label": "Large building, NE side",
+   "kind": "place",
+   "fx": 0.236,
+   "fy": 0.393,
+   "names": [
+    "Large building"
+   ],
+   "description": "Roadside pavement in front of the Large building's NE facade. No entrance is marked.",
+   "visible_landmarks": [
+    "Large building",
+    "orange-striped steps",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_lbn",
+   "label": "SW pavement at Large building N corner",
+   "kind": "junction",
+   "fx": 0.166,
+   "fy": 0.331,
+   "names": [],
+   "description": "Roadside pavement where a narrow gap leads SW between the grey-roofed building and the Large building.",
+   "visible_landmarks": [
+    "grey-roofed building",
+    "Large building",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ex_l_main",
+   "label": "Left edge, main road and SW pavement (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.002,
+   "fy": 0.181,
+   "names": [],
+   "description": "The main road (white arrow pointing left) and its SW pavement leave the left edge.",
+   "visible_landmarks": [
+    "red-roofed building",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_nw",
+   "label": "Square, west of Large building",
+   "kind": "junction",
+   "fx": 0.049,
+   "fy": 0.393,
+   "names": [],
+   "description": "Paved area between the left edge and the Large building's west side.",
+   "visible_landmarks": [
+    "Large building",
+    "grey-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lb_sw",
+   "label": "Large building, SW side",
+   "kind": "place",
+   "fx": 0.119,
+   "fy": 0.528,
+   "names": [
+    "Large building"
+   ],
+   "description": "Square in front of the Large building's SW facade. No entrance is marked.",
+   "visible_landmarks": [
+    "Large building",
+    "Square"
+   ],
+   "floor": null
+  },
+  {
+   "id": "square_c",
+   "label": "Square",
+   "kind": "place",
+   "fx": 0.181,
+   "fy": 0.642,
+   "names": [
+    "Square"
+   ],
+   "description": "Large open paved area SW of the buildings.",
+   "visible_landmarks": [
+    "Large building",
+    "shop row"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_ex_w",
+   "label": "Left edge of the Square",
+   "kind": "boundary_exit",
+   "fx": 0.0,
+   "fy": 0.75,
+   "names": [],
+   "description": "The paved Square reaches the left frame. There is no arrow.",
+   "visible_landmarks": [
+    "Square"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_ex_s",
+   "label": "Bottom edge of the Square",
+   "kind": "boundary_exit",
+   "fx": 0.35,
+   "fy": 1.0,
+   "names": [],
+   "description": "The paved Square reaches the bottom frame. There is no arrow.",
+   "visible_landmarks": [
+    "Square"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "ex_l1",
+   "v": "tc",
+   "kind": "walkway",
+   "length": {
+    "value": 20,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road from the top-left arrow around the turning circle. No pavement is drawn."
+  },
+  {
+   "id": "e02",
+   "u": "ex_l2",
+   "v": "tc",
+   "kind": "walkway",
+   "length": {
+    "value": 16,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road from the left-edge arrow onto the turning circle."
+  },
+  {
+   "id": "e03",
+   "u": "tc",
+   "v": "lcp_mid",
+   "kind": "open_area",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the long car park aisle, between parking bays."
+  },
+  {
+   "id": "e04",
+   "u": "lcp_mid",
+   "v": "lcp_se",
+   "kind": "open_area",
+   "length": {
+    "value": 55,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the long car park to its SE end."
+  },
+  {
+   "id": "e05",
+   "u": "lcp_se",
+   "v": "ne_strip",
+   "kind": "walkway",
+   "length": {
+    "value": 10,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "From the car park end onto the paved strip beside the main road."
+  },
+  {
+   "id": "e06",
+   "u": "ne_strip",
+   "v": "adv",
+   "kind": "walkway",
+   "length": {
+    "value": 39,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Paved strip widening into the plaza."
+  },
+  {
+   "id": "e07",
+   "u": "adv",
+   "v": "plaza_e",
+   "kind": "open_area",
+   "length": {
+    "value": 17,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the plaza, past trees."
+  },
+  {
+   "id": "e08",
+   "u": "plaza_e",
+   "v": "isl_e",
+   "kind": "crossing",
+   "length": {
+    "value": 13,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the roundabout's north arm."
+  },
+  {
+   "id": "e09",
+   "u": "isl_e",
+   "v": "ne_isl_s",
+   "kind": "open_area",
+   "length": {
+    "value": 28,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the paved east island."
+  },
+  {
+   "id": "e10",
+   "u": "ne_isl_s",
+   "v": "ccp_nw",
+   "kind": "crossing",
+   "length": {
+    "value": 16,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the curved road where it meets the main road. No crossing is drawn."
+  },
+  {
+   "id": "e11",
+   "u": "ccp_nw",
+   "v": "ccp_c",
+   "kind": "open_area",
+   "length": {
+    "value": 18,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the compact car park lane."
+  },
+  {
+   "id": "e12",
+   "u": "ccp_c",
+   "v": "zebra_se_n",
+   "kind": "open_area",
+   "length": {
+    "value": 21,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the car park to the NE end of the zebra crossing."
+  },
+  {
+   "id": "e13",
+   "u": "zebra_se_n",
+   "v": "zebra_se_s",
+   "kind": "crossing",
+   "length": {
+    "value": 20,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing across the main road."
+  },
+  {
+   "id": "e14",
+   "u": "zebra_se_n",
+   "v": "ne_se",
+   "kind": "walkway",
+   "length": {
+    "value": 61,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the NE edge of the main road, beside car park bays."
+  },
+  {
+   "id": "e15",
+   "u": "ne_se",
+   "v": "ex_r3",
+   "kind": "walkway",
+   "length": {
+    "value": 11,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "To the right-edge arrow."
+  },
+  {
+   "id": "e16",
+   "u": "ccp_c",
+   "v": "ccp_stop",
+   "kind": "open_area",
+   "length": {
+    "value": 37,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Car park lane along the south side of the Small lawn."
+  },
+  {
+   "id": "e17",
+   "u": "ccp_stop",
+   "v": "ex_r1",
+   "kind": "walkway",
+   "length": {
+    "value": 31,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Car park road east, along the top of the green island, to the frame arrow."
+  },
+  {
+   "id": "e18",
+   "u": "ccp_stop",
+   "v": "ccp_se",
+   "kind": "open_area",
+   "length": {
+    "value": 56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Lanes between the green islands. The exact lane route is unclear."
+  },
+  {
+   "id": "e19",
+   "u": "ccp_se",
+   "v": "ex_r2",
+   "kind": "walkway",
+   "length": {
+    "value": 13,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Lane below the green island to the frame arrow."
+  },
+  {
+   "id": "e20",
+   "u": "ccp_se",
+   "v": "ne_se",
+   "kind": "open_area",
+   "length": {
+    "value": 15,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across parking bays to the edge of the main road."
+  },
+  {
+   "id": "e21",
+   "u": "ccp_nw",
+   "v": "j_curvy",
+   "kind": "walkway",
+   "length": {
+    "value": 17,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road north to the curved-road junction."
+  },
+  {
+   "id": "e22",
+   "u": "j_curvy",
+   "v": "upper_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 43,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Access road curving NE between the lawns. No pavement is drawn."
+  },
+  {
+   "id": "e23",
+   "u": "upper_bend",
+   "v": "ccp_stop",
+   "kind": "walkway",
+   "length": {
+    "value": 44,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Access road curving SE along the Small lawn to the STOP marking."
+  },
+  {
+   "id": "e24",
+   "u": "small_lawn",
+   "v": "j_curvy",
+   "kind": "open_area",
+   "length": {
+    "value": 27,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to its west corner."
+  },
+  {
+   "id": "e25",
+   "u": "small_lawn",
+   "v": "upper_bend",
+   "kind": "open_area",
+   "length": {
+    "value": 23,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the road on its north side."
+  },
+  {
+   "id": "e26",
+   "u": "small_lawn",
+   "v": "ccp_c",
+   "kind": "open_area",
+   "length": {
+    "value": 25,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to the car park on its south side."
+  },
+  {
+   "id": "e27",
+   "u": "large_lawn",
+   "v": "lcp_mid",
+   "kind": "open_area",
+   "length": {
+    "value": 116,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn, among trees, to the NE edge of the car park."
+  },
+  {
+   "id": "e28",
+   "u": "large_lawn",
+   "v": "upper_bend",
+   "kind": "open_area",
+   "length": {
+    "value": 65,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn, among trees, to the access road."
+  },
+  {
+   "id": "e29",
+   "u": "large_lawn",
+   "v": "lawn_s",
+   "kind": "open_area",
+   "length": {
+    "value": 45,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lawn to its south edge."
+  },
+  {
+   "id": "e30",
+   "u": "lawn_s",
+   "v": "adv",
+   "kind": "crossing",
+   "length": {
+    "value": 19,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the access road to the plaza. No crossing is drawn."
+  },
+  {
+   "id": "e31",
+   "u": "lawn_s",
+   "v": "lcp_se",
+   "kind": "open_area",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the lawn edge to the car park end."
+  },
+  {
+   "id": "e32",
+   "u": "ex_l_main",
+   "v": "sw_lbn",
+   "kind": "walkway",
+   "length": {
+    "value": 56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "SW pavement past the red-roofed and grey-roofed buildings."
+  },
+  {
+   "id": "e33",
+   "u": "sw_lbn",
+   "v": "lb_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "SW pavement along the Large building."
+  },
+  {
+   "id": "e34",
+   "u": "lb_ne",
+   "v": "sw_rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 48,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "SW pavement to the roundabout."
+  },
+  {
+   "id": "e35",
+   "u": "sw_rb_w",
+   "v": "sq_gap",
+   "kind": "walkway",
+   "length": {
+    "value": 24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Through the gap beside a dark structure. The passage is not clearly drawn."
+  },
+  {
+   "id": "e36",
+   "u": "sq_gap",
+   "v": "square_c",
+   "kind": "open_area",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Into the open Square."
+  },
+  {
+   "id": "e37",
+   "u": "sw_rb_w",
+   "v": "sw_rb_s",
+   "kind": "walkway",
+   "length": {
+    "value": 30,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement curving around the SW side of the roundabout."
+  },
+  {
+   "id": "e38",
+   "u": "sw_rb_s",
+   "v": "sw_a",
+   "kind": "walkway",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement in front of the shops."
+  },
+  {
+   "id": "e39",
+   "u": "sw_a",
+   "v": "zebra_se_s",
+   "kind": "walkway",
+   "length": {
+    "value": 49,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the shop row."
+  },
+  {
+   "id": "e40",
+   "u": "zebra_se_s",
+   "v": "sw_br",
+   "kind": "walkway",
+   "length": {
+    "value": 75,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Pavement along the shop row toward the bottom-right corner."
+  },
+  {
+   "id": "e41",
+   "u": "sw_br",
+   "v": "ex_b1",
+   "kind": "walkway",
+   "length": {
+    "value": 5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "To the bottom-edge arrow."
+  },
+  {
+   "id": "e42",
+   "u": "sw_br",
+   "v": "ex_r4",
+   "kind": "walkway",
+   "length": {
+    "value": 15,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Along the main road carriageway to the right-edge arrow. No pavement is drawn."
+  },
+  {
+   "id": "e43",
+   "u": "sw_lbn",
+   "v": "sq_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 33,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Through the narrow gap between the grey-roofed building and the Large building. A small structure stands in the gap."
+  },
+  {
+   "id": "e44",
+   "u": "sq_nw",
+   "v": "lb_sw",
+   "kind": "open_area",
+   "length": {
+    "value": 38,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Paved area along the west side of the Large building."
+  },
+  {
+   "id": "e45",
+   "u": "lb_sw",
+   "v": "square_c",
+   "kind": "open_area",
+   "length": {
+    "value": 33,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the Square."
+  },
+  {
+   "id": "e46",
+   "u": "square_c",
+   "v": "sq_ex_w",
+   "kind": "open_area",
+   "length": {
+    "value": 53,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the Square to the left frame. Continuation is not shown."
+  },
+  {
+   "id": "e47",
+   "u": "square_c",
+   "v": "sq_ex_s",
+   "kind": "open_area",
+   "length": {
+    "value": 99,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the Square to the bottom frame. Continuation is not shown."
+  }
+ ],
+ "places": [
+  {
+   "name": "Long car park",
+   "nodes": [
+    "lcp_mid",
+    "tc",
+    "lcp_se"
+   ],
+   "description": "Long strip car park NE of the main road, from the turning circle at the top-left to its SE end near the plaza."
+  },
+  {
+   "name": "Large lawn",
+   "nodes": [
+    "large_lawn",
+    "lawn_s",
+    "upper_bend",
+    "lcp_mid"
+   ],
+   "description": "Large grass area with scattered trees covering the top-right of the map."
+  },
+  {
+   "name": "Advertising panels",
+   "nodes": [
+    "adv"
+   ],
+   "description": "Paved plaza island with trees, NE of the main road and north of the roundabout."
+  },
+  {
+   "name": "Large building",
+   "nodes": [
+    "lb_ne",
+    "lb_sw"
+   ],
+   "description": "Large building SW of the main road. No entrance is marked. Its NE side faces the roadside pavement and its SW side faces the Square."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "sw_rb_w",
+    "sw_rb_s",
+    "plaza_e",
+    "isl_e"
+   ],
+   "description": "Road roundabout with a planted central island. Pedestrians stay on the surrounding pavements and islands."
+  },
+  {
+   "name": "Small lawn",
+   "nodes": [
+    "small_lawn",
+    "j_curvy",
+    "upper_bend",
+    "ccp_c"
+   ],
+   "description": "Grass area with trees enclosed by compact car park roads."
+  },
+  {
+   "name": "Compact car park",
+   "nodes": [
+    "ccp_c",
+    "ccp_nw",
+    "ccp_stop",
+    "ccp_se",
+    "zebra_se_n"
+   ],
+   "description": "Car park with green islands NE of the main road, SE of the roundabout."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "square_c",
+    "sq_gap",
+    "sq_nw",
+    "lb_sw"
+   ],
+   "description": "Large paved pedestrian area in the lower-left, behind the Large building and the shop row."
+  }
+ ]
+}

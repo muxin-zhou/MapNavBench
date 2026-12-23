@@ -1,0 +1,15 @@
+{
+  "schema": "mapnav.body/1",
+  "body": "capsule_spot",
+  "summary": "the capsule in the BIM corpus's spot shape (capsule_from_shape/1, mapnav_eval.sim.carrier.capsules): O73's motion core, no robot in the simulator, an upright capsule with its cameras on its axis at the shared rig's height; it walks ramps, kerbs and stairs within its step and slope and stops only at solids, gaps and drops, and a refused move ends its walk; it declares no step limits to the method (O67)",
+  "kind": "carrier",
+  "carrier_config": "carrier.json",
+  "rig": "centre",
+  "look_ahead": false,
+  "declared": {
+    "foot_length_m": {
+      "value": 0.05964325069935519,
+      "source": "the capsule's (bodies/capsule/body.json): the corpus shape names no foot, and the method's geometry needs one; the largest x extent of the four *_foot link bounds in the Go2 geometry file the carrier configuration was derived from (robot-geometry-provenance.json, sha256 d2f8c22676af5496b84891aeae6b4d85becf91818de3db1c7cd02f88ca7fa652, a nominal standing measurement of the Go2 asset; not in this repository); the value every point-carrier run of hm4 and hm_rd used"
+    }
+  }
+}

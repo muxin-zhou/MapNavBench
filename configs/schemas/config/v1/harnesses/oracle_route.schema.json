@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/harness_config/1/harnesses/oracle_route.schema.json",
+  "title": "oracle_route's part of mapnav.harness_config/1",
+  "description": "Generated from oracle_route's contract (describe) and budgets by mapnav_agent.harness_config.harness_schema; regenerate with ./mapnav config-schemas --write. Root: a resolved config; #/definitions/variant: a variant file.",
+  "allOf": [
+    {
+      "$ref": "../harness_config.schema.json"
+    }
+  ],
+  "properties": {
+    "harness": {
+      "const": "oracle_route"
+    },
+    "setting": {
+      "enum": [
+        "oracle-route"
+      ]
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "tools": {
+      "const": {}
+    },
+    "prompts": {
+      "const": null
+    },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_steps",
+        "max_blocked_legs"
+      ],
+      "properties": {
+        "max_steps": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_blocked_legs": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    }
+  },
+  "definitions": {
+    "variant": {
+      "allOf": [
+        {
+          "$ref": "../harness_config.schema.json#/definitions/variant"
+        }
+      ],
+      "properties": {
+        "harness": {
+          "const": "oracle_route"
+        },
+        "setting": {
+          "enum": [
+            "oracle-route"
+          ]
+        },
+        "roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {}
+        },
+        "tools": {
+          "const": {}
+        },
+        "prompts": {
+          "const": null
+        },
+        "budgets": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "max_steps": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max_blocked_legs": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "options": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {}
+        }
+      }
+    }
+  }
+}

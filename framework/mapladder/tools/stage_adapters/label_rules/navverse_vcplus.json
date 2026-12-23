@@ -1,0 +1,38 @@
+{
+ "provenance": "laddermap_select/tools/label_rules/navverse_vcplus.json (sha256 d917c782, 2026-10-23), unchanged in the kit copy of 2026-10-24",
+ "convention": "NavVerse VC+ city stages (navverse_v1 vc_plus/<CITY>/<CITY>_outdoor.usd and <CITY>_innout.usd): metres, Z up, no USD semantics; classes only by prim names (/World/TerrainRegions/<region> meshes, /World/city/buildings_* buildings, /World/store/<amenity>_NNNN storefronts, /World/RoadObjects/*, /World/Objaverse/*, /World/sky)",
+ "keep_existing": true,
+ "path_rules": [
+  {"match": "^/World/TerrainRegions/(road|sidewalk|water|green|crosswalk|curb)$", "class": "{1}",
+   "map": {"crosswalk": "roadline", "curb": "sidewalk"},
+   "why": "the ground regions (the source terrain clipped at semantic boundaries). road, sidewalk, water and green are G.1 words. crosswalk -> roadline (role road_line): a crossing patch lies on the carriageway, so it must count as road for R* and road islands (G.1 road_line), as CARLA puts crosswalks in RoadLines; it is a solid patch, not stripes, so G.3 finds no zebra and the export sets road_paint absent (meta) so that the engine infers crossings at junctions. curb -> sidewalk (role sidewalk): a 0.2 m strip whose top is at pavement level; CARLA's SideWalk class holds its kerbs, the kit paints sidewalks and kerbs alike (D.2), and B.1 already treats strips under 1 m as kerbs, not ways; a barrier role would cut every inferred crossing, an occluder role would split the strip between road and pavement by distance (the same result with less clarity). NOTE: the stage's own terrain_regions summary records unclassified_region = sidewalk, so this region also holds every ground that is not road, water, green, crosswalk or curb (see README: ground classes)"},
+  {"match": "^/World/TerrainRegions/Terrain$", "class": null,
+   "why": "the source terrain, kept invisible by the stage itself (the regions above are its visible copy)"},
+  {"match": "^/World/city/buildings_[^/]+$", "class": "building",
+   "why": "one building per child of /World/city (the raw city's buildings/*.glb, including the *_storefront_cut variants); the label sits on the Xform so its meshes inherit"},
+  {"match": "^/World/store/[^/]+$", "class": "static",
+   "why": "storefront props (references ../storefront/<amenity>_<k>/...usd) set on building fronts; occluders like CARLA's static props; their category is in the asset name (G.2 matches no kind)"},
+  {"match": "^/World/RoadObjects/[^/]*(?i:traffic_?light)[^/]*$", "class": "trafficlight",
+   "why": "traffic light props (G.2: never a candidate)"},
+  {"match": "^/World/RoadObjects/[^/]*(?i:sign)[^/]*$", "class": "trafficsign",
+   "why": "sign props (bus stop signs; G.2: never a candidate)"},
+  {"match": "^/World/RoadObjects/[^/]+$", "class": "static", "why": "other road props"},
+  {"match": "^/World/Objaverse/[^/]+$", "class": "static",
+   "why": "Objaverse props and parked vehicles (references ../objaverse/usd/<asset>.usd); occluders"}
+ ],
+ "attribute_rules": [],
+ "point_rules": [
+  {"match": "^/World/store/([A-Za-z_]+?)_\\d+$", "tags": {"amenity": "{1}"},
+   "map": {"convenience_store": {"shop": "convenience"}, "coworking_space": {"office": "coworking"}},
+   "why": "storefront prims are named <OSM amenity value>_<n> (restaurant, bar, cafe, fast_food, bank, doctors, theatre, school, ...): the use behind the shop front, a named point for the space types (two names are not amenity values and map to their OSM tags)"}
+ ],
+ "hide": ["^/OmniverseKit_Persp$", "^/World/DefaultCamera$"],
+ "skip": ["^/World/city/_materials$"],
+ "bounds_root": "/World/TerrainRegions",
+ "roles": {"road": "road", "sidewalk": "sidewalk", "water": "water", "green": "lawn", "roadline": "road_line",
+           "building": "building", "static": "occluder", "trafficlight": "occluder", "trafficsign": "occluder"},
+ "meta": {"road_paint": "absent",
+          "road_paint_why": "the crosswalk regions are solid patches, not painted stripes: no zebra (G.3) can be found, so the engine must infer crossings at junctions (B.1)",
+          "sky": "/World/sky references the sky rig (../nvidia/sky/CloudySky.usd: a light rig, not geometry); it is NOT hidden, since hiding it would take the stage's only lighting",
+          "frame": "x, y of the stage = raw city east, north (metres); z is the VC+ flattened ground (not raw altitude)"}
+}

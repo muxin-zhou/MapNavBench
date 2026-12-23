@@ -1,0 +1,531 @@
+{
+ "schema_version": "mapnav-scorer-config-3",
+ "comparison_requires_band_raster": true,
+ "band_raster_sha256": {
+  "area_C": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+  "area_mlA": "983c1bc3e4ccb2e5862630e80bfc98bc94a11750f3be317cc389f9e178dc01f6",
+  "area_mlBUDAPEST1": "b6c76608e1307bbf81a60eab2c401b60f3053fd95d7be457fadcaa5393f539b2",
+  "area_mlC": "4336d890fdc2b64dedc76c1463eae807cb1d066394967e05c18732cee58b6815",
+  "area_mlD": "564328a6eecede64b854bc0e5d197c1ab6f3e4ab2cb0960a1f0cb3206d7c4648",
+  "area_mlH2": "25479b9edf169e9020b2052ea2a144133ba1ec84f5a54468bb248c783043b284",
+  "area_mlI13": "23520511e5aec2a0b7db3c239b7e5a9c468f5ef1c2e1f2d19e89acc74ec92e23",
+  "area_mlI24": "305302b52283369d338102365781c4366107bfd6cc1f78c91a443a75df3034a2",
+  "area_mlI35": "fe77b43b07782e02e8061c98019140386005f3a67825dbcb11c1c47f33588bc1",
+  "area_mlI36": "b6bd958a644562ef90f656eb06c8165706522cbfafbefa830e60623dca918704",
+  "area_mlN02": "ff484af6dac7043e8f54d1ed1cbbc7c26da52872f304aee3c4c2fd64684739e4",
+  "area_mlT1": "6c7fafe8c6e355d0f2e59067b279fd999d8cf57f09958a002d1211a4aca2d0aa"
+ },
+ "band_raster_grid": {
+  "area_C": {
+   "x0": 296.0,
+   "y0": 360.0,
+   "metres_per_pixel": 0.078125,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.00000001,
+      8.7e-08,
+      -2.09e-07
+     ],
+     [
+      8.7e-08,
+      -1.00000001,
+      -2.33e-07
+     ],
+     [
+      2.09e-07,
+      -2.33e-07,
+      1.00000001
+     ]
+    ],
+    "t": [
+     -8e-06,
+     -4e-06,
+     2.5e-05
+    ]
+   }
+  },
+  "area_mlA": {
+   "x0": 150.00000192,
+   "y0": -479.99998708,
+   "metres_per_pixel": 0.07812500812499999,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlBUDAPEST1": {
+   "x0": -190.0,
+   "y0": -40.0,
+   "metres_per_pixel": 0.078125,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlC": {
+   "x0": 296.00000108,
+   "y0": 359.99998508,
+   "metres_per_pixel": 0.0781250075,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlD": {
+   "x0": -720.0,
+   "y0": 30.0,
+   "metres_per_pixel": 0.078125,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlH2": {
+   "x0": -6.512,
+   "y0": -8.123000000000001,
+   "metres_per_pixel": 0.005315625000000001,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlI13": {
+   "x0": -16.298,
+   "y0": -12.247,
+   "metres_per_pixel": 0.0095312,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlI24": {
+   "x0": -10.056,
+   "y0": -10.056,
+   "metres_per_pixel": 0.0062847,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlI35": {
+   "x0": -7.629,
+   "y0": -7.412,
+   "metres_per_pixel": 0.0047225,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlI36": {
+   "x0": -7.729,
+   "y0": -9.816000000000003,
+   "metres_per_pixel": 0.0055266000000000004,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlN02": {
+   "x0": -53.5,
+   "y0": -61.0,
+   "metres_per_pixel": 0.0278125,
+   "shape_hw": [
+    3200,
+    3200
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "area_mlT1": {
+   "x0": 550.0,
+   "y0": 190.0,
+   "metres_per_pixel": 0.078125,
+   "shape_hw": [
+    3712,
+    3712
+   ],
+   "carla_to_isaac": {
+    "M": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "t": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "band_raster_sources": {
+  "area_C": {
+   "gt_graph_sha256": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2"
+  },
+  "area_mlA": {
+   "area_spec_sha256": "0d096c35392a7eec2d94c03f77100db8efe36811d408b17c516b7c7106b3abf2",
+   "stage_sha256": "4fedf38225b25c0511d2121ff0fa26dbf5c72a382f5ad3d00d2db9765da9fdf5"
+  },
+  "area_mlBUDAPEST1": {
+   "area_spec_sha256": "0b7d2ff83a00ebb1c0533e194ff3fa7cd4dbad6b01801ed0b132421df420ce40",
+   "stage_sha256": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba"
+  },
+  "area_mlC": {
+   "area_spec_sha256": "a88e020105ed9d43c01a064a793e2351990d08075704eac6c49e9c0a249cf394",
+   "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4"
+  },
+  "area_mlD": {
+   "area_spec_sha256": "9ad8ef44e625dc178523035ef212446a4195bf6bb9b0c211e85082baf3a3d42b",
+   "stage_sha256": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352"
+  },
+  "area_mlH2": {
+   "area_spec_sha256": "fb44b9b9affc29941e940efd8ccee3af5ef801dd7e488a05304440a17c45cd23"
+  },
+  "area_mlI13": {
+   "area_spec_sha256": "51989554a15a6a9061f0def0ec39b7fae8f23796aa19ec380de75bbc49e228d9"
+  },
+  "area_mlI24": {
+   "area_spec_sha256": "fc971386e2b7d6605cf687e7d893f3115225be371a22490a31e43c1a0c5439c9"
+  },
+  "area_mlI35": {
+   "area_spec_sha256": "f0704c4575afb0e37acb9c05904f2838a8b2f0b340d0ed0d853a98de74376a67"
+  },
+  "area_mlI36": {
+   "area_spec_sha256": "45f00ee5e464957e4c7620ccc994674de06c2422a540e51f75e83e077e21930e"
+  },
+  "area_mlN02": {
+   "area_spec_sha256": "22f364cb6f7846774f350405cf52bf0c10bdc6e1919e1b63f362c253ac3b6e95"
+  },
+  "area_mlT1": {
+   "area_spec_sha256": "d813ec8447c2256cb4cf696ba0fb8eab398a1533ec8c34caf07798ee208ad8ae",
+   "stage_sha256": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201"
+  }
+ },
+ "band_raster_source": {
+  "area_C": "truth/area_C/gt_graph/band_20m/walkable_classes_band20.png (the frame + 20 m band raster, owner decision 2026-10-14); made from the G* its classes file names (inputs_sha256), its stage not recorded",
+  "area_mlA": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlA (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.5.0 capture) and a 20 m band captured from its Isaac stage (mapnav_eval.sim.isaac.band_capture)",
+  "area_mlBUDAPEST1": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlBUDAPEST1 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.5.0 capture) and a 20 m band captured from its Isaac stage (mapnav_eval.sim.isaac.band_capture)",
+  "area_mlC": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlC (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.5.0 capture) and a 20 m band captured from its Isaac stage (mapnav_eval.sim.isaac.band_capture)",
+  "area_mlD": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlD (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.2 capture) and a 20 m band captured from its Isaac stage (mapnav_eval.sim.isaac.band_capture)",
+  "area_mlH2": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlH2 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.1 capture), no band",
+  "area_mlI13": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlI13 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.1 capture), no band",
+  "area_mlI24": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlI24 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.2 capture), no band",
+  "area_mlI35": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlI35 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.2 capture), no band",
+  "area_mlI36": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlI36 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.2 capture), no band",
+  "area_mlN02": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlN02 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.1 capture), no band",
+  "area_mlT1": "truth/gt_graph/band_20m/walkable_classes_band20.png of the area's store, made by ./mapnav area rasters mlT1 (mapnav_eval.score.comparison_raster, D8): the frame (the MapLadder 2.6.2 capture) and a 20 m band captured from its Isaac stage (mapnav_eval.sim.isaac.band_capture)"
+ },
+ "comparison_requires_area_rule": true,
+ "area_rule_sha256": {
+  "area_C": "c961e4de55714903e6057020544a718eac1d77ca0e47a3edbd7f3ab8cc27a0a3",
+  "area_mlA": "0818ec2442ae3ec480aeb140c0894b5943ee3d0c65463da1d7d9d4a50379ab2c",
+  "area_mlBUDAPEST1": "47cd460f82631cf1c0c407afc1fa53d1427347cb76b41df1a94fe3b4a4b36972",
+  "area_mlC": "82ddbcf653044b1018d731ce01b2d8bd62133c877bcc42b4f9aa6cf88431684e",
+  "area_mlD": "a309d9d8665e83237365bfd6f44cbba3867f2b184c29ff6a6c7fc419fb044c20",
+  "area_mlH2": "20f76f3207cdc1dd982dd68c87c6ca0fdbc15bd6293c99d4a326f5b67d669ff3",
+  "area_mlI13": "0ef538a97ac6ae35c038309c25a04a0894d14d51cb47886f455e554d0f524c73",
+  "area_mlI24": "1a7cf3f6d3017bce8d1a062c50ef884e23ad58f6d7f8f463aff8d0aa98cf6cdf",
+  "area_mlI35": "1d0b3e882cc77d46379de45b653bc2e1baa186e99911f795955f101c5d257dc4",
+  "area_mlI36": "5de10197deb27b100448f0eb2014687f0892c4e5c8b2186d03b76684997842cf",
+  "area_mlN02": "93e6216dd95906742c303c0da50c5f577461dd65fda4f835cb80a21ce171e966",
+  "area_mlT1": "f1ba9f9ee327e8419d6ef329b7886a5ff21e106b44ffa38e34fc09050ffb3691"
+ },
+ "area_rule_source": {
+  "area_C": "provenance.area_rule_identity of truth/area_C/gt_graph/band_20m/band_20m_classes.json (sha256 ac23753e0c0022a312379f5845287f92bd0e6a154cfd0c7cf3ee93e8b4e32ff9), margin_m 20 (owner decision 2026-10-14)",
+  "area_mlA": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 1e858ae64e40d571f66e059a1306b237a1549ccc169bee56e8b02bcc52ff047e, the manifest's derived pin), margin_m 20",
+  "area_mlBUDAPEST1": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 a5496017cdf4848c1a8c357a64ceb92273726fcdb23e6efd47cd91a2f5f1eb7f, the manifest's derived pin), margin_m 20",
+  "area_mlC": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 05f933ec4a06e3ea909f08d4caf9e19366416db9028aef113c2294a2668e666c, the manifest's derived pin), margin_m 20",
+  "area_mlD": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 ecc909ae4073f1c9db53ccd0a4f84bff2da2b3811be9ce5e44ecc35dc0f3f32f, the manifest's derived pin), margin_m 20",
+  "area_mlH2": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 ef54ede607b30bad6458372ad4982baf50fad6811ce36515cd259bfc6f95888e, the manifest's derived pin), margin_m 20",
+  "area_mlI13": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 f4b558d3a2d3706eb1e79dbf7c077433ece4752181797365888c06c44e35ff72, the manifest's derived pin), margin_m 20",
+  "area_mlI24": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 8562c3d7828870dffaff51bbfc205a27b9dd432f70a978475848fe437805ed51, the manifest's derived pin), margin_m 20",
+  "area_mlI35": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 e2d0f0bc4d0ce9e8fd02b44da1c09aae08bf45c8f2a6ec55ee9d8c76f84afb7d, the manifest's derived pin), margin_m 20",
+  "area_mlI36": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 370af310aa1e2bce616fc5449d971f62aced02121af3dfe62f16df990f99d572, the manifest's derived pin), margin_m 20",
+  "area_mlN02": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 7bdf482cf6d40c302809e0f400afd447418d5053bea73f40216f340b4ab5325d, the manifest's derived pin), margin_m 20",
+  "area_mlT1": "provenance.area_rule_identity of truth/area_frame.json of the area's store (sha256 ddd6cbcf8cbf0a728da8c0a1eeafaa3e1337a52a10013f2bb8710972f98ae9c2, the manifest's derived pin), margin_m 20"
+ },
+ "success_zones": {
+  "area_C": "outdoor",
+  "area_mlA": "outdoor",
+  "area_mlC": "outdoor",
+  "area_mlBUDAPEST1": "outdoor",
+  "area_mlH2": "indoor",
+  "area_mlI13": "indoor",
+  "area_mlN02": "indoor",
+  "area_mlT1": "outdoor",
+  "area_mlD": "outdoor",
+  "area_mlI24": "indoor",
+  "area_mlI36": "indoor",
+  "area_mlI35": "indoor"
+ },
+ "success_zones_source": {
+  "area_C": "a CARLA Town15 city area, outdoors (its scene: mapnav_eval.scenes.carla); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlA": "MapLadder 2.5.0 area_A (data/mapladder/area_mlA.json): a CARLA Town15 capture transplanted into Isaac Sim 5.1, outdoors (its dataset config outdoor_carla_town15); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlC": "MapLadder 2.5.0 area_C (data/mapladder/area_mlC.json): a CARLA Town15 capture transplanted into Isaac Sim 5.1, outdoors (its dataset config outdoor_carla_town15); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlBUDAPEST1": "MapLadder 2.5.0 area_BUDAPEST_1 (data/mapladder/area_mlBUDAPEST1.json): a frame of NavVerse v1's VC+ city BUDAPEST, outdoors (its dataset config outdoor_navverse_vcplus); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlH2": "MapLadder 2.6.1 area_H2 (data/mapladder/area_mlH2.json): a GRScenes-100 home, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlI13": "MapLadder 2.6.1 area_I13 (data/mapladder/area_mlI13.json): a GRScenes-100 hospital floor, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlN02": "MapLadder 2.6.1 area_N02 (data/mapladder/area_mlN02.json): the NVIDIA Isaac Sim 5.1 Office floor, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlT1": "MapLadder 2.6.2 area_T1 (data/mapladder/area_mlT1.json): a frame of the full CARLA Town15 stage in Isaac Sim 5.1, outdoors (its dataset config outdoor_carla_town15); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlD": "MapLadder 2.6.2 area_D (data/mapladder/area_mlD.json): a frame of the full CARLA Town15 stage in Isaac Sim 5.1, outdoors (its dataset config outdoor_carla_town15); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlI24": "MapLadder 2.6.2 area_I24 (data/mapladder/area_mlI24.json): a GRScenes-100 home, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlI36": "MapLadder 2.6.2 area_I36 (data/mapladder/area_mlI36.json): a GRScenes-100 home, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)",
+  "area_mlI35": "MapLadder 2.6.2 area_I35 (data/mapladder/area_mlI35.json): a GRScenes-100 home, indoors (its dataset config indoor_grscenes); the zones of each setting: score.episode.ZONE_SCALES (owner decision O25); an area's setting here is a default pending the owner's review (docs/DECISIONS.md)"
+ },
+ "note": "comparison scoring refuses a compliance raster that is not the pinned band raster of its area (its decoded pixels' sha256, band_raster_sha256: score.compliance.pixels_sha256; its grid, band_raster_grid; and of what it was made from, band_raster_sources, the files beside it and the stage a run loaded), and a run whose truth does not show the pinned out-of-area rule of its area; every scoring refuses an episode whose area has no success_zones entry; change a pin only together with the data it pins"
+}

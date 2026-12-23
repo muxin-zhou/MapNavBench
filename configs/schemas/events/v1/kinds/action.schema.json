@@ -1,0 +1,171 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/action.schema.json",
+  "title": "mapnav.events/1 action",
+  "description": "One executor action: a leg, a step, a turn, a look or an approach. start before the executor is called, end after it returned (cause: its start).",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    },
+    {
+      "if": {
+        "properties": {
+          "phase": {
+            "const": "start"
+          }
+        },
+        "required": [
+          "phase"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "#/definitions/start"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "data": {
+            "$ref": "#/definitions/end"
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "action"
+    }
+  },
+  "definitions": {
+    "start": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "target",
+        "budget_left"
+      ],
+      "properties": {
+        "action": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/target"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "budget_left": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "end": {
+      "description": "outcome: the executor's ending (controller.LegEnding, hm_rd StepEnding); ok is false exactly for error",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "ok",
+        "outcome",
+        "walked_m",
+        "turned_deg",
+        "observation_id",
+        "blocked_note",
+        "error"
+      ],
+      "properties": {
+        "action": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "enum": [
+            "done",
+            "reached",
+            "cap_reached",
+            "end_condition",
+            "blocked",
+            "turned",
+            "error",
+            "timeout"
+          ]
+        },
+        "walked_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "turned_deg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "observation_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "blocked_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/error"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "error"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "ok": {
+                "const": false
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "ok": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

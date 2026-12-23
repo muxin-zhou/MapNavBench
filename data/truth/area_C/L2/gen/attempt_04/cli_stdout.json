@@ -1,0 +1,99 @@
+{
+  "duration_api_ms": 2421568,
+  "stop_reason": "end_turn",
+  "session_id": "0000001b-0000-4000-8000-00000000001b",
+  "total_cost_usd": 6.7639154,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 186445,
+    "cache_read_input_tokens": 126777,
+    "output_tokens": 262348,
+    "output_tokens_details": {
+      "thinking_tokens": 237916
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 186445,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 4,
+        "output_tokens": 6105,
+        "cache_read_input_tokens": 49228,
+        "cache_creation_input_tokens": 128065,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 128065
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 10,
+      "outputTokens": 262348,
+      "cacheReadInputTokens": 126777,
+      "cacheCreationInputTokens": 186445,
+      "webSearchRequests": 0,
+      "costUSD": 6.7639154,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 237916,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Q-4 -7 0 -7 Q4 -7 4 -4 Q4 -1 0 -1 Q-4 -1 -4 3 Q-4 7 0 7 Q4 7 4 3 Q4 -1 0 -1 Z'/></g></g><g font-family='sans-serif' font-size='16' fill='#2b2118'><text x='1718' y='186'>Long white-roofed building</text><text x='1718' y='218'>Large car park</text><text x='1718' y='250'>Bus stop shelter</text><text x='1718' y='282'>Walled yard</text><text x='1718' y='314'>Roundabout</text><text x='1718' y='346'>Red-roofed building</text><text x='1718' y='378'>Large lawn</text><text x='1718' y='410'>Tall sculptures</text></g><text x='1680' y='452' font-family='serif' font-size='24' font-weight='bold' fill='#2f5b4c'>Legend</text><rect x='1680' y='470' width='40' height='20' fill='#d4d6de' stroke='#8f919b'/><rect x='1680' y='503' width='40' height='20' fill='url(#p)' stroke='#8f919b'/><rect x='1680' y='536' width='40' height='20' fill='#f2c3a0' stroke='#c99372'/><rect x='1680' y='569' width='40' height='20' fill='url(#z)' stroke='#444444'/><path d='M1680 612 L1720 612' stroke='#a3441a' stroke-width='3.5' fill='none'/><path d='M1680 645 L1720 645' stroke='#a3441a' stroke-width='3.5' stroke-dasharray='8 5' fill='none'/><path d='M1682 678 L1720 678' stroke='#1f6b28' stroke-width='3.8' stroke-linecap='round' stroke-dasharray='1 7' fill='none'/><rect x='1680' y='701' width='40' height='20' fill='#e9dfc8' stroke='#b9a98a'/><rect x='1680' y='734' width='40' height='20' fill='url(#h)' stroke='#6e4b2a' stroke-width='3'/><rect x='1684' y='772' width='32' height='14' fill='#857463'/><rect x='1684' y='765' width='32' height='14' fill='#d6b98c' stroke='#3d342c' stroke-width='1.2'/><rect x='1680' y='800' width='40' height='20' fill='#dcc69a' stroke='#8f7848'/><rect x='1680' y='833' width='40' height='20' fill='#a9d18e' stroke='#7fab63'/><circle cx='1690' cy='877' r='8' fill='#5f9c48' stroke='#3a6f2c'/><circle cx='1708' cy='874' r='10' fill='#5f9c48' stroke='#3a6f2c'/><path d='M1690 922 L1710 922 L1706 898 L1694 898 Z' fill='#f4f4ef' stroke='#222222' stroke-width='1.2'/><path d='M1686 950 L1714 950 L1714 944 L1686 944 Z' fill='#6f7f8f'/><path d='M1686 944 L1714 944 L1714 936 L1686 936 Z' fill='#ffffff' stroke='#333333' stroke-width='1.2'/><path d='M1680 975 L1720 975' stroke='#dd7a1c' stroke-width='3' fill='none'/><path d='M0 -7 L13 0 L0 7 Z' transform='translate(1694 1008)' fill='#5f626d'/><path d='M0 -7 L13 0 L0 7 Z' transform='translate(1694 1041)' fill='#a3441a'/><circle cx='1700' cy='1074' r='5' fill='#ffffff' stroke='#c0392b' stroke-width='2.5'/><g transform='translate(1700 1107)'><circle r='12' fill='#c0392b'/><path d='M-3 -4 L1 -7 L1 7' fill='none' stroke='#ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/></g><g font-family='sans-serif' font-size='15' fill='#2b2118'><text x='1732' y='485'>Road (carriageway)</text><text x='1732' y='518'>Car parking bays</text><text x='1732' y='551'>Sidewalk / kerb</text><text x='1732' y='584'>Zebra crossing</text><text x='1732' y='617'>Walkway along a sidewalk</text><text x='1732' y='650'>Way over a marked crossing</text><text x='1732' y='683'>Way across open ground / lawn</text><text x='1732' y='716'>Open paved ground</text><text x='1732' y='749'>Walled yard (high walls)</text><text x='1732' y='782'>Building (in perspective)</text><text x='1732' y='815'>Raised platform, stepped edge</text><text x='1732' y='848'>Grass / lawn</text><text x='1732' y='881'>Trees</text><text x='1732' y='914'>Sculpture (tall column)</text><text x='1732' y='947'>Bus stop shelter</text><text x='1732' y='980'>Fence / garden wall</text><text x='1732' y='1013'>Road continues off the map</text><text x='1732' y='1046'>Walkway continues off the map</text><text x='1732' y='1079'>Arrival point of a place</text><text x='1732' y='1112'>Numbered place (see list)</text></g><path d='M1825 1150 L1842 1210 L1825 1198 L1808 1210 Z' fill='#2f5b4c'/><text x='1825' y='1142' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2f5b4c'>N</text><text x='1825' y='1232' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#2b2118'>(approximate)</text><text x='1825' y='1285' text-anchor='middle' font-family='sans-serif' font-size='18' font-weight='bold' fill='#2b2118'>Not to scale</text><g font-family='sans-serif' font-size='14' fill='#2b2118' text-anchor='middle'><text x='1825' y='1312'>Ways and places keep their</text><text x='1825' y='1332'>true arrangement; lengths</text><text x='1825' y='1352'>and directions are approximate.</text></g></svg>\",\"labels\":[{\"text\":\"Long white-roofed building\",\"kind\":\"place\",\"anchor_px\":[106,590],\"object_ids\":[\"B01\"],\"feature_ids\":[\"B01\"],\"basis\":\"appearance\"},{\"text\":\"Large car park\",\"kind\":\"area\",\"anchor_px\":[245,276],\"object_ids\":[],\"feature_ids\":[\"PK1\"],\"basis\":\"metadata\"},{\"text\":\"Bus stop shelter\",\"kind\":\"place\",\"anchor_px\":[290,1037],\"object_ids\":[\"L01\"],\"feature_ids\":[\"L01\"],\"basis\":\"metadata\"},{\"text\":\"Walled yard\",\"kind\":\"area\",\"anchor_px\":[580,950],\"object_ids\":[],\"feature_ids\":[\"OG1\"],\"basis\":\"appearance\"},{\"text\":\"Roundabout\",\"kind\":\"area\",\"anchor_px\":[821,1164],\"object_ids\":[],\"feature_ids\":[\"IS1\"],\"basis\":\"metadata\"},{\"text\":\"Red-roofed building\",\"kind\":\"place\",\"anchor_px\":[1216,969],\"object_ids\":[\"B04\"],\"feature_ids\":[\"B04\"],\"basis\":\"appearance\"},{\"text\":\"Large lawn\",\"kind\":\"area\",\"anchor_px\":[1166,1299],\"object_ids\":[],\"feature_ids\":[\"GR1\"],\"basis\":\"appearance\"},{\"text\":\"Tall sculptures\",\"kind\":\"place\",\"anchor_px\":[1381,1328],\"object_ids\":[\"L02\",\"L03\",\"L04\",\"L05\"],\"feature_ids\":[\"L02\",\"L03\",\"L04\",\"L05\"],\"basis\":\"metadata\"}],\"legend\":[\"red numbered badge 1-8: labelled place, named in the place list (1 Long white-roofed building, 2 Large car park, 3 Bus stop shelter, 4 Walled yard, 5 Roundabout, 6 Red-roofed building, 7 Large lawn, 8 Tall sculptures)\",\"small red ring: arrival point at the front of a labelled place\",\"light grey band: road carriageway\",\"grey band with white bay lines: car parking bays\",\"salmon band: sidewalk or kerb\",\"black-and-white striped block: zebra crossing\",\"solid brown line: walkway along a sidewalk\",\"dashed brown line: way over a marked crossing\",\"dotted green line: way across open ground or lawn\",\"pale beige: open paved or bare ground\",\"hatched area with heavy brown edge: walled yard enclosed by high walls\",\"block with coloured roof: building drawn in perspective\",\"tan band beside the long building: raised platform with stepped edges\",\"green: grass or lawn\",\"green circles: trees\",\"white or dark grey column: tall sculpture\",\"small white box: bus stop shelter\",\"thin orange line: fence or garden wall\",\"grey arrow at the map edge: road continues beyond the map\",\"brown arrow at the map edge: walkway continues beyond the map\",\"N arrow: north, approximate\",\"Not to scale: no scale bar\"],\"notes\":\"Level L2 guide map. Everything is drawn at the package coordinates. There is no scale bar and no distances are written. Every way e000-e037 is drawn in its category style on top of all other drawing, so no building, tree or symbol interrupts a way. Long white-roofed building (B01): drawn about 1.08x along its length and 1.3x across, centred on (331,415), with a raised perspective roof. It is not drawn at the full 1.4x because a larger footprint would cover the open-ground ways e034/e035 and the building's front point P01 (106,590) at its west end. Large car park (PK1): drawn at 1.2x about (190,290) beneath the sidewalk layer, so sidewalk SW3 and walkways e000/e033 stay uncovered. Tall sculptures: drawn as columns about 1.4x their true width at their four positions. The group anchor is the front point P11 of the tallest sculpture. Walled yard: the measured access note says no public approach reaches it. It is shown as a hatched area with a heavy wall edge, and its anchor is the front point P05 at the wall between two houses. Large lawn anchor: P10, where the open-ground way enters the lawn. Two extra labels were added for spread and orientation: Roundabout (round traffic island; anchor on the walkway on its north side) and Red-roofed building (B04, the only dark red roof; anchor at its front point P03). The numbered badges are drawn as paths, not text, and key to the place list in the side panel. Signs, street lights, bollards, bins, the island signboard and small shrubs are left out as clutter. Building roof colours follow the object list, except B10, B17, B16 and B19, which are tinted toward the green-teal seen in the RGB mosaic. Frame-exit arrows sit at the edge of the surveyed ground, which lies inside the frame on the bottom and left sides.\"}",
+  "ttft_ms": 1407,
+  "type": "result",
+  "duration_ms": 2421669,
+  "uuid": "0000001c-0000-4000-8000-00000000001c",
+  "ttft_stream_ms": 1222,
+  "time_to_request_ms": 48,
+  "first_content_frame_ms": 1223,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

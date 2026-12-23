@@ -1,0 +1,1 @@
+Three layout images belong to this package (described under LAYOUT as file 1, 2 and 3). Their absolute paths are listed under 'Attached files' at the end of this message: open each one with the Read tool before you draw.

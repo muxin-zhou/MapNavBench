@@ -1,0 +1,4 @@
+# The second step of the yolo_world family's install, after configs/requirements/requirements-perception-yolo-world.txt (which lists this
+# package's dependencies but opencv-python, and says why):
+#     pip install --no-deps -r configs/requirements/requirements-perception-yolo-world-no-deps.txt
+ultralytics==8.4.170

@@ -1,0 +1,9 @@
+Canvas: 2000 x 1760 px. SVG root: width="2000" height="1760" viewBox="0 0 2000 1760". Origin at the top-left corner, x to the right, y down.
+Map frame (the only place where ground is drawn): the square x 40..1640, y 110..1710 (1600 x 1600 px). The whole scene lies inside it.
+Scale: none. The pipeline has distorted the layout for this level (see the level definition): lengths on this canvas are between about 0.8 and 1.3 times a true-to-scale drawing's, varying from place to place. Do not draw a scale bar.
+Orientation: canvas up is approximately north and canvas right approximately east; local directions are turned by up to about 12 degrees (90th percentile). A north arrow, if you draw one, points straight up and must be marked as approximate.
+Every coordinate in the layout description and the object list is already in canvas pixels of this canvas (the level's warp has been applied for you). Draw each feature you keep at exactly those coordinates.
+Outside the frame: a title band (y 0..100, full width) and a side panel (x 1660..1990, y 110..1710) for the title and the legend. Nothing of the ground may be drawn outside the frame: clip the ground to the frame.
+The map will be rasterized to a PNG of exactly this size with CairoSVG: use plain SVG 1.1 shapes, paths, text and clip paths; generic font families only (sans-serif, serif, or cursive for a hand-drawn look); no external files, images, scripts, filters or CSS imports.
+Label budget: at most 16 labels on the ground (the title and legend do not count).
+Type: place labels at least 18 px high, the title at least 36 px; dark text with a light halo (the same text drawn twice: first with a thick light stroke, then the fill) where it crosses other drawing. The map will also be viewed downscaled to about 1500 px wide, so keep labels and symbols legible at that size.

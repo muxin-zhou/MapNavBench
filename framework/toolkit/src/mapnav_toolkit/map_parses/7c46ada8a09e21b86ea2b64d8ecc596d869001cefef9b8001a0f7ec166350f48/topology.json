@@ -1,0 +1,1613 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Computer-drawn indoor floor plan of one level, in plan view, titled 'Piano area: visitor map'. The subtitle says it is drawn to scale with north at top. Light orange (peach) areas are floor. Darker orange bands and blocks are walls, many drawn as thick or jagged shapes. Grey bars across gaps in the walls are door thresholds; most have a thin black door leaf and a quarter-circle swing arc. White rectangles with dark outlines are furniture, named in bold black text (Table, Refrigerator, Chest of drawers, Large couch, Tea table, Tv, Piano, Long desk). Green circles are plants. Solid red lines are walkways along the floor, and a red dotted line is a path across the floor. A red arrow at the east door marks where the walkway continues beyond the map. The white space around the plan is not part of the site.",
+  "scale_bar": {
+   "present": true,
+   "text": "Scale 0 0.5 1 1.5 2 m",
+   "units": "m",
+   "meters_per_image_width": 19.5
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "solid red line: Walkway along the floor",
+   "dotted red line: Path across the floor (dotted)",
+   "light orange fill: Floor",
+   "green circle: Plant",
+   "thin orange line: Wall",
+   "door leaf with quarter-circle arc on a grey threshold: Door",
+   "red arrow: Walkway continues beyond the map edge"
+  ],
+  "frame_semantics": "The whole plan lies inside the black frame, with a wide white margin on every side, and no way reaches the frame. The only way out of the drawn area is the door in the east wall of the Chest of drawers room (right side of the plan, about fx 0.88, fy 0.43). There a red arrow points east, meaning the walkway continues beyond the map edge. Floor edges with no wall drawn (the north and west sides of the long north room) are only the end of the drawn floor, not exits.",
+  "floors": [],
+  "distortion_warnings": [
+   "Walls are drawn as thick, jagged shapes with triangular spikes and notches, notably in the west room with the Long desk, the room south of the corridor and the two rooms north of the corridor. Room outlines, wall positions and clearances are therefore only approximate.",
+   "Some walls are left out. The long north room has no wall drawn on its north and west sides. The wall between the Table room and the Chest of drawers room has a gap with small white breaks and no door symbol, so the exact width of that opening is uncertain.",
+   "Text labels are large and overlap or reach beyond the objects they name (e.g. 'Chest of drawers', 'Refrigerator', 'Table', 'Tea table'). The Tea table symbol overlaps the Large couch symbol, and the swing arc of the door into the Table room runs under the Table."
+  ],
+  "other": "Scale: the 0-2 m bar spans about 10.3% of the image width, so the full image width is about 19.5 m (about 15.5 m from the west wall of the plan to the east door). All edge lengths are in metres from this bar, measured along the drawn red walkways or straight across open floor. The map gives no written distances or walking times. The graph has two separate parts. The two small rooms in the north-west corner of the plan are joined to each other by one door, but no door or opening links them to the rest, so nodes room_a, door_ab and room_b cannot be reached from the main part. Red walkways are drawn only in the north room, the Refrigerator room, the two rooms north of the corridor and the west part of the corridor; several branches simply end inside rooms. The following areas have no drawn walkway, so edges there cross open floor: the east part of the corridor, the Table room, the living area (Large couch, Tea table, Tv, Piano), the Chest of drawers room, the room south of it, the room south of the corridor and the west room with the Long desk. The wide grey bar on the south side of the Chest of drawers room has no door arc and is treated as an open doorway. Rooms are not named on the map; the room names used in this graph (north room, Refrigerator room, Table room, Chest of drawers room, living area, corridor) are descriptive only."
+ },
+ "nodes": [
+  {
+   "id": "top_w_end",
+   "label": "West end of walkway in north room",
+   "kind": "waypoint",
+   "fx": 0.3386,
+   "fy": 0.231,
+   "names": [],
+   "description": "West end of the red walkway in the long room at the north of the plan. The walkway starts here and runs east. No wall is drawn on this room's north and west sides.",
+   "visible_landmarks": [
+    "red walkway line",
+    "Plant (green circle) at the east end of the room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "top_b1",
+   "label": "Walkway bend in north room",
+   "kind": "waypoint",
+   "fx": 0.369,
+   "fy": 0.226,
+   "names": [],
+   "description": "Small bend of the red walkway near the west end of the north room.",
+   "visible_landmarks": [
+    "red walkway line",
+    "Plant (green circle) at the east end of the room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "top_b2",
+   "label": "Walkway bend in north room",
+   "kind": "waypoint",
+   "fx": 0.3915,
+   "fy": 0.238,
+   "names": [],
+   "description": "Bend where the red walkway turns to run straight east along the north room.",
+   "visible_landmarks": [
+    "red walkway line",
+    "Plant (green circle) at the east end of the room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "plant_top",
+   "label": "Plant beside walkway bend (north room)",
+   "kind": "place",
+   "fx": 0.5363,
+   "fy": 0.2425,
+   "names": [],
+   "description": "Bend of the red walkway right beside a plant (green circle) near the east end of the north room. Here the walkway turns south toward the door.",
+   "visible_landmarks": [
+    "Plant (green circle) just east",
+    "door with grey threshold just south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_n",
+   "label": "Door between north room and Refrigerator room",
+   "kind": "entrance",
+   "fx": 0.5408,
+   "fy": 0.2805,
+   "names": [],
+   "description": "Grey door threshold in the south wall of the north room. The door swings south into the small Refrigerator room, and the red walkway passes through it.",
+   "visible_landmarks": [
+    "door arc",
+    "Plant (green circle) to the north-east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fr_b1",
+   "label": "Walkway bend in Refrigerator room",
+   "kind": "waypoint",
+   "fx": 0.5408,
+   "fy": 0.316,
+   "names": [],
+   "description": "Red walkway just inside the small room with the Refrigerator, south of the north door, where it bends slightly south-west.",
+   "visible_landmarks": [
+    "door arc of the north door",
+    "Refrigerator to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fr_corner",
+   "label": "Walkway corner in Refrigerator room",
+   "kind": "waypoint",
+   "fx": 0.533,
+   "fy": 0.3575,
+   "names": [],
+   "description": "Corner where the red walkway turns from south to east in the Refrigerator room, heading for the doorway to the Table room.",
+   "visible_landmarks": [
+    "Refrigerator to the south-east",
+    "doorway to the Table room to the east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_fr",
+   "label": "Door between Refrigerator room and Table room",
+   "kind": "entrance",
+   "fx": 0.5786,
+   "fy": 0.356,
+   "names": [],
+   "description": "Wide doorway in the wall between the Refrigerator room and the Table room; the grey threshold has a door leaf and arc that swing east into the Table room. The red walkway ends here. The red dotted path starts here and runs south along the doorway to the Refrigerator.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator",
+    "red dotted path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fridge",
+   "label": "Refrigerator",
+   "kind": "place",
+   "fx": 0.5713,
+   "fy": 0.402,
+   "names": [
+    "Refrigerator"
+   ],
+   "description": "In front of (north of) the Refrigerator, which stands against the south wall in the south-east corner of the small Refrigerator room. This is the end of the red dotted path.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "red dotted path",
+    "doorway to the Table room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_w",
+   "label": "Table",
+   "kind": "place",
+   "fx": 0.6073,
+   "fy": 0.359,
+   "names": [
+    "Table"
+   ],
+   "description": "West side of the Table, just east of the doorway from the Refrigerator room. The table is drawn with chairs at its north and south ends.",
+   "visible_landmarks": [
+    "Table",
+    "doorway to the Refrigerator room",
+    "Refrigerator through the doorway"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_s",
+   "label": "Table",
+   "kind": "place",
+   "fx": 0.6451,
+   "fy": 0.419,
+   "names": [
+    "Table"
+   ],
+   "description": "South side of the Table, on open floor where the Table room opens south to the corridor end and the living area.",
+   "visible_landmarks": [
+    "Table",
+    "Large couch",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_e",
+   "label": "Table",
+   "kind": "place",
+   "fx": 0.6862,
+   "fy": 0.359,
+   "names": [
+    "Table"
+   ],
+   "description": "East side of the Table, near the opening into the Chest of drawers room.",
+   "visible_landmarks": [
+    "Table",
+    "opening to the Chest of drawers room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "opening_e",
+   "label": "Opening between Table room and Chest of drawers room",
+   "kind": "entrance",
+   "fx": 0.7144,
+   "fy": 0.406,
+   "names": [],
+   "description": "Gap in the wall between the Table room and the Chest of drawers room to the east. The floor continues through it and no door symbol is drawn; there are small white breaks in the wall line around it.",
+   "visible_landmarks": [
+    "Table",
+    "Chest of drawers",
+    "Plant (large green circle) in the far corner"
+   ],
+   "floor": null
+  },
+  {
+   "id": "chest_c",
+   "label": "Middle of Chest of drawers room",
+   "kind": "junction",
+   "fx": 0.7887,
+   "fy": 0.4,
+   "names": [],
+   "description": "Open floor in the middle of the room with the Chest of drawers. It lies between the opening from the Table room, the east exit door and the wide opening to the room south of it.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "Plant (large, north-east corner)",
+    "Plant (small, east wall)",
+    "east door with red arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "chest_front",
+   "label": "Chest of drawers",
+   "kind": "place",
+   "fx": 0.8406,
+   "fy": 0.345,
+   "names": [
+    "Chest of drawers"
+   ],
+   "description": "In front of (west of) the Chest of drawers, which stands against the east wall of the room.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "Plant (large) just north",
+    "Plant (small) just south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "plant_ne",
+   "label": "Plant (large, Chest of drawers room)",
+   "kind": "place",
+   "fx": 0.8197,
+   "fy": 0.316,
+   "names": [],
+   "description": "Beside the large plant (green circle) in the north-east corner of the Chest of drawers room.",
+   "visible_landmarks": [
+    "Plant",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "plant_small",
+   "label": "Plant (small, Chest of drawers room)",
+   "kind": "place",
+   "fx": 0.8451,
+   "fy": 0.376,
+   "names": [],
+   "description": "Beside the small plant (green dot) against the east wall, just south of the Chest of drawers.",
+   "visible_landmarks": [
+    "Plant",
+    "Chest of drawers",
+    "east door with red arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_e",
+   "label": "East door: walkway continues beyond the map edge",
+   "kind": "boundary_exit",
+   "fx": 0.8834,
+   "fy": 0.4265,
+   "names": [],
+   "description": "Door in the east wall of the Chest of drawers room; the grey threshold's door swings west into the room. A red arrow just outside points east, meaning the walkway continues beyond the map edge.",
+   "visible_landmarks": [
+    "red arrow",
+    "door arc",
+    "Plant (small) to the north-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "opening_s",
+   "label": "Opening to room south of Chest of drawers room",
+   "kind": "entrance",
+   "fx": 0.7887,
+   "fy": 0.4555,
+   "names": [],
+   "description": "Wide grey threshold bar with no door arc along the south side of the Chest of drawers room. It leads into the empty room to the south.",
+   "visible_landmarks": [
+    "east door arc",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "room_se",
+   "label": "Room south of Chest of drawers room",
+   "kind": "waypoint",
+   "fx": 0.7972,
+   "fy": 0.5175,
+   "names": [],
+   "description": "Middle of the unnamed room south of the Chest of drawers room. Nothing is drawn inside and no other way out is shown.",
+   "visible_landmarks": [
+    "wide grey opening to the north"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hub",
+   "label": "Open floor south-west of Table",
+   "kind": "junction",
+   "fx": 0.5915,
+   "fy": 0.46,
+   "names": [],
+   "description": "Open floor where the east end of the corridor meets the Table room to the north and the living area (couch, tea table, Tv and piano) to the south.",
+   "visible_landmarks": [
+    "Table",
+    "Large couch",
+    "Tea table",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_n",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.5239,
+   "fy": 0.474,
+   "names": [
+    "Large couch"
+   ],
+   "description": "In the corridor at the north end of the Large couch.",
+   "visible_landmarks": [
+    "Large couch",
+    "end of the red corridor walkway to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_e",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.5792,
+   "fy": 0.53,
+   "names": [
+    "Large couch"
+   ],
+   "description": "East side of the Large couch, north of the Tea table, facing the open living area.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tea table",
+    "Tv",
+    "Table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "living_n",
+   "label": "Open floor in living area",
+   "kind": "junction",
+   "fx": 0.6423,
+   "fy": 0.525,
+   "names": [],
+   "description": "Open floor east of the Large couch and north of the Tea table, in the living area between the corridor end and the Tv.",
+   "visible_landmarks": [
+    "Tv",
+    "Tea table",
+    "Large couch",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "teatable",
+   "label": "Tea table",
+   "kind": "place",
+   "fx": 0.6,
+   "fy": 0.59,
+   "names": [
+    "Tea table"
+   ],
+   "description": "East side of the Tea table, which stands against the east side of the Large couch.",
+   "visible_landmarks": [
+    "Tea table",
+    "Large couch",
+    "Tv",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.6789,
+   "fy": 0.59,
+   "names": [
+    "Tv"
+   ],
+   "description": "In front of (west of) the Tv on the east wall of the living area.",
+   "visible_landmarks": [
+    "Tv",
+    "Tea table",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "kind": "place",
+   "fx": 0.6214,
+   "fy": 0.649,
+   "names": [
+    "Piano"
+   ],
+   "description": "In front of (north of) the Piano, which stands against the south wall of the living area.",
+   "visible_landmarks": [
+    "Piano",
+    "Tv",
+    "Tea table",
+    "Large couch"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_se",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.5775,
+   "fy": 0.644,
+   "names": [
+    "Large couch"
+   ],
+   "description": "East side of the Large couch south of the Tea table, beside the Piano.",
+   "visible_landmarks": [
+    "Large couch",
+    "Piano",
+    "Tea table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "corr_end",
+   "label": "East end of corridor walkway",
+   "kind": "waypoint",
+   "fx": 0.4321,
+   "fy": 0.463,
+   "names": [],
+   "description": "East end of the red walkway in the east-west corridor. The corridor floor continues east, with no walkway drawn, to the Large couch and the Table room.",
+   "visible_landmarks": [
+    "Large couch to the east",
+    "doors on both sides of the corridor to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "corr_j3",
+   "label": "Walkway junction in corridor",
+   "kind": "junction",
+   "fx": 0.3904,
+   "fy": 0.458,
+   "names": [],
+   "description": "Junction on the corridor walkway where the branch from the door of the room north of the corridor (middle) joins.",
+   "visible_landmarks": [
+    "door arc of the room north of the corridor (middle)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "corr_j2",
+   "label": "Walkway junction in corridor",
+   "kind": "junction",
+   "fx": 0.3532,
+   "fy": 0.458,
+   "names": [],
+   "description": "Junction on the corridor walkway where the branch from the door of the room north of the corridor (west) joins.",
+   "visible_landmarks": [
+    "door arcs of the two doors on the corridor's north side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "corr_j1",
+   "label": "Walkway junction in corridor",
+   "kind": "junction",
+   "fx": 0.3363,
+   "fy": 0.464,
+   "names": [],
+   "description": "Junction on the corridor walkway where a short branch goes south to the door of the room south of the corridor.",
+   "visible_landmarks": [
+    "door to the Long desk room (west)",
+    "door to the room south of the corridor"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_w",
+   "label": "Door between corridor and Long desk room",
+   "kind": "entrance",
+   "fx": 0.302,
+   "fy": 0.461,
+   "names": [],
+   "description": "Door at the west end of the corridor; the grey threshold's door swings west into the large room with the Long desk. The red walkway ends here.",
+   "visible_landmarks": [
+    "door arc",
+    "Long desk across the room to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_c",
+   "label": "Door to room north of corridor (west)",
+   "kind": "entrance",
+   "fx": 0.3482,
+   "fy": 0.433,
+   "names": [],
+   "description": "Door on the north side of the corridor's west part; the grey threshold's door swings south into the corridor. The red walkway passes through it.",
+   "visible_landmarks": [
+    "door arc"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_b1",
+   "label": "Walkway bend in room north of corridor (west)",
+   "kind": "waypoint",
+   "fx": 0.3482,
+   "fy": 0.4075,
+   "names": [],
+   "description": "Red walkway just inside the room, where it bends from north to north-north-west.",
+   "visible_landmarks": [
+    "red walkway line",
+    "door to the corridor"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_j",
+   "label": "Walkway fork in room north of corridor (west)",
+   "kind": "junction",
+   "fx": 0.3223,
+   "fy": 0.364,
+   "names": [],
+   "description": "Fork of the red walkway inside the room: one branch runs north, the other south-west.",
+   "visible_landmarks": [
+    "red walkway branches"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_n_end",
+   "label": "Walkway end (north) in room north of corridor (west)",
+   "kind": "waypoint",
+   "fx": 0.3076,
+   "fy": 0.3265,
+   "names": [],
+   "description": "North end of a red walkway branch inside the room; nothing is named here.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_b2",
+   "label": "Walkway bend in room north of corridor (west)",
+   "kind": "waypoint",
+   "fx": 0.293,
+   "fy": 0.389,
+   "names": [],
+   "description": "Bend of the south-west branch of the red walkway.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_sw_end",
+   "label": "Walkway end (south-west) in room north of corridor (west)",
+   "kind": "waypoint",
+   "fx": 0.2496,
+   "fy": 0.409,
+   "names": [],
+   "description": "South-west end of a red walkway branch near the room's west wall; nothing is named here.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_d",
+   "label": "Door to room north of corridor (middle)",
+   "kind": "entrance",
+   "fx": 0.4,
+   "fy": 0.434,
+   "names": [],
+   "description": "Door on the north side of the corridor's middle; the grey threshold's door swings south into the corridor. The red walkway passes through it.",
+   "visible_landmarks": [
+    "door arc"
+   ],
+   "floor": null
+  },
+  {
+   "id": "d_b1",
+   "label": "Walkway bend in room north of corridor (middle)",
+   "kind": "waypoint",
+   "fx": 0.4,
+   "fy": 0.411,
+   "names": [],
+   "description": "Red walkway just inside the room, where it bends north-north-east.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "d_b2",
+   "label": "Walkway bend in room north of corridor (middle)",
+   "kind": "waypoint",
+   "fx": 0.413,
+   "fy": 0.386,
+   "names": [],
+   "description": "Bend where the red walkway turns straight north.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "d_n_end",
+   "label": "Walkway end in room north of corridor (middle)",
+   "kind": "waypoint",
+   "fx": 0.4208,
+   "fy": 0.3525,
+   "names": [],
+   "description": "North end of the red walkway inside the room; nothing is named here.",
+   "visible_landmarks": [
+    "red walkway line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_s",
+   "label": "Door to room south of corridor",
+   "kind": "entrance",
+   "fx": 0.3346,
+   "fy": 0.492,
+   "names": [],
+   "description": "Door on the south side of the corridor's west part; the grey threshold's door swings south into the room. The red walkway branch ends here.",
+   "visible_landmarks": [
+    "door arc"
+   ],
+   "floor": null
+  },
+  {
+   "id": "room_e",
+   "label": "Room south of corridor",
+   "kind": "waypoint",
+   "fx": 0.3887,
+   "fy": 0.57,
+   "names": [],
+   "description": "Middle of the unnamed room south of the corridor; no walkway or furniture is drawn inside.",
+   "visible_landmarks": [
+    "door arc to the north-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lr_c",
+   "label": "Middle of Long desk room",
+   "kind": "waypoint",
+   "fx": 0.2141,
+   "fy": 0.4925,
+   "names": [],
+   "description": "Open floor in the large west room that holds the Long desk; no walkway is drawn in this room.",
+   "visible_landmarks": [
+    "Long desk",
+    "door to the corridor (east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "desk",
+   "label": "Long desk",
+   "kind": "place",
+   "fx": 0.1476,
+   "fy": 0.54,
+   "names": [
+    "Long desk"
+   ],
+   "description": "In front of (east of) the north end of the Long desk, which stands along the west wall. Further south, a wall shape cuts off most of the floor in front of the desk.",
+   "visible_landmarks": [
+    "Long desk"
+   ],
+   "floor": null
+  },
+  {
+   "id": "room_a",
+   "label": "Small north-west room",
+   "kind": "waypoint",
+   "fx": 0.1634,
+   "fy": 0.325,
+   "names": [],
+   "description": "Middle of the small room in the north-west corner of the plan. Its only drawn door leads south to the next small room.",
+   "visible_landmarks": [
+    "door arc to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_ab",
+   "label": "Door between the two small north-west rooms",
+   "kind": "entrance",
+   "fx": 0.1786,
+   "fy": 0.3665,
+   "names": [],
+   "description": "Grey threshold with a door that swings south, between the small north-west room and the small room below it.",
+   "visible_landmarks": [
+    "door arc"
+   ],
+   "floor": null
+  },
+  {
+   "id": "room_b",
+   "label": "Small room south of north-west room",
+   "kind": "waypoint",
+   "fx": 0.1718,
+   "fy": 0.415,
+   "names": [],
+   "description": "Middle of the small room south of the north-west room; no other door is drawn.",
+   "visible_landmarks": [
+    "door arc to the north"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "top_w_end",
+   "v": "top_b1",
+   "kind": "walkway",
+   "length": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway near the west end of the north room, a short segment heading east-north-east."
+  },
+  {
+   "id": "e02",
+   "u": "top_b1",
+   "v": "top_b2",
+   "kind": "walkway",
+   "length": {
+    "value": 0.51,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway, a short segment east-south-east in the north room."
+  },
+  {
+   "id": "e03",
+   "u": "top_b2",
+   "v": "plant_top",
+   "kind": "walkway",
+   "length": {
+    "value": 2.83,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway straight east through the north room to the bend beside the plant."
+  },
+  {
+   "id": "e04",
+   "u": "plant_top",
+   "v": "door_n",
+   "kind": "walkway",
+   "length": {
+    "value": 0.87,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway south from the plant bend, past the plant's west side, to the door in the room's south wall."
+  },
+  {
+   "id": "e05",
+   "u": "door_n",
+   "v": "fr_b1",
+   "kind": "walkway",
+   "length": {
+    "value": 0.78,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway south through the door (it swings into this room) into the small Refrigerator room."
+  },
+  {
+   "id": "e06",
+   "u": "fr_b1",
+   "v": "fr_corner",
+   "kind": "walkway",
+   "length": {
+    "value": 0.95,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway south, with a slight jog west, in the Refrigerator room to the corner."
+  },
+  {
+   "id": "e07",
+   "u": "fr_corner",
+   "v": "door_fr",
+   "kind": "walkway",
+   "length": {
+    "value": 0.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway east across the Refrigerator room to the doorway into the Table room, where the walkway ends."
+  },
+  {
+   "id": "e08",
+   "u": "door_fr",
+   "v": "fridge",
+   "kind": "open_area",
+   "length": {
+    "value": 1.02,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path across the floor, running south along the doorway to the front of the Refrigerator."
+  },
+  {
+   "id": "e09",
+   "u": "door_fr",
+   "v": "table_w",
+   "kind": "open_area",
+   "length": {
+    "value": 0.56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor east from the doorway to the west side of the Table, inside the door's swing area."
+  },
+  {
+   "id": "e10",
+   "u": "table_w",
+   "v": "hub",
+   "kind": "open_area",
+   "length": {
+    "value": 2.24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south from the west side of the Table, past the south-east corner of the Refrigerator room wall, to the junction where the corridor, Table room and living area meet."
+  },
+  {
+   "id": "e11",
+   "u": "table_s",
+   "v": "hub",
+   "kind": "open_area",
+   "length": {
+    "value": 1.38,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-west from the south side of the Table to the junction."
+  },
+  {
+   "id": "e12",
+   "u": "table_s",
+   "v": "opening_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.38,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor east from the south side of the Table to the opening into the Chest of drawers room."
+  },
+  {
+   "id": "e13",
+   "u": "table_e",
+   "v": "opening_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.17,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-east from the east side of the Table to the opening."
+  },
+  {
+   "id": "e14",
+   "u": "opening_e",
+   "v": "chest_c",
+   "kind": "open_area",
+   "length": {
+    "value": 1.46,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the wall opening (no door drawn, floor continues) east into the middle of the Chest of drawers room."
+  },
+  {
+   "id": "e15",
+   "u": "chest_c",
+   "v": "chest_front",
+   "kind": "open_area",
+   "length": {
+    "value": 1.58,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor north-east to the front of the Chest of drawers."
+  },
+  {
+   "id": "e16",
+   "u": "chest_c",
+   "v": "plant_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 1.94,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor north-north-east to the large plant in the room's north-east corner."
+  },
+  {
+   "id": "e17",
+   "u": "chest_c",
+   "v": "plant_small",
+   "kind": "open_area",
+   "length": {
+    "value": 1.22,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor east to the small plant south of the Chest of drawers."
+  },
+  {
+   "id": "e18",
+   "u": "chest_front",
+   "v": "plant_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 0.76,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short step north along the east wall from the Chest of drawers to the large plant."
+  },
+  {
+   "id": "e19",
+   "u": "chest_front",
+   "v": "plant_small",
+   "kind": "open_area",
+   "length": {
+    "value": 0.69,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short step south along the east wall from the Chest of drawers to the small plant."
+  },
+  {
+   "id": "e20",
+   "u": "chest_c",
+   "v": "exit_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.94,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor east-south-east, through the swing area of the inward-opening door, to the east door marked by the red arrow."
+  },
+  {
+   "id": "e21",
+   "u": "chest_c",
+   "v": "opening_s",
+   "kind": "open_area",
+   "length": {
+    "value": 1.22,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south to the wide grey opening on the room's south side."
+  },
+  {
+   "id": "e22",
+   "u": "opening_s",
+   "v": "room_se",
+   "kind": "open_area",
+   "length": {
+    "value": 1.37,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the wide grey opening south into the empty room south of the Chest of drawers room."
+  },
+  {
+   "id": "e23",
+   "u": "hub",
+   "v": "couch_n",
+   "kind": "corridor",
+   "length": {
+    "value": 1.35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Corridor floor west from the junction, past the corner of the Refrigerator room wall, to the north end of the Large couch; no walkway drawn."
+  },
+  {
+   "id": "e24",
+   "u": "couch_n",
+   "v": "corr_end",
+   "kind": "corridor",
+   "length": {
+    "value": 1.81,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Corridor floor west to the east end of the red corridor walkway; no walkway is drawn on this stretch."
+  },
+  {
+   "id": "e25",
+   "u": "hub",
+   "v": "couch_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south to the east side of the Large couch, north of the Tea table."
+  },
+  {
+   "id": "e26",
+   "u": "hub",
+   "v": "living_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.74,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-east into the living area."
+  },
+  {
+   "id": "e27",
+   "u": "couch_e",
+   "v": "living_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor east from the couch side into the living area."
+  },
+  {
+   "id": "e28",
+   "u": "living_n",
+   "v": "teatable",
+   "kind": "open_area",
+   "length": {
+    "value": 1.65,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-west to the east side of the Tea table."
+  },
+  {
+   "id": "e29",
+   "u": "living_n",
+   "v": "tv",
+   "kind": "open_area",
+   "length": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-south-east to the front of the Tv."
+  },
+  {
+   "id": "e30",
+   "u": "teatable",
+   "v": "tv",
+   "kind": "open_area",
+   "length": {
+    "value": 1.54,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor straight east from the Tea table to the Tv."
+  },
+  {
+   "id": "e31",
+   "u": "teatable",
+   "v": "piano",
+   "kind": "open_area",
+   "length": {
+    "value": 1.36,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south to the front of the Piano."
+  },
+  {
+   "id": "e32",
+   "u": "tv",
+   "v": "piano",
+   "kind": "open_area",
+   "length": {
+    "value": 1.71,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-west from the Tv to the front of the Piano."
+  },
+  {
+   "id": "e33",
+   "u": "piano",
+   "v": "couch_se",
+   "kind": "open_area",
+   "length": {
+    "value": 0.86,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor west from the Piano to the couch's east side south of the Tea table."
+  },
+  {
+   "id": "e34",
+   "u": "corr_end",
+   "v": "corr_j3",
+   "kind": "walkway",
+   "length": {
+    "value": 0.85,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway west from its east end in the corridor, with a small jog, to the junction."
+  },
+  {
+   "id": "e35",
+   "u": "corr_j3",
+   "v": "corr_j2",
+   "kind": "walkway",
+   "length": {
+    "value": 0.73,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway straight west along the corridor."
+  },
+  {
+   "id": "e36",
+   "u": "corr_j2",
+   "v": "corr_j1",
+   "kind": "walkway",
+   "length": {
+    "value": 0.35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway, a short diagonal step south-west in the corridor."
+  },
+  {
+   "id": "e37",
+   "u": "corr_j1",
+   "v": "door_w",
+   "kind": "walkway",
+   "length": {
+    "value": 0.67,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway west to the door of the Long desk room, where it ends."
+  },
+  {
+   "id": "e38",
+   "u": "corr_j1",
+   "v": "door_s",
+   "kind": "walkway",
+   "length": {
+    "value": 0.62,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch south to the door of the room south of the corridor, where it ends."
+  },
+  {
+   "id": "e39",
+   "u": "door_s",
+   "v": "room_e",
+   "kind": "open_area",
+   "length": {
+    "value": 2.01,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the door (it swings into the room) and across the open floor of the room south of the corridor; no walkway drawn."
+  },
+  {
+   "id": "e40",
+   "u": "corr_j2",
+   "v": "door_c",
+   "kind": "walkway",
+   "length": {
+    "value": 0.58,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch north to the door of the room north of the corridor (west)."
+  },
+  {
+   "id": "e41",
+   "u": "door_c",
+   "v": "c_b1",
+   "kind": "walkway",
+   "length": {
+    "value": 0.56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway north from the door into the room."
+  },
+  {
+   "id": "e42",
+   "u": "c_b1",
+   "v": "c_j",
+   "kind": "walkway",
+   "length": {
+    "value": 1.11,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway north-north-west to the fork."
+  },
+  {
+   "id": "e43",
+   "u": "c_j",
+   "v": "c_n_end",
+   "kind": "walkway",
+   "length": {
+    "value": 0.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch north to its end."
+  },
+  {
+   "id": "e44",
+   "u": "c_j",
+   "v": "c_b2",
+   "kind": "walkway",
+   "length": {
+    "value": 0.79,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch south-west from the fork."
+  },
+  {
+   "id": "e45",
+   "u": "c_b2",
+   "v": "c_sw_end",
+   "kind": "walkway",
+   "length": {
+    "value": 0.98,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch west-south-west to its end near the room's west wall."
+  },
+  {
+   "id": "e46",
+   "u": "corr_j3",
+   "v": "door_d",
+   "kind": "walkway",
+   "length": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway branch north-east, then north, to the door of the room north of the corridor (middle)."
+  },
+  {
+   "id": "e47",
+   "u": "door_d",
+   "v": "d_b1",
+   "kind": "walkway",
+   "length": {
+    "value": 0.51,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway north from the door into the room."
+  },
+  {
+   "id": "e48",
+   "u": "d_b1",
+   "v": "d_b2",
+   "kind": "walkway",
+   "length": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway north-north-east."
+  },
+  {
+   "id": "e49",
+   "u": "d_b2",
+   "v": "d_n_end",
+   "kind": "walkway",
+   "length": {
+    "value": 0.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the red walkway north, then a short step north-east to its end."
+  },
+  {
+   "id": "e50",
+   "u": "door_w",
+   "v": "lr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 1.85,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the door (it swings into the room) and west across the open floor of the Long desk room; no walkway drawn."
+  },
+  {
+   "id": "e51",
+   "u": "lr_c",
+   "v": "desk",
+   "kind": "open_area",
+   "length": {
+    "value": 1.66,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor south-west to the north end of the Long desk."
+  },
+  {
+   "id": "e52",
+   "u": "table_s",
+   "v": "living_n",
+   "kind": "open_area",
+   "length": {
+    "value": 2.33,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor straight south from the south side of the Table into the living area."
+  },
+  {
+   "id": "e53",
+   "u": "room_a",
+   "v": "door_ab",
+   "kind": "open_area",
+   "length": {
+    "value": 0.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Open floor of the small north-west room, south to the door between the two small rooms."
+  },
+  {
+   "id": "e54",
+   "u": "door_ab",
+   "v": "room_b",
+   "kind": "open_area",
+   "length": {
+    "value": 1.07,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the door (it swings south) into the small room below."
+  }
+ ],
+ "places": [
+  {
+   "name": "Table",
+   "nodes": [
+    "table_w",
+    "table_s",
+    "table_e"
+   ],
+   "description": "Table with chairs drawn at its north and south ends, standing free in the Table room east of the Refrigerator room. It can be reached from its west, south and east sides."
+  },
+  {
+   "name": "Refrigerator",
+   "nodes": [
+    "fridge"
+   ],
+   "description": "Refrigerator against the south wall of the small room between the north room and the Table room. The red dotted path leads to it from the doorway to the Table room."
+  },
+  {
+   "name": "Chest of drawers",
+   "nodes": [
+    "chest_front"
+   ],
+   "description": "Chest of drawers against the east wall of the room east of the Table room, between two plants."
+  },
+  {
+   "name": "Large couch",
+   "nodes": [
+    "couch_e",
+    "couch_se",
+    "couch_n"
+   ],
+   "description": "Long couch along the west side of the living area, with the Tea table against its east side. It can be reached from its east side (north and south of the Tea table) and from its north end in the corridor."
+  },
+  {
+   "name": "Tea table",
+   "nodes": [
+    "teatable"
+   ],
+   "description": "Small table against the east side of the Large couch, facing the Tv."
+  },
+  {
+   "name": "Tv",
+   "nodes": [
+    "tv"
+   ],
+   "description": "Tv on the east wall of the living area, facing the Large couch."
+  },
+  {
+   "name": "Piano",
+   "nodes": [
+    "piano"
+   ],
+   "description": "Piano against the south wall of the living area, drawn with its keys along the north edge."
+  },
+  {
+   "name": "Long desk",
+   "nodes": [
+    "desk"
+   ],
+   "description": "Long desk along the west wall of the large west room at the corridor's west end."
+  },
+  {
+   "name": "Plant",
+   "nodes": [
+    "plant_top"
+   ],
+   "description": "Plant (green circle) near the east end of the north room, beside the bend of the red walkway just north of the door to the Refrigerator room."
+  },
+  {
+   "name": "Plant",
+   "nodes": [
+    "plant_ne"
+   ],
+   "description": "Large plant (green circle) in the north-east corner of the Chest of drawers room."
+  },
+  {
+   "name": "Plant",
+   "nodes": [
+    "plant_small"
+   ],
+   "description": "Small plant (green dot) against the east wall of the Chest of drawers room, just south of the Chest of drawers."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_n"
+   ],
+   "description": "Door between the north room and the Refrigerator room, on the red walkway."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_fr"
+   ],
+   "description": "Wide door between the Refrigerator room and the Table room, where the red walkway ends."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_w"
+   ],
+   "description": "Door at the west end of the corridor into the room with the Long desk."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_c"
+   ],
+   "description": "Door on the north side of the corridor's west part, into the room north of it."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_d"
+   ],
+   "description": "Door on the north side of the corridor's middle, into the room north of it."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_s"
+   ],
+   "description": "Door on the south side of the corridor's west part, into the room south of it."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "exit_e"
+   ],
+   "description": "Door in the east wall of the Chest of drawers room; the exit marked with a red arrow."
+  },
+  {
+   "name": "Door",
+   "nodes": [
+    "door_ab"
+   ],
+   "description": "Door between the two small north-west rooms. This part cannot be reached from the rest of the plan."
+  },
+  {
+   "name": "Walkway continues beyond the map edge",
+   "nodes": [
+    "exit_e"
+   ],
+   "description": "Red arrow at the door in the east wall of the Chest of drawers room. It is the only way out of the drawn plan and continues east."
+  }
+ ]
+}

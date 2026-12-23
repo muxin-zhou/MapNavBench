@@ -1,0 +1,37 @@
+{
+  "format": "mapnav.map_parse/1",
+  "key": {
+    "map_image_sha256": "168e14b0f3d8fb0e7d7f607cf06ed3592f27976f30d5596ed425f35516c53f66",
+    "prompt_sha256": "d3dc0c53439cf6f3f0921dbd26cf428341b095133e7ba7e4319b2763e7665405",
+    "schema_sha256": "935ee35ec28ca1d34787f621b0d8c4fa3b4413a3d125258e0acc0f94a3070826",
+    "model": "claude-opus-5-5",
+    "effort": "max"
+  },
+  "key_id": "ca52c0e720d1cb1c1c6cdafd955307c9ca0773e291337479771da2d5122cde04",
+  "topology_sha256": "cd610e92e20d327bac57d610404891b1e4abd2dcfee1149cd6f794c4174ee514",
+  "provenance": {
+    "prompt_id": "P-parse",
+    "template_sha256": "16aaf668c4bc07ef0667a35ca929ca1136e142cdcb1d23c6c8c0590d45bc6ff5",
+    "model_reported": [
+      "claude-opus-5-5"
+    ],
+    "model_snapshot": "claude-opus-5-5",
+    "made_utc": {
+      "started": "2026-11-04T17:25:27.173246+00:00",
+      "ended": "2026-11-04T17:40:54.764020+00:00"
+    },
+    "calls": 1,
+    "repair_calls": 0,
+    "tokens_in": 9985,
+    "tokens_out": 106684,
+    "cost_usd_reported": 2.213552,
+    "made_by": {
+      "call": "mapnav_agent.map_parsing",
+      "backend": "claude",
+      "client_version": "2.1.317",
+      "delivery": "one user message to a fresh session: the rendered P-parse text, then the map image as an inline base64 image block; the backend's CLI with no tools, settings or MCP servers (mapnav_agent.gateways)",
+      "records": "L4",
+      "parse_record_sha256": "7094b89d442e0957b46fe33ebbccf10ab9e8a5254dd01ac912fc4e525103403f"
+    }
+  }
+}

@@ -1,0 +1,935 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Hand-drawn-style floor-plan sketch of one indoor level in plan view, titled 'Piano area (sketch)'. It is drawn roughly to scale, with a red scale bar reading 'approx. 5 m'. Dark-blue freehand strokes are walls, and gaps between strokes are openings. Grey diagonally hatched rectangles are furniture, each named by a handwritten label beside it: Long desk, Refrigerator, Table, Chest of drawers, Large couch, Tea table, Tv and Piano. Red ink is used only for the scale bar and for an arrow at the east side pointing east out of the plan. Rooms are unnamed and several room sides are left undrawn, so open floor is shown only by the absence of lines.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 5 m",
+   "units": "m",
+   "meters_per_image_width": 28.35
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [],
+  "frame_semantics": "The whole sketch lies well inside the image with wide blank margins; walls span about fx 0.06-0.89 and fy 0.31-0.73, and no wall or way reaches the image frame. A red arrow sits just outside the plan's east side (fx ~0.89-0.94, fy ~0.465). It starts below a short wall stub at the east end of the open strip between the north-east room and the south-east room, points east, and is read as the way out of the drawn area. Elsewhere wall strokes simply stop. The open floor around the Refrigerator has no drawn north or west limit, and the blank area between the west room and the south room has no south limit. The map does not show what lies beyond these open sides.",
+  "floors": [],
+  "distortion_warnings": [
+   "Freehand sketch: walls are wobbly and slightly slanted, and the scale bar is labelled only 'approx. 5 m' (~313 of 1775 px). All positions and lengths are approximate.",
+   "Walls are incomplete. The north-east room has no south wall and the south room has no north wall. The south-east room's north side and the east side between the rooms are mostly open. The floor around the Refrigerator has no north or west boundary, so the map does not define where walkable floor ends there.",
+   "Furniture outlines overlap or straddle wall lines. The Long desk runs south past the west room's inner wall into a pocket outside the room. The Chest of drawers and the Tv sit across their walls, and the Refrigerator stands on a wall line. Furniture sizes are rough: at the bar's scale the Long desk is ~5 m long and the Tv ~2.2 m wide.",
+   "Labels are written beside their symbols and sometimes outside the room: the 'Long desk' label lies outside the west room's wall, and 'Tv' is written west of its symbol. The hatched symbol, not the label, marks the object."
+  ],
+  "other": "Rooms carry no names on the map. Descriptions here call them the west room (Long desk), north-east room (Table, Chest of drawers), south room (Large couch, Tea table, Tv, Piano) and south-east room (empty). The north-east room has no south wall and the south room no north wall, so they merge across an open strip called here the central hall (fy ~0.47-0.49). This strip also borders the south-east room's mostly open north side. The west room's only way out is a gap in its east side (fx ~0.285, fy ~0.46-0.535). A wall line starts at the middle of that gap and runs east to the south room's north-west corner (fx ~0.47, fy ~0.49). North of that line is open floor with no drawn north or west boundary; it holds the Refrigerator and leads to the gap into the central hall (fx ~0.48, fy ~0.47) and to the north-east room's west openings (fy ~0.35-0.42, plus a gap at its north-west corner). South of the line is a blank area with no south wall and nothing in it, reached only from the west room; its edge is marked uncertain. The Refrigerator's south and east sides touch walls. On the east side, the north-east room's wall ends at fy ~0.434, a short stub sits at fy ~0.46, a dash sits at fy ~0.49, and the south-east room's east wall begins at fy ~0.525. The red arrow is not explained by any legend; it begins just below the stub, points east, and is taken as the way out. A short diagonal stroke on the south-east room's north side (fx ~0.83, fy ~0.49) is unexplained and may be a door or a wall fragment. No written distances or walking times appear; edge lengths are measured with the scale bar."
+ },
+ "nodes": [
+  {
+   "id": "lr_desk",
+   "label": "Long desk",
+   "kind": "place",
+   "fx": 0.1155,
+   "fy": 0.554,
+   "names": [
+    "Long desk"
+   ],
+   "description": "Inside the west room, beside the east side of the upper part of the long hatched desk, which forms part of the room's west side. The rest of the desk runs south past the room's inner wall into a pocket outside the room, where its label is written.",
+   "visible_landmarks": [
+    "Long desk",
+    "opening in the west room's east side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lr_c",
+   "label": "Middle of the west room",
+   "kind": "junction",
+   "fx": 0.1944,
+   "fy": 0.5175,
+   "names": [],
+   "description": "Open floor in the middle of the west room, the room with the Long desk. The room's south-east part continues as an alcove to the south.",
+   "visible_landmarks": [
+    "Long desk",
+    "opening in the room's east side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lr_door_n",
+   "label": "West room east opening, north part",
+   "kind": "entrance",
+   "fx": 0.2851,
+   "fy": 0.4715,
+   "names": [],
+   "description": "Northern part of the gap in the west room's east side, between the end of the room's north wall and the start of a wall line that runs east. It leads east into the open floor north of that line, towards the Refrigerator and the central hall.",
+   "visible_landmarks": [
+    "Long desk",
+    "wall line running east",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lr_door_s",
+   "label": "West room east opening, south part",
+   "kind": "entrance",
+   "fx": 0.2851,
+   "fy": 0.509,
+   "names": [],
+   "description": "Southern part of the gap in the west room's east side, below the west end of the wall line that runs east. It leads into the blank area between the west room and the south room.",
+   "visible_landmarks": [
+    "Long desk",
+    "west end of the wall line running east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "zb",
+   "label": "Blank area between the west room and the south room",
+   "kind": "waypoint",
+   "fx": 0.3763,
+   "fy": 0.545,
+   "names": [],
+   "description": "Unlabelled blank area bounded by the wall line on the north, the west room's east wall on the west and the south room's west wall on the east. No wall is drawn on its south side and nothing is drawn inside it.",
+   "visible_landmarks": [
+    "wall line on the north side",
+    "west room's east wall",
+    "south room's west wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_gap",
+   "label": "Gap by the south room's north-west corner",
+   "kind": "junction",
+   "fx": 0.4817,
+   "fy": 0.471,
+   "names": [],
+   "description": "Gap between the east end of the wall line from the west room, at the south room's north-west corner, and the west end of the wall under the Refrigerator. It joins the passage from the west room, the open floor around the Refrigerator, the open strip running east and the open north side of the south room.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "wall under the Refrigerator",
+    "Large couch"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fridge",
+   "label": "Refrigerator",
+   "kind": "place",
+   "fx": 0.5273,
+   "fy": 0.44,
+   "names": [
+    "Refrigerator"
+   ],
+   "description": "West side of the hatched Refrigerator, by its north-west corner, where its label is written. The Refrigerator stands in the corner formed by the wall line under it and the north-east room's west wall, so it is reached only from the open floor on its west and north.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "Table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "kw_door",
+   "label": "West opening of the north-east room",
+   "kind": "entrance",
+   "fx": 0.5893,
+   "fy": 0.384,
+   "names": [],
+   "description": "Wide gap in the west wall of the north-east room, between a short wall stub to the north and the wall piece that runs down to the Refrigerator's corner. It joins the room with the Table to the open floor by the Refrigerator.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator",
+    "short wall stub"
+   ],
+   "floor": null
+  },
+  {
+   "id": "kw_nw",
+   "label": "North-west corner gap of the north-east room",
+   "kind": "entrance",
+   "fx": 0.6068,
+   "fy": 0.3215,
+   "names": [],
+   "description": "Gap at the north-west corner of the north-east room, between the start of its north wall and the short stub in its west wall. It leads out to the open floor west of the room, which has no drawn boundary.",
+   "visible_landmarks": [
+    "Table",
+    "north wall of the north-east room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_w",
+   "label": "Table (west side)",
+   "kind": "place",
+   "fx": 0.6197,
+   "fy": 0.4,
+   "names": [
+    "Table"
+   ],
+   "description": "Beside the west side of the hatched Table, which stands free in the north-east room near its west opening.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_e",
+   "label": "Table (east side)",
+   "kind": "place",
+   "fx": 0.6901,
+   "fy": 0.4,
+   "names": [
+    "Table"
+   ],
+   "description": "Beside the east side of the hatched Table, just below its label.",
+   "visible_landmarks": [
+    "Table",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "k_c",
+   "label": "East part of the north-east room",
+   "kind": "junction",
+   "fx": 0.7662,
+   "fy": 0.405,
+   "names": [],
+   "description": "Open floor in the eastern half of the north-east room, between the Table and the Chest of drawers. The room has no south wall, so the floor continues south into the central hall.",
+   "visible_landmarks": [
+    "Table",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "chest",
+   "label": "Chest of drawers",
+   "kind": "place",
+   "fx": 0.8535,
+   "fy": 0.379,
+   "names": [
+    "Chest of drawers"
+   ],
+   "description": "In front of (west of) the small hatched Chest of drawers, which stands against the east wall of the north-east room, at the end of its label.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "Table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_h1",
+   "label": "Central hall south of the Table",
+   "kind": "junction",
+   "fx": 0.6535,
+   "fy": 0.4825,
+   "names": [],
+   "description": "Open floor south of the Table, where the north-east room's open south side, the open strip from the west and the open north side of the south room meet.",
+   "visible_landmarks": [
+    "Table",
+    "Large couch",
+    "Tea table",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_h2",
+   "label": "Central hall by the north end of the double wall",
+   "kind": "junction",
+   "fx": 0.7211,
+   "fy": 0.4725,
+   "names": [],
+   "description": "Central hall just north of the capped north end of the double wall between the south room and the south-east room. It is open to the north-east room on the north.",
+   "visible_landmarks": [
+    "Table",
+    "north end of the double wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_h3",
+   "label": "Central hall north of the south-east room",
+   "kind": "junction",
+   "fx": 0.8028,
+   "fy": 0.471,
+   "names": [],
+   "description": "Central hall in front of the open north side of the south-east room. It is open to the north-east room on the north.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "Table",
+    "diagonal stroke at the south-east room's north side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_h4",
+   "label": "East end of the central hall",
+   "kind": "junction",
+   "fx": 0.8535,
+   "fy": 0.4725,
+   "names": [],
+   "description": "East end of the central hall, south of the Chest of drawers and just west of the east opening. A short dash marking the south-east room's north-east corner lies just to the south-east.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "red arrow",
+    "short wall stub at the east side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lrr_door",
+   "label": "North side of the south-east room",
+   "kind": "entrance",
+   "fx": 0.8028,
+   "fy": 0.494,
+   "names": [],
+   "description": "Open north side of the unlabelled south-east room. No wall is drawn between the double wall to the west and the corner dash to the east, except a short diagonal stroke just east of here, which may be a door or a wall fragment.",
+   "visible_landmarks": [
+    "diagonal stroke",
+    "south-east room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lrr_in",
+   "label": "Inside the south-east room",
+   "kind": "waypoint",
+   "fx": 0.8045,
+   "fy": 0.553,
+   "names": [],
+   "description": "Middle of the empty, unlabelled south-east room. It has walls on its west, south and lower east sides, an open north side and a gap at the top of its east side.",
+   "visible_landmarks": [
+    "gap at the top of the room's east side",
+    "diagonal stroke on the room's north side"
+   ],
+   "floor": null
+  },
+  {
+   "id": "east_opening",
+   "label": "East opening",
+   "kind": "entrance",
+   "fx": 0.8868,
+   "fy": 0.471,
+   "names": [],
+   "description": "Opening on the east side of the plan at the east end of the central hall, just below a short wall stub and where the red arrow starts. The east side is open from the end of the north-east room's east wall down to the start of the south-east room's east wall, broken only by the stub and a short dash, so the exact doorway is not marked.",
+   "visible_landmarks": [
+    "red arrow",
+    "short wall stub",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_east",
+   "label": "Red arrow pointing east (way out)",
+   "kind": "boundary_exit",
+   "fx": 0.9375,
+   "fy": 0.4645,
+   "names": [],
+   "description": "Head of the red arrow drawn outside the east side of the plan, pointing east. The way continues out of the drawn area here; nothing beyond is drawn.",
+   "visible_landmarks": [
+    "red arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_ne",
+   "label": "Large couch (front, north part)",
+   "kind": "place",
+   "fx": 0.5617,
+   "fy": 0.576,
+   "names": [
+    "Large couch"
+   ],
+   "description": "In the south room, just east of the north end of the hatched Large couch and north of the Tea table. It is reached from the room's open north side.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tea table",
+    "Tv",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_se",
+   "label": "Large couch (front, south part)",
+   "kind": "place",
+   "fx": 0.5606,
+   "fy": 0.6725,
+   "names": [
+    "Large couch"
+   ],
+   "description": "In the south room, just east of the south part of the Large couch and south of the Tea table.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tea table",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tea_table",
+   "label": "Tea table",
+   "kind": "place",
+   "fx": 0.5961,
+   "fy": 0.624,
+   "names": [
+    "Tea table"
+   ],
+   "description": "East side of the hatched Tea table, which adjoins the east side of the Large couch; its label is written here.",
+   "visible_landmarks": [
+    "Tea table",
+    "Large couch",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "pr_c",
+   "label": "Middle of the south room",
+   "kind": "junction",
+   "fx": 0.6349,
+   "fy": 0.625,
+   "names": [],
+   "description": "Open floor in the middle of the south room, with the Tea table to the west, the Tv to the east and the Piano to the south.",
+   "visible_landmarks": [
+    "Tea table",
+    "Tv",
+    "Piano",
+    "Large couch"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.6727,
+   "fy": 0.625,
+   "names": [
+    "Tv"
+   ],
+   "description": "In front of (west of) the hatched Tv, which stands against the east wall of the south room; its label is written here.",
+   "visible_landmarks": [
+    "Tv",
+    "Tea table",
+    "Large couch",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "kind": "place",
+   "fx": 0.618,
+   "fy": 0.6885,
+   "names": [
+    "Piano"
+   ],
+   "description": "In front of (north of) the hatched Piano, which stands against the south wall of the south room. Its label is to the east of it.",
+   "visible_landmarks": [
+    "Piano",
+    "Tv",
+    "Large couch",
+    "Tea table"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "lr_desk",
+   "v": "lr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 2.52,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the west room from beside the Long desk to the middle of the room."
+  },
+  {
+   "id": "e02",
+   "u": "lr_c",
+   "v": "lr_door_n",
+   "kind": "open_area",
+   "length": {
+    "value": 2.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the west room to the northern part of its east opening."
+  },
+  {
+   "id": "e03",
+   "u": "lr_c",
+   "v": "lr_door_s",
+   "kind": "open_area",
+   "length": {
+    "value": 2.59,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the west room to the southern part of its east opening."
+  },
+  {
+   "id": "e04",
+   "u": "lr_door_s",
+   "v": "zb",
+   "kind": "open_area",
+   "length": {
+    "value": 2.83,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "East from the west room's opening into the blank area south of the wall line. The area has no south wall and nothing drawn in it, so whether it is usable floor is unclear."
+  },
+  {
+   "id": "e05",
+   "u": "lr_door_n",
+   "v": "j_gap",
+   "kind": "corridor",
+   "length": {
+    "value": 5.57,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the north side of the wall line, from the west room's opening to the gap at the south room's north-west corner. No wall is drawn on the north side of this passage."
+  },
+  {
+   "id": "e06",
+   "u": "j_gap",
+   "v": "fridge",
+   "kind": "open_area",
+   "length": {
+    "value": 1.63,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east across open floor, around the west end of the wall under the Refrigerator, to the Refrigerator's west side."
+  },
+  {
+   "id": "e07",
+   "u": "fridge",
+   "v": "kw_door",
+   "kind": "open_area",
+   "length": {
+    "value": 2.51,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east past the north-west corner of the Refrigerator to the wide gap in the north-east room's west wall."
+  },
+  {
+   "id": "e08",
+   "u": "kw_door",
+   "v": "table_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the west opening into the north-east room to the west side of the Table."
+  },
+  {
+   "id": "e09",
+   "u": "kw_nw",
+   "v": "table_w",
+   "kind": "open_area",
+   "length": {
+    "value": 2.53,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Inside the north-east room, from its north-west corner gap south along the west side to the Table."
+  },
+  {
+   "id": "e10",
+   "u": "table_w",
+   "v": "j_h1",
+   "kind": "open_area",
+   "length": {
+    "value": 2.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east past the south-west corner of the Table and through the open south side of the north-east room to the central hall."
+  },
+  {
+   "id": "e11",
+   "u": "j_gap",
+   "v": "j_h1",
+   "kind": "corridor",
+   "length": {
+    "value": 4.89,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the open strip just south of the wall under the Refrigerator and the end of the north-east room's west wall. The south room's open north side lies to the south."
+  },
+  {
+   "id": "e12",
+   "u": "j_h1",
+   "v": "j_h2",
+   "kind": "corridor",
+   "length": {
+    "value": 1.94,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the central hall to just north of the end of the double wall between the south room and the south-east room."
+  },
+  {
+   "id": "e13",
+   "u": "table_e",
+   "v": "j_h2",
+   "kind": "open_area",
+   "length": {
+    "value": 2.48,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-south-east from the Table's east side, across the north-east room's open south side, to the central hall."
+  },
+  {
+   "id": "e14",
+   "u": "table_e",
+   "v": "k_c",
+   "kind": "open_area",
+   "length": {
+    "value": 2.16,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across the north-east room from the Table to the room's eastern part."
+  },
+  {
+   "id": "e15",
+   "u": "k_c",
+   "v": "chest",
+   "kind": "open_area",
+   "length": {
+    "value": 2.61,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across the north-east room to the front of the Chest of drawers."
+  },
+  {
+   "id": "e16",
+   "u": "k_c",
+   "v": "j_h3",
+   "kind": "open_area",
+   "length": {
+    "value": 2.35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South from the north-east room's eastern part, through its open south side, to the central hall in front of the south-east room."
+  },
+  {
+   "id": "e17",
+   "u": "j_h2",
+   "v": "j_h3",
+   "kind": "corridor",
+   "length": {
+    "value": 2.32,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the central hall past the end of the double wall, along the open north side of the south-east room."
+  },
+  {
+   "id": "e18",
+   "u": "j_h3",
+   "v": "j_h4",
+   "kind": "corridor",
+   "length": {
+    "value": 1.44,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the central hall, north of the diagonal stroke, to its east end."
+  },
+  {
+   "id": "e19",
+   "u": "chest",
+   "v": "j_h4",
+   "kind": "open_area",
+   "length": {
+    "value": 2.99,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South along the east part of the north-east room, from the Chest of drawers to the east end of the central hall."
+  },
+  {
+   "id": "e20",
+   "u": "j_h4",
+   "v": "east_opening",
+   "kind": "corridor",
+   "length": {
+    "value": 0.94,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East to the opening in the east side, just below the short wall stub."
+  },
+  {
+   "id": "e21",
+   "u": "east_opening",
+   "v": "exit_east",
+   "kind": "unknown",
+   "length": {
+    "value": 1.45,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Out of the plan, following the red arrow that points east. What lies beyond is not drawn."
+  },
+  {
+   "id": "e22",
+   "u": "j_h3",
+   "v": "lrr_door",
+   "kind": "open_area",
+   "length": {
+    "value": 0.73,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short step south from the central hall to the open north side of the south-east room."
+  },
+  {
+   "id": "e23",
+   "u": "lrr_door",
+   "v": "lrr_in",
+   "kind": "open_area",
+   "length": {
+    "value": 1.89,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South into the middle of the empty south-east room."
+  },
+  {
+   "id": "e24",
+   "u": "j_gap",
+   "v": "couch_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 4.05,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east from the gap through the open north side of the south room, past the north end of the Large couch, to its front."
+  },
+  {
+   "id": "e25",
+   "u": "j_h1",
+   "v": "couch_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 3.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west through the open north side of the south room to the front of the north part of the Large couch."
+  },
+  {
+   "id": "e26",
+   "u": "j_h1",
+   "v": "pr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 4.58,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South through the open north side of the south room to its middle, between the Tea table and the Tv."
+  },
+  {
+   "id": "e27",
+   "u": "couch_ne",
+   "v": "pr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 2.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east across the south room, passing north of the Tea table, to the middle of the room."
+  },
+  {
+   "id": "e28",
+   "u": "pr_c",
+   "v": "tea_table",
+   "kind": "open_area",
+   "length": {
+    "value": 1.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "West across the south room to the east side of the Tea table."
+  },
+  {
+   "id": "e29",
+   "u": "pr_c",
+   "v": "tv",
+   "kind": "open_area",
+   "length": {
+    "value": 1.07,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across the south room to the front of the Tv."
+  },
+  {
+   "id": "e30",
+   "u": "pr_c",
+   "v": "piano",
+   "kind": "open_area",
+   "length": {
+    "value": 2.08,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South across the south room to the front of the Piano."
+  },
+  {
+   "id": "e31",
+   "u": "pr_c",
+   "v": "couch_se",
+   "kind": "open_area",
+   "length": {
+    "value": 2.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west across the south room, passing south of the Tea table, to the front of the south part of the Large couch."
+  },
+  {
+   "id": "e32",
+   "u": "piano",
+   "v": "couch_se",
+   "kind": "open_area",
+   "length": {
+    "value": 1.71,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "West-north-west along the south part of the south room, from the Piano to the front of the Large couch's south part."
+  },
+  {
+   "id": "e33",
+   "u": "table_e",
+   "v": "j_h1",
+   "kind": "open_area",
+   "length": {
+    "value": 2.83,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west past the south-east corner of the Table, through the open south side of the north-east room, to the central hall."
+  }
+ ],
+ "places": [
+  {
+   "name": "Long desk",
+   "nodes": [
+    "lr_desk"
+   ],
+   "description": "Long hatched desk on the west side of the west room, reached from inside the room beside its upper part."
+  },
+  {
+   "name": "Refrigerator",
+   "nodes": [
+    "fridge"
+   ],
+   "description": "Hatched refrigerator in the open floor west of the north-east room, standing on the wall line north of the central hall."
+  },
+  {
+   "name": "Table",
+   "nodes": [
+    "table_e",
+    "table_w"
+   ],
+   "description": "Free-standing hatched table in the north-east room, reachable from its east and west sides."
+  },
+  {
+   "name": "Chest of drawers",
+   "nodes": [
+    "chest"
+   ],
+   "description": "Small hatched chest against the east wall of the north-east room."
+  },
+  {
+   "name": "Large couch",
+   "nodes": [
+    "couch_ne",
+    "couch_se"
+   ],
+   "description": "Large hatched couch along the west side of the south room, facing the Tea table and the Tv. Its front is reachable north and south of the Tea table."
+  },
+  {
+   "name": "Tea table",
+   "nodes": [
+    "tea_table"
+   ],
+   "description": "Hatched tea table adjoining the east side of the Large couch in the south room."
+  },
+  {
+   "name": "Tv",
+   "nodes": [
+    "tv"
+   ],
+   "description": "Hatched Tv against the east wall of the south room."
+  },
+  {
+   "name": "Piano",
+   "nodes": [
+    "piano"
+   ],
+   "description": "Hatched piano against the south wall of the south room."
+  }
+ ]
+}

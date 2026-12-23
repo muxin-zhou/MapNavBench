@@ -1,0 +1,12 @@
+# Only for full runs whose harness uses the toolkit's local RGB semantics (mapnav_toolkit.semantics): the method's
+# Python (the machine profile's method_python) needs these too. Not needed by the offline tests (they use fakes).
+# Pinned: the versions of the runs that used data/assets/perception/semantics.json (the built-in families' pre- and
+# post-processing follow transformers 4.56.1). numpy stays configs/requirements/requirements.txt's; those runs had numpy 1.26.4.
+# scipy: the owlv2 family's resize is scipy.ndimage's; its runtime requires this version (the parity checks ran on it).
+-r requirements.txt
+torch==2.7.0
+transformers==4.56.1
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==0.36.2
+scipy==1.15.3

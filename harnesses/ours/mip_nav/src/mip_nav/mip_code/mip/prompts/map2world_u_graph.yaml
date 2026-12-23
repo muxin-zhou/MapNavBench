@@ -1,0 +1,28 @@
+# Briefing: map2world_u with the owned map (P31, mip_nav's working_map=graph): map2world_u.yaml's, byte for byte, but for one more
+# line in the list of tools, the map tool's (map_line: mapnav_agent.tools.MAP_BRIEFING_LINE, which the trip gives), and the map tool's
+# slot. A new variant file, so that map2world_u.yaml stays as it is (rule 9.3).
+map_line: ???  # the briefing's line for the map tool: the trip gives it
+# Briefing: map2world, setting U, a blank map's too: the map as it is, which does not show where the robot is. {instruction} is filled per trip.
+first_message: ${prompts.fragments.first_message}
+system: |
+  ${prompts.fragments.head}
+  ${prompts.fragments.observe_line}${prompts.fragments.observe_map}
+  ${prompts.fragments.step_line}
+  ${prompts.map_line}
+
+  ${prompts.fragments.task}
+
+  "{instruction}"
+
+  The map does not show where you are.
+
+  Rules:
+  ${prompts.fragments.rule_alternate}
+  ${prompts.fragments.rule_arrival}
+  ${prompts.fragments.rule_turn_in_place}
+  ${prompts.fragments.rule_autonomous}
+tools:
+  observe: ${prompts.fragments.tool_observe}
+  step: ${prompts.fragments.tool_step}
+  map:
+    text: ???  # the map tool's description (mapnav_agent.tools.MAP_DESCRIPTION): the trip gives it

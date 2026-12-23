@@ -1,0 +1,1359 @@
+{
+ "schema_version": "wg-harness-truth-1",
+ "compatible_with": "wg-mock-truth-1",
+ "run_id": "placement-isaac-1",
+ "episode": {
+  "schema_version": "wg-episodes-2",
+  "episode_id": "area_C-L2-dev-0029",
+  "area": "area_C",
+  "map_level": "L2",
+  "split": "dev",
+  "prereg_version": null,
+  "public": {
+   "episode_id": "area_C-L2-dev-0029",
+   "request": "[redacted practice request]",
+   "seed": 1863939646,
+   "setting": null,
+   "area": "area_C",
+   "map_level": "L2",
+   "trip_sequence_id": null,
+   "trip_index": null,
+   "prereg_version": null
+  },
+  "request": "[redacted practice request]",
+  "request_source": "option-C v2, sha 82904558cc1f",
+  "odom_seed": 1863939646,
+  "ref_length_m": 52.33,
+  "ref_footprint_id": "D10",
+  "ref_front_node": "P11",
+  "reference_raster": {
+   "extent": "frame + 20 m band",
+   "file": "truth/area_C/gt_graph/band_20m/walkable_classes_band20.png",
+   "sha256": "b1a0edc6dae41f65b9ce84716ee3bccc41839d8d8a9f4c8e152a5a28744e2685",
+   "grid": "truth/area_C/gt_graph/band_20m/band_20m_classes.json",
+   "grid_sha256": "ac23753e0c0022a312379f5845287f92bd0e6a154cfd0c7cf3ee93e8b4e32ff9",
+   "frame_offset_px": [
+    256,
+    256
+   ],
+   "legal_classes": [
+    1,
+    2,
+    3
+   ]
+  },
+  "start": {
+   "x": 472.186,
+   "y": -576.705,
+   "yaw_deg": 43.387,
+   "hash": "4daccbdbb7a0ce56ef0204f2da80671c1e5965307bc7f2a4dfb38e01529959ed",
+   "pixel_rc": [
+    2517,
+    1999
+   ],
+   "class": 1,
+   "on_legal_ground": true,
+   "inside_success_region": false,
+   "spawn_check": "pass"
+  },
+  "goal": {
+   "destination_id": "LM7",
+   "label_id": null,
+   "name": "Tall sculptures",
+   "kind": "sculpture",
+   "source": "landmarks landmarks_proposal.json (APPROVED v3 v3)",
+   "members": [
+    {
+     "id": "D10",
+     "footprint": [
+      [
+       [
+        533.898,
+        -585.423
+       ],
+       [
+        532.925,
+        -579.872
+       ],
+       [
+        527.374,
+        -580.845
+       ],
+       [
+        527.431,
+        -581.171
+       ],
+       [
+        527.26,
+        -581.171
+       ],
+       [
+        527.258,
+        -586.807
+       ],
+       [
+        532.894,
+        -586.809
+       ],
+       [
+        532.894,
+        -585.599
+       ],
+       [
+        533.898,
+        -585.423
+       ]
+      ]
+     ],
+     "front_nodes": [
+      "P11"
+     ],
+     "front_nodes_world": {
+      "P11": [
+       525.805,
+       -580.664
+      ]
+     },
+     "d_legal_m": 0.0
+    },
+    {
+     "id": "D11",
+     "footprint": [
+      [
+       [
+        542.691,
+        -567.638
+       ],
+       [
+        538.697,
+        -563.662
+       ],
+       [
+        535.346,
+        -567.028
+       ],
+       [
+        534.221,
+        -567.821
+       ],
+       [
+        537.468,
+        -572.428
+       ],
+       [
+        538.666,
+        -571.583
+       ],
+       [
+        538.715,
+        -571.632
+       ],
+       [
+        538.994,
+        -571.352
+       ],
+       [
+        542.075,
+        -569.181
+       ],
+       [
+        541.693,
+        -568.64
+       ],
+       [
+        542.691,
+        -567.638
+       ]
+      ]
+     ],
+     "front_nodes": [
+      "P07"
+     ],
+     "front_nodes_world": {
+      "P07": [
+       534.477,
+       -570.742
+      ]
+     },
+     "d_legal_m": 0.0
+    },
+    {
+     "id": "D12",
+     "footprint": [
+      [
+       [
+        538.735,
+        -603.227
+       ],
+       [
+        537.762,
+        -597.676
+       ],
+       [
+        532.211,
+        -598.649
+       ],
+       [
+        532.268,
+        -598.975
+       ],
+       [
+        532.097,
+        -598.975
+       ],
+       [
+        532.095,
+        -604.611
+       ],
+       [
+        537.731,
+        -604.613
+       ],
+       [
+        537.731,
+        -603.403
+       ],
+       [
+        538.735,
+        -603.227
+       ]
+      ]
+     ],
+     "front_nodes": [
+      "P12"
+     ],
+     "front_nodes_world": {
+      "P12": [
+       531.742,
+       -597.227
+      ]
+     },
+     "d_legal_m": 0.0
+    },
+    {
+     "id": "D13",
+     "footprint": [
+      [
+       [
+        568.989,
+        -575.1
+       ],
+       [
+        568.548,
+        -572.584
+       ],
+       [
+        568.549,
+        -569.996
+       ],
+       [
+        568.095,
+        -569.996
+       ],
+       [
+        568.016,
+        -569.549
+       ],
+       [
+        565.471,
+        -569.995
+       ],
+       [
+        562.913,
+        -569.994
+       ],
+       [
+        562.913,
+        -570.443
+       ],
+       [
+        562.465,
+        -570.522
+       ],
+       [
+        562.912,
+        -573.073
+       ],
+       [
+        562.911,
+        -575.63
+       ],
+       [
+        563.36,
+        -575.63
+       ],
+       [
+        563.438,
+        -576.073
+       ],
+       [
+        565.96,
+        -575.631
+       ],
+       [
+        568.547,
+        -575.632
+       ],
+       [
+        568.547,
+        -575.178
+       ],
+       [
+        568.989,
+        -575.1
+       ]
+      ]
+     ],
+     "front_nodes": [
+      "P08"
+     ],
+     "front_nodes_world": {
+      "P08": [
+       561.039,
+       -571.367
+      ]
+     },
+     "d_legal_m": 0.0
+    }
+   ],
+   "footprint": [
+    [
+     [
+      533.898,
+      -585.423
+     ],
+     [
+      532.925,
+      -579.872
+     ],
+     [
+      527.374,
+      -580.845
+     ],
+     [
+      527.431,
+      -581.171
+     ],
+     [
+      527.26,
+      -581.171
+     ],
+     [
+      527.258,
+      -586.807
+     ],
+     [
+      532.894,
+      -586.809
+     ],
+     [
+      532.894,
+      -585.599
+     ],
+     [
+      533.898,
+      -585.423
+     ]
+    ],
+    [
+     [
+      542.691,
+      -567.638
+     ],
+     [
+      538.697,
+      -563.662
+     ],
+     [
+      535.346,
+      -567.028
+     ],
+     [
+      534.221,
+      -567.821
+     ],
+     [
+      537.468,
+      -572.428
+     ],
+     [
+      538.666,
+      -571.583
+     ],
+     [
+      538.715,
+      -571.632
+     ],
+     [
+      538.994,
+      -571.352
+     ],
+     [
+      542.075,
+      -569.181
+     ],
+     [
+      541.693,
+      -568.64
+     ],
+     [
+      542.691,
+      -567.638
+     ]
+    ],
+    [
+     [
+      538.735,
+      -603.227
+     ],
+     [
+      537.762,
+      -597.676
+     ],
+     [
+      532.211,
+      -598.649
+     ],
+     [
+      532.268,
+      -598.975
+     ],
+     [
+      532.097,
+      -598.975
+     ],
+     [
+      532.095,
+      -604.611
+     ],
+     [
+      537.731,
+      -604.613
+     ],
+     [
+      537.731,
+      -603.403
+     ],
+     [
+      538.735,
+      -603.227
+     ]
+    ],
+    [
+     [
+      568.989,
+      -575.1
+     ],
+     [
+      568.548,
+      -572.584
+     ],
+     [
+      568.549,
+      -569.996
+     ],
+     [
+      568.095,
+      -569.996
+     ],
+     [
+      568.016,
+      -569.549
+     ],
+     [
+      565.471,
+      -569.995
+     ],
+     [
+      562.913,
+      -569.994
+     ],
+     [
+      562.913,
+      -570.443
+     ],
+     [
+      562.465,
+      -570.522
+     ],
+     [
+      562.912,
+      -573.073
+     ],
+     [
+      562.911,
+      -575.63
+     ],
+     [
+      563.36,
+      -575.63
+     ],
+     [
+      563.438,
+      -576.073
+     ],
+     [
+      565.96,
+      -575.631
+     ],
+     [
+      568.547,
+      -575.632
+     ],
+     [
+      568.547,
+      -575.178
+     ],
+     [
+      568.989,
+      -575.1
+     ]
+    ]
+   ],
+   "front_nodes": [
+    "P11",
+    "P07",
+    "P12",
+    "P08"
+   ],
+   "front_nodes_world": {
+    "P11": [
+     525.805,
+     -580.664
+    ],
+    "P07": [
+     534.477,
+     -570.742
+    ],
+    "P12": [
+     531.742,
+     -597.227
+    ],
+    "P08": [
+     561.039,
+     -571.367
+    ]
+   },
+   "front_nodes_source": "gt_graph",
+   "eligible": true,
+   "success_radius_m": 3.0,
+   "nearest_member": {
+    "id": "D10",
+    "index": 0,
+    "front_node": "P11",
+    "front_world": [
+     525.805,
+     -580.664
+    ],
+    "legal_path_m": 52.33,
+    "rule": "the member whose success region is nearest along the legal path from the start"
+   },
+   "oracle_goal": {
+    "member": "D10",
+    "footprint": [
+     [
+      [
+       533.898,
+       -585.423
+      ],
+      [
+       532.925,
+       -579.872
+      ],
+      [
+       527.374,
+       -580.845
+      ],
+      [
+       527.431,
+       -581.171
+      ],
+      [
+       527.26,
+       -581.171
+      ],
+      [
+       527.258,
+       -586.807
+      ],
+      [
+       532.894,
+       -586.809
+      ],
+      [
+       532.894,
+       -585.599
+      ],
+      [
+       533.898,
+       -585.423
+      ]
+     ]
+    ],
+    "front_node": "P11",
+    "front_world": [
+     525.805,
+     -580.664
+    ],
+    "use": "labelled oracle rows only"
+   }
+  },
+  "reference_route": {
+   "length_m": 52.33,
+   "route_class": "short",
+   "definition": "shortest legal path from the start to the success region (legal ground within the success radius) of the goal member nearest along the legal path",
+   "success_radius_m": 3.0,
+   "member": "D10",
+   "leaves_frame": false,
+   "polyline": [
+    [
+     472.19,
+     -576.7
+    ],
+    [
+     518.3,
+     -579.49
+    ],
+    [
+     524.4,
+     -580.12
+    ]
+   ],
+   "gt_nodes": [
+    "P09",
+    "P10",
+    "J07",
+    "J08",
+    "P11"
+   ],
+   "gt_edges": [
+    "e037",
+    "e036",
+    "e027",
+    "e026",
+    "e029"
+   ],
+   "gt_length_m": 50.46,
+   "attach_edge": "e037"
+  },
+  "settings": {
+   "U": {
+    "oracle_channels": []
+   },
+   "K": {
+    "oracle_channels": [
+     "start_pose"
+    ],
+    "start_pose_map": {
+     "fx": 0.525656,
+     "fy": 0.73772,
+     "heading_map_deg": 57.33
+    },
+    "start_pose_world": {
+     "x": 472.186,
+     "y": -576.705,
+     "yaw_deg": 43.387
+    },
+    "note": null
+   }
+  },
+  "class_bounds_sha256": "75d5597b704f1ebacacebc6634de0e9386ee406e300b57a8406c623a15cab388",
+  "generator": {
+   "file": "eval/episodes.py",
+   "sha256": "1bc8052c56ac2f2947ec8fc77bd028a7101c47913fd59012b171f6753c2c23fc",
+   "seed": 20261013,
+   "draw_index": 28,
+   "goal_mode": "balanced",
+   "min_ref_m": 20.0,
+   "start_draws": 1,
+   "start_redraws": 0,
+   "streams": "goals: SeedSequence([seed, 1]); episode i: SeedSequence([seed, 2, i])"
+  }
+ },
+ "world": {
+  "name": "<scene store>/carla/hm3-rtl-transfer@dbbbfd02/root/<transplant>/C/isaac/area_C.usda",
+  "backend": "isaac_idealized_carrier",
+  "frame": "simulator world: right-handed, z up, metres (Isaac: p_isaac = M p_carla + t)"
+ },
+ "map_transform": null,
+ "start_pose": {
+  "x": 472.186,
+  "y": -576.705,
+  "yaw_deg": 43.387
+ },
+ "final_pose": {
+  "x": 472.186,
+  "y": -576.705,
+  "yaw_deg": 43.387
+ },
+ "goal": {
+  "destination_id": "LM7",
+  "label_id": null,
+  "name": "Tall sculptures",
+  "kind": "sculpture",
+  "source": "landmarks landmarks_proposal.json (APPROVED v3 v3)",
+  "members": [
+   {
+    "id": "D10",
+    "footprint": [
+     [
+      [
+       533.898,
+       -585.423
+      ],
+      [
+       532.925,
+       -579.872
+      ],
+      [
+       527.374,
+       -580.845
+      ],
+      [
+       527.431,
+       -581.171
+      ],
+      [
+       527.26,
+       -581.171
+      ],
+      [
+       527.258,
+       -586.807
+      ],
+      [
+       532.894,
+       -586.809
+      ],
+      [
+       532.894,
+       -585.599
+      ],
+      [
+       533.898,
+       -585.423
+      ]
+     ]
+    ],
+    "front_nodes": [
+     "P11"
+    ],
+    "front_nodes_world": {
+     "P11": [
+      525.805,
+      -580.664
+     ]
+    },
+    "d_legal_m": 0.0
+   },
+   {
+    "id": "D11",
+    "footprint": [
+     [
+      [
+       542.691,
+       -567.638
+      ],
+      [
+       538.697,
+       -563.662
+      ],
+      [
+       535.346,
+       -567.028
+      ],
+      [
+       534.221,
+       -567.821
+      ],
+      [
+       537.468,
+       -572.428
+      ],
+      [
+       538.666,
+       -571.583
+      ],
+      [
+       538.715,
+       -571.632
+      ],
+      [
+       538.994,
+       -571.352
+      ],
+      [
+       542.075,
+       -569.181
+      ],
+      [
+       541.693,
+       -568.64
+      ],
+      [
+       542.691,
+       -567.638
+      ]
+     ]
+    ],
+    "front_nodes": [
+     "P07"
+    ],
+    "front_nodes_world": {
+     "P07": [
+      534.477,
+      -570.742
+     ]
+    },
+    "d_legal_m": 0.0
+   },
+   {
+    "id": "D12",
+    "footprint": [
+     [
+      [
+       538.735,
+       -603.227
+      ],
+      [
+       537.762,
+       -597.676
+      ],
+      [
+       532.211,
+       -598.649
+      ],
+      [
+       532.268,
+       -598.975
+      ],
+      [
+       532.097,
+       -598.975
+      ],
+      [
+       532.095,
+       -604.611
+      ],
+      [
+       537.731,
+       -604.613
+      ],
+      [
+       537.731,
+       -603.403
+      ],
+      [
+       538.735,
+       -603.227
+      ]
+     ]
+    ],
+    "front_nodes": [
+     "P12"
+    ],
+    "front_nodes_world": {
+     "P12": [
+      531.742,
+      -597.227
+     ]
+    },
+    "d_legal_m": 0.0
+   },
+   {
+    "id": "D13",
+    "footprint": [
+     [
+      [
+       568.989,
+       -575.1
+      ],
+      [
+       568.548,
+       -572.584
+      ],
+      [
+       568.549,
+       -569.996
+      ],
+      [
+       568.095,
+       -569.996
+      ],
+      [
+       568.016,
+       -569.549
+      ],
+      [
+       565.471,
+       -569.995
+      ],
+      [
+       562.913,
+       -569.994
+      ],
+      [
+       562.913,
+       -570.443
+      ],
+      [
+       562.465,
+       -570.522
+      ],
+      [
+       562.912,
+       -573.073
+      ],
+      [
+       562.911,
+       -575.63
+      ],
+      [
+       563.36,
+       -575.63
+      ],
+      [
+       563.438,
+       -576.073
+      ],
+      [
+       565.96,
+       -575.631
+      ],
+      [
+       568.547,
+       -575.632
+      ],
+      [
+       568.547,
+       -575.178
+      ],
+      [
+       568.989,
+       -575.1
+      ]
+     ]
+    ],
+    "front_nodes": [
+     "P08"
+    ],
+    "front_nodes_world": {
+     "P08": [
+      561.039,
+      -571.367
+     ]
+    },
+    "d_legal_m": 0.0
+   }
+  ],
+  "footprint": [
+   [
+    [
+     533.898,
+     -585.423
+    ],
+    [
+     532.925,
+     -579.872
+    ],
+    [
+     527.374,
+     -580.845
+    ],
+    [
+     527.431,
+     -581.171
+    ],
+    [
+     527.26,
+     -581.171
+    ],
+    [
+     527.258,
+     -586.807
+    ],
+    [
+     532.894,
+     -586.809
+    ],
+    [
+     532.894,
+     -585.599
+    ],
+    [
+     533.898,
+     -585.423
+    ]
+   ],
+   [
+    [
+     542.691,
+     -567.638
+    ],
+    [
+     538.697,
+     -563.662
+    ],
+    [
+     535.346,
+     -567.028
+    ],
+    [
+     534.221,
+     -567.821
+    ],
+    [
+     537.468,
+     -572.428
+    ],
+    [
+     538.666,
+     -571.583
+    ],
+    [
+     538.715,
+     -571.632
+    ],
+    [
+     538.994,
+     -571.352
+    ],
+    [
+     542.075,
+     -569.181
+    ],
+    [
+     541.693,
+     -568.64
+    ],
+    [
+     542.691,
+     -567.638
+    ]
+   ],
+   [
+    [
+     538.735,
+     -603.227
+    ],
+    [
+     537.762,
+     -597.676
+    ],
+    [
+     532.211,
+     -598.649
+    ],
+    [
+     532.268,
+     -598.975
+    ],
+    [
+     532.097,
+     -598.975
+    ],
+    [
+     532.095,
+     -604.611
+    ],
+    [
+     537.731,
+     -604.613
+    ],
+    [
+     537.731,
+     -603.403
+    ],
+    [
+     538.735,
+     -603.227
+    ]
+   ],
+   [
+    [
+     568.989,
+     -575.1
+    ],
+    [
+     568.548,
+     -572.584
+    ],
+    [
+     568.549,
+     -569.996
+    ],
+    [
+     568.095,
+     -569.996
+    ],
+    [
+     568.016,
+     -569.549
+    ],
+    [
+     565.471,
+     -569.995
+    ],
+    [
+     562.913,
+     -569.994
+    ],
+    [
+     562.913,
+     -570.443
+    ],
+    [
+     562.465,
+     -570.522
+    ],
+    [
+     562.912,
+     -573.073
+    ],
+    [
+     562.911,
+     -575.63
+    ],
+    [
+     563.36,
+     -575.63
+    ],
+    [
+     563.438,
+     -576.073
+    ],
+    [
+     565.96,
+     -575.631
+    ],
+    [
+     568.547,
+     -575.632
+    ],
+    [
+     568.547,
+     -575.178
+    ],
+    [
+     568.989,
+     -575.1
+    ]
+   ]
+  ],
+  "front_nodes": [
+   "P11",
+   "P07",
+   "P12",
+   "P08"
+  ],
+  "front_nodes_world": {
+   "P11": [
+    525.805,
+    -580.664
+   ],
+   "P07": [
+    534.477,
+    -570.742
+   ],
+   "P12": [
+    531.742,
+    -597.227
+   ],
+   "P08": [
+    561.039,
+    -571.367
+   ]
+  },
+  "front_nodes_source": "gt_graph",
+  "eligible": true,
+  "success_radius_m": 3.0,
+  "nearest_member": {
+   "id": "D10",
+   "index": 0,
+   "front_node": "P11",
+   "front_world": [
+    525.805,
+    -580.664
+   ],
+   "legal_path_m": 52.33,
+   "rule": "the member whose success region is nearest along the legal path from the start"
+  },
+  "oracle_goal": {
+   "member": "D10",
+   "footprint": [
+    [
+     [
+      533.898,
+      -585.423
+     ],
+     [
+      532.925,
+      -579.872
+     ],
+     [
+      527.374,
+      -580.845
+     ],
+     [
+      527.431,
+      -581.171
+     ],
+     [
+      527.26,
+      -581.171
+     ],
+     [
+      527.258,
+      -586.807
+     ],
+     [
+      532.894,
+      -586.809
+     ],
+     [
+      532.894,
+      -585.599
+     ],
+     [
+      533.898,
+      -585.423
+     ]
+    ]
+   ],
+   "front_node": "P11",
+   "front_world": [
+    525.805,
+    -580.664
+   ],
+   "use": "labelled oracle rows only"
+  }
+ },
+ "nodes_world": null,
+ "edges_world_blocked": null,
+ "ref_length_m": 52.33,
+ "ref_footprint_id": "D10",
+ "ref_front_node": "P11",
+ "ref_length_to_goal_node_m": null,
+ "path_length_m": 0.0,
+ "d_footprint_final_m": 55.255,
+ "d_goal_node_final_m": 53.765,
+ "rescues": [],
+ "contacts": null,
+ "sim_time_s": 0.0,
+ "trajectory_file": "trajectory.jsonl",
+ "odom_noise": {
+  "seed": 1863939646,
+  "scale_err": -0.02363749809225714,
+  "yaw_bias_deg_s": -0.06391854272633828,
+  "params": {
+   "scale_sigma": 0.02,
+   "yaw_rw_deg_per_sqrt_s": 0.5,
+   "yaw_bias_sigma_deg_s": 0.05,
+   "enabled": true
+  }
+ },
+ "frames": [],
+ "spawn": {
+  "start_pose_id": "initial",
+  "z_given": false,
+  "plan": {
+   "x": 472.186,
+   "y": -576.705,
+   "chosen_z": 121.0363,
+   "candidates": [
+    {
+     "z": 121.0363,
+     "normal_z": 0.997,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "level": 121.1463,
+   "level_info": {
+    "cells": 51,
+    "legal_cells": 29,
+    "with_floor": 29,
+    "legal_mask": "<repo>/truth/area_C/gt_graph/walkable_classes.png classes [1, 2, 3]",
+    "radius_m": 4.0,
+    "grid_m": 1.0
+   },
+   "old_rule_lowest_z": 121.0363,
+   "params": {
+    "normal_min_z": 0.8191520442889918,
+    "clearance_min_m": 0.6,
+    "overhang_min_m": 2.0,
+    "roof_margin_m": 1.0,
+    "level_radius_m": 4.0,
+    "grid_m": 1.0,
+    "base_nominal_m": 0.31,
+    "base_tol_m": 0.1,
+    "tilt_max_deg": 10.0,
+    "surface_match_m": 0.25
+   },
+   "rule": "highest standable surface that is neither an overhang nor a roof (mapnav_harness.sim.spawn)"
+  },
+  "z_ground": 121.0363,
+  "verification": {
+   "base_above_spawn_m": 0.3261,
+   "base_height_m": 0.3261,
+   "base_ok": true,
+   "roll_deg": 1.67,
+   "pitch_deg": 4.45,
+   "tilt_ok": true,
+   "surface_below_z": 121.0363,
+   "surface_below_minus_spawn_m": -0.0,
+   "surface_ok": true,
+   "overlaps": [],
+   "headroom_m": null,
+   "room_m": null,
+   "overlap_ok": true,
+   "ok": true
+  },
+  "ok": true
+ },
+ "loaded_identity": {
+  "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4",
+  "stage_root_layer": "<scene store>/carla/hm3-rtl-transfer@dbbbfd02/root/<transplant>/C/isaac/area_C.usda",
+  "stage_files": 3053,
+  "used_layers": 1764,
+  "used_layers_outside_closure": [],
+  "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+  "policy_path": "<repo>/assets/policies/go2_upright_curb_isaaclab/model_2298.pt",
+  "computed_from": "the files this server opened, hashed at load",
+  "locomotion": "idealized_carrier",
+  "label": "navigation-capability isolation experiment: an idealized, smooth carrier that cannot fall replaces the Go2's legged locomotion; solid obstacles still block it along the swept path; not a legged-robot result",
+  "carrier_params_sha256": "6c475f8535a7f0e1558c7136ebc6bead61f6991529f12209925858496e21dbac",
+  "area_rule_sha256": "c961e4de55714903e6057020544a718eac1d77ca0e47a3edbd7f3ab8cc27a0a3"
+ },
+ "out_of_area_rule": {
+  "frame_carla": {
+   "x0": 316.0,
+   "x1": 566.0,
+   "y0": 380.0,
+   "y1": 630.0
+  },
+  "margin_m": 20.0,
+  "frame_source": "grid (symmetric band, frame_offset_px)",
+  "rule": "TRUE position more than margin_m past the frame (CARLA rectangle): end_reason out_of_area"
+ },
+ "run_rules": {
+  "sim_config_sha256": "f510e270ce5a9b2f209ef7c42224bb4e7a9247b056c0cd0b1b89cca68fb746aa",
+  "executor_sha256": "84ba4ade752d3c02cd94753de378c8ff0eeb727aef0ff88489402342a02891ec",
+  "odom_noise_sha256": "201d4af3eb0068d39839dd877588952abbcdf5ecdc1c09564b54527eef52b415",
+  "camera_sha256": "7e6e55a2d8a58e84db85eb86d3308cce02c0db828dcefd91c32942b711aded7e",
+  "area_rule_sha256": "c961e4de55714903e6057020544a718eac1d77ca0e47a3edbd7f3ab8cc27a0a3",
+  "out_of_area_margin_m": 20.0,
+  "episode_caps": {
+   "max_walk_m": null,
+   "max_sim_time_s": null
+  },
+  "l95_m": null,
+  "l95_sha256": null,
+  "campaign_sha256": null,
+  "campaign_fixed": null
+ },
+ "out_of_area": null
+}

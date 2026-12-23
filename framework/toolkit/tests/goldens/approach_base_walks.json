@@ -1,0 +1,370 @@
+{
+ "about": "The walks of the base e9900e37, written by: ~/map2world-wt/r2-integration/.venv/bin/python -B framework/toolkit/tests/approach_walk_pins.py <a clone of e9900e37> framework/toolkit/tests/goldens/approach_base_walks.json e9900e37 (the script from the commit that added this file). test_approach_reaim.py recomputes each digest at the checkout under test and compares. An intended change of any of these walks re-pins this file with the same command run on the new code, in a commit of its own, whose message argues why each changed walk is right (the walks that changed, before and after, by ending, walked_m and go-arounds) and that no walk changed that should not.",
+ "base": "e9900e37",
+ "walks": {
+  "leg_clear|felt|go_around": {
+   "digest": "68a885f018552cfdbfd14acef28f00b85c9172ed554a7a7a9c4f3a92d0de9ea6",
+   "ending": "cap_reached",
+   "walked_m": 4.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_clear|felt|feel_around": {
+   "digest": "68a885f018552cfdbfd14acef28f00b85c9172ed554a7a7a9c4f3a92d0de9ea6",
+   "ending": "cap_reached",
+   "walked_m": 4.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_clear|look_ahead|go_around": {
+   "digest": "68a885f018552cfdbfd14acef28f00b85c9172ed554a7a7a9c4f3a92d0de9ea6",
+   "ending": "cap_reached",
+   "walked_m": 4.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_clear|look_ahead|feel_around": {
+   "digest": "68a885f018552cfdbfd14acef28f00b85c9172ed554a7a7a9c4f3a92d0de9ea6",
+   "ending": "cap_reached",
+   "walked_m": 4.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_around|felt|go_around": {
+   "digest": "65a8283815c71bbc964464a317ab5d7583e58231faf2d2a3e0a56059d575a896",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_around|felt|feel_around": {
+   "digest": "65a8283815c71bbc964464a317ab5d7583e58231faf2d2a3e0a56059d575a896",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_around|look_ahead|go_around": {
+   "digest": "e31d18cc1191012a515145b990f1b9bf6f97ee347b6bf7a0b638eea6abfb549c",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_around|look_ahead|feel_around": {
+   "digest": "e31d18cc1191012a515145b990f1b9bf6f97ee347b6bf7a0b638eea6abfb549c",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_point_around|felt|go_around": {
+   "digest": "0c56fd823385381eb144a4e6c0198998ccd28d900f0144c87e0a6a277580513e",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_point_around|felt|feel_around": {
+   "digest": "0c56fd823385381eb144a4e6c0198998ccd28d900f0144c87e0a6a277580513e",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_point_around|look_ahead|go_around": {
+   "digest": "c6b92fbc4d0622890ef38a0f1be7d85cbae53c0c2ccb0adaef92bb2a0a073d63",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_point_around|look_ahead|feel_around": {
+   "digest": "c6b92fbc4d0622890ef38a0f1be7d85cbae53c0c2ccb0adaef92bb2a0a073d63",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_bearing_20|felt|go_around": {
+   "digest": "cf60bfbc1eccc72d35b23bee80ccee552f6f50d975d70d90fe7dfda7ac3865b4",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_bearing_20|felt|feel_around": {
+   "digest": "cf60bfbc1eccc72d35b23bee80ccee552f6f50d975d70d90fe7dfda7ac3865b4",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_bearing_20|look_ahead|go_around": {
+   "digest": "cf60bfbc1eccc72d35b23bee80ccee552f6f50d975d70d90fe7dfda7ac3865b4",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_bearing_20|look_ahead|feel_around": {
+   "digest": "cf60bfbc1eccc72d35b23bee80ccee552f6f50d975d70d90fe7dfda7ac3865b4",
+   "ending": "cap_reached",
+   "walked_m": 9.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_past_its_cap|felt|go_around": {
+   "digest": "aec6f429a90f6b2401ab5cb1277a2121248d4e0fb99785e44dd3f35e6ee2259d",
+   "ending": "cap_reached",
+   "walked_m": 5.6,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_past_its_cap|felt|feel_around": {
+   "digest": "aec6f429a90f6b2401ab5cb1277a2121248d4e0fb99785e44dd3f35e6ee2259d",
+   "ending": "cap_reached",
+   "walked_m": 5.6,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_past_its_cap|look_ahead|go_around": {
+   "digest": "e34bfc121e752d41eaff5acee369561ac34ca7df05aa49fe593078af4397a537",
+   "ending": "cap_reached",
+   "walked_m": 5.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_past_its_cap|look_ahead|feel_around": {
+   "digest": "e34bfc121e752d41eaff5acee369561ac34ca7df05aa49fe593078af4397a537",
+   "ending": "cap_reached",
+   "walked_m": 5.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "leg_unpassable|felt|go_around": {
+   "digest": "09e5bfeab2dc5d9153e403c094790a4b8d841a362c022caa2bb6a416adc70278",
+   "ending": "blocked",
+   "walked_m": 2.9,
+   "go_arounds": 3,
+   "ranged_approach": false
+  },
+  "leg_unpassable|felt|feel_around": {
+   "digest": "09e5bfeab2dc5d9153e403c094790a4b8d841a362c022caa2bb6a416adc70278",
+   "ending": "blocked",
+   "walked_m": 2.9,
+   "go_arounds": 3,
+   "ranged_approach": false
+  },
+  "leg_unpassable|look_ahead|go_around": {
+   "digest": "3d9cade887894a919c1c3078a84c0b18e5f777ede1b7462dd1936020ef6a4b58",
+   "ending": "blocked",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "leg_unpassable|look_ahead|feel_around": {
+   "digest": "3d9cade887894a919c1c3078a84c0b18e5f777ede1b7462dd1936020ef6a4b58",
+   "ending": "blocked",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "look|felt|go_around": {
+   "digest": "1a52db69fb17f68db0fc889f8d53dc4f6b3e88787c0570fbe3e29b59cf2d6432",
+   "ending": "turned",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "look|felt|feel_around": {
+   "digest": "1a52db69fb17f68db0fc889f8d53dc4f6b3e88787c0570fbe3e29b59cf2d6432",
+   "ending": "turned",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "look|look_ahead|go_around": {
+   "digest": "1a52db69fb17f68db0fc889f8d53dc4f6b3e88787c0570fbe3e29b59cf2d6432",
+   "ending": "turned",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "look|look_ahead|feel_around": {
+   "digest": "1a52db69fb17f68db0fc889f8d53dc4f6b3e88787c0570fbe3e29b59cf2d6432",
+   "ending": "turned",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "approach_no_range|felt|go_around": {
+   "digest": "95a0382298fb62d1ffb7bdd43e8a5f92cab9ac4df22ecb1e5ae898e2a2c3eb31",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "approach_no_range|felt|feel_around": {
+   "digest": "95a0382298fb62d1ffb7bdd43e8a5f92cab9ac4df22ecb1e5ae898e2a2c3eb31",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "approach_no_range|look_ahead|go_around": {
+   "digest": "95a0382298fb62d1ffb7bdd43e8a5f92cab9ac4df22ecb1e5ae898e2a2c3eb31",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "approach_no_range|look_ahead|feel_around": {
+   "digest": "95a0382298fb62d1ffb7bdd43e8a5f92cab9ac4df22ecb1e5ae898e2a2c3eb31",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": false
+  },
+  "approach_no_range_around|felt|go_around": {
+   "digest": "13b416ea617ade209635967e9ab5df8b366f590bd70fbdbafdea327dcfca81cc",
+   "ending": "cap_reached",
+   "walked_m": 8.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "approach_no_range_around|felt|feel_around": {
+   "digest": "13b416ea617ade209635967e9ab5df8b366f590bd70fbdbafdea327dcfca81cc",
+   "ending": "cap_reached",
+   "walked_m": 8.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "approach_no_range_around|look_ahead|go_around": {
+   "digest": "9fb8888e6a47020b7b62b99299b762592a100a604f3ff3370506bb67574eee59",
+   "ending": "cap_reached",
+   "walked_m": 8.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "approach_no_range_around|look_ahead|feel_around": {
+   "digest": "9fb8888e6a47020b7b62b99299b762592a100a604f3ff3370506bb67574eee59",
+   "ending": "cap_reached",
+   "walked_m": 8.0,
+   "go_arounds": 1,
+   "ranged_approach": false
+  },
+  "approach_clear|felt|go_around": {
+   "digest": "b5face8d95a81f0c434fecbdda3f34115026d68825ed5fce74c27c47b5bcfdfc",
+   "ending": "cap_reached",
+   "walked_m": 5.4,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_clear|felt|feel_around": {
+   "digest": "b5face8d95a81f0c434fecbdda3f34115026d68825ed5fce74c27c47b5bcfdfc",
+   "ending": "cap_reached",
+   "walked_m": 5.4,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_clear|look_ahead|go_around": {
+   "digest": "b5face8d95a81f0c434fecbdda3f34115026d68825ed5fce74c27c47b5bcfdfc",
+   "ending": "cap_reached",
+   "walked_m": 5.4,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_clear|look_ahead|feel_around": {
+   "digest": "b5face8d95a81f0c434fecbdda3f34115026d68825ed5fce74c27c47b5bcfdfc",
+   "ending": "cap_reached",
+   "walked_m": 5.4,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_own_cap|felt|go_around": {
+   "digest": "3647ecb3621af377a52bd30d0c8785c9db01007fc2665c5589199c422b27676d",
+   "ending": "cap_reached",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_own_cap|felt|feel_around": {
+   "digest": "3647ecb3621af377a52bd30d0c8785c9db01007fc2665c5589199c422b27676d",
+   "ending": "cap_reached",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_own_cap|look_ahead|go_around": {
+   "digest": "3647ecb3621af377a52bd30d0c8785c9db01007fc2665c5589199c422b27676d",
+   "ending": "cap_reached",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_own_cap|look_ahead|feel_around": {
+   "digest": "3647ecb3621af377a52bd30d0c8785c9db01007fc2665c5589199c422b27676d",
+   "ending": "cap_reached",
+   "walked_m": 2.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_far|felt|go_around": {
+   "digest": "bdd1ebcccb8803d317815e949b4e0ba82c2f6323fd1e881ef7a93d4996144b3a",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_far|felt|feel_around": {
+   "digest": "bdd1ebcccb8803d317815e949b4e0ba82c2f6323fd1e881ef7a93d4996144b3a",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_far|look_ahead|go_around": {
+   "digest": "bdd1ebcccb8803d317815e949b4e0ba82c2f6323fd1e881ef7a93d4996144b3a",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_far|look_ahead|feel_around": {
+   "digest": "bdd1ebcccb8803d317815e949b4e0ba82c2f6323fd1e881ef7a93d4996144b3a",
+   "ending": "cap_reached",
+   "walked_m": 20.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_unseen_blocked|look_ahead|go_around": {
+   "digest": "4acb6b7027bb91f3541e5b9d8d3c75cc7c771369acbcf4b0b59e4bb339c71250",
+   "ending": "blocked",
+   "walked_m": 1.6,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_unseen_blocked|look_ahead|feel_around": {
+   "digest": "4acb6b7027bb91f3541e5b9d8d3c75cc7c771369acbcf4b0b59e4bb339c71250",
+   "ending": "blocked",
+   "walked_m": 1.6,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_start_blocked|look_ahead|go_around": {
+   "digest": "341485384ff2dc1caf9e430530297e0ab6759a4c8947b2999dd09f122911b34c",
+   "ending": "blocked",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  },
+  "approach_start_blocked|look_ahead|feel_around": {
+   "digest": "341485384ff2dc1caf9e430530297e0ab6759a4c8947b2999dd09f122911b34c",
+   "ending": "blocked",
+   "walked_m": 0.0,
+   "go_arounds": 0,
+   "ranged_approach": true
+  }
+ }
+}

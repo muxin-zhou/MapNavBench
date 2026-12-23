@@ -1,0 +1,37 @@
+# Manual only: start it from the Actions page ("Run workflow") or with `gh workflow run offline.yml`. To run it on every push, add `push:` and `pull_request:` under `on:`.
+#
+# The offline tests of every suite, in one run of scripts/run_suites.sh: no secret, no model, no GPU, no network after
+# the setup. The Codex seat needs a signed-in codex CLI, which a runner does not have: its tests skip here.
+name: offline tests
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: offline-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  suites:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: uv (the version the lock was written with)
+        run: python -m pip install --quiet "uv==0.13.0"
+      - name: the repository venv (scripts/setup.sh; uv sync --locked)
+        run: bash scripts/setup.sh "$GITHUB_WORKSPACE/.venv"
+      # scripts/setup.sh also builds MIP's interpreter (harnesses/ours/mip_nav/setup.sh, with uv and overrides.txt) at
+      # mip_nav.trip.DEFAULT_PYTHON, with no variable naming another: the runner gives a method no MAPNAV_* variable
+      # (spawn.METHOD_ENV_KEEP), so the runner trip of tier 2 finds MIP's interpreter only at the default. Nothing
+      # is installed into it by hand: requirements.txt alone holds upstream's SDK pin, which the API refuses.
+      - name: tiers 0 to 2
+        run: MAPNAV_PYTHON="$GITHUB_WORKSPACE/.venv/bin/python" bash scripts/run_suites.sh

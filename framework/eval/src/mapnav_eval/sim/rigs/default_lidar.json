@@ -1,0 +1,111 @@
+{
+ "schema": "mapnav.rig/2",
+ "name": "default_lidar",
+ "description": "The default rig's four RGB-D cameras (mapnav.rig/2 form) and a planar 360-ray lidar 0.2 m ahead of and 0.1 m above the trunk origin: the example of a rig with a sensor beyond cameras. Runs where the backend's sensor_kinds flag holds lidar (today the kinematic world's Go2 stand-in).",
+ "sensors": [
+  {
+   "id": "front_b000",
+   "kind": "camera",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0,
+   "channels": [
+    "rgb",
+    "depth"
+   ]
+  },
+  {
+   "id": "front_b090",
+   "kind": "camera",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": -0.345,
+    "up_m": 0.0,
+    "yaw_deg": -90.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0,
+   "channels": [
+    "rgb",
+    "depth"
+   ]
+  },
+  {
+   "id": "front_b180",
+   "kind": "camera",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": -0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -180.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0,
+   "channels": [
+    "rgb",
+    "depth"
+   ]
+  },
+  {
+   "id": "front_b270",
+   "kind": "camera",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.345,
+    "up_m": 0.0,
+    "yaw_deg": -270.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0,
+   "channels": [
+    "rgb",
+    "depth"
+   ]
+  },
+  {
+   "id": "lidar0",
+   "kind": "lidar",
+   "mount": {
+    "forward_m": 0.2,
+    "up_m": 0.1
+   },
+   "rays": 360,
+   "hfov_deg": 360.0,
+   "min_range_m": 0.05,
+   "max_range_m": 30.0,
+   "channels": [
+    "ranges",
+    "points"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+# The Isaac side of map2world as an Apptainer image: Isaac Sim 5.1 (the version plan stays on 5.1 for RSS) with this
+# repository's evaluation package (mapnav_eval) installed in Isaac's own Python. Never built by the offline suites.
+#
+#   build (no root: --fakeroot, or on a build host):  apptainer build isaac51.sif configs/images/isaac51.def
+#   digest for the machine profile:                    sha256sum isaac51.sif    -> "isaac_image_sha256"
+#   run the simulator server:                           apptainer exec --nv isaac51.sif /isaac-sim/python.sh -m ...
+#
+# Every part is pinned, so two builds of this file are one environment:
+# - the base by digest, never by tag: the manifest-list digest nvcr.io served for nvidia/isaac-sim:5.1.0 on 2026-11-04
+#   (registry HEAD of /v2/nvidia/isaac-sim/manifests/5.1.0, docker-content-digest; `docker manifest inspect` names it
+#   too). A later push to the tag does not move this file;
+# - the evaluation side's Python dependencies from uv.lock: isaac51.requirements.txt is
+#   `uv export --frozen --package map2world-eval --extra score --no-hashes --no-emit-workspace --no-dev --no-header
+#   --no-annotate`, and tests/test_workspace.py checks it is the lock's export.
+# A run records the image's sha256 only when its simulator is Isaac started on this machine (a site records its own).
+Bootstrap: docker
+From: nvcr.io/nvidia/isaac-sim@sha256:f3563cb2ba0c18af0b2fb321360dcb73a917b899f879e3213623d6bee484fa54
+
+%files
+    configs/images/isaac51.requirements.txt /opt/map2world/isaac51.requirements.txt
+    framework/eval /opt/map2world/framework/eval
+
+%post
+    export OMNI_KIT_ACCEPT_EULA=YES
+    /isaac-sim/python.sh -m pip install --no-cache-dir -r /opt/map2world/isaac51.requirements.txt
+    /isaac-sim/python.sh -m pip install --no-cache-dir --no-deps /opt/map2world/framework/eval
+
+%environment
+    export OMNI_KIT_ACCEPT_EULA=YES
+    export MAPNAV_ISAAC_PYTHON=/isaac-sim/python.sh
+
+%labels
+    org.map2world.image isaac51
+    org.map2world.isaac_sim 5.1.0
+
+%help
+    The map2world simulator side: Isaac Sim 5.1 and mapnav_eval. Its sha256 goes in the machine profile's
+    isaac_image_sha256 (or a site's), and from there into the row identity of every Isaac run on it.

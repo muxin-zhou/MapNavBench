@@ -1,0 +1,85 @@
+{
+ "level": "L0",
+ "map_size_px": [
+  2000,
+  1760
+ ],
+ "world_frame": "isaac",
+ "type": "similarity",
+ "params": {
+  "convention": "world = s * R(theta) * F * (p - px0) + w0; p = map pixel (u right, v down, (0,0) = top-left image corner, u = fx*W, v = fy*H); F = diag(1, -1); R(theta) = [[cos,-sin],[sin,cos]], theta CCW in the world xy plane",
+  "s": 0.15625000156250057,
+  "theta_deg": 4.984732767790822e-06,
+  "px0": [
+   40.0,
+   110.0
+  ],
+  "w0": [
+   316.00002822,
+   -379.999980308
+  ],
+  "image_y_down": true
+ },
+ "inverse_params": {
+  "convention": "p = s_inv * F * R(-theta) * (world - w0) + px0",
+  "s_inv": 6.399999935999977,
+  "theta_deg": 4.984732767790822e-06,
+  "px0": [
+   40.0,
+   110.0
+  ],
+  "w0": [
+   316.00002822,
+   -379.999980308
+  ]
+ },
+ "matrix_px_to_world": [
+  [
+   0.1562500015625,
+   1.3593749999999999e-08,
+   309.7500266621875
+  ],
+  [
+   1.3593749999999999e-08,
+   -0.1562500015625,
+   -362.81248067987497
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "matrix_world_to_px": [
+  [
+   6.399999935999953,
+   5.567999888639959e-07,
+   -1982.3999487999986
+  ],
+  [
+   5.567999888639959e-07,
+   -6.399999935999952,
+   -2322.0000255999953
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "map_frame_px": {
+  "x0": 40.0,
+  "y0": 110.0,
+  "x1": 1640.0,
+  "y1": 1710.0,
+  "note": "the ground is drawn only inside this square; outside it are title/legend/scale"
+ },
+ "derivation": {
+  "chosen_before_drawing": true,
+  "canvas_to_carla": "x = 316.0 + (u - 40.0) / 6.4, y = 380.0 + (v - 110.0) / 6.4 (exact)",
+  "carla_to_isaac": "planar part of transplant_manifest.json frame M, t (M ~ diag(1,-1,1), t ~ 0)",
+  "max_abs_deviation_from_direct_composition": 0.0,
+  "z_coupling_bound_m": 4.66e-05,
+  "note": "map <-> world is exact up to the manifest's frame-fit residual (median 0.0005 m) and the z terms of M, below 1e-4 m for |z| <= 200 m"
+ }
+}

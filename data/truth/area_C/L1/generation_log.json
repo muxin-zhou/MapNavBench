@@ -1,0 +1,828 @@
+{
+ "area": "area_C",
+ "level": "L1",
+ "updated_utc": "2026-10-13T20:27:14.449766+00:00",
+ "accepted_attempt": 4,
+ "method": "scene layout package (truth side) -> general prompt P-gen -> Claude Opus 5.5 at max effort (headless Claude CLI) -> SVG drawing code -> CairoSVG render; the similarity map<->world was fixed before drawing (warp.json), so labels map to world exactly",
+ "prompt": {
+  "prompt_id": "P-gen",
+  "template": "prompts/P-gen.md",
+  "template_sha256_now": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+  "note": "each attempt records the template sha256 it was rendered from"
+ },
+ "inputs_sha256": {
+  "README.txt": "f5fabf8ada353ddcbd106b50d3213b454e7001344ee811f222ef12140a541266",
+  "env_objects.json": "204d34379b29db2a896f9745595b27ba3c006e414033528f9b553983f0307b37",
+  "topdown_meta.json": "e7910756576a8f486cc7f40ecac0d193cb25b9edac396b19ddac18ffc6619da4",
+  "topdown_rgb.png": "e8157721d38c24b51c3a1671a34ddf63b1e357a377729cd4097031a145e0ba0e",
+  "topdown_tags.png": "e8a9b2b69e0fc55368a2cdf8a3c28c3f9265354b470f320d707f9b36b58f2237",
+  "transplant_manifest.json": "fa16d0b50cae1ca59f8314c2895012b8eafe898bfb8c67e25a5ef7209918382c"
+ },
+ "packages": [
+  {
+   "dir": "truth/area_C/L1/gen/package",
+   "created_utc": "2026-10-13T13:29:05.368714+00:00",
+   "files_sha256": {
+    "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+    "canvas_spec.txt": "074cb0947c3ed55ef73ed570ea16bfa1cd3b577e39ee7e7817e524984cfd83f4",
+    "layout.json": "c70f989464c44f5a7f0996204b732504a99c53eca994d64f5c7079824792d1eb",
+    "layout_description.txt": "95357156d6f47005c68ba34fa344feab16e357e774e81f40ea59e92a1c41e059",
+    "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+    "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+    "level_definition.txt": "9bc37019218494072bb34308a20d92c0e880f071c4b301013fe438d53794d37f",
+    "object_list.txt": "0563244f00b96b4dc240188babbaa15110f017f4aee80d6a13de33b0f5ae2c64",
+    "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+    "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+    "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+   },
+   "rules": {
+    "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+    "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+    "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+    "buildings": "object boxes partitioned over the building raster; heights = box top minus local ground (median vegetation base within 25 m)",
+    "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+    "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)"
+   },
+   "canvas": {
+    "size": [
+     2000,
+     1760
+    ],
+    "frame_origin": [
+     40.0,
+     110.0
+    ],
+    "frame_px": 1600.0,
+    "px_per_m": 6.4
+   },
+   "feature_counts": {
+    "roads": 1,
+    "parking": 4,
+    "crossings": 8,
+    "islands": 1,
+    "sidewalks": 17,
+    "grass": 12,
+    "open_ground": 8,
+    "fences": 17,
+    "buildings": 26,
+    "minor_objects": 66,
+    "landmarks": 6,
+    "signs": 44,
+    "street_lights": 40,
+    "trees": 193,
+    "frame_exits": 18
+   },
+   "drawn_counts": null,
+   "distortion": null,
+   "derived_inputs": null,
+   "access_evidence": null,
+   "used_by": [
+    "attempt_01"
+   ]
+  },
+  {
+   "dir": "truth/area_C/L1/gen/package_v2",
+   "created_utc": "2026-10-13T15:13:37.725248+00:00",
+   "files_sha256": {
+    "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+    "canvas_spec.txt": "074cb0947c3ed55ef73ed570ea16bfa1cd3b577e39ee7e7817e524984cfd83f4",
+    "layout.json": "9f3418f7f985bcada4fd04021cb8f5d94459c7727f02688dd4c8e9dee81abd3f",
+    "layout_description.txt": "9a01f9968c7d81cb44f6651581eb83cd8b5873f47fa94f27e154c27bc68d232c",
+    "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+    "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+    "level_definition.txt": "9bc37019218494072bb34308a20d92c0e880f071c4b301013fe438d53794d37f",
+    "object_list.txt": "3ddf10242b3220baae7db3e2eeecb82778d28aaf463bcc2cc6fd51cb55304312",
+    "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+    "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+    "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+   },
+   "rules": {
+    "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+    "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+    "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+    "buildings": "object boxes partitioned over the building raster; heights = box top minus the local street level (median base of the 12 nearest street objects within 40 m: cars, signs, bins, poles)",
+    "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+    "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)",
+    "raised_structures": "building-like objects under 2.5 m above the street are 'raised platform ... top about X m above the adjacent street; access <evidence or unknown>'"
+   },
+   "canvas": {
+    "size": [
+     2000,
+     1760
+    ],
+    "frame_origin": [
+     40.0,
+     110.0
+    ],
+    "frame_px": 1600.0,
+    "px_per_m_L1": 6.4
+   },
+   "feature_counts": {
+    "roads": 1,
+    "parking": 4,
+    "crossings": 8,
+    "islands": 1,
+    "sidewalks": 17,
+    "grass": 12,
+    "open_ground": 8,
+    "fences": 17,
+    "buildings": 26,
+    "minor_objects": 66,
+    "landmarks": 6,
+    "signs": 44,
+    "street_lights": 40,
+    "trees": 193,
+    "frame_exits": 18
+   },
+   "drawn_counts": null,
+   "distortion": null,
+   "derived_inputs": {},
+   "access_evidence": {
+    "about": "Access evidence measured in Isaac Sim by WP7's probe (read-only source: /home/user/Documents/work/isaac_runs/probe_plaza/probe_plaza.json, sha256 5ac8b0eb6ee7eda35e43f1a524e487a2907fabdb608b2341677142cac8aedd46, and probe_plaza_topdown.png), as summarised by the lead on 2026-10-13 (GO message). Used by gen.run_map build --access-evidence for every package built after it (L1 package_v2, L2-L4).",
+    "objects": {
+     "Crag_Ramp_Crag_Ramp_2_SM_0": {
+      "description": "its top is flat; where it meets the sidewalk on its north-west side it rises as a 0.77 m vertical step, and its north-east end drops 4.2 m; it is not a ramp, and no step-free way leads onto it from the public ways (measured in the simulator)"
+     }
+    },
+    "areas": [
+     {
+      "world_xy_isaac": [
+       459.8,
+       -445.987
+      ],
+      "access": "no public access: a wall 2.2-6.7 m high closes it off from every public approach that was probed, and the large building with a 4.1 m wall separates it from the raised platform; its surface lies lower than the platform and slopes down towards the south-east (measured in the simulator)",
+      "source": "WP7 probe_plaza"
+     }
+    ]
+   },
+   "used_by": [
+    "attempt_02"
+   ]
+  },
+  {
+   "dir": "truth/area_C/L1/gen/package_v3",
+   "created_utc": "2026-10-13T18:23:03.183269+00:00",
+   "files_sha256": {
+    "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+    "attachments_order.json": "2530e088dfbd86e49c39eaa2ff6963275266b1c233c7f2e52118f75a94485ed4",
+    "canvas_spec.txt": "805a325bcf9f19077bfe66e8b63039b6c7f04642ee308922a7ab111013376eb2",
+    "drawn_graph.json": "f8d3da748c7ad2e5a8483fb2dc1f441d5f80502b60dc7ea2188bb86eb754fee1",
+    "extra_features.json": "23cd81e859671ea5aa01eec08f38db1c27c2a85a242ff53ec9b29757618edb3f",
+    "layout.json": "9f3418f7f985bcada4fd04021cb8f5d94459c7727f02688dd4c8e9dee81abd3f",
+    "layout_description.txt": "e4ab17cef86507bd9cdf641c1d3c9de6ad88e5618da02c7dfa4d7fa906e34b23",
+    "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+    "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+    "level_definition.txt": "54e6b181e8709888ee756067dc94fb3be04c67096f6f677a1e94957ec198140c",
+    "object_list.txt": "0cfe61e8b665989100ffee7ba3ab1c5f653a88933c925c121b6931b3d614db90",
+    "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+    "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+    "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+   },
+   "rules": {
+    "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+    "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+    "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+    "buildings": "object boxes partitioned over the building raster; heights = box top minus the local street level (median base of the 12 nearest street objects within 40 m: cars, signs, bins, poles)",
+    "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+    "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)",
+    "raised_structures": "building-like objects under 2.5 m above the street are 'raised platform ... top about X m above the adjacent street; access <evidence or unknown>'"
+   },
+   "canvas": {
+    "size": [
+     2000,
+     1760
+    ],
+    "frame_origin": [
+     40.0,
+     110.0
+    ],
+    "frame_px": 1600.0,
+    "px_per_m_L1": 6.4
+   },
+   "feature_counts": null,
+   "drawn_counts": {
+    "nodes": 40,
+    "edges": 38
+   },
+   "distortion": null,
+   "derived_inputs": {},
+   "access_evidence": {
+    "about": "Access evidence measured in Isaac Sim by WP7's probe (read-only source: /home/user/Documents/work/isaac_runs/probe_plaza/probe_plaza.json, sha256 5ac8b0eb6ee7eda35e43f1a524e487a2907fabdb608b2341677142cac8aedd46, and probe_plaza_topdown.png), as summarised by the lead on 2026-10-13 (GO message). Used by gen.run_map build --access-evidence for every package built after it (L1 package_v2, L2-L4).",
+    "objects": {
+     "Crag_Ramp_Crag_Ramp_2_SM_0": {
+      "description": "its top is flat; where it meets the sidewalk on its north-west side it rises as a 0.77 m vertical step, and its north-east end drops 4.2 m; it is not a ramp, and no step-free way leads onto it from the public ways (measured in the simulator)"
+     }
+    },
+    "areas": [
+     {
+      "world_xy_isaac": [
+       459.8,
+       -445.987
+      ],
+      "access": "no public access: a wall 2.2-6.7 m high closes it off from every public approach that was probed, and the large building with a 4.1 m wall separates it from the raised platform; its surface lies lower than the platform and slopes down towards the south-east (measured in the simulator)",
+      "source": "WP7 probe_plaza"
+     }
+    ]
+   },
+   "used_by": [
+    "attempt_03"
+   ]
+  },
+  {
+   "dir": "truth/area_C/L1/gen/package_v4",
+   "created_utc": "2026-10-13T18:23:59.078390+00:00",
+   "files_sha256": {
+    "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+    "attachments_order.json": "2530e088dfbd86e49c39eaa2ff6963275266b1c233c7f2e52118f75a94485ed4",
+    "canvas_spec.txt": "805a325bcf9f19077bfe66e8b63039b6c7f04642ee308922a7ab111013376eb2",
+    "drawn_graph.json": "281d9e6635a9d6b484479df4ffd504c537faa64f3220d7b600be370bf5d651cd",
+    "extra_features.json": "23cd81e859671ea5aa01eec08f38db1c27c2a85a242ff53ec9b29757618edb3f",
+    "layout.json": "9f3418f7f985bcada4fd04021cb8f5d94459c7727f02688dd4c8e9dee81abd3f",
+    "layout_description.txt": "e4ab17cef86507bd9cdf641c1d3c9de6ad88e5618da02c7dfa4d7fa906e34b23",
+    "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+    "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+    "level_definition.txt": "54e6b181e8709888ee756067dc94fb3be04c67096f6f677a1e94957ec198140c",
+    "object_list.txt": "18cb19a30bd6888e6e848a00ab19a47e81ede76eaf00677745c2fcf258be128e",
+    "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+    "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+    "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+   },
+   "rules": {
+    "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+    "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+    "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+    "buildings": "object boxes partitioned over the building raster; heights = box top minus the local street level (median base of the 12 nearest street objects within 40 m: cars, signs, bins, poles)",
+    "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+    "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)",
+    "raised_structures": "building-like objects under 2.5 m above the street are 'raised platform ... top about X m above the adjacent street; access <evidence or unknown>'"
+   },
+   "canvas": {
+    "size": [
+     2000,
+     1760
+    ],
+    "frame_origin": [
+     40.0,
+     110.0
+    ],
+    "frame_px": 1600.0,
+    "px_per_m_L1": 6.4
+   },
+   "feature_counts": null,
+   "drawn_counts": {
+    "nodes": 40,
+    "edges": 38
+   },
+   "distortion": null,
+   "derived_inputs": {},
+   "access_evidence": {
+    "about": "Access evidence measured in Isaac Sim by WP7's probe (read-only source: /home/user/Documents/work/isaac_runs/probe_plaza/probe_plaza.json, sha256 5ac8b0eb6ee7eda35e43f1a524e487a2907fabdb608b2341677142cac8aedd46, and probe_plaza_topdown.png), as summarised by the lead on 2026-10-13 (GO message). Used by gen.run_map build --access-evidence for every package built after it (L1 package_v2, L2-L4).",
+    "objects": {
+     "Crag_Ramp_Crag_Ramp_2_SM_0": {
+      "description": "its top is flat; where it meets the sidewalk on its north-west side it rises as a 0.77 m vertical step, and its north-east end drops 4.2 m; it is not a ramp, and no step-free way leads onto it from the public ways (measured in the simulator)"
+     }
+    },
+    "areas": [
+     {
+      "world_xy_isaac": [
+       459.8,
+       -445.987
+      ],
+      "access": "no public access: a wall 2.2-6.7 m high closes it off from every public approach that was probed, and the large building with a 4.1 m wall separates it from the raised platform; its surface lies lower than the platform and slopes down towards the south-east (measured in the simulator)",
+      "source": "WP7 probe_plaza"
+     }
+    ]
+   },
+   "used_by": [
+    "attempt_04"
+   ]
+  }
+ ],
+ "label_sources": "names chosen by the generator under the general rule of P-gen, from the object metadata names and the appearance given in the package; no earlier map was an input",
+ "attempts": [
+  {
+   "attempt": 1,
+   "reason": "first attempt",
+   "created_utc": "2026-10-13T14:04:46.182563+00:00",
+   "call_id": "20261013T132932817Z_P-gen_c9a7bc",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T132932817Z_P-gen.json",
+   "call_ok": true,
+   "call_error": null,
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 111782,
+   "tokens_out": 227649,
+   "thinking_tokens": 214588,
+   "latency_s": 2113.348,
+   "cost_usd_reported": 4.9679254,
+   "prompt_template_sha256": "9864eac345255b8c75f0d7138638944a687d696fdf6dd494cad3e0c4e6743e2f",
+   "rendered_prompt_sha256": "88ea3eb1524c7d937c8e24cd1a2acdc3b98587747a57d8311784d2dd23eb99c9",
+   "status": "superseded",
+   "svg_stats": {
+    "bytes": 20102,
+    "elements": 251,
+    "by_tag": {
+     "circle": 72,
+     "clipPath": 1,
+     "defs": 1,
+     "g": 16,
+     "line": 1,
+     "path": 66,
+     "pattern": 1,
+     "rect": 27,
+     "svg": 1,
+     "text": 65
+    }
+   },
+   "problems": [],
+   "reprocessed": [
+    {
+     "utc": "2026-10-13T14:05:25.823335+00:00",
+     "reason": "P-gen.md front-matter was being edited by WP1 (unknown key 'role') when the reply arrived, so parse_response failed and the old regex fallback took the escaped SVG; re-parsed the saved reply with parse_response, no model call",
+     "previous_problems": [
+      "parse_response(P-gen) failed: TemplateError: /home/user/Documents/work/map/prompts/P-gen.md: front-matter keys missing [], unknown ['role']",
+      "svg taken from unfenced text",
+      "no json block found"
+     ],
+     "model_calls": 0
+    }
+   ],
+   "review": "Visual check (Read of map.png, plus an overlay of the package outlines at full resolution, gen/overlay.py -> attempt_01/overlay_check.png): the circular road and island, the four road arms with medians, the parking strips, both rows of houses, the tall building with its low terrace, all 8 zebra crossings, the lawn with trees and the 4 sculptures are drawn at the package coordinates; building (red), road-edge (blue) and crossing (magenta) outlines coincide with the drawn features. Objective check (gen/fidelity.py -> attempt_01/fidelity_check.json): class colour share inside true footprints roads 0.951, sidewalks 0.960, buildings 0.898 (only B02 low: the ramp is drawn as a walkable terrace, as the notes say), grass 0.592 (trees drawn on top, beds under 35 m2 omitted), parking 0.590 (hatched fill); all 14 label anchors within 0-29 px (<= 4.5 m) of the features they name; scale bar 0-20-40 m = 256 px for 40 m (correct at 6.4 px/m); north arrow points up. Accepted: no re-generation needed.",
+   "reviewed_utc": "2026-10-13T15:50:37.353764+00:00",
+   "superseded_by": 2,
+   "package_dir": "truth/area_C/L1/gen/package"
+  },
+  {
+   "attempt": 2,
+   "reason": "regeneration decided by the user (Q20: 'No instructions; redo L1'): P-gen v2 (map text describes, never instructs) with package_v2 (local ground from street-level objects; WP7 probe access evidence: the raised platform is not walkable, the large paved area is walled off)",
+   "created_utc": "2026-10-13T15:49:40.730335+00:00",
+   "package_dir": "truth/area_C/L1/gen/package_v2",
+   "call_id": "20261013T151407562Z_P-gen_ea123d",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T151407562Z_P-gen.json",
+   "call_ok": true,
+   "call_error": null,
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 113027,
+   "tokens_out": 232135,
+   "thinking_tokens": 211852,
+   "latency_s": 2133.143,
+   "cost_usd_reported": 5.0611002,
+   "prompt_template_sha256": "bd1668d39c10d299c627ec894897829db783cfb185afd9d647043ca76aac97e3",
+   "rendered_prompt_sha256": "e821af5606a97f801a38254d6e02bf05a9b2f031cb74346ce3e8876d882b2ec5",
+   "status": "superseded",
+   "svg_stats": {
+    "bytes": 32910,
+    "elements": 353,
+    "by_tag": {
+     "circle": 113,
+     "clipPath": 1,
+     "defs": 1,
+     "g": 18,
+     "line": 13,
+     "path": 72,
+     "pattern": 1,
+     "polygon": 21,
+     "rect": 34,
+     "svg": 1,
+     "text": 78
+    }
+   },
+   "problems": [],
+   "review": "P-gen v2 regeneration (user decision Q20). Visual check of map.png and an overlay of package_v2 outlines at full resolution (attempt_02/overlay_check.png): roads, sidewalks, crossings, all buildings, the raised platform and the sculptures lie at the package coordinates. Objective check (attempt_02/fidelity_check.json): colour share inside true footprints roads 0.960, sidewalks 0.989, parking 0.855, grass 0.566 (trees on top), buildings 0.661 (B01, B02, B04 drawn in their roof colours: white, tan platform, dark red; see legend); all 16 label anchors within 9.7 px (1.5 m) of their features. Map-text lint (tests/test_map_text_lint.py detector): 0 violations; the walled area and the raised platform are described, not instructed. Scale bar 0-40 m with 10 m = 64 px (correct); north arrow up. Accepted; no second call needed. Labels rebuilt with footprints from object_ids (the named objects), not from the arrival ground (no model call).",
+   "reviewed_utc": "2026-10-13T19:00:59.808615+00:00",
+   "superseded_by": 4
+  },
+  {
+   "attempt": 3,
+   "reason": "paper-defined ladder (levels_def v6 PART 1) with the approved Lambda: regeneration (lead GO 2026-10-13)",
+   "created_utc": "2026-10-13T18:38:45.298038+00:00",
+   "package_dir": "truth/area_C/L1/gen/package_v3",
+   "check_waiver": "H_connected fails in G* itself: WP4 gt_graph.json (sha 6adfd61d) holds an isolated 18.8 m walkway e008 between the dead ends E00 and E01 that no other way joins; H = G* keeps it as it is. All 8 landmarks lie in one component and every other package check passes.",
+   "call_id": "20261013T175721472Z_P-gen_d1652a",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T175721472Z_P-gen.json",
+   "call_ok": true,
+   "call_error": null,
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 296993,
+   "tokens_out": 266834,
+   "thinking_tokens": 247802,
+   "latency_s": 2483.814,
+   "cost_usd_reported": 6.825919,
+   "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+   "rendered_prompt_sha256": "0f06ad05dc1cdf462650933458f1c5ffe78737be583d4a2fa40b982f3951d724",
+   "status": "superseded",
+   "problems": [
+    "parse_response(P-gen) failed: ResponseError: P-gen: no JSON object in the reply matches the response schema (8 found; errors of the last one): (top): 'labels' is a required property; (top): {'text': 'White sculptures', 'kind': 'place', 'anchor_px': [1438, 1331], 'object_ids': ['L03', 'L04'], 'feature_ids': ['L03', 'L04'], 'basis': 'metadata'} is not valid under any of the given schemas",
+    "no svg found",
+    "no json block found"
+   ],
+   "superseded_reason": "redo: Λ v2 (spec change, not a retry): drawn from the Λ-v1 package; Λ changed to v2/v3 by user decisions on 2026-10-13 while the call was in flight; never accepted",
+   "counts_as_retry": false,
+   "reviewed_utc": "2026-10-13T18:38:50.531836+00:00"
+  },
+  {
+   "attempt": 4,
+   "reason": "paper ladder, Lambda v3 (lambda-rule-2, user decisions 2026-10-13): L1 drawing (redo after the Lambda change; spec change, not a retry)",
+   "created_utc": "2026-10-13T18:58:46.983127+00:00",
+   "package_dir": "truth/area_C/L1/gen/package_v4",
+   "check_waiver": "H_connected fails in G* itself: WP4 gt_graph.json (sha 6adfd61d) holds an isolated 18.8 m walkway e008 between the dead ends E00 and E01 that no other way joins; H = G* keeps it as it is. All 6 landmarks lie in one component and every other package check passes.",
+   "call_id": "20261013T182422353Z_P-gen_6eaf8d",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T182422353Z_P-gen.json",
+   "call_ok": true,
+   "call_error": null,
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 123227,
+   "tokens_out": 230455,
+   "thinking_tokens": 213381,
+   "latency_s": 2064.619,
+   "cost_usd_reported": 5.056060199999999,
+   "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+   "rendered_prompt_sha256": "bd969df32a1b50e4e9f79bba94ab667299adec526606f34b9b6083ac5f875b9b",
+   "status": "accepted",
+   "svg_stats": {
+    "bytes": 27315,
+    "elements": 224,
+    "by_tag": {
+     "circle": 70,
+     "clipPath": 1,
+     "defs": 1,
+     "g": 14,
+     "path": 68,
+     "rect": 20,
+     "svg": 1,
+     "text": 49
+    }
+   },
+   "problems": [],
+   "map_checks": {
+    "landmarks_file": {
+     "path": "truth/area_C/landmarks_proposal.json",
+     "sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45",
+     "current": true
+    },
+    "lambda_named_and_placed": {
+     "ok": true,
+     "landmarks": [
+      {
+       "id": "LM1",
+       "name": "Long white-roofed building",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 0.0,
+       "tolerance_px": 160.0
+      },
+      {
+       "id": "LM2",
+       "name": "Large car park",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 0.0,
+       "tolerance_px": 160.0
+      },
+      {
+       "id": "LM3",
+       "name": "Bus stop shelter",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 0.0,
+       "tolerance_px": 160.0
+      },
+      {
+       "id": "LM5",
+       "name": "Walled yard",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 0.0,
+       "tolerance_px": 160.0
+      },
+      {
+       "id": "LM6",
+       "name": "Large lawn",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 0.0,
+       "tolerance_px": 160.0
+      },
+      {
+       "id": "LM7",
+       "name": "Tall sculptures",
+       "named": true,
+       "placed": true,
+       "how": "label",
+       "distance_px": 4.8,
+       "tolerance_px": 160.0
+      }
+     ],
+     "missing": [],
+     "misplaced": []
+    },
+    "map_text_lint": {
+     "ok": true,
+     "violations": []
+    },
+    "ground_names": {
+     "count": 6,
+     "names": [
+      "Long white-roofed building",
+      "Large car park",
+      "Bus stop shelter",
+      "Walled yard",
+      "Large lawn",
+      "Tall sculptures"
+     ]
+    },
+    "H_ways_checked": {
+     "ways": 37,
+     "context_outside_gstar": [
+      "e008"
+     ]
+    },
+    "l1_similarity_residual": {
+     "ok": true,
+     "samples": 964,
+     "walkway_rgb": [
+      192,
+      57,
+      43
+     ],
+     "method": "walkway-symbol-colour-2 (best F1 at r = 8 px among the commonest colours next to pi(E))",
+     "candidates": [
+      {
+       "rgb": [
+        192,
+        57,
+        43
+       ],
+       "recall": 1.0,
+       "precision": 0.978,
+       "f1": 0.989,
+       "pixels": 19727
+      },
+      {
+       "rgb": [
+        244,
+        196,
+        142
+       ],
+       "recall": 0.862,
+       "precision": 0.531,
+       "f1": 0.657,
+       "pixels": 90362
+      },
+      {
+       "rgb": [
+        205,
+        227,
+        164
+       ],
+       "recall": 0.306,
+       "precision": 0.006,
+       "f1": 0.012,
+       "pixels": 1284969
+      },
+      {
+       "rgb": [
+        197,
+        71,
+        53
+       ],
+       "recall": 1.0,
+       "precision": 0.978,
+       "f1": 0.989,
+       "pixels": 20732
+      },
+      {
+       "rgb": [
+        233,
+        168,
+        122
+       ],
+       "recall": 0.961,
+       "precision": 0.635,
+       "f1": 0.764,
+       "pixels": 83621
+      },
+      {
+       "rgb": [
+        215,
+        120,
+        88
+       ],
+       "recall": 0.974,
+       "precision": 0.972,
+       "f1": 0.973,
+       "pixels": 4165
+      },
+      {
+       "rgb": [
+        236,
+        229,
+        213
+       ],
+       "recall": 0.259,
+       "precision": 0.004,
+       "f1": 0.008,
+       "pixels": 1288033
+      },
+      {
+       "rgb": [
+        241,
+        187,
+        136
+       ],
+       "recall": 0.944,
+       "precision": 0.527,
+       "f1": 0.676,
+       "pixels": 94021
+      }
+     ],
+     "sidewalk_fill_rgb": [
+      244,
+      196,
+      142
+     ],
+     "dist_px_p50": 0.0,
+     "dist_px_p95": 1.4,
+     "p95_share_of_extent": 0.0009,
+     "limit_share": 0.02,
+     "similarity_fit": {
+      "scale": 1.0,
+      "rotation_deg": -0.002,
+      "rms_px": 0.7,
+      "rms_share_of_extent": 0.0004
+     }
+    },
+    "gate": [
+     "lambda_named_and_placed",
+     "map_text_lint",
+     "l1_similarity_residual"
+    ],
+    "ok": true,
+    "checked_utc": "2026-10-13T20:24:27.218753+00:00"
+   },
+   "map_checks_ok": true,
+   "review": "paper ladder L1 (Λ v3), re-accepted under the reviewer's G* rule: package checks all pass with G* = the component holding every landmark and exit (e008 is context); map checks pass: 6/6 Λ names placed, lint clean, similarity residual over the 37 ways of H p95 1.4 px = 0.09% of extent, fit scale 1.000 rotation -0.002 deg rms 0.7 px",
+   "reviewed_utc": "2026-10-13T20:24:36.895643+00:00"
+  }
+ ],
+ "calls": [
+  {
+   "call_id": "20261013T132932817Z_P-gen_c9a7bc",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T132932817Z_P-gen.json",
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 111782,
+   "tokens_out": 227649,
+   "thinking_tokens": 214588,
+   "latency_s": 2113.348,
+   "cost_usd_reported": 4.9679254,
+   "call_ok": true
+  },
+  {
+   "call_id": "20261013T151407562Z_P-gen_ea123d",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T151407562Z_P-gen.json",
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 113027,
+   "tokens_out": 232135,
+   "thinking_tokens": 211852,
+   "latency_s": 2133.143,
+   "cost_usd_reported": 5.0611002,
+   "call_ok": true
+  },
+  {
+   "call_id": "20261013T175721472Z_P-gen_d1652a",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T175721472Z_P-gen.json",
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 296993,
+   "tokens_out": 266834,
+   "thinking_tokens": 247802,
+   "latency_s": 2483.814,
+   "cost_usd_reported": 6.825919,
+   "call_ok": true
+  },
+  {
+   "call_id": "20261013T182422353Z_P-gen_6eaf8d",
+   "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T182422353Z_P-gen.json",
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "tokens_in": 123227,
+   "tokens_out": 230455,
+   "thinking_tokens": 213381,
+   "latency_s": 2064.619,
+   "cost_usd_reported": 5.056060199999999,
+   "call_ok": true
+  }
+ ],
+ "budget": {
+  "max_attempts": 5,
+  "used": 4,
+  "redos_not_counted_as_retries": [
+   3
+  ]
+ },
+ "ledger": {
+  "rows": [
+   {
+    "attempt": 1,
+    "kind": "drawing (first)",
+    "status": "superseded",
+    "package_dir": "truth/area_C/L1/gen/package",
+    "reason": "first attempt",
+    "superseded_reason": null,
+    "counts_as_retry": null,
+    "call_ok": true,
+    "call_error": null,
+    "tokens_in": 111782,
+    "tokens_out": 227649,
+    "thinking_tokens": 214588,
+    "latency_s": 2113.348,
+    "cost_usd_reported": 4.9679254
+   },
+   {
+    "attempt": 2,
+    "kind": "drawing",
+    "status": "superseded",
+    "package_dir": "truth/area_C/L1/gen/package_v2",
+    "reason": "regeneration decided by the user (Q20: 'No instructions; redo L1'): P-gen v2 (map text describes, never instructs) with package_v2 (local ground from street-level objects; WP7 probe access evidence: the raised platform is not walkable, the large paved area is walled off)",
+    "superseded_reason": null,
+    "counts_as_retry": null,
+    "call_ok": true,
+    "call_error": null,
+    "tokens_in": 113027,
+    "tokens_out": 232135,
+    "thinking_tokens": 211852,
+    "latency_s": 2133.143,
+    "cost_usd_reported": 5.0611002
+   },
+   {
+    "attempt": 3,
+    "kind": "redo: Λ v2",
+    "status": "superseded",
+    "package_dir": "truth/area_C/L1/gen/package_v3",
+    "reason": "paper-defined ladder (levels_def v6 PART 1) with the approved Lambda: regeneration (lead GO 2026-10-13)",
+    "superseded_reason": "redo: Λ v2 (spec change, not a retry): drawn from the Λ-v1 package; Λ changed to v2/v3 by user decisions on 2026-10-13 while the call was in flight; never accepted",
+    "counts_as_retry": false,
+    "call_ok": true,
+    "call_error": null,
+    "tokens_in": 296993,
+    "tokens_out": 266834,
+    "thinking_tokens": 247802,
+    "latency_s": 2483.814,
+    "cost_usd_reported": 6.825919
+   },
+   {
+    "attempt": 4,
+    "kind": "drawing",
+    "status": "accepted",
+    "package_dir": "truth/area_C/L1/gen/package_v4",
+    "reason": "paper ladder, Lambda v3 (lambda-rule-2, user decisions 2026-10-13): L1 drawing (redo after the Lambda change; spec change, not a retry)",
+    "superseded_reason": null,
+    "counts_as_retry": null,
+    "call_ok": true,
+    "call_error": null,
+    "tokens_in": 123227,
+    "tokens_out": 230455,
+    "thinking_tokens": 213381,
+    "latency_s": 2064.619,
+    "cost_usd_reported": 5.056060199999999
+   }
+  ],
+  "calls": 4,
+  "cost_usd_reported_total": 21.911,
+  "cost_unknown_for": [],
+  "latency_s_total": 8794.9,
+  "note": "cost_usd_reported is the CLI's own list-price estimate; the calls ran on the subscription login"
+ },
+ "outputs": {
+  "map_png": {
+   "path": "maps/area_C/L1/map.png",
+   "sha256": "0892f678599c596bf931bd03c8a49ded9ebf319b39cc5055848770cfc27b3f74"
+  },
+  "map_svg": {
+   "path": "maps/area_C/L1/map.svg",
+   "sha256": "d7151b7231e8220afe4d0a6e142b4aba291eabae9ffa36a47a02e2c7446b5d77"
+  },
+  "warp": {
+   "path": "truth/area_C/L1/warp.json",
+   "sha256": "23afb2c97b19d91762fb84fc735fe1b867976a1d31862f8f2399b40e25ee36ec"
+  },
+  "labels": {
+   "path": "truth/area_C/L1/labels.json",
+   "sha256": "a70666e92faa5591f6180c1b4efdc9eee791f3f1c750d4738b4adb57eb81c847"
+  },
+  "drawn_graph": {
+   "path": "truth/area_C/L1/drawn_graph.json",
+   "sha256": "5223a7cd38ddd291898e36a3ec13a4fde163465e229d2a33af3b8327c8654a31"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+# The repository root. Its folders: framework/ (the shared code: toolkit, agent core, evaluation package with the
+# evaluation-side warp, runner, plug-ins), harnesses/ (ours, baselines, reference bounds, the
+# skill library), analysis/ (each harness's evaluation tools), configs/ (schemas, requirement files, the machine
+# profile example, the Isaac image), data/ (robots, assets, maps, areas, truth), docs/, scripts/ and tests/ (the tests
+# of the shared code and data). Each package keeps its own tests/ (START_HERE.md, "Layout").
+#
+# The root is a uv workspace (no package of its own): every framework package and every active harness is a member,
+# installed editable from this checkout by `uv sync --all-packages` (scripts/setup.sh); uv.lock pins the whole
+# environment. A new harness is added to `members` below.
+[tool.uv.workspace]
+members = ["framework/toolkit", "framework/agent", "framework/eval", "framework/runner",
+           "harnesses/ours/mip_nav",
+           "harnesses/reference/oracle_route", "harnesses/reference/random_walk",
+           "harnesses/reference/ideal_reader"]
+
+[tool.uv.sources]
+map2world-toolkit = {workspace = true}
+map2world-agent = {workspace = true}
+map2world-eval = {workspace = true}
+map2world-runner = {workspace = true}
+mip_nav = {workspace = true}
+oracle_route = {workspace = true}
+random_walk = {workspace = true}
+ideal_reader = {workspace = true}
+
+# What the offline suites and the evaluation tools need on top of the members (configs/requirements/requirements.txt
+# says why each is there); `uv sync` installs the group by default.
+[dependency-groups]
+# opencv-python-headless: framework/plugins' yolo_world tests read cv2; never opencv-python next to it (the plug-in
+# refuses to load when any other distribution provides cv2).
+dev = ["pytest>=7", "matplotlib>=3.7", "shapely>=2.0", "networkx>=3.0", "pyyaml>=6", "usd-core>=25.5",
+       "opencv-python-headless>=5.0.0.93"]
+
+# Every offline suite in one pytest process (the root conftest.py; scripts/run_suites.sh). The importlib import mode
+# lets suites hold test files of the same name (each harness's test_command_contract.py).
+[tool.pytest.ini_options]
+testpaths = ["framework/toolkit/tests", "framework/agent/tests", "harnesses/ours/mip_nav/tests",
+             "harnesses/reference/oracle_route/tests", "harnesses/reference/random_walk/tests",
+             "harnesses/reference/ideal_reader/tests",
+             "framework/eval/tests", "framework/runner/tests",
+             "framework/plugins/tests", "tests"]
+addopts = "--import-mode=importlib -m 'not gpu'"
+markers = [
+    "gpu: needs Isaac Sim and the GPU (never run by default)",
+    "needs_held_out_data: requires sealed test areas, held-out scenes, omitted corpus/records/scripts, or un-scrubbed area_C hashes",
+    "needs_omitted_baseline: requires omitted baseline harnesses/baselines/mapgpt",
+    "needs_model_cli: requires the pinned Claude CLI 2.1.339 or Codex CLI 0.172.0",
+    "needs_git_checkout: requires git history metadata (.git)",
+]
+
+# The root's explicit marker: mapnav_eval takes the nearest folder above its src folder whose pyproject.toml holds this
+# table as the repository root (mapnav_eval.paths.repo_root; MAPNAV_REPO overrides it). Keep the table here only.
+[tool.mapnav]
+repository-root = true

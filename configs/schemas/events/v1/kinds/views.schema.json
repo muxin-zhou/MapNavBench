@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/views.schema.json",
+  "title": "mapnav.events/1 views",
+  "description": "The pictures a stop or a model turn is about: one capture's views, with the capture's relative odometry.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "views"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trigger",
+        "observation_id",
+        "odom",
+        "views"
+      ],
+      "properties": {
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observation_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "odom": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/odom"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "views": {
+          "type": "array",
+          "items": {
+            "$ref": "../envelope.schema.json#/definitions/view"
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

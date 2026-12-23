@@ -1,0 +1,23 @@
+[project]
+name = "mip_nav"
+version = "0.9.4"
+description = "MIP's own code on the map ladder: one frontier model calling observe and step over MIP's MCP bridge"
+requires-python = ">=3.10"
+dependencies = ["map2world-agent", "map2world-toolkit", "map2world-eval", "numpy>=1.24", "pillow==12.3.0"]
+
+# the runner finds a harness by this group (mapnav_runner.designs; mapnav_eval.extensions)
+[project.entry-points."map2world.harnesses"]
+mip_nav = "mip_nav"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mip_nav = ["mip_code/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

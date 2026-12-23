@@ -1,0 +1,22 @@
+[project]
+name = "map2world-runner"
+dynamic = ["version"]
+description = "One launcher for every harness (./mapnav): inputs, the simulator server, the start check, the watchdog, the scorer, the report."
+requires-python = ">=3.10"
+dependencies = ["map2world-agent", "map2world-toolkit", "map2world-eval[score]", "numpy>=1.24", "scipy>=1.10"]
+
+[project.scripts]
+mapnav = "mapnav_runner.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "mapnav_runner.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

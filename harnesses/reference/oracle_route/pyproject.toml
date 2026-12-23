@@ -1,0 +1,20 @@
+[project]
+name = "oracle_route"
+version = "0.1.1"
+description = "Reference upper bound: the true route and pose through the labelled oracle channel, walked by the shared point controller"
+requires-python = ">=3.10"
+dependencies = ["map2world-agent", "map2world-toolkit", "map2world-eval", "pillow==12.3.0"]
+
+# the runner finds a harness by this group (mapnav_runner.designs; mapnav_eval.extensions)
+[project.entry-points."map2world.harnesses"]
+oracle_route = "oracle_route"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,29 @@
+{
+ "attempt": 3,
+ "reason": "paper-defined ladder (levels_def v6 PART 1) with the approved Lambda: regeneration (lead GO 2026-10-13)",
+ "created_utc": "2026-10-13T18:38:45.298038+00:00",
+ "package_dir": "truth/area_C/L1/gen/package_v3",
+ "check_waiver": "H_connected fails in G* itself: WP4 gt_graph.json (sha 6adfd61d) holds an isolated 18.8 m walkway e008 between the dead ends E00 and E01 that no other way joins; H = G* keeps it as it is. All 8 landmarks lie in one component and every other package check passes.",
+ "call_id": "20261013T175721472Z_P-gen_d1652a",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T175721472Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 296993,
+ "tokens_out": 266834,
+ "thinking_tokens": 247802,
+ "latency_s": 2483.814,
+ "cost_usd_reported": 6.825919,
+ "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+ "rendered_prompt_sha256": "0f06ad05dc1cdf462650933458f1c5ffe78737be583d4a2fa40b982f3951d724",
+ "status": "superseded",
+ "problems": [
+  "parse_response(P-gen) failed: ResponseError: P-gen: no JSON object in the reply matches the response schema (8 found; errors of the last one): (top): 'labels' is a required property; (top): {'text': 'White sculptures', 'kind': 'place', 'anchor_px': [1438, 1331], 'object_ids': ['L03', 'L04'], 'feature_ids': ['L03', 'L04'], 'basis': 'metadata'} is not valid under any of the given schemas",
+  "no svg found",
+  "no json block found"
+ ],
+ "superseded_reason": "redo: Λ v2 (spec change, not a retry): drawn from the Λ-v1 package; Λ changed to v2/v3 by user decisions on 2026-10-13 while the call was in flight; never accepted",
+ "counts_as_retry": false,
+ "reviewed_utc": "2026-10-13T18:38:50.531836+00:00"
+}

@@ -1,0 +1,6382 @@
+{
+ "schema": "hmrd.body_step_record/1",
+ "identity": {
+  "body": "go2",
+  "backend": "isaac_go2",
+  "isaacsim": "5.1.0.0",
+  "harness_version": "0.2.15",
+  "robot_usd": "/home/user/navverse/hm2/isaac_assets/go2/go2.usd",
+  "robot_usd_sha256": "ba171c972b987d8c8fb7157ccad2ba9c0c1fed105755d2d8af46bef96cc11c6d",
+  "robot_mass_kg": 15.02,
+  "policy": "/home/user/navverse/hm2/human-map-2/assets/policies/go2_upright_curb_isaaclab/model_2298.pt",
+  "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+  "physics_dt": 0.005,
+  "decimation": 4
+ },
+ "rule": "the highest tested height at which every trial at that height and at every lower tested height succeeded; a trial succeeds when the walk ends 'done' with the base at least 0.8 m past the edge over ground within 0.03 m of the target level",
+ "course": {
+  "usda": "probe_course.usda",
+  "usda_sha256": "bd1fa22c222091eeb732f1d0662d7f45c03d79b332c0231093723cdcce0d444f",
+  "heights_m": [
+   0.06,
+   0.08,
+   0.1,
+   0.12,
+   0.14,
+   0.16,
+   0.18,
+   0.2,
+   0.22,
+   0.24,
+   0.26
+  ],
+  "platform_x_m": [
+   2.0,
+   6.0
+  ],
+  "platform_width_m": 2.5,
+  "past_edge_m": 1.5,
+  "trial_starts": [
+   [
+    1.2,
+    -5.0
+   ],
+   [
+    1.2,
+    0.0
+   ],
+   [
+    1.2,
+    5.0
+   ],
+   [
+    1.5,
+    -5.0
+   ],
+   [
+    1.5,
+    0.0
+   ],
+   [
+    1.5,
+    5.0
+   ],
+   [
+    1.8,
+    -5.0
+   ],
+   [
+    1.8,
+    0.0
+   ],
+   [
+    1.8,
+    5.0
+   ]
+  ]
+ },
+ "executor": {
+  "safety_enabled": false,
+  "odometry_noise": false,
+  "walk_speed_m_s": 0.6,
+  "fell_height_frac": 0.6,
+  "fell_tilt_deg": 45.0,
+  "nominal_base_height_m": 0.31
+ },
+ "trials": [
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.518,
+    "y": 4.65,
+    "z": 0.355,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.518,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.542,
+    "y": 4.889,
+    "z": 0.355,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.542,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.544,
+    "y": 5.13,
+    "z": 0.356,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.544,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.496,
+    "y": 4.593,
+    "z": 0.359,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.496,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.524,
+    "y": 4.864,
+    "z": 0.359,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.524,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 5.14,
+    "z": 0.36,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.511,
+    "y": 4.568,
+    "z": 0.365,
+    "base_h": 0.305
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.511,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.529,
+    "y": 4.872,
+    "z": 0.363,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.529,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.06,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.538,
+    "y": 5.198,
+    "z": 0.367,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.06,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.06
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.517,
+    "y": 4.651,
+    "z": 0.306,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.06
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.538,
+    "y": 4.892,
+    "z": 0.306,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.06
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 5.135,
+    "z": 0.306,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.06
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.514,
+    "y": 4.616,
+    "z": 0.305,
+    "base_h": 0.305
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.06
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.53,
+    "y": 4.878,
+    "z": 0.305,
+    "base_h": 0.305
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.53,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.06
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.527,
+    "y": 5.151,
+    "z": 0.304,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.527,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 5.0,
+    "yaw_deg": -5.0,
+    "z": 0.06
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.515,
+    "y": 4.571,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.515,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 5.0,
+    "yaw_deg": 0.0,
+    "z": 0.06
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.534,
+    "y": 4.872,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.534,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.06,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 5.0,
+    "yaw_deg": 5.0,
+    "z": 0.06
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 5.165,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.514,
+    "y": 9.662,
+    "z": 0.376,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 9.891,
+    "z": 0.375,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.538,
+    "y": 10.121,
+    "z": 0.375,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.49,
+    "y": 9.611,
+    "z": 0.379,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.49,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 9.858,
+    "z": 0.38,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.516,
+    "y": 10.156,
+    "z": 0.379,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.516,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.503,
+    "y": 9.573,
+    "z": 0.375,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.503,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.531,
+    "y": 9.87,
+    "z": 0.387,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.08,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.524,
+    "y": 10.232,
+    "z": 0.379,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.08,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.524,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.08
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.517,
+    "y": 9.649,
+    "z": 0.306,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.08
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.539,
+    "y": 9.896,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.539,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.08
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 10.139,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.08
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.511,
+    "y": 9.627,
+    "z": 0.304,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.511,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.08
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 9.899,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.08
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.519,
+    "y": 10.164,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.519,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 10.0,
+    "yaw_deg": -5.0,
+    "z": 0.08
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.515,
+    "y": 9.578,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.515,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 10.0,
+    "yaw_deg": 0.0,
+    "z": 0.08
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.537,
+    "y": 9.874,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.537,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.08,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 10.0,
+    "yaw_deg": 5.0,
+    "z": 0.08
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.527,
+    "y": 10.168,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.527,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.511,
+    "y": 14.645,
+    "z": 0.4,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.511,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.541,
+    "y": 14.885,
+    "z": 0.396,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.541,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.544,
+    "y": 15.115,
+    "z": 0.395,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.544,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.494,
+    "y": 14.571,
+    "z": 0.399,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.494,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 14.859,
+    "z": 0.398,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.524,
+    "y": 15.123,
+    "z": 0.399,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.524,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.515,
+    "y": 14.559,
+    "z": 0.406,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.515,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.535,
+    "y": 14.855,
+    "z": 0.404,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.1,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.54,
+    "y": 15.193,
+    "z": 0.395,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.1,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.1
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.519,
+    "y": 14.706,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.519,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.1
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.534,
+    "y": 14.888,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.534,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.1
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.541,
+    "y": 15.142,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.541,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.1
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.514,
+    "y": 14.623,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.1
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 14.898,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.1
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.543,
+    "y": 15.157,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.543,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 15.0,
+    "yaw_deg": -5.0,
+    "z": 0.1
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.501,
+    "y": 14.577,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.501,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 15.0,
+    "yaw_deg": 0.0,
+    "z": 0.1
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.54,
+    "y": 14.875,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.1,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 15.0,
+    "yaw_deg": 5.0,
+    "z": 0.1
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.538,
+    "y": 15.167,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.509,
+    "y": 19.656,
+    "z": 0.416,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.509,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.533,
+    "y": 19.855,
+    "z": 0.418,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.537,
+    "y": 20.115,
+    "z": 0.415,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.537,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.514,
+    "y": 19.58,
+    "z": 0.416,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.538,
+    "y": 19.865,
+    "z": 0.416,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.537,
+    "y": 20.126,
+    "z": 0.416,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.537,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.51,
+    "y": 19.539,
+    "z": 0.427,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.51,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.536,
+    "y": 19.902,
+    "z": 0.418,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.12,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.536,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.12,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.238,
+    "y": 20.057,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.28,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.28,
+      "x": 2.011,
+      "y": 20.1054,
+      "z": 0.3041,
+      "yaw_deg": 1.961,
+      "roll_deg": 2.3,
+      "pitch_deg": 4.73,
+      "base_h": 0.1841,
+      "cam_h": 0.1556
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.28,
+      "x": 1.2608,
+      "y": 20.0606,
+      "z": 0.4,
+      "yaw_deg": 3.303,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.762,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.12
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.514,
+    "y": 19.661,
+    "z": 0.305,
+    "base_h": 0.305
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.12
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.537,
+    "y": 19.899,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.537,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.12
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.531,
+    "y": 20.149,
+    "z": 0.305,
+    "base_h": 0.305
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.12
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.502,
+    "y": 19.598,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.502,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.12
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.526,
+    "y": 19.892,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.526,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.12
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 20.139,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 20.0,
+    "yaw_deg": -5.0,
+    "z": 0.12
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.52,
+    "y": 19.576,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.52,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 20.0,
+    "yaw_deg": 0.0,
+    "z": 0.12
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 19.886,
+    "z": 0.297,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.12,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 20.0,
+    "yaw_deg": 5.0,
+    "z": 0.12
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 20.181,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.513,
+    "y": 24.653,
+    "z": 0.437,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.513,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.531,
+    "y": 25.015,
+    "z": 0.44,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 25.233,
+    "z": 0.443,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.509,
+    "y": 24.535,
+    "z": 0.436,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.509,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.536,
+    "y": 24.847,
+    "z": 0.436,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.536,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 25.11,
+    "z": 0.437,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.5,
+    "y": 24.549,
+    "z": 0.44,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.14,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.5,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 24.966,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.32,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.32,
+      "x": 2.0023,
+      "y": 24.9375,
+      "z": 0.3156,
+      "yaw_deg": -2.221,
+      "roll_deg": 4.07,
+      "pitch_deg": -5.91,
+      "base_h": 0.1756,
+      "cam_h": 0.2111
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.32,
+      "x": 1.2625,
+      "y": 24.9671,
+      "z": 0.4,
+      "yaw_deg": -1.709,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.14,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 25.057,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.28,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.28,
+      "x": 2.0002,
+      "y": 25.088,
+      "z": 0.3076,
+      "yaw_deg": 0.31,
+      "roll_deg": 4.74,
+      "pitch_deg": 8.17,
+      "base_h": 0.1676,
+      "cam_h": 0.1186
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.28,
+      "x": 1.2623,
+      "y": 25.0603,
+      "z": 0.4,
+      "yaw_deg": 3.299,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.14
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.52,
+    "y": 24.659,
+    "z": 0.303,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.52,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.14
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 24.893,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.14
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.531,
+    "y": 25.148,
+    "z": 0.297,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.14
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.518,
+    "y": 24.617,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.518,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.14
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.536,
+    "y": 24.927,
+    "z": 0.297,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.536,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.14
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.521,
+    "y": 25.16,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.521,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 25.0,
+    "yaw_deg": -5.0,
+    "z": 0.14
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.515,
+    "y": 24.593,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.515,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 25.0,
+    "yaw_deg": 0.0,
+    "z": 0.14
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.54,
+    "y": 24.909,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.14,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 25.0,
+    "yaw_deg": 5.0,
+    "z": 0.14
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.539,
+    "y": 25.222,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.539,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.515,
+    "y": 29.674,
+    "z": 0.461,
+    "base_h": 0.301
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.515,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.532,
+    "y": 29.867,
+    "z": 0.459,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.524,
+    "y": 30.237,
+    "z": 0.459,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.524,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 0.944,
+    "y": 29.942,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.82,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.82,
+      "x": 2.0045,
+      "y": 29.7822,
+      "z": 0.336,
+      "yaw_deg": -9.826,
+      "roll_deg": -1.49,
+      "pitch_deg": -4.31,
+      "base_h": 0.176,
+      "cam_h": 0.202
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.82,
+      "x": 0.9632,
+      "y": 29.9442,
+      "z": 0.4,
+      "yaw_deg": -6.25,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.056,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.54,
+    "y": 29.842,
+    "z": 0.456,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.537,
+    "y": 30.119,
+    "z": 0.456,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.537,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.514,
+    "y": 29.543,
+    "z": 0.467,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.16,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.514,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.237,
+    "y": 29.967,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.34,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.34,
+      "x": 2.0015,
+      "y": 29.9378,
+      "z": 0.3221,
+      "yaw_deg": -2.389,
+      "roll_deg": 5.24,
+      "pitch_deg": -7.74,
+      "base_h": 0.1621,
+      "cam_h": 0.2086
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.34,
+      "x": 1.261,
+      "y": 29.9676,
+      "z": 0.4,
+      "yaw_deg": -1.718,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.763,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.16,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.235,
+    "y": 30.061,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.38,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.38,
+      "x": 2.0045,
+      "y": 30.104,
+      "z": 0.3356,
+      "yaw_deg": 3.007,
+      "roll_deg": 4.13,
+      "pitch_deg": -9.19,
+      "base_h": 0.1756,
+      "cam_h": 0.2306
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.38,
+      "x": 1.2593,
+      "y": 30.0642,
+      "z": 0.4,
+      "yaw_deg": 3.23,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.765,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.16
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.53,
+    "y": 29.705,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.53,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.16
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.539,
+    "y": 29.957,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.539,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.16
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.536,
+    "y": 30.23,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.536,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.16
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.523,
+    "y": 29.673,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.523,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.16
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.534,
+    "y": 29.921,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.534,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.16
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.53,
+    "y": 30.197,
+    "z": 0.304,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.53,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 30.0,
+    "yaw_deg": -5.0,
+    "z": 0.16
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.512,
+    "y": 29.612,
+    "z": 0.304,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.512,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 30.0,
+    "yaw_deg": 0.0,
+    "z": 0.16
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.542,
+    "y": 29.896,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.542,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.16,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 30.0,
+    "yaw_deg": 5.0,
+    "z": 0.16
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.541,
+    "y": 30.188,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.541,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.508,
+    "y": 34.582,
+    "z": 0.481,
+    "base_h": 0.301
+   },
+   "ground_under_m": 0.18,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.508,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.534,
+    "y": 34.91,
+    "z": 0.483,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.18,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.534,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.238,
+    "y": 35.024,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.38,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.38,
+      "x": 2.0001,
+      "y": 35.1277,
+      "z": 0.3518,
+      "yaw_deg": 5.198,
+      "roll_deg": 1.38,
+      "pitch_deg": -11.91,
+      "base_h": 0.1718,
+      "cam_h": 0.243
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.38,
+      "x": 1.2631,
+      "y": 35.0273,
+      "z": 0.4,
+      "yaw_deg": 3.674,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.762,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 0.945,
+    "y": 34.941,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.9,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.9,
+      "x": 2.0011,
+      "y": 34.7782,
+      "z": 0.3596,
+      "yaw_deg": -9.424,
+      "roll_deg": -2.87,
+      "pitch_deg": -7.16,
+      "base_h": 0.1796,
+      "cam_h": 0.2226
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.9,
+      "x": 0.9647,
+      "y": 34.9438,
+      "z": 0.4,
+      "yaw_deg": -6.165,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.055,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.53,
+    "y": 34.847,
+    "z": 0.477,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.18,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.53,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.538,
+    "y": 35.113,
+    "z": 0.477,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.18,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.234,
+    "y": 34.874,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.4,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.4,
+      "x": 2.0018,
+      "y": 34.7743,
+      "z": 0.3622,
+      "yaw_deg": -6.515,
+      "roll_deg": 4.84,
+      "pitch_deg": -12.22,
+      "base_h": 0.1822,
+      "cam_h": 0.2552
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.4,
+      "x": 1.2547,
+      "y": 34.8743,
+      "z": 0.4,
+      "yaw_deg": -6.781,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.766,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.237,
+    "y": 34.968,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.4,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.4,
+      "x": 2.006,
+      "y": 34.9392,
+      "z": 0.3415,
+      "yaw_deg": -1.761,
+      "roll_deg": 5.56,
+      "pitch_deg": -11.26,
+      "base_h": 0.1615,
+      "cam_h": 0.2288
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.4,
+      "x": 1.2618,
+      "y": 34.9689,
+      "z": 0.4,
+      "yaw_deg": -1.781,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.763,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.18,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.236,
+    "y": 35.059,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.42,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.42,
+      "x": 2.0019,
+      "y": 35.0864,
+      "z": 0.3165,
+      "yaw_deg": 2.492,
+      "roll_deg": 4.48,
+      "pitch_deg": -5.86,
+      "base_h": 0.1365,
+      "cam_h": 0.1718
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.42,
+      "x": 1.2612,
+      "y": 35.0615,
+      "z": 0.4,
+      "yaw_deg": 3.206,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.764,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.18
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.522,
+    "y": 34.691,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.522,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.18
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.546,
+    "y": 34.922,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.546,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.18
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.516,
+    "y": 35.128,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.516,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.18
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.52,
+    "y": 34.657,
+    "z": 0.303,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.52,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.18
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.531,
+    "y": 34.925,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.18
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.532,
+    "y": 35.177,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.532,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 35.0,
+    "yaw_deg": -5.0,
+    "z": 0.18
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.524,
+    "y": 34.612,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.524,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 35.0,
+    "yaw_deg": 0.0,
+    "z": 0.18
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.539,
+    "y": 34.893,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.539,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.18,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 35.0,
+    "yaw_deg": 5.0,
+    "z": 0.18
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.54,
+    "y": 35.204,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.512,
+    "y": 39.594,
+    "z": 0.506,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.2,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.512,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.53,
+    "y": 39.874,
+    "z": 0.502,
+    "base_h": 0.302
+   },
+   "ground_under_m": 0.2,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.53,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.238,
+    "y": 40.025,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.4,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.4,
+      "x": 2.0034,
+      "y": 40.128,
+      "z": 0.3695,
+      "yaw_deg": 4.585,
+      "roll_deg": 0.8,
+      "pitch_deg": -12.29,
+      "base_h": 0.1695,
+      "cam_h": 0.243
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.4,
+      "x": 1.2633,
+      "y": 40.0273,
+      "z": 0.4,
+      "yaw_deg": 3.593,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.762,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.514,
+    "y": 39.886,
+    "z": 0.308,
+    "base_h": 0.308
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.0,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.0,
+      "x": 2.0025,
+      "y": 39.7812,
+      "z": 0.3761,
+      "yaw_deg": -7.726,
+      "roll_deg": -6.65,
+      "pitch_deg": -6.59,
+      "base_h": 0.1761,
+      "cam_h": 0.2157
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.0,
+      "x": 1.5493,
+      "y": 39.8797,
+      "z": 0.4,
+      "yaw_deg": -6.888,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.486,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.527,
+    "y": 39.904,
+    "z": 0.5,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.2,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.527,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 0.959,
+    "y": 40.022,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.8,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.8,
+      "x": 2.0004,
+      "y": 40.0807,
+      "z": 0.372,
+      "yaw_deg": 1.825,
+      "roll_deg": -5.81,
+      "pitch_deg": -9.06,
+      "base_h": 0.172,
+      "cam_h": 0.2263
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.8,
+      "x": 0.9777,
+      "y": 40.0284,
+      "z": 0.4,
+      "yaw_deg": 3.834,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.041,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.235,
+    "y": 39.876,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.46,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.46,
+      "x": 2.0023,
+      "y": 39.7722,
+      "z": 0.3763,
+      "yaw_deg": -6.785,
+      "roll_deg": 4.63,
+      "pitch_deg": -14.46,
+      "base_h": 0.1763,
+      "cam_h": 0.2624
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.46,
+      "x": 1.2558,
+      "y": 39.8755,
+      "z": 0.4,
+      "yaw_deg": -6.748,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.765,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.235,
+    "y": 39.97,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.44,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.44,
+      "x": 2.0033,
+      "y": 39.9484,
+      "z": 0.3768,
+      "yaw_deg": -1.589,
+      "roll_deg": 3.87,
+      "pitch_deg": -14.44,
+      "base_h": 0.1768,
+      "cam_h": 0.2628
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.44,
+      "x": 1.2609,
+      "y": 39.9706,
+      "z": 0.4,
+      "yaw_deg": -1.789,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.765,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.2,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.236,
+    "y": 40.057,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.5,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.5,
+      "x": 2.0031,
+      "y": 40.1049,
+      "z": 0.3702,
+      "yaw_deg": 3.338,
+      "roll_deg": 3.78,
+      "pitch_deg": -13.75,
+      "base_h": 0.1702,
+      "cam_h": 0.2523
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.5,
+      "x": 1.2613,
+      "y": 40.0592,
+      "z": 0.4,
+      "yaw_deg": 3.286,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.764,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.2
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.517,
+    "y": 39.699,
+    "z": 0.297,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.2
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 39.926,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.2
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.538,
+    "y": 40.192,
+    "z": 0.307,
+    "base_h": 0.307
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.538,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.2
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.521,
+    "y": 39.666,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.521,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.2
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.544,
+    "y": 39.939,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.544,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.2
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 40.176,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 40.0,
+    "yaw_deg": -5.0,
+    "z": 0.2
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.517,
+    "y": 39.643,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 40.0,
+    "yaw_deg": 0.0,
+    "z": 0.2
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.533,
+    "y": 39.848,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.533,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.2,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 40.0,
+    "yaw_deg": 5.0,
+    "z": 0.2
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.527,
+    "y": 40.168,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.527,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 3.519,
+    "y": 44.674,
+    "z": 0.528,
+    "base_h": 0.308
+   },
+   "ground_under_m": 0.22,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.519,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.24,
+    "y": 44.985,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.44,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.44,
+      "x": 2.0007,
+      "y": 45.0117,
+      "z": 0.4041,
+      "yaw_deg": -1.963,
+      "roll_deg": 2.34,
+      "pitch_deg": -16.32,
+      "base_h": 0.1841,
+      "cam_h": 0.2811
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.44,
+      "x": 1.267,
+      "y": 44.9851,
+      "z": 0.4,
+      "yaw_deg": -1.204,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.76,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 45.025,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.44,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.44,
+      "x": 2.0036,
+      "y": 45.1464,
+      "z": 0.3808,
+      "yaw_deg": 4.254,
+      "roll_deg": 0.26,
+      "pitch_deg": -12.78,
+      "base_h": 0.1608,
+      "cam_h": 0.2371
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.44,
+      "x": 1.2657,
+      "y": 45.0276,
+      "z": 0.4,
+      "yaw_deg": 3.797,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.517,
+    "y": 44.648,
+    "z": 0.526,
+    "base_h": 0.306
+   },
+   "ground_under_m": 0.22,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.512,
+    "y": 44.978,
+    "z": 0.309,
+    "base_h": 0.309
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.02,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.02,
+      "x": 2.0033,
+      "y": 44.9357,
+      "z": 0.3981,
+      "yaw_deg": -1.657,
+      "roll_deg": -2.7,
+      "pitch_deg": -12.37,
+      "base_h": 0.1781,
+      "cam_h": 0.252
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.02,
+      "x": 1.5558,
+      "y": 44.9745,
+      "z": 0.4,
+      "yaw_deg": -2.007,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.488,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.503,
+    "y": 45.072,
+    "z": 0.308,
+    "base_h": 0.308
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.0,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.0,
+      "x": 2.0087,
+      "y": 45.0846,
+      "z": 0.396,
+      "yaw_deg": 3.267,
+      "roll_deg": -4.15,
+      "pitch_deg": -10.65,
+      "base_h": 0.176,
+      "cam_h": 0.2398
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.0,
+      "x": 1.5488,
+      "y": 45.0703,
+      "z": 0.4,
+      "yaw_deg": 3.348,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.497,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.233,
+    "y": 44.875,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.54,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.54,
+      "x": 2.0054,
+      "y": 44.7717,
+      "z": 0.3978,
+      "yaw_deg": -7.258,
+      "roll_deg": 4.58,
+      "pitch_deg": -17.42,
+      "base_h": 0.1778,
+      "cam_h": 0.2811
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.54,
+      "x": 1.2543,
+      "y": 44.8749,
+      "z": 0.4,
+      "yaw_deg": -6.789,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.767,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.235,
+    "y": 44.97,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.58,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.58,
+      "x": 2.0062,
+      "y": 44.9341,
+      "z": 0.3935,
+      "yaw_deg": -2.15,
+      "roll_deg": 5.07,
+      "pitch_deg": -18.26,
+      "base_h": 0.1735,
+      "cam_h": 0.2816
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.58,
+      "x": 1.2616,
+      "y": 44.9693,
+      "z": 0.4,
+      "yaw_deg": -1.733,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.765,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.22,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.233,
+    "y": 45.059,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.52,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.52,
+      "x": 2.0015,
+      "y": 45.1145,
+      "z": 0.3745,
+      "yaw_deg": 3.516,
+      "roll_deg": 3.63,
+      "pitch_deg": -13.32,
+      "base_h": 0.1545,
+      "cam_h": 0.2339
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.52,
+      "x": 1.2599,
+      "y": 45.0612,
+      "z": 0.4,
+      "yaw_deg": 3.241,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.767,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.22
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.518,
+    "y": 44.696,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.518,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.22
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.545,
+    "y": 44.945,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.545,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.22
+   },
+   "walk_m": 2.7,
+   "ending": "done",
+   "end": {
+    "x": 7.542,
+    "y": 45.151,
+    "z": 0.295,
+    "base_h": 0.295
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.542,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.22
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.517,
+    "y": 44.634,
+    "z": 0.298,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.517,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.22
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.531,
+    "y": 44.892,
+    "z": 0.297,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.22
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.529,
+    "y": 45.144,
+    "z": 0.303,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.529,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 45.0,
+    "yaw_deg": -5.0,
+    "z": 0.22
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.52,
+    "y": 44.628,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.52,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 45.0,
+    "yaw_deg": 0.0,
+    "z": 0.22
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.54,
+    "y": 44.878,
+    "z": 0.296,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.54,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.22,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 45.0,
+    "yaw_deg": 5.0,
+    "z": 0.22
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 7.528,
+    "y": 45.185,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.528,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 49.945,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.9,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.9,
+      "x": 2.1728,
+      "y": 49.8844,
+      "z": 0.4255,
+      "yaw_deg": -7.5,
+      "roll_deg": 13.7,
+      "pitch_deg": -14.41,
+      "base_h": 0.1855,
+      "cam_h": 0.2714
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.9,
+      "x": 1.2636,
+      "y": 49.9432,
+      "z": 0.4,
+      "yaw_deg": -6.252,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 49.986,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.5,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.5,
+      "x": 2.0002,
+      "y": 49.979,
+      "z": 0.4127,
+      "yaw_deg": -1.95,
+      "roll_deg": 4.69,
+      "pitch_deg": -16.98,
+      "base_h": 0.1727,
+      "cam_h": 0.2734
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.5,
+      "x": 1.266,
+      "y": 49.9849,
+      "z": 0.4,
+      "yaw_deg": -1.384,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.239,
+    "y": 50.026,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.5,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.5,
+      "x": 2.0065,
+      "y": 50.1339,
+      "z": 0.3977,
+      "yaw_deg": 3.465,
+      "roll_deg": 0.13,
+      "pitch_deg": -15.25,
+      "base_h": 0.1577,
+      "cam_h": 0.2485
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.5,
+      "x": 1.2659,
+      "y": 50.0277,
+      "z": 0.4,
+      "yaw_deg": 3.866,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.761,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.503,
+    "y": 49.521,
+    "z": 0.536,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.24,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.503,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 3.535,
+    "y": 49.748,
+    "z": 0.544,
+    "base_h": 0.304
+   },
+   "ground_under_m": 0.24,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.496,
+    "y": 50.077,
+    "z": 0.308,
+    "base_h": 0.308
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.0,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.0,
+      "x": 2.0002,
+      "y": 50.0587,
+      "z": 0.4198,
+      "yaw_deg": 2.894,
+      "roll_deg": -1.84,
+      "pitch_deg": -12.16,
+      "base_h": 0.1798,
+      "cam_h": 0.2525
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.0,
+      "x": 1.5476,
+      "y": 50.0708,
+      "z": 0.4,
+      "yaw_deg": 3.242,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.504,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.446,
+    "y": 49.124,
+    "z": 0.533,
+    "base_h": 0.293
+   },
+   "ground_under_m": 0.24,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.446,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.236,
+    "y": 49.967,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.74,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.74,
+      "x": 2.0038,
+      "y": 49.9248,
+      "z": 0.4127,
+      "yaw_deg": -3.147,
+      "roll_deg": 5.25,
+      "pitch_deg": -20.3,
+      "base_h": 0.1727,
+      "cam_h": 0.2923
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.74,
+      "x": 1.2632,
+      "y": 49.9663,
+      "z": 0.4,
+      "yaw_deg": -1.743,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.764,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.24,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.231,
+    "y": 50.059,
+    "z": 0.3,
+    "base_h": 0.3
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.68,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.68,
+      "x": 2.0042,
+      "y": 50.0949,
+      "z": 0.4158,
+      "yaw_deg": 1.708,
+      "roll_deg": 2.46,
+      "pitch_deg": -18.36,
+      "base_h": 0.1758,
+      "cam_h": 0.2845
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.68,
+      "x": 1.2583,
+      "y": 50.0608,
+      "z": 0.4,
+      "yaw_deg": 3.287,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.769,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.24
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.261,
+    "y": 49.934,
+    "z": 0.537,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.46,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.46,
+      "x": 5.9848,
+      "y": 49.8788,
+      "z": 0.4187,
+      "yaw_deg": -7.605,
+      "roll_deg": -10.05,
+      "pitch_deg": 11.28,
+      "base_h": 0.1787,
+      "cam_h": 0.3512
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.46,
+      "x": 5.2766,
+      "y": 49.9427,
+      "z": 0.64,
+      "yaw_deg": -6.198,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.739,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.24
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.271,
+    "y": 49.975,
+    "z": 0.536,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.38,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.38,
+      "x": 5.9696,
+      "y": 49.9496,
+      "z": 0.4242,
+      "yaw_deg": -0.606,
+      "roll_deg": 8.21,
+      "pitch_deg": 10.67,
+      "base_h": 0.1842,
+      "cam_h": 0.3604
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.38,
+      "x": 5.2856,
+      "y": 49.983,
+      "z": 0.64,
+      "yaw_deg": -1.308,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.729,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.24
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.267,
+    "y": 50.018,
+    "z": 0.536,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.4,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.4,
+      "x": 5.9711,
+      "y": 50.0668,
+      "z": 0.4252,
+      "yaw_deg": 4.233,
+      "roll_deg": 9.08,
+      "pitch_deg": 9.33,
+      "base_h": 0.1852,
+      "cam_h": 0.3693
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.4,
+      "x": 5.2776,
+      "y": 50.0258,
+      "z": 0.64,
+      "yaw_deg": 3.806,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.733,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.24
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.509,
+    "y": 49.673,
+    "z": 0.294,
+    "base_h": 0.294
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.509,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.24
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 49.868,
+    "z": 0.308,
+    "base_h": 0.308
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.24
+   },
+   "walk_m": 3.0,
+   "ending": "done",
+   "end": {
+    "x": 7.535,
+    "y": 50.161,
+    "z": 0.299,
+    "base_h": 0.299
+   },
+   "ground_under_m": 0.0,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.535,
+   "success": true
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 50.0,
+    "yaw_deg": -5.0,
+    "z": 0.24
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.255,
+    "y": 49.863,
+    "z": 0.537,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.48,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.48,
+      "x": 5.9984,
+      "y": 49.7753,
+      "z": 0.4202,
+      "yaw_deg": -7.731,
+      "roll_deg": 3.33,
+      "pitch_deg": 8.86,
+      "base_h": 0.1802,
+      "cam_h": 0.3671
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.48,
+      "x": 5.2718,
+      "y": 49.871,
+      "z": 0.64,
+      "yaw_deg": -7.001,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.745,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 50.0,
+    "yaw_deg": 0.0,
+    "z": 0.24
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.266,
+    "y": 49.957,
+    "z": 0.536,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.42,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.42,
+      "x": 5.9882,
+      "y": 49.9209,
+      "z": 0.4219,
+      "yaw_deg": -1.822,
+      "roll_deg": 4.3,
+      "pitch_deg": 8.51,
+      "base_h": 0.1819,
+      "cam_h": 0.3708
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.42,
+      "x": 5.28,
+      "y": 49.9649,
+      "z": 0.64,
+      "yaw_deg": -2.016,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.734,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.24,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 50.0,
+    "yaw_deg": 5.0,
+    "z": 0.24
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.266,
+    "y": 50.046,
+    "z": 0.536,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.24,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.42,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.42,
+      "x": 5.9905,
+      "y": 50.0741,
+      "z": 0.4221,
+      "yaw_deg": 0.588,
+      "roll_deg": 9.7,
+      "pitch_deg": 11.75,
+      "base_h": 0.1821,
+      "cam_h": 0.3519
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.42,
+      "x": 5.2794,
+      "y": 50.0559,
+      "z": 0.64,
+      "yaw_deg": 2.854,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.734,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 0,
+   "start": {
+    "x": 0.8,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.75,
+    "y": 54.944,
+    "z": 0.369,
+    "base_h": 0.369
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.16,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.16,
+      "x": 2.0799,
+      "y": 54.8762,
+      "z": 0.4453,
+      "yaw_deg": -7.691,
+      "roll_deg": 10.45,
+      "pitch_deg": -20.1,
+      "base_h": 0.1853,
+      "cam_h": 0.3038
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.16,
+      "x": 1.7984,
+      "y": 54.8835,
+      "z": 0.4,
+      "yaw_deg": -6.829,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.14
+     }
+    }
+   ],
+   "past_edge_m": -0.25,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 1,
+   "start": {
+    "x": 0.8,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.238,
+    "y": 54.987,
+    "z": 0.301,
+    "base_h": 0.301
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.6,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.6,
+      "x": 2.0069,
+      "y": 55.0178,
+      "z": 0.4424,
+      "yaw_deg": -3.052,
+      "roll_deg": -0.61,
+      "pitch_deg": -19.17,
+      "base_h": 0.1824,
+      "cam_h": 0.2957
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.6,
+      "x": 1.266,
+      "y": 54.9858,
+      "z": 0.4,
+      "yaw_deg": -1.144,
+      "roll_deg": -0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.762,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 2,
+   "start": {
+    "x": 0.8,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 1.743,
+    "y": 55.135,
+    "z": 0.364,
+    "base_h": 0.364
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.6,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.6,
+      "x": 2.2733,
+      "y": 55.0965,
+      "z": 0.4459,
+      "yaw_deg": -2.468,
+      "roll_deg": -2.98,
+      "pitch_deg": -13.98,
+      "base_h": 0.1859,
+      "cam_h": 0.2693
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.6,
+      "x": 1.7941,
+      "y": 55.072,
+      "z": 0.4,
+      "yaw_deg": 3.723,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.14
+     }
+    }
+   ],
+   "past_edge_m": -0.257,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 3,
+   "start": {
+    "x": 0.5,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.499,
+    "y": 54.899,
+    "z": 0.31,
+    "base_h": 0.31
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.68,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.68,
+      "x": 2.0036,
+      "y": 54.7541,
+      "z": 0.4448,
+      "yaw_deg": -6.322,
+      "roll_deg": 3.42,
+      "pitch_deg": -17.39,
+      "base_h": 0.1848,
+      "cam_h": 0.2879
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.68,
+      "x": 1.546,
+      "y": 54.8813,
+      "z": 0.4,
+      "yaw_deg": -6.91,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.501,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 4,
+   "start": {
+    "x": 0.5,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.5,
+    "y": 54.984,
+    "z": 0.31,
+    "base_h": 0.31
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.16,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.16,
+      "x": 2.0033,
+      "y": 54.9873,
+      "z": 0.4396,
+      "yaw_deg": -1.432,
+      "roll_deg": -0.98,
+      "pitch_deg": -14.37,
+      "base_h": 0.1796,
+      "cam_h": 0.2652
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.16,
+      "x": 1.5521,
+      "y": 54.9729,
+      "z": 0.4,
+      "yaw_deg": -1.964,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.5,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 5,
+   "start": {
+    "x": 0.5,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 1.492,
+    "y": 55.087,
+    "z": 0.309,
+    "base_h": 0.309
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.14,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.14,
+      "x": 2.0035,
+      "y": 55.047,
+      "z": 0.4362,
+      "yaw_deg": 3.384,
+      "roll_deg": -1.66,
+      "pitch_deg": -13.13,
+      "base_h": 0.1762,
+      "cam_h": 0.2546
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.14,
+      "x": 1.5483,
+      "y": 55.0734,
+      "z": 0.4,
+      "yaw_deg": 3.321,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.508,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 6,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.772,
+    "y": 54.816,
+    "z": 0.372,
+    "base_h": 0.372
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 5.84,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 5.84,
+      "x": 2.2791,
+      "y": 54.6422,
+      "z": 0.4453,
+      "yaw_deg": -11.238,
+      "roll_deg": 5.97,
+      "pitch_deg": -12.67,
+      "base_h": 0.1853,
+      "cam_h": 0.261
+     },
+     "restored_to_t": 4.0,
+     "restored_state": {
+      "t": 5.84,
+      "x": 1.8357,
+      "y": 54.7466,
+      "z": 0.4,
+      "yaw_deg": -3.339,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.14
+     }
+    }
+   ],
+   "past_edge_m": -0.228,
+   "success": false
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 7,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "done",
+   "end": {
+    "x": 3.531,
+    "y": 54.752,
+    "z": 0.563,
+    "base_h": 0.303
+   },
+   "ground_under_m": 0.26,
+   "rescues": 0,
+   "rescue_events": [],
+   "past_edge_m": 1.531,
+   "success": true
+  },
+  {
+   "direction": "up",
+   "height_m": 0.26,
+   "trial": 8,
+   "start": {
+    "x": 0.19999999999999996,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.0
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 1.232,
+    "y": 55.06,
+    "z": 0.301,
+    "base_h": 0.301
+   },
+   "ground_under_m": 0.0,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.88,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.88,
+      "x": 2.0985,
+      "y": 55.0561,
+      "z": 0.4459,
+      "yaw_deg": 3.957,
+      "roll_deg": 10.16,
+      "pitch_deg": -22.59,
+      "base_h": 0.1859,
+      "cam_h": 0.3184
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.88,
+      "x": 1.2603,
+      "y": 55.0612,
+      "z": 0.4,
+      "yaw_deg": 3.328,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.768,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 0,
+   "start": {
+    "x": 4.8,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.26
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.262,
+    "y": 54.936,
+    "z": 0.557,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.48,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.48,
+      "x": 5.9873,
+      "y": 54.8383,
+      "z": 0.4361,
+      "yaw_deg": -8.657,
+      "roll_deg": 12.55,
+      "pitch_deg": 13.85,
+      "base_h": 0.1761,
+      "cam_h": 0.3535
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.48,
+      "x": 5.277,
+      "y": 54.9443,
+      "z": 0.66,
+      "yaw_deg": -6.192,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.738,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 1,
+   "start": {
+    "x": 4.8,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.26
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.266,
+    "y": 54.977,
+    "z": 0.556,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.48,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.48,
+      "x": 5.9889,
+      "y": 54.9425,
+      "z": 0.4355,
+      "yaw_deg": -5.346,
+      "roll_deg": 13.77,
+      "pitch_deg": 15.1,
+      "base_h": 0.1755,
+      "cam_h": 0.3456
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.48,
+      "x": 5.2803,
+      "y": 54.9845,
+      "z": 0.66,
+      "yaw_deg": -1.081,
+      "roll_deg": -0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.734,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 2,
+   "start": {
+    "x": 4.8,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.26
+   },
+   "walk_m": 2.7,
+   "ending": "fell",
+   "end": {
+    "x": 5.271,
+    "y": 55.019,
+    "z": 0.556,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.34,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.34,
+      "x": 5.946,
+      "y": 55.0738,
+      "z": 0.4458,
+      "yaw_deg": 7.191,
+      "roll_deg": 15.44,
+      "pitch_deg": 12.83,
+      "base_h": 0.1858,
+      "cam_h": 0.3692
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.34,
+      "x": 5.2815,
+      "y": 55.0267,
+      "z": 0.66,
+      "yaw_deg": 3.796,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.729,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 3,
+   "start": {
+    "x": 4.5,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.26
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 4.957,
+    "y": 54.941,
+    "z": 0.558,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.98,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.98,
+      "x": 5.9907,
+      "y": 54.8211,
+      "z": 0.442,
+      "yaw_deg": -5.996,
+      "roll_deg": 4.8,
+      "pitch_deg": 10.65,
+      "base_h": 0.182,
+      "cam_h": 0.3782
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.98,
+      "x": 4.9767,
+      "y": 54.9433,
+      "z": 0.66,
+      "yaw_deg": -6.124,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.043,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 4,
+   "start": {
+    "x": 4.5,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.26
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 4.959,
+    "y": 54.98,
+    "z": 0.558,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.98,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.98,
+      "x": 5.9799,
+      "y": 54.9355,
+      "z": 0.4353,
+      "yaw_deg": -3.681,
+      "roll_deg": 9.96,
+      "pitch_deg": 14.64,
+      "base_h": 0.1753,
+      "cam_h": 0.3481
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.98,
+      "x": 4.9789,
+      "y": 54.9843,
+      "z": 0.66,
+      "yaw_deg": -1.206,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.041,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 5,
+   "start": {
+    "x": 4.5,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.26
+   },
+   "walk_m": 3.0,
+   "ending": "fell",
+   "end": {
+    "x": 4.96,
+    "y": 55.021,
+    "z": 0.558,
+    "base_h": 0.298
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 2.84,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 2.84,
+      "x": 5.9487,
+      "y": 55.0548,
+      "z": 0.4457,
+      "yaw_deg": 5.315,
+      "roll_deg": 8.83,
+      "pitch_deg": 13.27,
+      "base_h": 0.1857,
+      "cam_h": 0.3665
+     },
+     "restored_to_t": 1.0,
+     "restored_state": {
+      "t": 2.84,
+      "x": 4.9786,
+      "y": 55.0265,
+      "z": 0.66,
+      "yaw_deg": 3.833,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -1.04,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 6,
+   "start": {
+    "x": 4.2,
+    "y": 55.0,
+    "yaw_deg": -5.0,
+    "z": 0.26
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.256,
+    "y": 54.861,
+    "z": 0.557,
+    "base_h": 0.297
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.4,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.4,
+      "x": 5.9681,
+      "y": 54.7616,
+      "z": 0.4403,
+      "yaw_deg": -6.85,
+      "roll_deg": 6.6,
+      "pitch_deg": 12.85,
+      "base_h": 0.1803,
+      "cam_h": 0.3636
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.4,
+      "x": 5.2725,
+      "y": 54.8692,
+      "z": 0.66,
+      "yaw_deg": -7.04,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.744,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 7,
+   "start": {
+    "x": 4.2,
+    "y": 55.0,
+    "yaw_deg": 0.0,
+    "z": 0.26
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.266,
+    "y": 54.955,
+    "z": 0.556,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.44,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.44,
+      "x": 5.9764,
+      "y": 54.9335,
+      "z": 0.4364,
+      "yaw_deg": -1.845,
+      "roll_deg": 5.22,
+      "pitch_deg": 13.5,
+      "base_h": 0.1764,
+      "cam_h": 0.3559
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.44,
+      "x": 5.2801,
+      "y": 54.9627,
+      "z": 0.66,
+      "yaw_deg": -2.069,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.734,
+   "success": false
+  },
+  {
+   "direction": "down",
+   "height_m": 0.26,
+   "trial": 8,
+   "start": {
+    "x": 4.2,
+    "y": 55.0,
+    "yaw_deg": 5.0,
+    "z": 0.26
+   },
+   "walk_m": 3.3,
+   "ending": "fell",
+   "end": {
+    "x": 5.259,
+    "y": 55.05,
+    "z": 0.556,
+    "base_h": 0.296
+   },
+   "ground_under_m": 0.26,
+   "rescues": 1,
+   "rescue_events": [
+    {
+     "t": 3.42,
+     "event": "rescue",
+     "during": "walk",
+     "fell_state": {
+      "t": 3.42,
+      "x": 5.9748,
+      "y": 55.076,
+      "z": 0.4415,
+      "yaw_deg": 2.516,
+      "roll_deg": 10.4,
+      "pitch_deg": 12.25,
+      "base_h": 0.1815,
+      "cam_h": 0.3682
+     },
+     "restored_to_t": 2.0,
+     "restored_state": {
+      "t": 3.42,
+      "x": 5.2724,
+      "y": 55.0585,
+      "z": 0.66,
+      "yaw_deg": 2.929,
+      "roll_deg": 0.0,
+      "pitch_deg": 0.0,
+      "base_h": 0.4,
+      "cam_h": 0.4
+     }
+    }
+   ],
+   "past_edge_m": -0.741,
+   "success": false
+  }
+ ],
+ "max_step_up_m": 0.1,
+ "first_failed_up_m": 0.12,
+ "max_step_down_m": 0.22,
+ "first_failed_down_m": 0.24,
+ "wall_s": 673.5
+}

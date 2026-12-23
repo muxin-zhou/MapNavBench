@@ -1,0 +1,84 @@
+{
+  "device": "cuda:0",
+  "segmentation": {
+    "name": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024@21b3847fae21ddee674abd31129307b6a1235bd9",
+    "architecture": "segformer",
+    "files_sha256": {
+      "config.json": "649ba4afbaa11ee730b14ad5e31bd50f2e2d5be661a291e31a91512510dba8d9",
+      "preprocessor_config.json": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7",
+      "pytorch_model.bin": "027ed78d8ff9c535df5a66361c92b9673cca3cb923cbeb8c5802385b6b93194c"
+    },
+    "label_map": {
+      "road": "vehicle_roadway",
+      "sidewalk": "pedestrian_surface",
+      "building": "not_ground",
+      "wall": "not_ground",
+      "fence": "not_ground",
+      "pole": "not_ground",
+      "traffic light": "not_ground",
+      "traffic sign": "not_ground",
+      "vegetation": "vegetation_or_soil",
+      "terrain": "vegetation_or_soil",
+      "sky": "not_ground",
+      "person": "not_ground",
+      "rider": "not_ground",
+      "car": "not_ground",
+      "truck": "not_ground",
+      "bus": "not_ground",
+      "train": "not_ground",
+      "motorcycle": "not_ground",
+      "bicycle": "not_ground"
+    },
+    "minimum_probability": 0.5
+  },
+  "detection": {
+    "name": "google/owlvit-base-patch32@cbc355fb364588351c5d51c7f74465e8e7ec6f72",
+    "architecture": "owlvit",
+    "files_sha256": {
+      "model.safetensors": "4dbe0399f0b7d7c8dddf1535a98769cc30743bebc877aea681998c8d984ce52b",
+      "tokenizer_config.json": "da35aceebeda2adf44094a5867940b09379323b9390fa9197b57044e106bfb6e",
+      "config.json": "b5934e0d2933194b8a85f93674e577feaa1a1ba2dc1d143b2d5e5305ff7a9d7c",
+      "vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+      "preprocessor_config.json": "9f996516e325c59f3e4140c4c3c2a234163b9ccbb73916da8902774ebf165655"
+    },
+    "queries": [
+      {
+        "text": "a person",
+        "category": "person"
+      },
+      {
+        "text": "a bicycle",
+        "category": "cyclist"
+      },
+      {
+        "text": "a car",
+        "category": "vehicle"
+      },
+      {
+        "text": "a pole",
+        "category": "pole_or_post"
+      },
+      {
+        "text": "a barrier",
+        "category": "barrier"
+      },
+      {
+        "text": "a bench",
+        "category": "furniture"
+      },
+      {
+        "text": "a dog",
+        "category": "animal"
+      },
+      {
+        "text": "a plant",
+        "category": "plant"
+      }
+    ],
+    "minimum_score": 0.3,
+    "nms_iou": 0.5,
+    "maximum_objects": 8
+  }
+}

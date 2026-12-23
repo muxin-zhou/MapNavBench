@@ -1,0 +1,145 @@
+{
+ "labels": [
+  {
+   "text": "Long white-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    120,
+    601
+   ],
+   "object_ids": [
+    "B01"
+   ],
+   "feature_ids": [
+    "B01"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large car park",
+   "kind": "area",
+   "anchor_px": [
+    251,
+    306
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Bus stop shelter",
+   "kind": "place",
+   "anchor_px": [
+    299,
+    1044
+   ],
+   "object_ids": [
+    "L01"
+   ],
+   "feature_ids": [
+    "L01"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Red-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    1213,
+    976
+   ],
+   "object_ids": [
+    "B04"
+   ],
+   "feature_ids": [
+    "B04"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Walled yard",
+   "kind": "area",
+   "anchor_px": [
+    588,
+    958
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "OG1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large lawn",
+   "kind": "area",
+   "anchor_px": [
+    1160,
+    1300
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "GR1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Grey sculptures",
+   "kind": "place",
+   "anchor_px": [
+    1372,
+    1330
+   ],
+   "object_ids": [
+    "L02",
+    "L05"
+   ],
+   "feature_ids": [
+    "L02",
+    "L05"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "White sculptures",
+   "kind": "place",
+   "anchor_px": [
+    1437,
+    1259
+   ],
+   "object_ids": [
+    "L03",
+    "L04"
+   ],
+   "feature_ids": [
+    "L03",
+    "L04"
+   ],
+   "basis": "metadata"
+  }
+ ],
+ "title": "Visitor Guide Map - Around the Roundabout",
+ "legend": [
+  "red numbered circle: named place, numbers 1-8 listed in the key (1 Long white-roofed building, 2 Large car park, 3 Bus stop shelter, 4 Red-roofed building, 5 Walled yard, 6 Large lawn, 7 Grey sculptures, 8 White sculptures)",
+  "light grey band: road (carriageway)",
+  "blue-grey area with white P on blue: car parking bays",
+  "black-and-white striped block: zebra crossing",
+  "cream band with brown edge: sidewalk / kerb",
+  "solid red line: walkway along the sidewalks and over the zebra crossings",
+  "red dashed line on white casing: path across open ground or lawn",
+  "grey-brown area: open paved ground",
+  "green area: grass / lawn",
+  "green circle: tree",
+  "block with dark lower side: building drawn in perspective (roof colour as seen from above)",
+  "tan area with darker edge: raised platform with a stepped edge",
+  "hatched area inside thick brown line: walled yard, closed off by walls, no public entrance",
+  "thin orange-brown line: low fence or garden wall",
+  "grey or white pillar: sculpture",
+  "small white roofed block: bus shelter",
+  "white arrow with red outline at the map edge: way continues beyond the map",
+  "pale blue-grey: ground beyond the survey (not mapped)",
+  "N arrow: approximate north"
+ ],
+ "notes": "Level L2 guide map: every way of the pedestrian graph (e000-e037) is drawn at its package coordinates; walkway and crossing ways are solid red lines and open-area ways are red dashes on a continuous white casing, so the drawing has no gaps. No scale bar and no distances, as the level requires; the north arrow is marked approximate. The sizes asked for salient landmarks are applied about their centres: the Long white-roofed building is drawn 1.4x but clipped to non-walkable ground (its raised platform B02 and the walled yard OG1), so it covers no walkway, sidewalk or open strip; the Red-roofed building is 1.3x; the Large car park is 1.2x and drawn under the sidewalks; the sculpture icons are about 1.3x (grey) and 1.2x (white). Each sculpture pair has one name label plus its number marker at both sculptures. Buildings get a perspective look from a dark side wall offset a few px south of the roof; roofs stay on their true footprints. The yard wall line is drawn only along the yard's public-facing boundary, not along the survey limit. Only the 8 required names are written on the ground (budget 16). Signs, street lights, posts, bins, small props and trees under 3 m canopy radius are left out as clutter. Open ground is shown as the background ground colour, and the area outside the warped survey is pale. Anchors are the graph's place-front nodes (P00, P01, P03, P04, P05, P07, P10, P11). The SVG uses xlink:href <use> elements, with the xlink namespace declared on the top-level group."
+}

@@ -1,0 +1,1135 @@
+{
+  "tables": [
+    {
+      "split": "test",
+      "table": "primary",
+      "setting": "U",
+      "title": "setting U (unknown start: the method locates itself; the start check: its first localization's map point within the radius holding a share of G* around the true start, an old record's one of the nodes nearest it): the primary table",
+      "rows": 1
+    },
+    {
+      "split": null,
+      "table": "primary",
+      "setting": "U",
+      "title": "setting U (unknown start: the method locates itself; the start check: its first localization's map point within the radius holding a share of G* around the true start, an old record's one of the nodes nearest it): the primary table",
+      "rows": 3
+    },
+    {
+      "split": null,
+      "table": "localization_upper_bound",
+      "setting": "K",
+      "title": "setting K (the start pose on the map given at t = 0): the localization upper bound, the same method with the start pose as an extra input; never joined with setting U",
+      "rows": 1
+    },
+    {
+      "split": null,
+      "table": "oracle_row",
+      "setting": "oracle-route",
+      "title": "setting oracle-route: a labelled oracle row (it reads truth through its oracle channels: a reference bound, or a harness told part of the truth)",
+      "rows": 1
+    }
+  ],
+  "rows": [
+    {
+      "method": "hm4",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "U",
+      "map_level": "L2",
+      "condition": "hm4, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 12,
+      "n_runs": 12,
+      "n_class_d": 0,
+      "start_check_passed": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 1.0,
+        "lo": 0.7575059933447592,
+        "hi": 1.0,
+        "interval": "wilson",
+        "k": 12,
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "success": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.5,
+        "lo": 0.2537815976337061,
+        "hi": 0.7462184023662939,
+        "interval": "wilson",
+        "k": 6,
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.4000000000000001,
+        "lo": 0.20000000000000004,
+        "hi": 0.6,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 12
+      },
+      "cost_usd_mean": {
+        "mean": 0.10000000000000002,
+        "n_runs": 12
+      },
+      "end_reasons": {
+        "arrived": 6,
+        "stopped": 6
+      },
+      "table": "primary",
+      "start_check": {
+        "passed": 12,
+        "failed": 0,
+        "given": 0,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "inputs_used": null,
+      "inputs_used_runs": [
+        {
+          "inputs_used": null,
+          "n_runs": 12
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "method": "hm4",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "U",
+      "map_level": "L2",
+      "condition": "hm4, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 12,
+      "n_runs": 12,
+      "n_class_d": 0,
+      "start_check_passed": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 1.0,
+        "lo": 0.7575059933447592,
+        "hi": 1.0,
+        "interval": "wilson",
+        "k": 12,
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "success": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.75,
+        "lo": 0.46769466506643426,
+        "hi": 0.9110583316059453,
+        "interval": "wilson",
+        "k": 9,
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.6,
+        "lo": 0.39999999999999997,
+        "hi": 0.8000000000000002,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 12
+      },
+      "cost_usd_mean": {
+        "mean": 0.10000000000000002,
+        "n_runs": 12
+      },
+      "end_reasons": {
+        "arrived": 9,
+        "stopped": 3
+      },
+      "table": "primary",
+      "start_check": {
+        "passed": 12,
+        "failed": 0,
+        "given": 0,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "inputs_used": {
+        "map": true,
+        "start_pose": false
+      },
+      "inputs_used_runs": [
+        {
+          "inputs_used": {
+            "map": true,
+            "start_pose": false
+          },
+          "n_runs": 12
+        }
+      ],
+      "split": null
+    },
+    {
+      "method": "hm_lg",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "U",
+      "map_level": "L2",
+      "condition": "hm_lg, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 12,
+      "n_runs": 24,
+      "n_class_d": 0,
+      "start_check_passed": {
+        "n": 12,
+        "n_runs": 24,
+        "estimate": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "success": {
+        "n": 12,
+        "n_runs": 24,
+        "estimate": 0.6666666666666666,
+        "lo": 0.5416666666666666,
+        "hi": 0.7916666666666666,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 12,
+        "n_runs": 24,
+        "estimate": 0.5333333333333334,
+        "lo": 0.4333333333333334,
+        "hi": 0.6333333333333334,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 24
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 24
+      },
+      "cost_usd_mean": {
+        "mean": 0.10000000000000002,
+        "n_runs": 24
+      },
+      "end_reasons": {
+        "stopped": 8,
+        "arrived": 16
+      },
+      "table": "primary",
+      "start_check": {
+        "passed": 24,
+        "failed": 0,
+        "given": 0,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "inputs_used": null,
+      "inputs_used_runs": [
+        {
+          "inputs_used": null,
+          "n_runs": 24
+        }
+      ],
+      "split": null
+    },
+    {
+      "method": "hm_rd",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "U",
+      "map_level": "L2",
+      "condition": "hm_rd, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 11,
+      "n_runs": 11,
+      "n_class_d": 1,
+      "start_check_passed": {
+        "n": 11,
+        "n_runs": 11,
+        "estimate": 0.5454545454545454,
+        "lo": 0.280091537409322,
+        "hi": 0.7872872837754024,
+        "interval": "wilson",
+        "k": 6,
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "success": {
+        "n": 11,
+        "n_runs": 11,
+        "estimate": 0.2727272727272727,
+        "lo": 0.09746059290024889,
+        "hi": 0.5656453011761291,
+        "interval": "wilson",
+        "k": 3,
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 11,
+        "n_runs": 11,
+        "estimate": 0.21818181818181823,
+        "lo": 0.0,
+        "hi": 0.43636363636363634,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 11
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 12
+      },
+      "cost_usd_mean": {
+        "mean": 0.1,
+        "n_runs": 11
+      },
+      "end_reasons": {
+        "arrived": 3,
+        "stopped": 9
+      },
+      "table": "primary",
+      "start_check": {
+        "passed": 6,
+        "failed": 5,
+        "given": 0,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "inputs_used": {
+        "map": true,
+        "start_pose": false
+      },
+      "inputs_used_runs": [
+        {
+          "inputs_used": {
+            "map": true,
+            "start_pose": false
+          },
+          "n_runs": 11
+        }
+      ],
+      "split": null
+    },
+    {
+      "method": "hm4",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "K",
+      "map_level": "L2",
+      "condition": "hm4, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 12,
+      "n_runs": 12,
+      "n_class_d": 0,
+      "start_check_passed": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 1.0,
+        "lo": 0.7575059933447592,
+        "hi": 1.0,
+        "interval": "wilson",
+        "k": 12,
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "success": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.8333333333333334,
+        "lo": 0.5519691377470266,
+        "hi": 0.9530348578161463,
+        "interval": "wilson",
+        "k": 10,
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 12,
+        "n_runs": 12,
+        "estimate": 0.6666666666666666,
+        "lo": 0.4666666666666666,
+        "hi": 0.8000000000000002,
+        "interval": "cluster bootstrap",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 12
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 12
+      },
+      "cost_usd_mean": {
+        "mean": 0.10000000000000002,
+        "n_runs": 12
+      },
+      "end_reasons": {
+        "arrived": 10,
+        "stopped": 2
+      },
+      "table": "localization_upper_bound",
+      "start_check": {
+        "passed": 0,
+        "failed": 0,
+        "given": 12,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "pointing_check": {
+        "runs": 12,
+        "judged": 0,
+        "mean_error_m": null,
+        "max_error_m": null,
+        "mean_error_frac": null,
+        "no_map_point": 0,
+        "unjudged": 0,
+        "not_recorded": 12
+      },
+      "inputs_used": {
+        "map": true,
+        "start_pose": true
+      },
+      "inputs_used_runs": [
+        {
+          "inputs_used": {
+            "map": true,
+            "start_pose": true
+          },
+          "n_runs": 12
+        }
+      ],
+      "split": null
+    },
+    {
+      "method": "oracle_route",
+      "code": null,
+      "variant": null,
+      "row_label": "U",
+      "setting": "oracle-route",
+      "map_level": "L2",
+      "condition": "oracle_route, U",
+      "harness_version": null,
+      "identity": {
+        "config_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "perception_sha256": null,
+        "skill_bundle_sha256": null,
+        "rig_sha256": null,
+        "robot_told": "point",
+        "robot_executed": "point",
+        "world_sha256": "f639cad94d4a9d414e588363304bb777dcf15f7f4ee182557205fcbf85e4e9ed",
+        "sandbox_level": "pre-L0",
+        "harness_version": null
+      },
+      "n_episodes": 1,
+      "n_runs": 1,
+      "n_class_d": 0,
+      "start_check_passed": {
+        "n": 1,
+        "n_runs": 1,
+        "estimate": 1.0,
+        "lo": 0.20654931437723745,
+        "hi": 1.0,
+        "interval": "wilson",
+        "k": 1,
+        "not_recorded_runs": 0
+      },
+      "reached_zone": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "success": {
+        "n": 1,
+        "n_runs": 1,
+        "estimate": 1.0,
+        "lo": 0.20654931437723745,
+        "hi": 1.0,
+        "interval": "wilson",
+        "k": 1,
+        "not_recorded_runs": 0
+      },
+      "spl": {
+        "n": 1,
+        "n_runs": 1,
+        "estimate": 0.8,
+        "lo": null,
+        "hi": null,
+        "interval": "none: 1 episode(s); a bootstrap interval needs at least 10",
+        "not_recorded_runs": 0
+      },
+      "false_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "blind_arrival": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "progress": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "cost_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "calls_per_metre": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "geodesic_progress_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "excess_walked_m": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "correct_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "false_cant": {
+        "n": 0,
+        "n_runs": 0,
+        "estimate": null,
+        "lo": null,
+        "hi": null,
+        "interval": null,
+        "not_recorded_runs": 1
+      },
+      "false_arrival_per_declared": {
+        "false": 0,
+        "declared": 0,
+        "rate": null
+      },
+      "failure_reasons": {
+        "not_recorded": 1
+      },
+      "cost_usd_mean": {
+        "mean": 0.1,
+        "n_runs": 1
+      },
+      "end_reasons": {
+        "arrived": 1
+      },
+      "table": "oracle_row",
+      "start_check": {
+        "passed": 0,
+        "failed": 0,
+        "given": 1,
+        "not_applicable": 0,
+        "unjudged": 0,
+        "not_recorded": 0
+      },
+      "start_check_reasons": [],
+      "inputs_used": {
+        "map": true,
+        "start_pose": true
+      },
+      "inputs_used_runs": [
+        {
+          "inputs_used": {
+            "map": true,
+            "start_pose": true
+          },
+          "n_runs": 1
+        }
+      ],
+      "split": null
+    }
+  ],
+  "bootstrap": {
+    "seed": 20261021,
+    "resamples": 10000,
+    "unit": "episode",
+    "interval": "percentile 95 %",
+    "min_episodes": 10
+  },
+  "n_records": 73
+}

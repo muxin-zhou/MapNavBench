@@ -1,0 +1,1446 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Computer-drawn illustrated plan in a slight oblique (3/4) view, roughly to scale with a scale bar. Map title: 'Roundabout area'. Cream/beige bands are footpaths. Grey surfaces with white dashed lines are roads. These include a roundabout with a green central island in the lower middle, a road arm from the north-west (left edge), a dual carriageway to the north-east (right edge), and arms to the south-west and south (bottom edge). White-and-dark striped bars are zebra crossings. The grey area with small red and blue cars at the top left is the car park. Large tan areas are open ground: YARD at the top right and SQUARE at the bottom left. Mid-green is grass verge, light green is the LAWN at the bottom right, and dark-green dots are trees. Grey, brown, tan and one large white block are buildings drawn as raised 3-D boxes. Red numbered circles 1-6 are the legend's places. Blue circles mark the car park (P) and the bus shelter. Stacked cone icons are sculptures. Boxed arrows on the frame are ways out of the map. Green banners name areas and white rounded labels name features.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 100 m",
+   "units": "m",
+   "meters_per_image_width": 265.7
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "red circle with 1: Lawn",
+   "red circle with 2: White-roofed building",
+   "red circle with 3: Sculptures",
+   "red circle with 4: Yard",
+   "red circle with 5: Bus shelter",
+   "red circle with 6: Large car park",
+   "blue circle with P: Car park",
+   "blue circle with bus icon: Bus shelter",
+   "stacked grey cone icon: Sculpture",
+   "boxed arrow: Way out of the map"
+  ],
+  "frame_semantics": "A dark rectangular frame encloses the drawing. Eight boxed arrows ('Way out of the map') sit on the frame where ways continue beyond it. Top: one, at the footpath beside marker 4. Left: three, at the car-park lane (upper), the footpath west of the white-roofed building (middle), and the footpath along the road from the west by the bus shelter (lower). Right: one, at the footpath along the north-east road. Bottom: three, at the footpath along the south-west road (bottom left) and on both sides of the road leaving the roundabout to the south. Roads, the car park, the yard, the lawn, the square and grass also run into the frame elsewhere; there they are simply cut off and no way out is marked.",
+  "floors": [],
+  "distortion_warnings": [
+   "Oblique 3-D drawing: buildings are raised boxes with walls showing on their lower sides and roofs shifted upward, so building outlines cover more ground than their footprints and positions next to buildings are approximate.",
+   "Markers, icons, trees, labels and banners are drawn much larger than what they stand for and hide the ground beneath them (e.g. short path stretches under the way-out arrow boxes and the callout labels).",
+   "Sculpture icons are tall perspective drawings; each sculpture stands at the base (shadow) of its icon.",
+   "Callout labels sit beside their features rather than on them (e.g. the 'White-roofed building' label is at the building's south tip, far from marker 2).",
+   "The scale bar is marked 'approx.', so all measured lengths are approximate."
+  ],
+  "other": "Footer reads 'Illustrated park map'. There are no walking times or written distances. The SQUARE is closed in by buildings on its north, east and south sides and no way into it is drawn; the link along the thin grass strip at the left frame is an assumption. The car park, yard, lawn and square have no paths drawn inside them, so edges across them are straight-line assumptions (car-park and lawn edges are marked uncertain). The zebra crossings at the north-west and north-east corners of the roundabout are each drawn in two striped parts with a short gap between them, probably a refuge between carriageways. No crossing leads onto the roundabout's central island. As drawn, the yard is entered only at marker 4. The north-east footpath widens slightly beside the large brown-roofed building, but no way into the yard is drawn there. The bus shelter is marked twice at one spot: red marker 5 on the footpath and the blue bus symbol at the kerb. Marker 6 and the blue P symbol both lie in or beside the same car park at the top left."
+ },
+ "nodes": [
+  {
+   "id": "n_exit_n",
+   "label": "Way out of the map (top)",
+   "kind": "boundary_exit",
+   "fx": 0.2715,
+   "fy": 0.065,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The footpath beside marker 4 reaches the top frame here; a boxed up-arrow marks the way out.",
+   "visible_landmarks": [
+    "boxed up-arrow",
+    "marker 4 (Yard)",
+    "tree at the north-west corner of the yard",
+    "car park lanes to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p4",
+   "label": "Yard (marker 4)",
+   "kind": "place",
+   "fx": 0.2834,
+   "fy": 0.094,
+   "names": [
+    "4",
+    "Yard"
+   ],
+   "description": "Red marker 4 at the north tip of the white-roofed building, where the footpath touches the north-west corner of the open tan yard. The path continues north to the top frame and south-west along the car park.",
+   "visible_landmarks": [
+    "White-roofed building (north corner)",
+    "YARD open area",
+    "tree at the yard corner",
+    "boxed up-arrow at the top frame",
+    "car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_yard_nw",
+   "label": "Yard, north-west corner",
+   "kind": "waypoint",
+   "fx": 0.3324,
+   "fy": 0.1075,
+   "names": [],
+   "description": "Inside the open tan yard just east of marker 4, clear of the north-east wall of the white-roofed building.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "tree at the yard corner",
+    "marker 4"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_yard",
+   "label": "YARD",
+   "kind": "place",
+   "fx": 0.5577,
+   "fy": 0.3125,
+   "names": [
+    "YARD"
+   ],
+   "description": "Middle of the large open tan yard at the green YARD banner. The yard is bounded by the white-roofed building to the west and by rows of buildings to the south-west and south-east, and it runs into the top and right frame.",
+   "visible_landmarks": [
+    "YARD banner",
+    "White-roofed building",
+    "row of grey and brown-roofed buildings along the yard's south-west edge",
+    "large brown-roofed building and tan building on the south-east edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p6",
+   "label": "Large car park",
+   "kind": "place",
+   "fx": 0.1696,
+   "fy": 0.1835,
+   "names": [
+    "6",
+    "Large car park"
+   ],
+   "description": "Red marker 6 on the footpath along the east side of the car park, just below the 'Large car park' label. The grey car park with parked cars lies directly west; a grass strip and the white-roofed building lie to the east.",
+   "visible_landmarks": [
+    "Large car park label",
+    "parked cars",
+    "P symbol",
+    "White-roofed building",
+    "marker 2"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_cp_p",
+   "label": "Car park (P)",
+   "kind": "place",
+   "fx": 0.1155,
+   "fy": 0.199,
+   "names": [
+    "P",
+    "Car park"
+   ],
+   "description": "In the grey car-park lane next to the blue P symbol, between the small parking island with the P and the long row of parked cars. No footway is drawn in the car park.",
+   "visible_landmarks": [
+    "P symbol",
+    "parked cars",
+    "Large car park label",
+    "boxed left-arrow at the left frame"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_w1",
+   "label": "Way out of the map (left, car park)",
+   "kind": "boundary_exit",
+   "fx": 0.062,
+   "fy": 0.224,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The car-park lane reaches the left frame; a boxed left-arrow marks the way out.",
+   "visible_landmarks": [
+    "boxed left-arrow",
+    "P symbol",
+    "parked cars"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p2",
+   "label": "White-roofed building (marker 2)",
+   "kind": "place",
+   "fx": 0.1532,
+   "fy": 0.2105,
+   "names": [
+    "2",
+    "White-roofed building"
+   ],
+   "description": "Red marker 2 on the footpath along the long north-west side of the white-roofed building, between the building's grass strip and the car park.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "parked cars",
+    "marker 6",
+    "Large car park label"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_cp_s",
+   "label": "Path by the south tip of the car park",
+   "kind": "waypoint",
+   "fx": 0.1082,
+   "fy": 0.27,
+   "names": [],
+   "description": "The footpath passes the southern end of the car park and bends a little toward the left frame; the west corner of the white-roofed building is just south-east.",
+   "visible_landmarks": [
+    "south end of the car park",
+    "White-roofed building (west corner)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_w2",
+   "label": "Path junction at the left frame",
+   "kind": "junction",
+   "fx": 0.0845,
+   "fy": 0.3325,
+   "names": [],
+   "description": "The footpath touches the left frame where a boxed left-arrow marks a way out west. The path continues south and then south-east toward the roundabout.",
+   "visible_landmarks": [
+    "boxed left-arrow",
+    "White-roofed building (south-west side)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_w2",
+   "label": "Way out of the map (left, footpath)",
+   "kind": "boundary_exit",
+   "fx": 0.062,
+   "fy": 0.33,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The footpath leaves the map at the left frame (boxed left-arrow).",
+   "visible_landmarks": [
+    "boxed left-arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_w_bend",
+   "label": "Path bend south-west of the white-roofed building",
+   "kind": "waypoint",
+   "fx": 0.0969,
+   "fy": 0.4025,
+   "names": [],
+   "description": "The footpath turns from southward to south-east and runs on beside the road coming in from the left; grass with three trees lies to the north-east.",
+   "visible_landmarks": [
+    "three trees on the grass",
+    "road with white dashed lines",
+    "grey building",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_nw_mid",
+   "label": "Path beside the row of buildings",
+   "kind": "waypoint",
+   "fx": 0.2423,
+   "fy": 0.5155,
+   "names": [],
+   "description": "Midway along the long footpath between the road (south-west) and a row of grey and brown-roofed buildings behind a grass strip (north-east).",
+   "visible_landmarks": [
+    "brown-roofed building",
+    "grey buildings",
+    "road with white dashed lines",
+    "bus shelter symbol across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rnw",
+   "label": "North-west corner of the roundabout",
+   "kind": "junction",
+   "fx": 0.3887,
+   "fy": 0.625,
+   "names": [],
+   "description": "Junction of the long north-west footpath, the footpath along the north side of the roundabout, and the north-east end of the zebra crossing over the road arm from the north-west.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "small grey building",
+    "brown-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rn",
+   "label": "North side of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.489,
+   "fy": 0.6375,
+   "names": [],
+   "description": "On the wide footpath between the roundabout road and the large grey building to the north.",
+   "visible_landmarks": [
+    "Roundabout (green central island)",
+    "large grey building",
+    "brown-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rne",
+   "label": "North-east corner of the roundabout",
+   "kind": "junction",
+   "fx": 0.5915,
+   "fy": 0.631,
+   "names": [],
+   "description": "Junction of the north footpath, the footpath running north-east along the dual road, and the north-west end of the zebra crossing over the north-east road arm.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "grey building",
+    "dual road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_ne1",
+   "label": "Path beside the tan building",
+   "kind": "waypoint",
+   "fx": 0.7042,
+   "fy": 0.546,
+   "names": [],
+   "description": "On the footpath running north-east between the buildings (north-west) and the dual road (south-east).",
+   "visible_landmarks": [
+    "tan building",
+    "large brown-roofed building",
+    "dual road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_ne2",
+   "label": "Path widening by the large brown-roofed building",
+   "kind": "waypoint",
+   "fx": 0.7972,
+   "fy": 0.476,
+   "names": [],
+   "description": "The footpath widens slightly here, at the corner between the large brown-roofed building and the grey building to its north-east.",
+   "visible_landmarks": [
+    "large brown-roofed building",
+    "grey building",
+    "dual road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_ne3",
+   "label": "Path beside the grey buildings",
+   "kind": "waypoint",
+   "fx": 0.8761,
+   "fy": 0.4165,
+   "names": [],
+   "description": "On the north-east footpath below two grey buildings, with the dual road to the south-east.",
+   "visible_landmarks": [
+    "grey buildings",
+    "dual road",
+    "boxed right-arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_e",
+   "label": "Way out of the map (right)",
+   "kind": "boundary_exit",
+   "fx": 0.938,
+   "fy": 0.37,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The north-east footpath leaves the map at the right frame (boxed right-arrow).",
+   "visible_landmarks": [
+    "boxed right-arrow",
+    "grey building",
+    "dual road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_w3",
+   "label": "Way out of the map (left, bus-shelter path)",
+   "kind": "boundary_exit",
+   "fx": 0.062,
+   "fy": 0.4685,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The footpath along the south-west side of the road from the west leaves the map at the left frame (boxed left-arrow).",
+   "visible_landmarks": [
+    "boxed left-arrow",
+    "road with white dashed lines"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_bus_w",
+   "label": "West end of the bus-shelter path",
+   "kind": "junction",
+   "fx": 0.0789,
+   "fy": 0.4805,
+   "names": [],
+   "description": "On the footpath beside the road near the left frame. A thin grass strip runs south from here along the frame toward the SQUARE; no path is drawn on it.",
+   "visible_landmarks": [
+    "road with white dashed lines",
+    "grey building at the corner of the square",
+    "boxed left-arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p5",
+   "label": "Bus shelter",
+   "kind": "place",
+   "fx": 0.1673,
+   "fy": 0.5405,
+   "names": [
+    "5",
+    "Bus shelter"
+   ],
+   "description": "Red marker 5 on the footpath beside the road, with the blue bus-shelter symbol at the kerb just north and the 'Bus shelter' label just east.",
+   "visible_landmarks": [
+    "bus shelter symbol",
+    "Bus shelter label",
+    "road with white dashed lines",
+    "grey building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_bus_se",
+   "label": "Bus-shelter path beside the grey buildings",
+   "kind": "waypoint",
+   "fx": 0.2535,
+   "fy": 0.6075,
+   "names": [],
+   "description": "On the footpath between the road (north-east) and a row of grey buildings (south-west).",
+   "visible_landmarks": [
+    "grey buildings",
+    "road with white dashed lines",
+    "Bus shelter label"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rw",
+   "label": "West side of the roundabout",
+   "kind": "junction",
+   "fx": 0.3358,
+   "fy": 0.671,
+   "names": [],
+   "description": "Junction of the bus-shelter footpath, the south-west end of the zebra crossing over the north-west road arm, and the footpath running south along the west side of the roundabout.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "tall grey building",
+    "grass island west of the roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sq_nw",
+   "label": "Way into the SQUARE at the left frame",
+   "kind": "entrance",
+   "fx": 0.0654,
+   "fy": 0.586,
+   "names": [],
+   "description": "Narrow gap between the left frame and the west corner of the grey building on the north side of the SQUARE; grass, with no path drawn.",
+   "visible_landmarks": [
+    "grey building on the north side of the square",
+    "SQUARE open area"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sq",
+   "label": "SQUARE",
+   "kind": "place",
+   "fx": 0.1476,
+   "fy": 0.695,
+   "names": [
+    "SQUARE"
+   ],
+   "description": "Open tan square at the SQUARE banner, closed in by grey and brown-roofed buildings on the north, east and south.",
+   "visible_landmarks": [
+    "SQUARE banner",
+    "grey buildings",
+    "brown-roofed building at the bottom left"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rsw",
+   "label": "South-west of the roundabout",
+   "kind": "junction",
+   "fx": 0.3228,
+   "fy": 0.778,
+   "names": [],
+   "description": "Junction of the footpath along the west side of the roundabout, the north-west end of the zebra crossing over the south-west road arm, and the footpath running south-west to the bottom frame.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "tall grey building",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_bl_mid",
+   "label": "Path below the buildings at bottom left",
+   "kind": "waypoint",
+   "fx": 0.2197,
+   "fy": 0.81,
+   "names": [],
+   "description": "On the footpath between the south-west road and the grey buildings at the bottom left.",
+   "visible_landmarks": [
+    "grey buildings",
+    "road with white dashed lines"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_sw",
+   "label": "Way out of the map (bottom left)",
+   "kind": "boundary_exit",
+   "fx": 0.1172,
+   "fy": 0.843,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The footpath along the south-west road leaves the map at the bottom frame (boxed down-arrow).",
+   "visible_landmarks": [
+    "boxed down-arrow",
+    "brown-roofed building",
+    "grey building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rs1",
+   "label": "South-east end of the south-west crossing",
+   "kind": "junction",
+   "fx": 0.3437,
+   "fy": 0.807,
+   "names": [],
+   "description": "The zebra crossing over the south-west road arm lands on the footpath that curves east along the south side of the roundabout. The path ends in a short rounded stub just south-west of here.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "two trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rs_mid",
+   "label": "Path south of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.3972,
+   "fy": 0.796,
+   "names": [],
+   "description": "On the footpath along the south side of the roundabout, with grass and two trees just south.",
+   "visible_landmarks": [
+    "Roundabout (green central island)",
+    "two trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rs2",
+   "label": "West end of the south crossing",
+   "kind": "junction",
+   "fx": 0.4563,
+   "fy": 0.816,
+   "names": [],
+   "description": "The footpath meets the west end of the wide zebra crossing over the road leaving the roundabout to the south. A boxed down-arrow just south marks a way out.",
+   "visible_landmarks": [
+    "wide zebra crossing",
+    "Roundabout",
+    "boxed down-arrow",
+    "two trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_s1",
+   "label": "Way out of the map (bottom, west of the road)",
+   "kind": "boundary_exit",
+   "fx": 0.4614,
+   "fy": 0.843,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "Bottom frame on the west side of the south road, marked by a boxed down-arrow.",
+   "visible_landmarks": [
+    "boxed down-arrow",
+    "wide zebra crossing"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_rs3",
+   "label": "East end of the south crossing",
+   "kind": "junction",
+   "fx": 0.5369,
+   "fy": 0.816,
+   "names": [],
+   "description": "East end of the wide zebra crossing. The footpath curves north-east from here along the roundabout beside the lawn, and a boxed down-arrow just south marks a way out.",
+   "visible_landmarks": [
+    "wide zebra crossing",
+    "Roundabout",
+    "trees on the lawn",
+    "boxed down-arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_exit_s2",
+   "label": "Way out of the map (bottom, east of the road)",
+   "kind": "boundary_exit",
+   "fx": 0.5408,
+   "fy": 0.843,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "Bottom frame on the east side of the south road, marked by a boxed down-arrow.",
+   "visible_landmarks": [
+    "boxed down-arrow",
+    "wide zebra crossing",
+    "tree on the lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_se2",
+   "label": "Path south-east of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.5876,
+   "fy": 0.7575,
+   "names": [],
+   "description": "On the footpath curving along the east side of the roundabout, between the road and the lawn.",
+   "visible_landmarks": [
+    "Roundabout",
+    "trees on the lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_se1",
+   "label": "Path east of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.613,
+   "fy": 0.7025,
+   "names": [],
+   "description": "On the footpath curving along the east side of the roundabout, below the north-east road arm, with the lawn to the east.",
+   "visible_landmarks": [
+    "Roundabout",
+    "dual road",
+    "trees on the lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p1",
+   "label": "Lawn (marker 1)",
+   "kind": "place",
+   "fx": 0.6518,
+   "fy": 0.6715,
+   "names": [
+    "1",
+    "Lawn",
+    "LAWN"
+   ],
+   "description": "Red marker 1 at the north-west corner of the lawn, where the north-east zebra crossing lands. Junction of the crossing, the path around the roundabout and the straight path east across the lawn.",
+   "visible_landmarks": [
+    "marker 1",
+    "zebra crossing",
+    "dual road",
+    "lawn with trees",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_p3",
+   "label": "Sculptures (marker 3)",
+   "kind": "place",
+   "fx": 0.8321,
+   "fy": 0.686,
+   "names": [
+    "3",
+    "Sculptures"
+   ],
+   "description": "Red marker 3 at the rounded east end of the lawn path. Sculptures stand on the lawn around it and the 'Sculptures' label is to the north-east.",
+   "visible_landmarks": [
+    "marker 3",
+    "LAWN banner",
+    "Sculptures label",
+    "sculptures",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sc1",
+   "label": "Sculpture (tan, north-east of marker 3)",
+   "kind": "place",
+   "fx": 0.8648,
+   "fy": 0.6675,
+   "names": [
+    "Sculpture"
+   ],
+   "description": "On the lawn at the base of the tan sculpture below the 'Sculptures' label.",
+   "visible_landmarks": [
+    "tan sculpture",
+    "Sculptures label",
+    "LAWN banner",
+    "marker 3"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sc2",
+   "label": "Sculpture (grey, at the right edge)",
+   "kind": "place",
+   "fx": 0.9183,
+   "fy": 0.696,
+   "names": [
+    "Sculpture"
+   ],
+   "description": "On the lawn at the base of the grey sculpture beside the right frame.",
+   "visible_landmarks": [
+    "grey sculpture",
+    "trees",
+    "tan sculpture to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sc3",
+   "label": "Sculpture (grey, south-east of marker 3)",
+   "kind": "place",
+   "fx": 0.8434,
+   "fy": 0.7185,
+   "names": [
+    "Sculpture"
+   ],
+   "description": "On the lawn at the base of the grey sculpture just south-east of marker 3.",
+   "visible_landmarks": [
+    "grey sculpture",
+    "marker 3",
+    "tan sculpture to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_sc4",
+   "label": "Sculpture (tan, south of marker 3)",
+   "kind": "place",
+   "fx": 0.8468,
+   "fy": 0.761,
+   "names": [
+    "Sculpture"
+   ],
+   "description": "On the lawn at the base of the southernmost tan sculpture.",
+   "visible_landmarks": [
+    "tan sculpture",
+    "grey sculpture to the north",
+    "trees"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "n_exit_n",
+   "v": "n_p4",
+   "kind": "walkway",
+   "length": {
+    "value": 9.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Cream footpath from the top frame (boxed up-arrow) to marker 4."
+  },
+  {
+   "id": "e02",
+   "u": "n_p4",
+   "v": "n_p6",
+   "kind": "walkway",
+   "length": {
+    "value": 40.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Cream footpath running south-west between the car park (west) and the grass strip along the white-roofed building (east)."
+  },
+  {
+   "id": "e03",
+   "u": "n_p6",
+   "v": "n_p2",
+   "kind": "walkway",
+   "length": {
+    "value": 9.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath from marker 6 to marker 2."
+  },
+  {
+   "id": "e04",
+   "u": "n_p2",
+   "v": "n_cp_s",
+   "kind": "walkway",
+   "length": {
+    "value": 21.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath continuing south-west along the car park to its south end."
+  },
+  {
+   "id": "e05",
+   "u": "n_cp_s",
+   "v": "n_w2",
+   "kind": "walkway",
+   "length": {
+    "value": 19.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath past the west corner of the white-roofed building to the left frame."
+  },
+  {
+   "id": "e06",
+   "u": "n_w2",
+   "v": "n_exit_w2",
+   "kind": "walkway",
+   "length": {
+    "value": 6.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch west to the boxed left-arrow on the frame."
+  },
+  {
+   "id": "e07",
+   "u": "n_w2",
+   "v": "n_w_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 21.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath running south near the left frame, west of the grass with trees."
+  },
+  {
+   "id": "e08",
+   "u": "n_w_bend",
+   "v": "n_nw_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 51.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long straight footpath south-east between the road (south-west) and the grass in front of the row of buildings (north-east)."
+  },
+  {
+   "id": "e09",
+   "u": "n_nw_mid",
+   "v": "n_rnw",
+   "kind": "walkway",
+   "length": {
+    "value": 50.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath continuing south-east to the north-west corner of the roundabout."
+  },
+  {
+   "id": "e10",
+   "u": "n_rnw",
+   "v": "n_rn",
+   "kind": "walkway",
+   "length": {
+    "value": 26.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Wide footpath along the north side of the roundabout, below the small grey and large grey buildings."
+  },
+  {
+   "id": "e11",
+   "u": "n_rn",
+   "v": "n_rne",
+   "kind": "walkway",
+   "length": {
+    "value": 27.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Wide footpath along the north side of the roundabout to its north-east corner."
+  },
+  {
+   "id": "e12",
+   "u": "n_rne",
+   "v": "n_ne1",
+   "kind": "walkway",
+   "length": {
+    "value": 39.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath running north-east between the buildings and the dual road."
+  },
+  {
+   "id": "e13",
+   "u": "n_ne1",
+   "v": "n_ne2",
+   "kind": "walkway",
+   "length": {
+    "value": 32.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath past the large brown-roofed building."
+  },
+  {
+   "id": "e14",
+   "u": "n_ne2",
+   "v": "n_ne3",
+   "kind": "walkway",
+   "length": {
+    "value": 27.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath past the grey buildings."
+  },
+  {
+   "id": "e15",
+   "u": "n_ne3",
+   "v": "n_exit_e",
+   "kind": "walkway",
+   "length": {
+    "value": 21.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath to the boxed right-arrow at the right frame."
+  },
+  {
+   "id": "e16",
+   "u": "n_rnw",
+   "v": "n_rw",
+   "kind": "crossing",
+   "length": {
+    "value": 19.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the road arm entering the roundabout from the north-west, drawn in two striped parts with a short gap between them."
+  },
+  {
+   "id": "e17",
+   "u": "n_rne",
+   "v": "n_p1",
+   "kind": "crossing",
+   "length": {
+    "value": 20.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the dual road arm to the north-east, drawn in two striped parts across the two carriageways."
+  },
+  {
+   "id": "e18",
+   "u": "n_exit_w3",
+   "v": "n_bus_w",
+   "kind": "walkway",
+   "length": {
+    "value": 5.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath from the boxed left-arrow on the frame."
+  },
+  {
+   "id": "e19",
+   "u": "n_bus_w",
+   "v": "n_p5",
+   "kind": "walkway",
+   "length": {
+    "value": 29.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath along the south-west side of the road to the bus shelter (marker 5)."
+  },
+  {
+   "id": "e20",
+   "u": "n_p5",
+   "v": "n_bus_se",
+   "kind": "walkway",
+   "length": {
+    "value": 30.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath continuing south-east between the road and the grey buildings."
+  },
+  {
+   "id": "e21",
+   "u": "n_bus_se",
+   "v": "n_rw",
+   "kind": "walkway",
+   "length": {
+    "value": 29.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath continuing south-east to the west side of the roundabout."
+  },
+  {
+   "id": "e22",
+   "u": "n_rw",
+   "v": "n_rsw",
+   "kind": "walkway",
+   "length": {
+    "value": 32.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath running south between the tall grey building (west) and the grass island beside the roundabout (east)."
+  },
+  {
+   "id": "e23",
+   "u": "n_rsw",
+   "v": "n_rs1",
+   "kind": "crossing",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the road arm leaving the roundabout to the south-west."
+  },
+  {
+   "id": "e24",
+   "u": "n_rsw",
+   "v": "n_bl_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 29.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath running south-west between the buildings at the bottom left and the south-west road."
+  },
+  {
+   "id": "e25",
+   "u": "n_bl_mid",
+   "v": "n_exit_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 29.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath to the boxed down-arrow at the bottom frame."
+  },
+  {
+   "id": "e26",
+   "u": "n_rs1",
+   "v": "n_rs_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 14.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath curving east along the south side of the roundabout."
+  },
+  {
+   "id": "e27",
+   "u": "n_rs_mid",
+   "v": "n_rs2",
+   "kind": "walkway",
+   "length": {
+    "value": 16.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath to the west end of the south crossing."
+  },
+  {
+   "id": "e28",
+   "u": "n_rs2",
+   "v": "n_rs3",
+   "kind": "crossing",
+   "length": {
+    "value": 21.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Wide zebra crossing over the road leaving the roundabout to the south."
+  },
+  {
+   "id": "e29",
+   "u": "n_rs2",
+   "v": "n_exit_s1",
+   "kind": "walkway",
+   "length": {
+    "value": 8.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "From the west end of the south crossing down to the boxed down-arrow at the bottom frame. This short stretch lies under the arrow box beside the road and no footway is visible."
+  },
+  {
+   "id": "e30",
+   "u": "n_rs3",
+   "v": "n_exit_s2",
+   "kind": "walkway",
+   "length": {
+    "value": 8.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "From the east end of the south crossing down to the boxed down-arrow at the bottom frame. This stretch is hidden under the arrow box and no footway is visible."
+  },
+  {
+   "id": "e31",
+   "u": "n_rs3",
+   "v": "n_se2",
+   "kind": "walkway",
+   "length": {
+    "value": 22.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath curving north-east along the roundabout, with the lawn to the east."
+  },
+  {
+   "id": "e32",
+   "u": "n_se2",
+   "v": "n_se1",
+   "kind": "walkway",
+   "length": {
+    "value": 17.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath curving north along the east side of the roundabout."
+  },
+  {
+   "id": "e33",
+   "u": "n_se1",
+   "v": "n_p1",
+   "kind": "walkway",
+   "length": {
+    "value": 13.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same footpath to marker 1 at the end of the north-east crossing."
+  },
+  {
+   "id": "e34",
+   "u": "n_p1",
+   "v": "n_p3",
+   "kind": "walkway",
+   "length": {
+    "value": 48.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight cream path east across the lawn from marker 1 to marker 3, passing below the LAWN banner."
+  },
+  {
+   "id": "e35",
+   "u": "n_p3",
+   "v": "n_sc1",
+   "kind": "open_area",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the lawn (no path drawn) to the tan sculpture north-east of marker 3."
+  },
+  {
+   "id": "e36",
+   "u": "n_sc1",
+   "v": "n_sc2",
+   "kind": "open_area",
+   "length": {
+    "value": 16.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the lawn (no path drawn) to the grey sculpture at the right edge."
+  },
+  {
+   "id": "e37",
+   "u": "n_p3",
+   "v": "n_sc3",
+   "kind": "open_area",
+   "length": {
+    "value": 10.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the lawn (no path drawn) to the grey sculpture south-east of marker 3."
+  },
+  {
+   "id": "e38",
+   "u": "n_sc3",
+   "v": "n_sc4",
+   "kind": "open_area",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the lawn (no path drawn) to the southern tan sculpture."
+  },
+  {
+   "id": "e39",
+   "u": "n_p4",
+   "v": "n_yard_nw",
+   "kind": "open_area",
+   "length": {
+    "value": 13.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "From marker 4 into the open tan yard, past the north tip of the white-roofed building."
+  },
+  {
+   "id": "e40",
+   "u": "n_yard_nw",
+   "v": "n_yard",
+   "kind": "open_area",
+   "length": {
+    "value": 85.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight across the open yard (no path drawn) to the YARD banner, keeping clear of the white-roofed building."
+  },
+  {
+   "id": "e41",
+   "u": "n_p6",
+   "v": "n_cp_p",
+   "kind": "unknown",
+   "length": {
+    "value": 15.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "From the footpath into the car park, between two parked cars of the long parking row, to the lane by the P symbol. No footway is drawn."
+  },
+  {
+   "id": "e42",
+   "u": "n_cp_p",
+   "v": "n_exit_w1",
+   "kind": "unknown",
+   "length": {
+    "value": 16.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Along the grey car-park lane south-west to the boxed left-arrow at the left frame. This is a vehicle lane with no footway drawn."
+  },
+  {
+   "id": "e43",
+   "u": "n_bus_w",
+   "v": "n_sq_nw",
+   "kind": "unknown",
+   "length": {
+    "value": 31.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed link south along the thin grass strip between the left frame and the grey corner building. The map draws no way into the square."
+  },
+  {
+   "id": "e44",
+   "u": "n_sq_nw",
+   "v": "n_sq",
+   "kind": "open_area",
+   "length": {
+    "value": 39.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the open tan square to the SQUARE banner."
+  }
+ ],
+ "places": [
+  {
+   "name": "Lawn",
+   "nodes": [
+    "n_p1",
+    "n_se1",
+    "n_se2",
+    "n_rs3",
+    "n_p3"
+   ],
+   "description": "Light-green lawn with trees and sculptures south-east of the roundabout (red marker 1, 'LAWN' banner). It is entered at marker 1 at the end of the north-east zebra crossing and along the footpath on the roundabout's east side."
+  },
+  {
+   "name": "White-roofed building",
+   "nodes": [
+    "n_p2"
+   ],
+   "description": "Large white-roofed building between the car park and the yard; red marker 2 is on the footpath along its north-west side."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "n_p3"
+   ],
+   "description": "Group of sculptures on the lawn; red marker 3 at the east end of the lawn path, with the 'Sculptures' label nearby."
+  },
+  {
+   "name": "Yard",
+   "nodes": [
+    "n_p4",
+    "n_yard"
+   ],
+   "description": "Large open tan yard ('YARD' banner) east of the white-roofed building; red marker 4 is at its north-west corner by the top footpath."
+  },
+  {
+   "name": "Bus shelter",
+   "nodes": [
+    "n_p5"
+   ],
+   "description": "Bus shelter beside the road from the west: red marker 5 on the footpath, blue bus symbol at the kerb, and the 'Bus shelter' label."
+  },
+  {
+   "name": "Large car park",
+   "nodes": [
+    "n_p6",
+    "n_cp_p",
+    "n_cp_s"
+   ],
+   "description": "Grey car park with parked cars at the top left; red marker 6 is on the footpath along its east side, next to the 'Large car park' label."
+  },
+  {
+   "name": "Car park",
+   "nodes": [
+    "n_cp_p"
+   ],
+   "description": "Blue P symbol on a small parking island inside the large car park at the top left."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "n_sc1"
+   ],
+   "description": "Tan sculpture icon on the lawn north-east of marker 3, below the 'Sculptures' label."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "n_sc2"
+   ],
+   "description": "Grey sculpture icon on the lawn at the right edge of the map."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "n_sc3"
+   ],
+   "description": "Grey sculpture icon on the lawn just south-east of marker 3."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "n_sc4"
+   ],
+   "description": "Tan sculpture icon on the lawn south of marker 3, the southernmost one."
+  },
+  {
+   "name": "SQUARE",
+   "nodes": [
+    "n_sq_nw",
+    "n_sq"
+   ],
+   "description": "Open tan square at the bottom left, closed in by buildings on three sides. No way in is drawn; the entry by the left frame is assumed."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "n_rnw",
+    "n_rn",
+    "n_rne",
+    "n_rw",
+    "n_rsw",
+    "n_rs1",
+    "n_rs_mid",
+    "n_rs2",
+    "n_rs3",
+    "n_se2",
+    "n_se1"
+   ],
+   "description": "Road roundabout with a green central island ('Roundabout' label) in the lower middle. Pedestrians go round it on the footpaths and zebra crossings; no way onto the island is drawn."
+  }
+ ]
+}

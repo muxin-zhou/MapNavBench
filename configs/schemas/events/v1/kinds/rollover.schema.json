@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/rollover.schema.json",
+  "title": "mapnav.events/1 rollover",
+  "description": "A fresh model session for a role (the gateway's rule). role names the role.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "rollover"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "description": "reason is gateways.base.SessionGateway.rollover_reason's word",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "from_session",
+        "to_session",
+        "context_tokens",
+        "image_bytes",
+        "next_image_bytes",
+        "handoff_sha256"
+      ],
+      "properties": {
+        "reason": {
+          "enum": [
+            "context",
+            "image_bytes",
+            null
+          ]
+        },
+        "from_session": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "to_session": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "context_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "image_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "next_image_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "handoff_sha256": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

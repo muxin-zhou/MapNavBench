@@ -1,0 +1,140 @@
+{
+ "schema": "mapnav.rig/1",
+ "name": "ring6_down",
+ "description": "Example: six 640x360 RGB-D cameras (HFOV 75 deg) every 60 deg on the 0.345 m head ring (clockwise bearings 0/60/.../300), and one 640x480 camera 0.05 m higher pitched 60 deg down at the ground ahead. Not measured on a robot: an example of the format.",
+ "cameras": [
+  {
+   "id": "ring_b000",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "ring_b060",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": 0.1725,
+    "left_m": -0.298779,
+    "up_m": 0.0,
+    "yaw_deg": -60.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "ring_b120",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": -0.1725,
+    "left_m": -0.298779,
+    "up_m": 0.0,
+    "yaw_deg": -120.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "ring_b180",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": -0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -180.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "ring_b240",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": -0.1725,
+    "left_m": 0.298779,
+    "up_m": 0.0,
+    "yaw_deg": -240.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "ring_b300",
+   "width": 640,
+   "height": 360,
+   "hfov_deg": 75.0,
+   "mount": {
+    "forward_m": 0.1725,
+    "left_m": 0.298779,
+    "up_m": 0.0,
+    "yaw_deg": -300.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "down",
+   "width": 640,
+   "height": 480,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": 0.0,
+    "up_m": 0.05,
+    "yaw_deg": 0.0,
+    "pitch_deg": 60.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.375,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  }
+ ]
+}

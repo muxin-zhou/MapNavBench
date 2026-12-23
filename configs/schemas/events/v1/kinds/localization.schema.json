@@ -1,0 +1,148 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/localization.schema.json",
+  "title": "mapnav.events/1 localization",
+  "description": "Where a method placed the robot on its map. The init gate reads the first row with counted true and a map_point or a node; the localization column reads every such row (map_point or node at t_s). source says which kind of placement this is; counted is set from the harness's declaration of the sources that count (owner decision H2: a REPLY's placement in hm_lg is never counted; hm_lg counts only its setting-U start localization, source navigator_start).",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "localization"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "description": "map_point (minor 1.3): the placement as fractions of the map picture; node: the rank-1 region (optional with a map_point: a harness's own diagnostic; null with neither: no localization, e.g. a fallback); trigger and loc_index as the init gate records them; t_s: the odometry clock of the capture the placement is about",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "counted",
+        "node",
+        "facing",
+        "hypotheses",
+        "trigger",
+        "loc_index",
+        "t_s",
+        "fallback"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "counted": {
+          "type": "boolean"
+        },
+        "node": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "facing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "hypotheses": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "../envelope.schema.json#/definitions/hypothesis"
+          },
+          "minItems": 1
+        },
+        "trigger": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "loc_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "t_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fallback": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "map_point": {
+          "description": "minor 1.3 (P24, fw-24): where the method placed the robot, as [fx, fy], fractions of the level's map picture (fx to the right, fy down from its top-left corner; the parse's node convention, mapnav_eval.score.warp_model); absent in every row of minor 1.0 to 1.2 and in a row that places the robot by its node alone",
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "counted": {
+                "const": true
+              }
+            },
+            "required": [
+              "counted",
+              "map_point"
+            ]
+          },
+          "then": {
+            "properties": {
+              "t_s": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "counted": {
+                "const": true
+              },
+              "node": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "counted",
+              "node"
+            ]
+          },
+          "then": {
+            "properties": {
+              "t_s": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

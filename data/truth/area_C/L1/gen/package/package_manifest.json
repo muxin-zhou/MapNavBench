@@ -1,0 +1,71 @@
+{
+ "area": "area_C",
+ "level": "L1",
+ "created_utc": "2026-10-13T13:29:05.368714+00:00",
+ "inputs": {
+  "README.txt": "f5fabf8ada353ddcbd106b50d3213b454e7001344ee811f222ef12140a541266",
+  "env_objects.json": "204d34379b29db2a896f9745595b27ba3c006e414033528f9b553983f0307b37",
+  "topdown_meta.json": "e7910756576a8f486cc7f40ecac0d193cb25b9edac396b19ddac18ffc6619da4",
+  "topdown_rgb.png": "e8157721d38c24b51c3a1671a34ddf63b1e357a377729cd4097031a145e0ba0e",
+  "topdown_tags.png": "e8a9b2b69e0fc55368a2cdf8a3c28c3f9265354b470f320d707f9b36b58f2237",
+  "transplant_manifest.json": "fa16d0b50cae1ca59f8314c2895012b8eafe898bfb8c67e25a5ef7209918382c"
+ },
+ "files": {
+  "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+  "canvas_spec.txt": "074cb0947c3ed55ef73ed570ea16bfa1cd3b577e39ee7e7817e524984cfd83f4",
+  "layout.json": "c70f989464c44f5a7f0996204b732504a99c53eca994d64f5c7079824792d1eb",
+  "layout_description.txt": "95357156d6f47005c68ba34fa344feab16e357e774e81f40ea59e92a1c41e059",
+  "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+  "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+  "level_definition.txt": "9bc37019218494072bb34308a20d92c0e880f071c4b301013fe438d53794d37f",
+  "object_list.txt": "0563244f00b96b4dc240188babbaa15110f017f4aee80d6a13de33b0f5ae2c64",
+  "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+  "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+  "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+ },
+ "sizes_chars": {
+  "layout_description": 17425,
+  "object_list": 22812,
+  "level_definition": 610,
+  "canvas_spec": 1778,
+  "output_contract": 1379,
+  "attachments": 220
+ },
+ "feature_counts": {
+  "roads": 1,
+  "parking": 4,
+  "crossings": 8,
+  "islands": 1,
+  "sidewalks": 17,
+  "grass": 12,
+  "open_ground": 8,
+  "fences": 17,
+  "buildings": 26,
+  "minor_objects": 66,
+  "landmarks": 6,
+  "signs": 44,
+  "street_lights": 40,
+  "trees": 193,
+  "frame_exits": 18
+ },
+ "rules": {
+  "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+  "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+  "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+  "buildings": "object boxes partitioned over the building raster; heights = box top minus local ground (median vegetation base within 25 m)",
+  "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+  "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)"
+ },
+ "canvas": {
+  "size": [
+   2000,
+   1760
+  ],
+  "frame_origin": [
+   40.0,
+   110.0
+  ],
+  "frame_px": 1600.0,
+  "px_per_m": 6.4
+ }
+}

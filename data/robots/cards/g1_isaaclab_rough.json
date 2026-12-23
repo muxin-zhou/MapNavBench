@@ -1,0 +1,30 @@
+{
+  "schema": "mapnav.robot_card/1",
+  "id": "g1_isaaclab_rough",
+  "name": "Unitree G1",
+  "kind": "humanoid",
+  "summary": "Unitree's G1 humanoid, driven by Isaac Lab's rough-terrain walking policy.",
+  "environments": {"value": ["simulation"], "source": "the G1 with Isaac Lab's rough-terrain policy; the simulation roster is Spot, Go2 and G1 (owner, 2026-10-19)"},
+  "body": [
+    {"text": "About 1.3 m tall, 0.45 m wide and 0.2 m deep.", "source": "Unitree, https://www.unitree.com/g1/ ('Height, Width and Thickness（Stand） 1320x450x200mm'), fetched 2026-10-19; Unitree's June 2024 page and its May 2024 press release gave 1.27 m"},
+    {"text": "It weighs about 35 kg, and each leg is about 0.6 m long from hip to ankle.", "source": "Unitree G1 page: 'Weight (With Battery) About 35kg', 'Calf + Thigh Length 0.6M'"},
+    {"text": "It has arms and hands, but nothing it is equipped with opens doors or presses buttons.", "source": "the hm_rd harness equips the G1 with the walking policy only (harnesses/ours/hm_rd/EMBODIMENT.md §1)"}
+  ],
+  "policy": {
+    "name": "Isaac Lab's rough-terrain G1 walking policy",
+    "facts": [
+      {"text": "It was trained in simulation on stairs up and down with steps of 5 to 23 cm on 0.3 m treads, on slopes up to about 22 degrees, on random blocks up to 20 cm high, and on uneven ground with 2 to 10 cm bumps.", "source": "Isaac Lab 2.3.2 isaaclab/terrains/config/rough.py:12-51 (ROUGH_TERRAINS_CFG; the largest slope, 0.4 rise per run, is 21.8 degrees), used unchanged by isaaclab_tasks/manager_based/locomotion/velocity/config/g1/rough_env_cfg.py:104-152 (Isaac-Velocity-Rough-G1-v0)"},
+      {"text": "It senses the shape of the ground under and around it.", "source": "rough_env_cfg.py:112 (height scanner on torso_link); velocity_env_cfg.py:66-70 (a 1.6 m by 1.0 m grid of rays at 0.1 m) and 134 (height_scan input)"},
+      {"text": "It walks forward only, up to 1 m/s, and turns on the spot; it was never trained to walk sideways or backward.", "source": "rough_env_cfg.py:147-149 (lin_vel_x 0 to 1.0, lin_vel_y 0, ang_vel_z -1.0 to 1.0)"}
+    ]
+  },
+  "limits": {
+    "stairs": {"value": true, "source": "trained on stairs up and down (rough.py:22-37)"},
+    "max_step_up_m": {"value": 0.23, "source": "the highest training step (rough.py:24, 32: step_height_range up to 0.23 m)"},
+    "max_step_down_m": {"value": 0.23, "source": "the highest training step, down stairs (rough.py:24)"},
+    "max_slope_deg": {"value": 21.8, "source": "the steepest training slope (rough.py:44-49: slope_range up to 0.4 = 21.8 degrees)"},
+    "rough_ground": {"value": true, "source": "trained on uneven ground with 2-10 cm bumps and on random blocks (rough.py:38-43)"},
+    "doors": {"value": "open_doorways_only", "source": "no door-opening skill equipped (harnesses/ours/hm_rd/EMBODIMENT.md §1)"},
+    "lift": {"value": false, "source": "inference: no button-pressing skill equipped (harnesses/ours/hm_rd/EMBODIMENT.md §1)"}
+  }
+}

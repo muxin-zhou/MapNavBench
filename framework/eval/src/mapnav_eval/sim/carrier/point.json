@@ -1,0 +1,30 @@
+{
+  "schema": "mapnav_harness.point/1",
+  "label": "the point: it ignores geometry and goes where it is told, to test a plan in isolation: it passes through every solid, follows the ground within one step up or down of its height, holds its height where none is found (over a void) and never falls; not a robot result",
+  "params": {
+    "radius_m": 0.15,
+    "height_m": 0.45,
+    "base_height_m": 0.325,
+    "max_step_up_m": 0.35,
+    "max_step_down_m": 0.345,
+    "max_slope_deg": 50.0,
+    "clearance_m": 0.01,
+    "slide_limit_deg": 45.0,
+    "sample_spacing_m": 0.02,
+    "velocity_tau_s": 0.1,
+    "max_speed_m_s": 0.6,
+    "max_yaw_rate_rad_s": 1.0,
+    "source": "the point (owner decision D, fw-26: it ignores geometry and keeps the floor height): the isolation point robot's parameters (isolation-point.json, params_sha256 ba97cab3fbd2c08f240446173b6d5d024da1d8dfbfb0594faaf251bc87cdfd10) with its ground ray's window narrowed to the capsule's step, 0.35 m up and 0.345 m down (point-carrier.json, params_sha256 4eddad196adf7de6bc1d45852c053ceb1255e7cdb4ee8979c7035b899b4edeee), so it holds its height over a void instead of dropping to the storey below; obstacles are ignored by GhostCarrier (mapnav_eval.sim.carrier.isolation), not by a parameter"
+  },
+  "params_sha256": "368d0d2aae29829d5fafb3f4007811b60e332ef576cbbe084273a7a5c4cc9ce7",
+  "provenance": {
+    "derived_from": "isolation-point.json",
+    "isolation_params_sha256": "ba97cab3fbd2c08f240446173b6d5d024da1d8dfbfb0594faaf251bc87cdfd10",
+    "changed": {
+      "max_step_up_m": 0.35,
+      "max_step_down_m": 0.345
+    },
+    "window_from": "point-carrier.json",
+    "robot_model": "point"
+  }
+}

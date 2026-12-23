@@ -1,0 +1,83 @@
+{
+ "schema": "mapnav.rig/1",
+ "name": "default",
+ "description": "Today's cameras (owner decisions DB5 and Q12, 2026-10-13): four 1280x720, HFOV 90 deg, level, RGB-D cameras on the ring the head camera sweeps when the Go2 turns in place (0.345 m ahead of the trunk origin, level with it), at clockwise bearings 0/90/180/270 (yaw 0, -90, -180, -270 counter-clockwise), captured in one step; optical centre 0.325 m above level ground (measured: 0.326 m mean while walking, Isaac, area C, model_2298).",
+ "cameras": [
+  {
+   "id": "front_b000",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b090",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": -0.345,
+    "up_m": 0.0,
+    "yaw_deg": -90.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b180",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": -0.345,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -180.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b270",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.345,
+    "up_m": 0.0,
+    "yaw_deg": -270.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  }
+ ]
+}

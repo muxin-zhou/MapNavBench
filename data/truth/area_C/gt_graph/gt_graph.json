@@ -1,0 +1,8512 @@
+{
+ "schema_version": "wg-gtgraph-1",
+ "area": "area_C",
+ "world_frame": "isaac",
+ "created": "2026-10-13T19:54:04+04:00",
+ "builder": {
+  "file": "eval/gt_graph.py",
+  "sha256": "c6f7463e61b1613cbd1cc47f891328cd7102ed13fbbb64f058c515d6f39c297b"
+ },
+ "inputs": {
+  "topdown_tags.png": "e8a9b2b69e0fc55368a2cdf8a3c28c3f9265354b470f320d707f9b36b58f2237",
+  "topdown_meta.json": "e7910756576a8f486cc7f40ecac0d193cb25b9edac396b19ddac18ffc6619da4",
+  "transplant_manifest.json": "fa16d0b50cae1ca59f8314c2895012b8eafe898bfb8c67e25a5ef7209918382c",
+  "env_objects.json": "204d34379b29db2a896f9745595b27ba3c006e414033528f9b553983f0307b37",
+  "truth/area_C/L1/labels.json": "60a2efdec185e134100002e3acb999ea662db3ea5433f8b23fb22cac3168505b"
+ },
+ "independence": "built from the layout package only (tag raster, its metadata, env_objects, frame); no parse, no generated map and no old CARLA map was read",
+ "destination_source": "truth/area_C/L1/labels.json",
+ "labels_skipped": [
+  {
+   "text": "Roundabout",
+   "reason": "is_place false"
+  }
+ ],
+ "params": {
+  "hole_area_m2": 100.0,
+  "hole_hard_speck_m2": 1.0,
+  "hole_carriageway_speck_m2": 1.0,
+  "soft_thin_m": 0.5,
+  "soft_cost": 3.0,
+  "crossing_min_m": 3.0,
+  "clearance_m": 0.6,
+  "way_min_width_m": 1.2,
+  "zebra_bar_width_m": [
+   0.35,
+   0.9
+  ],
+  "zebra_bar_length_m": [
+   0.8,
+   7.0
+  ],
+  "zebra_bar_solidity": 0.8,
+  "zebra_bar_gap_m": 2.2,
+  "zebra_bar_offset_along_m": 1.0,
+  "zebra_bar_angle_deg": 12.0,
+  "zebra_min_bars": 3,
+  "crossing_extend_max_m": 3.0,
+  "island_band_m": 1.5,
+  "island_carriageway_frac": 0.8,
+  "island_max_half_width_m": 3.0,
+  "island_refuge_max_m": 15.0,
+  "refuge_half_width_m": 1.0,
+  "public_way_min_m2": 20.0,
+  "spur_margin_m": 1.5,
+  "spur_min_m": 2.0,
+  "junction_merge_factor": 1.0,
+  "min_component_length_m": 8.0,
+  "gap_link_max_m": 15.0,
+  "gap_detour_ratio": 3.0,
+  "front_adjacent_m": 1.5,
+  "front_search_max_m": 25.0,
+  "front_snap_m": 3.0,
+  "polyline_tolerance_m": 0.15,
+  "boundary_margin_px": 3,
+  "boundary_snap_m": 5.0,
+  "link_as_way_m": 8.0,
+  "eligible_stand_radius_m": 3.0,
+  "dest_cluster_m": 25.0,
+  "dest_max_instances": 4,
+  "dest_min_footprint_m2": 2.0,
+  "dest_min_height_m": 0.5
+ },
+ "raster": {
+  "raster_shape_hw": [
+   3200,
+   3200
+  ],
+  "metres_per_pixel": 0.078125,
+  "x0": 316.0,
+  "y0": 380.0,
+  "tiles": [
+   {
+    "cx": 341.0,
+    "cy": 405.0,
+    "z_ref": 132.95
+   },
+   {
+    "cx": 391.0,
+    "cy": 405.0,
+    "z_ref": 130.65
+   },
+   {
+    "cx": 441.0,
+    "cy": 405.0,
+    "z_ref": 129.76
+   },
+   {
+    "cx": 491.0,
+    "cy": 405.0,
+    "z_ref": 114.96
+   },
+   {
+    "cx": 541.0,
+    "cy": 405.0,
+    "z_ref": 114.64
+   },
+   {
+    "cx": 341.0,
+    "cy": 455.0,
+    "z_ref": 135.45
+   },
+   {
+    "cx": 391.0,
+    "cy": 455.0,
+    "z_ref": 131.78
+   },
+   {
+    "cx": 441.0,
+    "cy": 455.0,
+    "z_ref": 118.06
+   },
+   {
+    "cx": 491.0,
+    "cy": 455.0,
+    "z_ref": 115.72
+   },
+   {
+    "cx": 541.0,
+    "cy": 455.0,
+    "z_ref": 114.78
+   },
+   {
+    "cx": 341.0,
+    "cy": 505.0,
+    "z_ref": 132.38
+   },
+   {
+    "cx": 391.0,
+    "cy": 505.0,
+    "z_ref": 128.43
+   },
+   {
+    "cx": 441.0,
+    "cy": 505.0,
+    "z_ref": 119.47
+   },
+   {
+    "cx": 491.0,
+    "cy": 505.0,
+    "z_ref": 116.95
+   },
+   {
+    "cx": 541.0,
+    "cy": 505.0,
+    "z_ref": 115.6
+   },
+   {
+    "cx": 341.0,
+    "cy": 555.0,
+    "z_ref": 129.0
+   },
+   {
+    "cx": 391.0,
+    "cy": 555.0,
+    "z_ref": 124.47
+   },
+   {
+    "cx": 441.0,
+    "cy": 555.0,
+    "z_ref": 122.26
+   },
+   {
+    "cx": 491.0,
+    "cy": 555.0,
+    "z_ref": 119.39
+   },
+   {
+    "cx": 541.0,
+    "cy": 555.0,
+    "z_ref": 116.64
+   },
+   {
+    "cx": 341.0,
+    "cy": 605.0,
+    "z_ref": 123.66
+   },
+   {
+    "cx": 391.0,
+    "cy": 605.0,
+    "z_ref": 123.08
+   },
+   {
+    "cx": 441.0,
+    "cy": 605.0,
+    "z_ref": 122.33
+   },
+   {
+    "cx": 491.0,
+    "cy": 605.0,
+    "z_ref": 121.5
+   },
+   {
+    "cx": 541.0,
+    "cy": 605.0,
+    "z_ref": 118.41
+   }
+  ],
+  "pixel_to_carla": "x = 316.0 + u*0.078125, y = 380.0 + v*0.078125; u = col + 0.5, v = row + 0.5",
+  "carla_to_isaac": {
+   "M": [
+    [
+     1.00000001,
+     8.7e-08,
+     -2.09e-07
+    ],
+    [
+     8.7e-08,
+     -1.00000001,
+     -2.33e-07
+    ],
+    [
+     2.09e-07,
+     -2.33e-07,
+     1.00000001
+    ]
+   ],
+   "t": [
+    -8e-06,
+    -4e-06,
+    2.5e-05
+   ],
+   "note": "p_isaac = M p_carla + t; z = tile z_ref; M ~ diag(1,-1,1)"
+  }
+ },
+ "walkability": {
+  "way": "SideWalks(2), Ground(25): CARLA defines them as sidewalks, pedestrian zones, the walkable part of traffic islands and shared ground-level areas -> walkways; skeletonized.",
+  "crossing": "marked zebra crossings detected on the carriageway (rows of >= 3 parallel RoadLine bars); walkable corridor from curb to curb; skeletonized with the ways.",
+  "open": "Terrain(10): grass, soil, sand. Walkable for a pedestrian or a quadruped but not a walkway: used for gap links between way pieces and for access paths to destinations; never skeletonized.",
+  "carriageway": "Roads(1), RoadLine(24), RailTrack(27): NOT walkable except inside marked crossings (a pedestrian or a robot crosses a road only at a marked crossing; parking bays are tagged Roads and are excluded too).",
+  "hard": "Building(3), Wall(4), Fence(5), Water(23), Bridge(26), GuardRail(28): obstacles, never filled.",
+  "soft": "all other tags (poles, signs, lights, vegetation canopy, static props, vehicles, render noise): obstacles, but blobs fully enclosed by walkable ground and <= hole_area_m2 are filled.",
+  "traffic_island": "a walkable component enclosed by carriageway and narrower than 2*island_max_half_width_m (median, splitter island) is a refuge: only its crossing parts and the shortest refuge path between crossings landing on it are kept.",
+  "public": "kept: the component with the most way area, plus components with >= public_way_min_m2 of way area that are cut by the area frame (they continue outside). Dropped: terrain-only enclosed areas (fenced yards) and areas enclosed by roads that no crossing serves."
+ },
+ "crossings": [
+  {
+   "id": "X00",
+   "n_bars": 6,
+   "centre_rc": [
+    1402.4199901526342,
+    85.46036435253569
+   ],
+   "walk_dir_rc": [
+    -0.7636567416120738,
+    0.6456224755926876
+   ],
+   "stripe_row_span_m": 5.670982628795861,
+   "crossing_width_m": 4.088922841654291,
+   "extension_m": [
+    0.546875,
+    0.46875
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X01",
+   "n_bars": 6,
+   "centre_rc": [
+    1481.5313117996045,
+    20.557020435069216
+   ],
+   "walk_dir_rc": [
+    -0.7557578551620496,
+    0.6548511772615656
+   ],
+   "stripe_row_span_m": 5.561351781128306,
+   "crossing_width_m": 4.171490351698979,
+   "extension_m": [
+    0.703125,
+    0.390625
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X02",
+   "n_bars": 6,
+   "centre_rc": [
+    2287.1221765913756,
+    1125.5446611909651
+   ],
+   "walk_dir_rc": [
+    -0.7702233953049973,
+    0.6377741930533423
+   ],
+   "stripe_row_span_m": 5.725725785097535,
+   "crossing_width_m": 3.977652973454739,
+   "extension_m": [
+    0.46875,
+    0.3125
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X03",
+   "n_bars": 6,
+   "centre_rc": [
+    2346.631788739412,
+    1953.0787244643748
+   ],
+   "walk_dir_rc": [
+    0.8068006896494987,
+    0.5908237022844406
+   ],
+   "stripe_row_span_m": 5.863454315748475,
+   "crossing_width_m": 4.076672861868712,
+   "extension_m": [
+    0.3125,
+    0.46875
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X04",
+   "n_bars": 6,
+   "centre_rc": [
+    2377.0936695831188,
+    1046.398867730314
+   ],
+   "walk_dir_rc": [
+    -0.7484453600805968,
+    0.6631964588067594
+   ],
+   "stripe_row_span_m": 5.66006577474581,
+   "crossing_width_m": 3.9650508851605415,
+   "extension_m": [
+    0.46875,
+    0.46875
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X05",
+   "n_bars": 6,
+   "centre_rc": [
+    2438.860209685472,
+    2022.4428357463805
+   ],
+   "walk_dir_rc": [
+    0.7868594238831265,
+    0.6171322767821453
+   ],
+   "stripe_row_span_m": 5.656721714498152,
+   "crossing_width_m": 4.056025014728281,
+   "extension_m": [
+    0.390625,
+    0.546875
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X06",
+   "n_bars": 9,
+   "centre_rc": [
+    2938.8424983027835,
+    1013.7783435166327
+   ],
+   "walk_dir_rc": [
+    0.8851594226337758,
+    0.4652878641471757
+   ],
+   "stripe_row_span_m": 8.868465845147247,
+   "crossing_width_m": 3.9984959359917522,
+   "extension_m": [
+    0.546875,
+    0.78125
+   ],
+   "reaches_walkable_both_sides": true
+  },
+  {
+   "id": "X07",
+   "n_bars": 11,
+   "centre_rc": [
+    3189.6901408450703,
+    1610.2363067292645
+   ],
+   "walk_dir_rc": [
+    -0.13426585012372938,
+    0.9909453473782256
+   ],
+   "stripe_row_span_m": 10.594239015725043,
+   "crossing_width_m": 2.158792632040198,
+   "extension_m": [
+    null,
+    1.25
+   ],
+   "reaches_walkable_both_sides": false
+  }
+ ],
+ "traffic_islands": [
+  {
+   "label": 316,
+   "area_m2": 325.714111328125,
+   "max_half_width_m": 2.725431803517564,
+   "carriageway_frac": 1.0
+  },
+  {
+   "label": 317,
+   "area_m2": 356.6650390625,
+   "max_half_width_m": 2.7918075601883805,
+   "carriageway_frac": 1.0
+  }
+ ],
+ "walkable_components": [
+  {
+   "label": 2,
+   "area_m2": 493.115234375,
+   "way_area_m2": 107.8369140625,
+   "touches_frame": true,
+   "public": true,
+   "main": false
+  },
+  {
+   "label": 3,
+   "area_m2": 15687.060546875,
+   "way_area_m2": 2437.5,
+   "touches_frame": true,
+   "public": true,
+   "main": true
+  },
+  {
+   "label": 4,
+   "area_m2": 24379.339599609375,
+   "way_area_m2": 12.103271484375,
+   "touches_frame": true,
+   "public": false,
+   "main": false
+  },
+  {
+   "label": 15,
+   "area_m2": 2451.8310546875,
+   "way_area_m2": 0.0,
+   "touches_frame": true,
+   "public": false,
+   "main": false
+  },
+  {
+   "label": 16,
+   "area_m2": 1344.561767578125,
+   "way_area_m2": 188.61083984375,
+   "touches_frame": false,
+   "public": false,
+   "main": false
+  }
+ ],
+ "build_stats": {
+  "holes_filled": 310,
+  "prune": {
+   "spurs_removed": 36,
+   "junction_merges": 0,
+   "degree2_merged": 36,
+   "fragments_removed": 10,
+   "self_loops_removed": 0,
+   "crossing_splits": 3
+  },
+  "prune_after_links": {
+   "spurs_removed": 2,
+   "junction_merges": 0,
+   "degree2_merged": 8,
+   "fragments_removed": 0,
+   "self_loops_removed": 0
+  },
+  "links": {
+   "dead_end_links": 5,
+   "component_links": 1,
+   "links": [
+    {
+     "type": "dead_end",
+     "length_m": 3.6,
+     "graph_detour_m": null
+    },
+    {
+     "type": "dead_end",
+     "length_m": 2.94,
+     "graph_detour_m": null
+    },
+    {
+     "type": "dead_end",
+     "length_m": 5.52,
+     "graph_detour_m": null
+    },
+    {
+     "type": "dead_end",
+     "length_m": 7.5,
+     "graph_detour_m": null
+    },
+    {
+     "type": "dead_end",
+     "length_m": 7.97,
+     "graph_detour_m": null
+    },
+    {
+     "type": "component",
+     "length_m": 28.74,
+     "graph_detour_m": null
+    }
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "J00",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 324.867,
+   "y": -486.914,
+   "px": [
+    113.5,
+    1368.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 2.08,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J01",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 526.195,
+   "y": -510.898,
+   "px": [
+    2690.5,
+    1675.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.33,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J02",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 388.148,
+   "y": -531.836,
+   "px": [
+    923.5,
+    1943.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.34,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J03",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 406.977,
+   "y": -556.133,
+   "px": [
+    1164.5,
+    2254.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.57,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J04",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 466.742,
+   "y": -560.352,
+   "px": [
+    1929.5,
+    2308.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.92,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J05",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 395.492,
+   "y": -568.398,
+   "px": [
+    1017.5,
+    2411.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 2.08,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J06",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 533.702,
+   "y": -571.51,
+   "px": [
+    2786.59,
+    2451.33
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J07",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 524.027,
+   "y": -580.403,
+   "px": [
+    2662.75,
+    2565.15
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J08",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 524.646,
+   "y": -580.494,
+   "px": [
+    2670.66,
+    2566.32
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J09",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 392.992,
+   "y": -604.805,
+   "px": [
+    985.5,
+    2877.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.88,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "J10",
+   "kind": "junction",
+   "topology_kind": "junction",
+   "x": 397.523,
+   "y": -614.648,
+   "px": [
+    1043.5,
+    3003.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.84,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B00",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 357.602,
+   "y": -384.492,
+   "px": [
+    532.5,
+    57.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.72,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B01",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 565.961,
+   "y": -479.18,
+   "px": [
+    3199.5,
+    1269.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.94,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B02",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 316.039,
+   "y": -495.977,
+   "px": [
+    0.5,
+    1484.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 2.11,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B03",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 321.039,
+   "y": -505.195,
+   "px": [
+    64.5,
+    1602.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.91,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B04",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 337.367,
+   "y": -629.961,
+   "px": [
+    273.5,
+    3199.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 1.64,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B05",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 382.445,
+   "y": -629.961,
+   "px": [
+    850.5,
+    3199.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 1.56,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B06",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 425.961,
+   "y": -629.961,
+   "px": [
+    1407.5,
+    3199.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.7,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "B07",
+   "kind": "boundary_exit",
+   "topology_kind": "boundary_exit",
+   "x": 445.023,
+   "y": -629.961,
+   "px": [
+    1651.5,
+    3199.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 1.95,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "E00",
+   "kind": "dead_end",
+   "topology_kind": "waypoint",
+   "x": 334.32,
+   "y": -395.82,
+   "px": [
+    234.5,
+    202.5
+   ],
+   "degree": 1,
+   "component": 1,
+   "half_width_m": 0.91,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "E01",
+   "kind": "dead_end",
+   "topology_kind": "waypoint",
+   "x": 326.352,
+   "y": -412.305,
+   "px": [
+    132.5,
+    413.5
+   ],
+   "degree": 1,
+   "component": 1,
+   "half_width_m": 0.67,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "P00",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 340.18,
+   "y": -415.117,
+   "px": [
+    309.5,
+    449.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.29,
+   "names": [
+    "North-west car park"
+   ],
+   "destination_ids": [
+    "D01"
+   ]
+  },
+  {
+   "id": "P01",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 318.681,
+   "y": -461.617,
+   "px": [
+    34.32,
+    1044.69
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "Long white-roofed building"
+   ],
+   "destination_ids": [
+    "D00"
+   ]
+  },
+  {
+   "id": "P02",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 550.648,
+   "y": -491.055,
+   "px": [
+    3003.5,
+    1421.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.33,
+   "names": [
+    "Recycling bins (glass, plastic)"
+   ],
+   "destination_ids": [
+    "D07"
+   ]
+  },
+  {
+   "id": "P03",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 524.008,
+   "y": -508.633,
+   "px": [
+    2662.5,
+    1646.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "Red-roofed building"
+   ],
+   "destination_ids": [
+    "D06"
+   ]
+  },
+  {
+   "id": "P04",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 340.102,
+   "y": -521.055,
+   "px": [
+    308.5,
+    1805.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 0.63,
+   "names": [
+    "Bus stop shelter"
+   ],
+   "destination_ids": [
+    "D02"
+   ]
+  },
+  {
+   "id": "P05",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 398.305,
+   "y": -521.602,
+   "px": [
+    1053.5,
+    1812.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "Walled yard (enclosed by 2-7 m walls)"
+   ],
+   "destination_ids": [
+    "D08"
+   ]
+  },
+  {
+   "id": "P06",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 386.664,
+   "y": -530.664,
+   "px": [
+    904.5,
+    1928.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.27,
+   "names": [
+    "West parking"
+   ],
+   "destination_ids": [
+    "D03"
+   ]
+  },
+  {
+   "id": "P07",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 534.477,
+   "y": -570.742,
+   "px": [
+    2796.5,
+    2441.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "White sculpture (north)"
+   ],
+   "destination_ids": [
+    "D11"
+   ]
+  },
+  {
+   "id": "P08",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 561.039,
+   "y": -571.367,
+   "px": [
+    3136.5,
+    2449.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "Grey sculpture (east)"
+   ],
+   "destination_ids": [
+    "D13"
+   ]
+  },
+  {
+   "id": "P09",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 475.883,
+   "y": -573.32,
+   "px": [
+    2046.5,
+    2474.5
+   ],
+   "degree": 3,
+   "component": 0,
+   "half_width_m": 1.89,
+   "names": [
+    "Large lawn with trees"
+   ],
+   "destination_ids": [
+    "D09"
+   ]
+  },
+  {
+   "id": "P10",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 487.243,
+   "y": -574.991,
+   "px": [
+    2191.91,
+    2495.89
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "East parking"
+   ],
+   "destination_ids": [
+    "D14"
+   ]
+  },
+  {
+   "id": "P11",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 525.805,
+   "y": -580.664,
+   "px": [
+    2685.5,
+    2568.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "Grey sculpture (west)"
+   ],
+   "destination_ids": [
+    "D10"
+   ]
+  },
+  {
+   "id": "P12",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 531.742,
+   "y": -597.227,
+   "px": [
+    2761.5,
+    2780.5
+   ],
+   "degree": 1,
+   "component": 0,
+   "half_width_m": 0.0,
+   "names": [
+    "White sculpture (south)"
+   ],
+   "destination_ids": [
+    "D12"
+   ]
+  },
+  {
+   "id": "P13",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 449.164,
+   "y": -619.023,
+   "px": [
+    1704.5,
+    3059.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.31,
+   "names": [
+    "UAB panel"
+   ],
+   "destination_ids": [
+    "D04"
+   ]
+  },
+  {
+   "id": "P14",
+   "kind": "place_front",
+   "topology_kind": "place",
+   "x": 385.102,
+   "y": -627.93,
+   "px": [
+    884.5,
+    3173.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.29,
+   "names": [
+    "South parking"
+   ],
+   "destination_ids": [
+    "D05"
+   ]
+  },
+  {
+   "id": "W00",
+   "kind": "waypoint",
+   "topology_kind": "waypoint",
+   "x": 322.211,
+   "y": -447.852,
+   "px": [
+    79.5,
+    868.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 0.72,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "W01",
+   "kind": "waypoint",
+   "topology_kind": "waypoint",
+   "x": 316.508,
+   "y": -475.898,
+   "px": [
+    6.5,
+    1227.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.34,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "W02",
+   "kind": "waypoint",
+   "topology_kind": "waypoint",
+   "x": 405.883,
+   "y": -556.211,
+   "px": [
+    1150.5,
+    2255.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.95,
+   "names": [],
+   "destination_ids": []
+  },
+  {
+   "id": "W03",
+   "kind": "waypoint",
+   "topology_kind": "waypoint",
+   "x": 397.445,
+   "y": -614.336,
+   "px": [
+    1042.5,
+    2999.5
+   ],
+   "degree": 2,
+   "component": 0,
+   "half_width_m": 1.86,
+   "names": [],
+   "destination_ids": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "e000",
+   "u": "B00",
+   "v": "P00",
+   "kind": "walkway",
+   "length_m": 35.499,
+   "polyline_length_m": 35.464,
+   "min_half_width_m": 0.72,
+   "access_for": null,
+   "polyline": [
+    [
+     357.602,
+     -384.492
+    ],
+    [
+     356.82,
+     -384.727
+    ],
+    [
+     340.18,
+     -415.117
+    ]
+   ]
+  },
+  {
+   "id": "e001",
+   "u": "B01",
+   "v": "P02",
+   "kind": "walkway",
+   "length_m": 19.555,
+   "polyline_length_m": 19.548,
+   "min_half_width_m": 0.94,
+   "access_for": null,
+   "polyline": [
+    [
+     565.961,
+     -479.18
+    ],
+    [
+     565.18,
+     -479.18
+    ],
+    [
+     550.648,
+     -491.055
+    ]
+   ]
+  },
+  {
+   "id": "e002",
+   "u": "B02",
+   "v": "J00",
+   "kind": "crossing",
+   "length_m": 14.164,
+   "polyline_length_m": 14.042,
+   "min_half_width_m": 0.55,
+   "access_for": null,
+   "polyline": [
+    [
+     316.039,
+     -495.977
+    ],
+    [
+     317.68,
+     -495.273
+    ],
+    [
+     317.68,
+     -493.711
+    ],
+    [
+     318.07,
+     -491.914
+    ],
+    [
+     319.086,
+     -491.211
+    ],
+    [
+     321.82,
+     -490.664
+    ],
+    [
+     324.867,
+     -486.914
+    ]
+   ]
+  },
+  {
+   "id": "e003",
+   "u": "B03",
+   "v": "P04",
+   "kind": "walkway",
+   "length_m": 25.025,
+   "polyline_length_m": 25.006,
+   "min_half_width_m": 0.57,
+   "access_for": null,
+   "polyline": [
+    [
+     321.039,
+     -505.195
+    ],
+    [
+     321.273,
+     -505.82
+    ],
+    [
+     321.977,
+     -506.523
+    ],
+    [
+     335.57,
+     -518.086
+    ],
+    [
+     337.602,
+     -518.867
+    ],
+    [
+     340.102,
+     -521.055
+    ]
+   ]
+  },
+  {
+   "id": "e004",
+   "u": "B04",
+   "v": "J09",
+   "kind": "walkway",
+   "length_m": 61.424,
+   "polyline_length_m": 61.422,
+   "min_half_width_m": 1.12,
+   "access_for": null,
+   "polyline": [
+    [
+     337.367,
+     -629.961
+    ],
+    [
+     338.07,
+     -628.867
+    ],
+    [
+     350.648,
+     -623.633
+    ],
+    [
+     367.836,
+     -615.977
+    ],
+    [
+     389.867,
+     -605.273
+    ],
+    [
+     392.367,
+     -604.727
+    ],
+    [
+     392.992,
+     -604.805
+    ]
+   ]
+  },
+  {
+   "id": "e005",
+   "u": "B05",
+   "v": "P14",
+   "kind": "walkway",
+   "length_m": 3.495,
+   "polyline_length_m": 3.495,
+   "min_half_width_m": 1.29,
+   "access_for": null,
+   "polyline": [
+    [
+     382.445,
+     -629.961
+    ],
+    [
+     382.992,
+     -628.945
+    ],
+    [
+     385.102,
+     -627.93
+    ]
+   ]
+  },
+  {
+   "id": "e006",
+   "u": "B06",
+   "v": "J10",
+   "kind": "walkway",
+   "length_m": 38.913,
+   "polyline_length_m": 38.793,
+   "min_half_width_m": 0.7,
+   "access_for": null,
+   "polyline": [
+    [
+     425.961,
+     -629.961
+    ],
+    [
+     425.961,
+     -628.633
+    ],
+    [
+     425.023,
+     -625.039
+    ],
+    [
+     422.758,
+     -620.508
+    ],
+    [
+     419.555,
+     -616.914
+    ],
+    [
+     413.695,
+     -612.93
+    ],
+    [
+     411.273,
+     -612.07
+    ],
+    [
+     407.523,
+     -611.992
+    ],
+    [
+     403.305,
+     -613.242
+    ],
+    [
+     400.727,
+     -614.336
+    ],
+    [
+     398.227,
+     -614.805
+    ],
+    [
+     397.523,
+     -614.648
+    ]
+   ]
+  },
+  {
+   "id": "e007",
+   "u": "B07",
+   "v": "P13",
+   "kind": "walkway",
+   "length_m": 13.683,
+   "polyline_length_m": 13.643,
+   "min_half_width_m": 1.1,
+   "access_for": null,
+   "polyline": [
+    [
+     445.023,
+     -629.961
+    ],
+    [
+     445.961,
+     -628.867
+    ],
+    [
+     448.539,
+     -628.555
+    ],
+    [
+     448.383,
+     -623.242
+    ],
+    [
+     449.164,
+     -619.023
+    ]
+   ]
+  },
+  {
+   "id": "e008",
+   "u": "E00",
+   "v": "E01",
+   "kind": "walkway",
+   "length_m": 18.795,
+   "polyline_length_m": 18.78,
+   "min_half_width_m": 0.67,
+   "access_for": null,
+   "polyline": [
+    [
+     334.32,
+     -395.82
+    ],
+    [
+     334.555,
+     -396.133
+    ],
+    [
+     326.117,
+     -411.289
+    ],
+    [
+     326.352,
+     -412.305
+    ]
+   ]
+  },
+  {
+   "id": "e009",
+   "u": "J00",
+   "v": "P06",
+   "kind": "walkway",
+   "length_m": 79.857,
+   "polyline_length_m": 79.772,
+   "min_half_width_m": 0.0,
+   "access_for": null,
+   "polyline": [
+    [
+     324.867,
+     -486.914
+    ],
+    [
+     327.445,
+     -487.617
+    ],
+    [
+     327.836,
+     -487.93
+    ],
+    [
+     331.664,
+     -491.133
+    ],
+    [
+     331.977,
+     -492.383
+    ],
+    [
+     334.242,
+     -494.258
+    ],
+    [
+     335.727,
+     -494.648
+    ],
+    [
+     361.43,
+     -516.602
+    ],
+    [
+     363.773,
+     -514.414
+    ],
+    [
+     367.211,
+     -514.336
+    ],
+    [
+     386.664,
+     -530.664
+    ]
+   ]
+  },
+  {
+   "id": "e010",
+   "u": "J00",
+   "v": "W01",
+   "kind": "walkway",
+   "length_m": 14.044,
+   "polyline_length_m": 14.036,
+   "min_half_width_m": 1.21,
+   "access_for": null,
+   "polyline": [
+    [
+     324.867,
+     -486.914
+    ],
+    [
+     324.164,
+     -484.805
+    ],
+    [
+     320.102,
+     -480.742
+    ],
+    [
+     316.977,
+     -476.211
+    ],
+    [
+     316.508,
+     -475.898
+    ]
+   ]
+  },
+  {
+   "id": "e011",
+   "u": "J01",
+   "v": "J04",
+   "kind": "walkway",
+   "length_m": 77.552,
+   "polyline_length_m": 77.53,
+   "min_half_width_m": 1.19,
+   "access_for": null,
+   "polyline": [
+    [
+     526.195,
+     -510.898
+    ],
+    [
+     501.508,
+     -531.211
+    ],
+    [
+     467.758,
+     -558.32
+    ],
+    [
+     466.742,
+     -560.352
+    ]
+   ]
+  },
+  {
+   "id": "e012",
+   "u": "J01",
+   "v": "P02",
+   "kind": "walkway",
+   "length_m": 31.674,
+   "polyline_length_m": 31.616,
+   "min_half_width_m": 0.77,
+   "access_for": null,
+   "polyline": [
+    [
+     526.195,
+     -510.898
+    ],
+    [
+     538.773,
+     -500.664
+    ],
+    [
+     541.117,
+     -499.414
+    ],
+    [
+     542.055,
+     -498.008
+    ],
+    [
+     550.648,
+     -491.055
+    ]
+   ]
+  },
+  {
+   "id": "e013",
+   "u": "J01",
+   "v": "P03",
+   "kind": "open_area",
+   "length_m": 3.149,
+   "polyline_length_m": 3.149,
+   "min_half_width_m": null,
+   "access_for": "D06",
+   "polyline": [
+    [
+     526.195,
+     -510.898
+    ],
+    [
+     524.008,
+     -508.633
+    ]
+   ]
+  },
+  {
+   "id": "e014",
+   "u": "J02",
+   "v": "J03",
+   "kind": "walkway",
+   "length_m": 32.804,
+   "polyline_length_m": 32.801,
+   "min_half_width_m": 0.0,
+   "access_for": null,
+   "polyline": [
+    [
+     388.148,
+     -531.836
+    ],
+    [
+     406.82,
+     -548.086
+    ],
+    [
+     406.977,
+     -556.133
+    ]
+   ]
+  },
+  {
+   "id": "e015",
+   "u": "J02",
+   "v": "P05",
+   "kind": "open_area",
+   "length_m": 14.418,
+   "polyline_length_m": 14.418,
+   "min_half_width_m": null,
+   "access_for": "D08",
+   "polyline": [
+    [
+     388.148,
+     -531.836
+    ],
+    [
+     398.305,
+     -521.602
+    ]
+   ]
+  },
+  {
+   "id": "e016",
+   "u": "J02",
+   "v": "P06",
+   "kind": "walkway",
+   "length_m": 1.898,
+   "polyline_length_m": 1.891,
+   "min_half_width_m": 1.26,
+   "access_for": null,
+   "polyline": [
+    [
+     388.148,
+     -531.836
+    ],
+    [
+     386.664,
+     -530.664
+    ]
+   ]
+  },
+  {
+   "id": "e017",
+   "u": "J03",
+   "v": "J04",
+   "kind": "walkway",
+   "length_m": 62.438,
+   "polyline_length_m": 62.334,
+   "min_half_width_m": 1.1,
+   "access_for": null,
+   "polyline": [
+    [
+     406.977,
+     -556.133
+    ],
+    [
+     408.773,
+     -556.602
+    ],
+    [
+     410.805,
+     -557.852
+    ],
+    [
+     413.461,
+     -558.945
+    ],
+    [
+     415.961,
+     -559.57
+    ],
+    [
+     418.148,
+     -559.805
+    ],
+    [
+     422.523,
+     -559.57
+    ],
+    [
+     426.977,
+     -558.477
+    ],
+    [
+     431.117,
+     -557.93
+    ],
+    [
+     437.211,
+     -558.164
+    ],
+    [
+     440.414,
+     -558.789
+    ],
+    [
+     443.461,
+     -559.727
+    ],
+    [
+     451.352,
+     -563.32
+    ],
+    [
+     454.633,
+     -563.789
+    ],
+    [
+     457.367,
+     -563.633
+    ],
+    [
+     459.086,
+     -563.242
+    ],
+    [
+     461.195,
+     -562.383
+    ],
+    [
+     463.852,
+     -560.898
+    ],
+    [
+     466.742,
+     -560.352
+    ]
+   ]
+  },
+  {
+   "id": "e018",
+   "u": "J03",
+   "v": "W02",
+   "kind": "walkway",
+   "length_m": 1.364,
+   "polyline_length_m": 1.364,
+   "min_half_width_m": 1.57,
+   "access_for": null,
+   "polyline": [
+    [
+     406.977,
+     -556.133
+    ],
+    [
+     405.961,
+     -555.898
+    ],
+    [
+     405.883,
+     -556.211
+    ]
+   ]
+  },
+  {
+   "id": "e019",
+   "u": "J04",
+   "v": "P09",
+   "kind": "crossing",
+   "length_m": 17.435,
+   "polyline_length_m": 17.389,
+   "min_half_width_m": 0.47,
+   "access_for": null,
+   "polyline": [
+    [
+     466.742,
+     -560.352
+    ],
+    [
+     467.055,
+     -561.289
+    ],
+    [
+     469.398,
+     -564.57
+    ],
+    [
+     470.414,
+     -564.648
+    ],
+    [
+     472.523,
+     -565.43
+    ],
+    [
+     473.07,
+     -565.977
+    ],
+    [
+     473.461,
+     -567.695
+    ],
+    [
+     473.305,
+     -569.648
+    ],
+    [
+     475.961,
+     -573.008
+    ],
+    [
+     475.883,
+     -573.32
+    ]
+   ]
+  },
+  {
+   "id": "e020",
+   "u": "J05",
+   "v": "J09",
+   "kind": "walkway",
+   "length_m": 41.268,
+   "polyline_length_m": 41.23,
+   "min_half_width_m": 1.19,
+   "access_for": null,
+   "polyline": [
+    [
+     395.492,
+     -568.398
+    ],
+    [
+     396.195,
+     -570.508
+    ],
+    [
+     399.477,
+     -574.57
+    ],
+    [
+     401.273,
+     -578.398
+    ],
+    [
+     402.211,
+     -582.383
+    ],
+    [
+     402.211,
+     -587.461
+    ],
+    [
+     401.898,
+     -590.82
+    ],
+    [
+     401.43,
+     -592.852
+    ],
+    [
+     399.867,
+     -596.602
+    ],
+    [
+     398.539,
+     -598.711
+    ],
+    [
+     396.82,
+     -600.742
+    ],
+    [
+     393.773,
+     -603.164
+    ],
+    [
+     392.992,
+     -604.805
+    ]
+   ]
+  },
+  {
+   "id": "e021",
+   "u": "J05",
+   "v": "P04",
+   "kind": "walkway",
+   "length_m": 73.312,
+   "polyline_length_m": 73.271,
+   "min_half_width_m": 0.56,
+   "access_for": null,
+   "polyline": [
+    [
+     395.492,
+     -568.398
+    ],
+    [
+     392.914,
+     -567.539
+    ],
+    [
+     370.961,
+     -548.789
+    ],
+    [
+     348.148,
+     -528.711
+    ],
+    [
+     343.773,
+     -525.117
+    ],
+    [
+     343.383,
+     -523.867
+    ],
+    [
+     340.102,
+     -521.055
+    ]
+   ]
+  },
+  {
+   "id": "e022",
+   "u": "J05",
+   "v": "W02",
+   "kind": "crossing",
+   "length_m": 17.054,
+   "polyline_length_m": 16.975,
+   "min_half_width_m": 0.64,
+   "access_for": null,
+   "polyline": [
+    [
+     395.492,
+     -568.398
+    ],
+    [
+     398.695,
+     -564.727
+    ],
+    [
+     399.008,
+     -561.914
+    ],
+    [
+     400.258,
+     -560.664
+    ],
+    [
+     403.07,
+     -559.805
+    ],
+    [
+     405.883,
+     -556.211
+    ]
+   ]
+  },
+  {
+   "id": "e023",
+   "u": "J06",
+   "v": "J08",
+   "kind": "open_area",
+   "length_m": 12.756,
+   "polyline_length_m": 12.756,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     533.702,
+     -571.51
+    ],
+    [
+     524.646,
+     -580.494
+    ]
+   ]
+  },
+  {
+   "id": "e024",
+   "u": "J06",
+   "v": "P07",
+   "kind": "open_area",
+   "length_m": 1.091,
+   "polyline_length_m": 1.091,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     533.702,
+     -571.51
+    ],
+    [
+     534.477,
+     -570.742
+    ]
+   ]
+  },
+  {
+   "id": "e025",
+   "u": "J06",
+   "v": "P08",
+   "kind": "open_area",
+   "length_m": 27.337,
+   "polyline_length_m": 27.337,
+   "min_half_width_m": null,
+   "access_for": "D13",
+   "polyline": [
+    [
+     533.702,
+     -571.51
+    ],
+    [
+     561.039,
+     -571.367
+    ]
+   ]
+  },
+  {
+   "id": "e026",
+   "u": "J07",
+   "v": "J08",
+   "kind": "open_area",
+   "length_m": 0.625,
+   "polyline_length_m": 0.625,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     524.027,
+     -580.403
+    ],
+    [
+     524.646,
+     -580.494
+    ]
+   ]
+  },
+  {
+   "id": "e027",
+   "u": "J07",
+   "v": "P10",
+   "kind": "open_area",
+   "length_m": 37.18,
+   "polyline_length_m": 37.18,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     524.027,
+     -580.403
+    ],
+    [
+     487.243,
+     -574.991
+    ]
+   ]
+  },
+  {
+   "id": "e028",
+   "u": "J07",
+   "v": "P12",
+   "kind": "open_area",
+   "length_m": 18.509,
+   "polyline_length_m": 18.509,
+   "min_half_width_m": null,
+   "access_for": "D12",
+   "polyline": [
+    [
+     524.027,
+     -580.403
+    ],
+    [
+     531.742,
+     -597.227
+    ]
+   ]
+  },
+  {
+   "id": "e029",
+   "u": "J08",
+   "v": "P11",
+   "kind": "open_area",
+   "length_m": 1.172,
+   "polyline_length_m": 1.172,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     524.646,
+     -580.494
+    ],
+    [
+     525.805,
+     -580.664
+    ]
+   ]
+  },
+  {
+   "id": "e030",
+   "u": "J09",
+   "v": "W03",
+   "kind": "crossing",
+   "length_m": 10.589,
+   "polyline_length_m": 10.589,
+   "min_half_width_m": 1.86,
+   "access_for": null,
+   "polyline": [
+    [
+     392.992,
+     -604.805
+    ],
+    [
+     393.148,
+     -605.664
+    ],
+    [
+     397.289,
+     -613.477
+    ],
+    [
+     397.445,
+     -614.336
+    ]
+   ]
+  },
+  {
+   "id": "e031",
+   "u": "J10",
+   "v": "P14",
+   "kind": "walkway",
+   "length_m": 21.57,
+   "polyline_length_m": 21.55,
+   "min_half_width_m": 0.0,
+   "access_for": null,
+   "polyline": [
+    [
+     397.523,
+     -614.648
+    ],
+    [
+     397.367,
+     -622.617
+    ],
+    [
+     396.43,
+     -622.383
+    ],
+    [
+     385.102,
+     -627.93
+    ]
+   ]
+  },
+  {
+   "id": "e032",
+   "u": "J10",
+   "v": "W03",
+   "kind": "walkway",
+   "length_m": 0.322,
+   "polyline_length_m": 0.322,
+   "min_half_width_m": 1.8,
+   "access_for": null,
+   "polyline": [
+    [
+     397.523,
+     -614.648
+    ],
+    [
+     397.445,
+     -614.336
+    ]
+   ]
+  },
+  {
+   "id": "e033",
+   "u": "P00",
+   "v": "W00",
+   "kind": "walkway",
+   "length_m": 38.11,
+   "polyline_length_m": 38.055,
+   "min_half_width_m": 0.0,
+   "access_for": null,
+   "polyline": [
+    [
+     340.18,
+     -415.117
+    ],
+    [
+     337.211,
+     -420.586
+    ],
+    [
+     337.523,
+     -421.211
+    ],
+    [
+     335.883,
+     -424.414
+    ],
+    [
+     334.867,
+     -424.805
+    ],
+    [
+     324.242,
+     -444.102
+    ],
+    [
+     324.008,
+     -445.273
+    ],
+    [
+     323.227,
+     -446.367
+    ],
+    [
+     322.914,
+     -447.305
+    ],
+    [
+     322.211,
+     -447.852
+    ]
+   ]
+  },
+  {
+   "id": "e034",
+   "u": "P01",
+   "v": "W00",
+   "kind": "open_area",
+   "length_m": 14.21,
+   "polyline_length_m": 14.21,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     318.681,
+     -461.617
+    ],
+    [
+     322.211,
+     -447.852
+    ]
+   ]
+  },
+  {
+   "id": "e035",
+   "u": "P01",
+   "v": "W01",
+   "kind": "open_area",
+   "length_m": 14.531,
+   "polyline_length_m": 14.531,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     318.681,
+     -461.617
+    ],
+    [
+     316.742,
+     -469.18
+    ],
+    [
+     316.508,
+     -475.898
+    ]
+   ]
+  },
+  {
+   "id": "e036",
+   "u": "P09",
+   "v": "P10",
+   "kind": "open_area",
+   "length_m": 11.482,
+   "polyline_length_m": 11.482,
+   "min_half_width_m": null,
+   "access_for": null,
+   "polyline": [
+    [
+     475.883,
+     -573.32
+    ],
+    [
+     487.243,
+     -574.991
+    ]
+   ]
+  },
+  {
+   "id": "e037",
+   "u": "P09",
+   "v": "P13",
+   "kind": "walkway",
+   "length_m": 54.43,
+   "polyline_length_m": 54.352,
+   "min_half_width_m": 0.86,
+   "access_for": null,
+   "polyline": [
+    [
+     475.883,
+     -573.32
+    ],
+    [
+     475.258,
+     -575.508
+    ],
+    [
+     468.539,
+     -581.914
+    ],
+    [
+     465.57,
+     -585.508
+    ],
+    [
+     464.164,
+     -588.477
+    ],
+    [
+     462.445,
+     -597.383
+    ],
+    [
+     460.805,
+     -601.758
+    ],
+    [
+     458.617,
+     -605.664
+    ],
+    [
+     457.602,
+     -606.445
+    ],
+    [
+     456.82,
+     -607.461
+    ],
+    [
+     456.43,
+     -608.633
+    ],
+    [
+     451.664,
+     -613.867
+    ],
+    [
+     450.414,
+     -615.898
+    ],
+    [
+     449.164,
+     -619.023
+    ]
+   ]
+  }
+ ],
+ "destinations": [
+  {
+   "id": "D00",
+   "name": "Long white-roofed building",
+   "source": "labels.json+env_objects",
+   "label_id": "lab01",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 11.24,
+   "objects": [
+    "SM_Crag_5_SM_0"
+   ],
+   "object_types": [
+    "Buildings"
+   ],
+   "footprint": [
+    [
+     [
+      320.907,
+      -465.701
+     ],
+     [
+      369.449,
+      -395.069
+     ],
+     [
+      388.013,
+      -407.827
+     ],
+     [
+      339.471,
+      -478.459
+     ],
+     [
+      320.907,
+      -465.701
+     ]
+    ]
+   ],
+   "footprint_area_m2": 1930.57,
+   "centroid": [
+    354.46,
+    -436.764
+   ],
+   "front_nodes": [
+    "P01"
+   ],
+   "access": "snapped",
+   "front_gap_m": 2.65,
+   "note": null,
+   "d_legal_m": 0.77,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D01",
+   "name": "North-west car park",
+   "source": "labels.json",
+   "label_id": "lab02",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 0.57,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      338.695,
+      -380.039
+     ],
+     [
+      337.992,
+      -381.445
+     ],
+     [
+      337.445,
+      -382.305
+     ],
+     [
+      337.211,
+      -382.773
+     ],
+     [
+      337.211,
+      -382.93
+     ],
+     [
+      338.93,
+      -383.867
+     ],
+     [
+      339.086,
+      -384.023
+     ],
+     [
+      339.477,
+      -384.18
+     ],
+     [
+      339.711,
+      -384.414
+     ],
+     [
+      340.023,
+      -384.57
+     ],
+     [
+      340.102,
+      -384.492
+     ],
+     [
+      340.258,
+      -384.57
+     ],
+     [
+      340.414,
+      -384.805
+     ],
+     [
+      341.742,
+      -385.508
+     ],
+     [
+      341.82,
+      -385.742
+     ],
+     [
+      341.117,
+      -387.07
+     ],
+     [
+      340.961,
+      -387.227
+     ],
+     [
+      340.648,
+      -387.93
+     ],
+     [
+      340.492,
+      -388.086
+     ],
+     [
+      340.258,
+      -388.633
+     ],
+     [
+      340.102,
+      -388.789
+     ],
+     [
+      339.867,
+      -389.336
+     ],
+     [
+      339.711,
+      -389.492
+     ],
+     [
+      339.477,
+      -390.039
+     ],
+     [
+      339.32,
+      -390.195
+     ],
+     [
+      338.617,
+      -391.602
+     ],
+     [
+      338.461,
+      -391.758
+     ],
+     [
+      338.227,
+      -392.305
+     ],
+     [
+      338.07,
+      -392.461
+     ],
+     [
+      337.836,
+      -393.008
+     ],
+     [
+      337.68,
+      -393.164
+     ],
+     [
+      336.977,
+      -394.57
+     ],
+     [
+      336.82,
+      -394.727
+     ],
+     [
+      336.586,
+      -395.273
+     ],
+     [
+      336.43,
+      -395.43
+     ],
+     [
+      336.195,
+      -395.977
+     ],
+     [
+      336.039,
+      -396.133
+     ],
+     [
+      335.727,
+      -396.836
+     ],
+     [
+      335.57,
+      -396.992
+     ],
+     [
+      335.336,
+      -397.539
+     ],
+     [
+      334.789,
+      -398.398
+     ],
+     [
+      334.477,
+      -399.102
+     ],
+     [
+      334.32,
+      -399.258
+     ],
+     [
+      334.086,
+      -399.805
+     ],
+     [
+      333.93,
+      -399.961
+     ],
+     [
+      333.695,
+      -400.508
+     ],
+     [
+      333.148,
+      -401.367
+     ],
+     [
+      333.07,
+      -401.68
+     ],
+     [
+      332.68,
+      -402.227
+     ],
+     [
+      332.445,
+      -402.773
+     ],
+     [
+      332.289,
+      -402.93
+     ],
+     [
+      332.055,
+      -403.477
+     ],
+     [
+      331.508,
+      -404.336
+     ],
+     [
+      331.195,
+      -405.039
+     ],
+     [
+      331.039,
+      -405.195
+     ],
+     [
+      330.805,
+      -405.742
+     ],
+     [
+      330.648,
+      -405.898
+     ],
+     [
+      330.414,
+      -406.445
+     ],
+     [
+      329.867,
+      -407.305
+     ],
+     [
+      329.555,
+      -408.008
+     ],
+     [
+      329.398,
+      -408.164
+     ],
+     [
+      329.164,
+      -408.711
+     ],
+     [
+      328.617,
+      -409.57
+     ],
+     [
+      328.305,
+      -410.273
+     ],
+     [
+      328.148,
+      -410.43
+     ],
+     [
+      327.914,
+      -410.977
+     ],
+     [
+      327.758,
+      -411.133
+     ],
+     [
+      327.523,
+      -411.68
+     ],
+     [
+      326.977,
+      -412.539
+     ],
+     [
+      326.742,
+      -413.086
+     ],
+     [
+      326.508,
+      -413.242
+     ],
+     [
+      326.195,
+      -413.008
+     ],
+     [
+      324.477,
+      -412.148
+     ],
+     [
+      324.32,
+      -411.992
+     ],
+     [
+      324.242,
+      -412.07
+     ],
+     [
+      323.617,
+      -411.68
+     ],
+     [
+      322.445,
+      -411.133
+     ],
+     [
+      322.289,
+      -410.977
+     ],
+     [
+      321.82,
+      -410.742
+     ],
+     [
+      321.664,
+      -410.742
+     ],
+     [
+      321.43,
+      -411.289
+     ],
+     [
+      320.883,
+      -412.148
+     ],
+     [
+      320.57,
+      -412.852
+     ],
+     [
+      320.414,
+      -413.008
+     ],
+     [
+      320.18,
+      -413.555
+     ],
+     [
+      320.023,
+      -413.711
+     ],
+     [
+      319.789,
+      -414.258
+     ],
+     [
+      319.633,
+      -414.414
+     ],
+     [
+      319.398,
+      -414.961
+     ],
+     [
+      319.242,
+      -415.117
+     ],
+     [
+      319.008,
+      -415.664
+     ],
+     [
+      318.852,
+      -415.82
+     ],
+     [
+      318.617,
+      -416.367
+     ],
+     [
+      318.461,
+      -416.523
+     ],
+     [
+      318.227,
+      -417.07
+     ],
+     [
+      318.07,
+      -417.227
+     ],
+     [
+      317.836,
+      -417.773
+     ],
+     [
+      317.68,
+      -417.93
+     ],
+     [
+      316.273,
+      -420.586
+     ],
+     [
+      316.039,
+      -420.742
+     ],
+     [
+      316.039,
+      -445.43
+     ],
+     [
+      316.742,
+      -445.742
+     ],
+     [
+      316.898,
+      -445.898
+     ],
+     [
+      317.602,
+      -446.211
+     ],
+     [
+      317.758,
+      -446.367
+     ],
+     [
+      318.227,
+      -446.523
+     ],
+     [
+      318.852,
+      -446.836
+     ],
+     [
+      319.008,
+      -446.992
+     ],
+     [
+      319.32,
+      -447.07
+     ],
+     [
+      319.867,
+      -447.461
+     ],
+     [
+      320.648,
+      -447.852
+     ],
+     [
+      320.883,
+      -447.539
+     ],
+     [
+      321.117,
+      -446.992
+     ],
+     [
+      321.273,
+      -446.836
+     ],
+     [
+      321.508,
+      -446.289
+     ],
+     [
+      321.664,
+      -446.133
+     ],
+     [
+      321.898,
+      -445.586
+     ],
+     [
+      322.055,
+      -445.43
+     ],
+     [
+      322.289,
+      -444.883
+     ],
+     [
+      322.445,
+      -444.727
+     ],
+     [
+      322.68,
+      -444.18
+     ],
+     [
+      322.836,
+      -444.023
+     ],
+     [
+      323.07,
+      -443.477
+     ],
+     [
+      323.539,
+      -442.773
+     ],
+     [
+      323.773,
+      -442.227
+     ],
+     [
+      323.93,
+      -442.07
+     ],
+     [
+      324.164,
+      -441.523
+     ],
+     [
+      324.32,
+      -441.367
+     ],
+     [
+      325.727,
+      -438.711
+     ],
+     [
+      326.195,
+      -438.008
+     ],
+     [
+      326.43,
+      -437.461
+     ],
+     [
+      326.586,
+      -437.305
+     ],
+     [
+      327.992,
+      -434.648
+     ],
+     [
+      328.461,
+      -433.945
+     ],
+     [
+      328.695,
+      -433.398
+     ],
+     [
+      328.852,
+      -433.242
+     ],
+     [
+      330.258,
+      -430.586
+     ],
+     [
+      330.414,
+      -430.43
+     ],
+     [
+      330.57,
+      -430.117
+     ],
+     [
+      330.57,
+      -429.883
+     ],
+     [
+      330.883,
+      -429.414
+     ],
+     [
+      331.195,
+      -428.711
+     ],
+     [
+      331.742,
+      -427.852
+     ],
+     [
+      332.992,
+      -425.43
+     ],
+     [
+      333.539,
+      -424.57
+     ],
+     [
+      334.789,
+      -422.148
+     ],
+     [
+      335.336,
+      -421.289
+     ],
+     [
+      336.586,
+      -418.867
+     ],
+     [
+      337.133,
+      -418.008
+     ],
+     [
+      338.383,
+      -415.586
+     ],
+     [
+      338.93,
+      -414.727
+     ],
+     [
+      340.18,
+      -412.305
+     ],
+     [
+      340.727,
+      -411.445
+     ],
+     [
+      341.977,
+      -409.023
+     ],
+     [
+      342.523,
+      -408.164
+     ],
+     [
+      343.773,
+      -405.742
+     ],
+     [
+      344.32,
+      -404.883
+     ],
+     [
+      345.102,
+      -403.32
+     ],
+     [
+      345.648,
+      -402.461
+     ],
+     [
+      346.039,
+      -401.602
+     ],
+     [
+      346.586,
+      -400.742
+     ],
+     [
+      346.898,
+      -400.039
+     ],
+     [
+      347.445,
+      -399.18
+     ],
+     [
+      348.695,
+      -396.758
+     ],
+     [
+      349.242,
+      -395.898
+     ],
+     [
+      350.492,
+      -393.477
+     ],
+     [
+      351.039,
+      -392.617
+     ],
+     [
+      352.289,
+      -390.195
+     ],
+     [
+      352.836,
+      -389.336
+     ],
+     [
+      353.148,
+      -388.633
+     ],
+     [
+      353.305,
+      -388.477
+     ],
+     [
+      353.617,
+      -387.773
+     ],
+     [
+      353.773,
+      -387.617
+     ],
+     [
+      354.086,
+      -386.914
+     ],
+     [
+      354.242,
+      -386.758
+     ],
+     [
+      354.477,
+      -386.211
+     ],
+     [
+      354.633,
+      -386.055
+     ],
+     [
+      354.945,
+      -385.352
+     ],
+     [
+      355.102,
+      -385.195
+     ],
+     [
+      355.414,
+      -384.492
+     ],
+     [
+      355.57,
+      -384.336
+     ],
+     [
+      355.883,
+      -383.633
+     ],
+     [
+      356.039,
+      -383.477
+     ],
+     [
+      356.273,
+      -382.93
+     ],
+     [
+      356.43,
+      -382.773
+     ],
+     [
+      356.742,
+      -382.07
+     ],
+     [
+      356.898,
+      -381.914
+     ],
+     [
+      357.328,
+      -381.094
+     ],
+     [
+      355.406,
+      -380.039
+     ],
+     [
+      338.695,
+      -380.039
+     ]
+    ]
+   ],
+   "footprint_area_m2": 933.59,
+   "centroid": [
+    333.13,
+    -411.572
+   ],
+   "front_nodes": [
+    "P00"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D02",
+   "name": "Bus stop shelter",
+   "source": "labels.json+env_objects",
+   "label_id": "lab03",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 0.55,
+   "objects": [
+    "SM_BusStation7_140_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      336.848,
+      -518.965
+     ],
+     [
+      342.989,
+      -524.118
+     ],
+     [
+      341.256,
+      -526.183
+     ],
+     [
+      335.115,
+      -521.03
+     ],
+     [
+      336.848,
+      -518.965
+     ]
+    ]
+   ],
+   "footprint_area_m2": 21.61,
+   "centroid": [
+    339.052,
+    -522.574
+   ],
+   "front_nodes": [
+    "P04"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D03",
+   "name": "West parking",
+   "source": "labels.json",
+   "label_id": "lab04",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 1.49,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      381.315,
+      -536.314
+     ],
+     [
+      395.33,
+      -548.372
+     ],
+     [
+      400.104,
+      -552.003
+     ],
+     [
+      403.471,
+      -553.285
+     ],
+     [
+      405.268,
+      -548.565
+     ],
+     [
+      400.102,
+      -544.023
+     ],
+     [
+      399.477,
+      -543.555
+     ],
+     [
+      398.93,
+      -543.008
+     ],
+     [
+      398.852,
+      -543.008
+     ],
+     [
+      398.305,
+      -542.461
+     ],
+     [
+      398.227,
+      -542.461
+     ],
+     [
+      397.68,
+      -541.914
+     ],
+     [
+      396.43,
+      -540.898
+     ],
+     [
+      395.883,
+      -540.352
+     ],
+     [
+      395.258,
+      -539.883
+     ],
+     [
+      394.086,
+      -538.789
+     ],
+     [
+      393.461,
+      -538.32
+     ],
+     [
+      392.289,
+      -537.227
+     ],
+     [
+      391.664,
+      -536.758
+     ],
+     [
+      390.492,
+      -535.664
+     ],
+     [
+      389.867,
+      -535.195
+     ],
+     [
+      388.07,
+      -533.555
+     ],
+     [
+      387.445,
+      -533.086
+     ],
+     [
+      386.273,
+      -531.992
+     ],
+     [
+      385.648,
+      -531.523
+     ],
+     [
+      384.477,
+      -530.43
+     ],
+     [
+      384.398,
+      -530.43
+     ],
+     [
+      384.008,
+      -530.039
+     ],
+     [
+      383.617,
+      -529.883
+     ],
+     [
+      383.148,
+      -529.414
+     ],
+     [
+      381.195,
+      -527.852
+     ],
+     [
+      380.727,
+      -527.383
+     ],
+     [
+      378.773,
+      -525.82
+     ],
+     [
+      375.883,
+      -523.32
+     ],
+     [
+      373.461,
+      -521.367
+     ],
+     [
+      372.445,
+      -520.43
+     ],
+     [
+      371.977,
+      -520.117
+     ],
+     [
+      370.102,
+      -518.477
+     ],
+     [
+      369.633,
+      -518.164
+     ],
+     [
+      366.898,
+      -515.82
+     ],
+     [
+      366.43,
+      -515.508
+     ],
+     [
+      365.258,
+      -514.414
+     ],
+     [
+      365.18,
+      -514.414
+     ],
+     [
+      363.859,
+      -515.969
+     ],
+     [
+      362.455,
+      -519.732
+     ],
+     [
+      381.315,
+      -536.314
+     ]
+    ]
+   ],
+   "footprint_area_m2": 330.06,
+   "centroid": [
+    383.911,
+    -534.277
+   ],
+   "front_nodes": [
+    "P06"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D04",
+   "name": "UAB panel",
+   "source": "labels.json+env_objects",
+   "label_id": "lab06",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 1.99,
+   "objects": [
+    "SM_UAB_Panel2_278_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      435.706,
+      -607.944
+     ],
+     [
+      434.455,
+      -608.054
+     ],
+     [
+      434.4,
+      -607.422
+     ],
+     [
+      435.651,
+      -607.312
+     ],
+     [
+      435.706,
+      -607.944
+     ]
+    ]
+   ],
+   "footprint_area_m2": 0.8,
+   "centroid": [
+    435.053,
+    -607.683
+   ],
+   "front_nodes": [
+    "P13"
+   ],
+   "access": "snapped",
+   "front_gap_m": 1.56,
+   "note": null,
+   "d_legal_m": 15.51,
+   "eligible": false,
+   "eligibility_reason": "no legal walkable ground within 3 m of the footprint (nearest 15.5 m): roads are crossable only at marked crossings (user decision Q3)"
+  },
+  {
+   "id": "D05",
+   "name": "South parking",
+   "source": "labels.json",
+   "label_id": "lab07",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 1.36,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      389.996,
+      -617.313
+     ],
+     [
+      371.183,
+      -626.291
+     ],
+     [
+      368.455,
+      -627.927
+     ],
+     [
+      366.395,
+      -629.961
+     ],
+     [
+      377.914,
+      -629.961
+     ],
+     [
+      377.992,
+      -629.805
+     ],
+     [
+      378.305,
+      -629.648
+     ],
+     [
+      378.461,
+      -629.648
+     ],
+     [
+      382.602,
+      -627.617
+     ],
+     [
+      382.758,
+      -627.617
+     ],
+     [
+      384.242,
+      -626.836
+     ],
+     [
+      384.398,
+      -626.836
+     ],
+     [
+      386.352,
+      -625.82
+     ],
+     [
+      386.508,
+      -625.82
+     ],
+     [
+      389.398,
+      -624.336
+     ],
+     [
+      389.555,
+      -624.336
+     ],
+     [
+      394.32,
+      -621.914
+     ],
+     [
+      394.477,
+      -621.914
+     ],
+     [
+      397.133,
+      -620.586
+     ],
+     [
+      395.961,
+      -618.282
+     ],
+     [
+      393.54,
+      -616.004
+     ],
+     [
+      389.996,
+      -617.313
+     ]
+    ]
+   ],
+   "footprint_area_m2": 163.63,
+   "centroid": [
+    383.073,
+    -623.853
+   ],
+   "front_nodes": [
+    "P14"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.08,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D06",
+   "name": "Red-roofed building",
+   "source": "labels.json+env_objects",
+   "label_id": "lab08",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 0.87,
+   "objects": [
+    "BP_Building300_SM_0"
+   ],
+   "object_types": [
+    "Buildings"
+   ],
+   "footprint": [
+    [
+     [
+      517.842,
+      -482.051
+     ],
+     [
+      532.41,
+      -499.944
+     ],
+     [
+      514.304,
+      -514.685
+     ],
+     [
+      499.736,
+      -496.792
+     ],
+     [
+      517.842,
+      -482.051
+     ]
+    ]
+   ],
+   "footprint_area_m2": 538.73,
+   "centroid": [
+    516.073,
+    -498.368
+   ],
+   "front_nodes": [
+    "P03"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 3.15,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D07",
+   "name": "Recycling bins (glass, plastic)",
+   "source": "labels.json+env_objects",
+   "label_id": "lab09",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 1.52,
+   "objects": [
+    "SM_Recycle_Plastic15_290_SM_0",
+    "SM_Recycle_TrashCan11_293_SM_0",
+    "SM_RecycleGlass13_296_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      551.703,
+      -487.419
+     ],
+     [
+      549.719,
+      -489.084
+     ],
+     [
+      551.251,
+      -490.911
+     ],
+     [
+      553.235,
+      -489.246
+     ],
+     [
+      551.703,
+      -487.419
+     ]
+    ],
+    [
+     [
+      547.638,
+      -491.266
+     ],
+     [
+      548.916,
+      -492.789
+     ],
+     [
+      550.9,
+      -491.124
+     ],
+     [
+      549.622,
+      -489.601
+     ],
+     [
+      547.638,
+      -491.266
+     ]
+    ],
+    [
+     [
+      546.726,
+      -492.319
+     ],
+     [
+      547.867,
+      -493.679
+     ],
+     [
+      548.648,
+      -493.023
+     ],
+     [
+      547.507,
+      -491.663
+     ],
+     [
+      546.726,
+      -492.319
+     ]
+    ]
+   ],
+   "footprint_area_m2": 13.13,
+   "centroid": [
+    550.089,
+    -490.444
+   ],
+   "front_nodes": [
+    "P02"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D08",
+   "name": "Walled yard (enclosed by 2-7 m walls)",
+   "source": "labels.json",
+   "label_id": "lab10",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 0.0,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      387.836,
+      -380.039
+     ],
+     [
+      387.68,
+      -380.195
+     ],
+     [
+      387.68,
+      -380.508
+     ],
+     [
+      387.211,
+      -380.977
+     ],
+     [
+      387.055,
+      -380.977
+     ],
+     [
+      386.82,
+      -381.211
+     ],
+     [
+      386.82,
+      -381.445
+     ],
+     [
+      386.742,
+      -381.523
+     ],
+     [
+      386.43,
+      -381.367
+     ],
+     [
+      386.195,
+      -381.445
+     ],
+     [
+      385.805,
+      -381.836
+     ],
+     [
+      385.648,
+      -381.836
+     ],
+     [
+      385.414,
+      -382.07
+     ],
+     [
+      385.414,
+      -382.383
+     ],
+     [
+      385.492,
+      -382.461
+     ],
+     [
+      385.023,
+      -382.617
+     ],
+     [
+      384.789,
+      -382.852
+     ],
+     [
+      384.789,
+      -383.242
+     ],
+     [
+      384.711,
+      -383.32
+     ],
+     [
+      384.398,
+      -383.164
+     ],
+     [
+      384.008,
+      -383.242
+     ],
+     [
+      383.773,
+      -383.008
+     ],
+     [
+      383.305,
+      -382.852
+     ],
+     [
+      382.992,
+      -382.852
+     ],
+     [
+      382.914,
+      -382.93
+     ],
+     [
+      382.68,
+      -382.695
+     ],
+     [
+      382.445,
+      -382.617
+     ],
+     [
+      382.211,
+      -382.617
+     ],
+     [
+      382.133,
+      -382.695
+     ],
+     [
+      381.742,
+      -382.617
+     ],
+     [
+      381.664,
+      -382.539
+     ],
+     [
+      381.742,
+      -381.992
+     ],
+     [
+      381.508,
+      -381.758
+     ],
+     [
+      381.273,
+      -381.68
+     ],
+     [
+      380.961,
+      -381.836
+     ],
+     [
+      380.648,
+      -381.68
+     ],
+     [
+      380.258,
+      -381.758
+     ],
+     [
+      379.945,
+      -381.367
+     ],
+     [
+      379.945,
+      -381.055
+     ],
+     [
+      379.711,
+      -380.82
+     ],
+     [
+      379.398,
+      -380.742
+     ],
+     [
+      378.773,
+      -380.977
+     ],
+     [
+      378.461,
+      -380.664
+     ],
+     [
+      378.227,
+      -380.586
+     ],
+     [
+      377.992,
+      -380.664
+     ],
+     [
+      377.758,
+      -380.898
+     ],
+     [
+      377.602,
+      -381.211
+     ],
+     [
+      377.602,
+      -381.523
+     ],
+     [
+      377.836,
+      -381.758
+     ],
+     [
+      378.305,
+      -381.836
+     ],
+     [
+      378.617,
+      -381.992
+     ],
+     [
+      378.461,
+      -382.148
+     ],
+     [
+      378.383,
+      -382.695
+     ],
+     [
+      378.617,
+      -382.93
+     ],
+     [
+      378.852,
+      -383.008
+     ],
+     [
+      378.617,
+      -383.086
+     ],
+     [
+      378.383,
+      -383.32
+     ],
+     [
+      378.305,
+      -383.555
+     ],
+     [
+      378.305,
+      -383.867
+     ],
+     [
+      378.539,
+      -384.102
+     ],
+     [
+      378.461,
+      -384.336
+     ],
+     [
+      378.461,
+      -384.805
+     ],
+     [
+      378.539,
+      -384.883
+     ],
+     [
+      378.383,
+      -385.039
+     ],
+     [
+      378.07,
+      -385.117
+     ],
+     [
+      377.836,
+      -385.352
+     ],
+     [
+      377.836,
+      -385.586
+     ],
+     [
+      377.602,
+      -385.664
+     ],
+     [
+      377.367,
+      -385.898
+     ],
+     [
+      377.289,
+      -385.664
+     ],
+     [
+      377.055,
+      -385.43
+     ],
+     [
+      376.664,
+      -385.352
+     ],
+     [
+      376.195,
+      -385.586
+     ],
+     [
+      375.961,
+      -385.82
+     ],
+     [
+      375.805,
+      -386.133
+     ],
+     [
+      375.805,
+      -386.836
+     ],
+     [
+      376.195,
+      -387.227
+     ],
+     [
+      376.352,
+      -387.227
+     ],
+     [
+      376.82,
+      -387.539
+     ],
+     [
+      377.055,
+      -387.617
+     ],
+     [
+      377.211,
+      -387.539
+     ],
+     [
+      377.523,
+      -387.695
+     ],
+     [
+      377.523,
+      -387.93
+     ],
+     [
+      377.367,
+      -388.32
+     ],
+     [
+      376.977,
+      -388.633
+     ],
+     [
+      376.977,
+      -389.023
+     ],
+     [
+      377.211,
+      -389.258
+     ],
+     [
+      376.664,
+      -389.727
+     ],
+     [
+      376.508,
+      -389.961
+     ],
+     [
+      376.508,
+      -390.273
+     ],
+     [
+      376.586,
+      -390.352
+     ],
+     [
+      376.195,
+      -390.664
+     ],
+     [
+      376.195,
+      -391.602
+     ],
+     [
+      376.352,
+      -391.758
+     ],
+     [
+      376.273,
+      -391.836
+     ],
+     [
+      375.805,
+      -391.914
+     ],
+     [
+      375.57,
+      -392.148
+     ],
+     [
+      375.492,
+      -392.07
+     ],
+     [
+      375.18,
+      -392.148
+     ],
+     [
+      374.945,
+      -392.383
+     ],
+     [
+      374.867,
+      -392.617
+     ],
+     [
+      374.398,
+      -392.695
+     ],
+     [
+      374.242,
+      -392.539
+     ],
+     [
+      374.008,
+      -392.461
+     ],
+     [
+      373.852,
+      -392.539
+     ],
+     [
+      373.617,
+      -392.305
+     ],
+     [
+      373.07,
+      -392.148
+     ],
+     [
+      372.992,
+      -391.992
+     ],
+     [
+      372.602,
+      -391.68
+     ],
+     [
+      372.133,
+      -391.602
+     ],
+     [
+      371.898,
+      -391.68
+     ],
+     [
+      371.43,
+      -392.305
+     ],
+     [
+      371.43,
+      -392.93
+     ],
+     [
+      372.133,
+      -393.555
+     ],
+     [
+      381.82,
+      -399.961
+     ],
+     [
+      382.055,
+      -400.195
+     ],
+     [
+      391.195,
+      -406.289
+     ],
+     [
+      381.977,
+      -419.961
+     ],
+     [
+      381.977,
+      -420.43
+     ],
+     [
+      382.523,
+      -421.055
+     ],
+     [
+      382.367,
+      -421.289
+     ],
+     [
+      382.367,
+      -421.523
+     ],
+     [
+      382.289,
+      -421.602
+     ],
+     [
+      382.289,
+      -422.07
+     ],
+     [
+      382.055,
+      -422.305
+     ],
+     [
+      382.055,
+      -422.852
+     ],
+     [
+      381.898,
+      -422.93
+     ],
+     [
+      381.273,
+      -423.633
+     ],
+     [
+      381.195,
+      -424.023
+     ],
+     [
+      381.039,
+      -424.18
+     ],
+     [
+      381.039,
+      -424.414
+     ],
+     [
+      380.727,
+      -424.727
+     ],
+     [
+      380.414,
+      -424.883
+     ],
+     [
+      380.258,
+      -424.805
+     ],
+     [
+      379.945,
+      -424.805
+     ],
+     [
+      379.633,
+      -424.648
+     ],
+     [
+      379.477,
+      -424.727
+     ],
+     [
+      379.242,
+      -424.727
+     ],
+     [
+      379.164,
+      -424.648
+     ],
+     [
+      378.93,
+      -424.727
+     ],
+     [
+      378.461,
+      -425.195
+     ],
+     [
+      375.492,
+      -429.648
+     ],
+     [
+      375.492,
+      -429.961
+     ],
+     [
+      375.57,
+      -430.039
+     ],
+     [
+      374.398,
+      -431.836
+     ],
+     [
+      374.164,
+      -432.07
+     ],
+     [
+      372.758,
+      -434.258
+     ],
+     [
+      372.523,
+      -434.492
+     ],
+     [
+      369.633,
+      -438.867
+     ],
+     [
+      369.398,
+      -439.102
+     ],
+     [
+      368.148,
+      -441.055
+     ],
+     [
+      367.914,
+      -441.289
+     ],
+     [
+      366.508,
+      -443.477
+     ],
+     [
+      366.039,
+      -444.102
+     ],
+     [
+      365.727,
+      -444.18
+     ],
+     [
+      365.492,
+      -444.414
+     ],
+     [
+      364.242,
+      -446.367
+     ],
+     [
+      364.008,
+      -446.602
+     ],
+     [
+      359.164,
+      -453.945
+     ],
+     [
+      358.93,
+      -454.18
+     ],
+     [
+      354.242,
+      -461.289
+     ],
+     [
+      354.008,
+      -461.523
+     ],
+     [
+      349.164,
+      -468.867
+     ],
+     [
+      348.93,
+      -469.102
+     ],
+     [
+      348.148,
+      -470.273
+     ],
+     [
+      348.07,
+      -470.43
+     ],
+     [
+      348.07,
+      -470.742
+     ],
+     [
+      348.227,
+      -471.055
+     ],
+     [
+      348.461,
+      -471.289
+     ],
+     [
+      348.852,
+      -471.445
+     ],
+     [
+      349.086,
+      -471.367
+     ],
+     [
+      349.164,
+      -471.602
+     ],
+     [
+      349.398,
+      -471.836
+     ],
+     [
+      349.789,
+      -471.914
+     ],
+     [
+      350.102,
+      -472.148
+     ],
+     [
+      350.102,
+      -472.305
+     ],
+     [
+      350.258,
+      -472.461
+     ],
+     [
+      350.18,
+      -473.008
+     ],
+     [
+      350.414,
+      -473.242
+     ],
+     [
+      350.648,
+      -473.32
+     ],
+     [
+      350.883,
+      -473.242
+     ],
+     [
+      351.117,
+      -473.008
+     ],
+     [
+      351.273,
+      -473.008
+     ],
+     [
+      351.508,
+      -472.852
+     ],
+     [
+      351.898,
+      -473.164
+     ],
+     [
+      351.898,
+      -473.398
+     ],
+     [
+      352.367,
+      -473.945
+     ],
+     [
+      352.133,
+      -474.102
+     ],
+     [
+      351.742,
+      -474.18
+     ],
+     [
+      351.508,
+      -474.414
+     ],
+     [
+      351.508,
+      -474.727
+     ],
+     [
+      351.586,
+      -474.883
+     ],
+     [
+      351.43,
+      -475.039
+     ],
+     [
+      351.273,
+      -475.039
+     ],
+     [
+      351.039,
+      -475.273
+     ],
+     [
+      351.117,
+      -476.367
+     ],
+     [
+      351.273,
+      -476.523
+     ],
+     [
+      351.273,
+      -476.68
+     ],
+     [
+      351.586,
+      -476.992
+     ],
+     [
+      351.117,
+      -477.539
+     ],
+     [
+      351.117,
+      -477.852
+     ],
+     [
+      351.352,
+      -478.086
+     ],
+     [
+      351.508,
+      -478.086
+     ],
+     [
+      353.305,
+      -479.648
+     ],
+     [
+      353.695,
+      -479.883
+     ],
+     [
+      353.93,
+      -479.961
+     ],
+     [
+      354.477,
+      -479.961
+     ],
+     [
+      354.633,
+      -480.117
+     ],
+     [
+      354.867,
+      -480.195
+     ],
+     [
+      355.258,
+      -480.117
+     ],
+     [
+      355.414,
+      -479.961
+     ],
+     [
+      355.648,
+      -479.961
+     ],
+     [
+      356.195,
+      -480.352
+     ],
+     [
+      357.133,
+      -481.289
+     ],
+     [
+      357.055,
+      -481.523
+     ],
+     [
+      356.898,
+      -481.68
+     ],
+     [
+      356.898,
+      -481.992
+     ],
+     [
+      357.211,
+      -482.305
+     ],
+     [
+      357.289,
+      -482.305
+     ],
+     [
+      357.758,
+      -482.773
+     ],
+     [
+      358.305,
+      -483.164
+     ],
+     [
+      358.773,
+      -483.633
+     ],
+     [
+      359.32,
+      -484.023
+     ],
+     [
+      359.789,
+      -484.492
+     ],
+     [
+      360.336,
+      -484.883
+     ],
+     [
+      363.695,
+      -487.773
+     ],
+     [
+      363.07,
+      -488.633
+     ],
+     [
+      360.023,
+      -492.148
+     ],
+     [
+      359.945,
+      -492.305
+     ],
+     [
+      359.945,
+      -492.617
+     ],
+     [
+      360.258,
+      -492.93
+     ],
+     [
+      361.742,
+      -493.789
+     ],
+     [
+      362.133,
+      -494.102
+     ],
+     [
+      362.68,
+      -494.336
+     ],
+     [
+      362.992,
+      -494.258
+     ],
+     [
+      363.461,
+      -493.789
+     ],
+     [
+      363.461,
+      -493.711
+     ],
+     [
+      364.477,
+      -492.617
+     ],
+     [
+      364.477,
+      -492.383
+     ],
+     [
+      364.867,
+      -491.992
+     ],
+     [
+      364.867,
+      -491.914
+     ],
+     [
+      365.961,
+      -490.898
+     ],
+     [
+      365.961,
+      -486.992
+     ],
+     [
+      366.586,
+      -486.289
+     ],
+     [
+      366.742,
+      -486.445
+     ],
+     [
+      366.898,
+      -486.445
+     ],
+     [
+      367.289,
+      -486.836
+     ],
+     [
+      367.367,
+      -486.836
+     ],
+     [
+      367.914,
+      -487.383
+     ],
+     [
+      368.852,
+      -488.086
+     ],
+     [
+      370.414,
+      -489.492
+     ],
+     [
+      370.727,
+      -489.57
+     ],
+     [
+      371.352,
+      -490.117
+     ],
+     [
+      372.211,
+      -490.352
+     ],
+     [
+      372.289,
+      -490.43
+     ],
+     [
+      372.211,
+      -490.508
+     ],
+     [
+      372.211,
+      -490.898
+     ],
+     [
+      373.07,
+      -491.68
+     ],
+     [
+      373.148,
+      -491.68
+     ],
+     [
+      373.305,
+      -491.836
+     ],
+     [
+      373.305,
+      -491.992
+     ],
+     [
+      373.617,
+      -492.305
+     ],
+     [
+      373.852,
+      -492.383
+     ],
+     [
+      374.242,
+      -492.852
+     ],
+     [
+      374.555,
+      -492.93
+     ],
+     [
+      375.258,
+      -493.555
+     ],
+     [
+      375.492,
+      -493.633
+     ],
+     [
+      375.727,
+      -493.633
+     ],
+     [
+      375.805,
+      -493.555
+     ],
+     [
+      375.883,
+      -493.633
+     ],
+     [
+      375.883,
+      -493.945
+     ],
+     [
+      376.039,
+      -494.18
+     ],
+     [
+      376.664,
+      -494.805
+     ],
+     [
+      376.742,
+      -494.805
+     ],
+     [
+      377.914,
+      -496.055
+     ],
+     [
+      377.992,
+      -496.055
+     ],
+     [
+      380.023,
+      -497.852
+     ],
+     [
+      377.68,
+      -500.508
+     ],
+     [
+      377.68,
+      -500.586
+     ],
+     [
+      377.133,
+      -501.133
+     ],
+     [
+      376.977,
+      -501.133
+     ],
+     [
+      376.586,
+      -501.523
+     ],
+     [
+      376.586,
+      -501.836
+     ],
+     [
+      376.742,
+      -501.992
+     ],
+     [
+      376.664,
+      -502.07
+     ],
+     [
+      376.664,
+      -502.383
+     ],
+     [
+      376.977,
+      -502.695
+     ],
+     [
+      381.352,
+      -505.586
+     ],
+     [
+      381.586,
+      -505.82
+     ],
+     [
+      383.227,
+      -506.914
+     ],
+     [
+      383.617,
+      -507.07
+     ],
+     [
+      383.852,
+      -506.992
+     ],
+     [
+      384.867,
+      -505.898
+     ],
+     [
+      384.867,
+      -505.508
+     ],
+     [
+      384.789,
+      -505.43
+     ],
+     [
+      384.867,
+      -505.352
+     ],
+     [
+      385.336,
+      -505.273
+     ],
+     [
+      385.883,
+      -504.727
+     ],
+     [
+      386.352,
+      -504.102
+     ],
+     [
+      388.773,
+      -501.367
+     ],
+     [
+      389.867,
+      -502.383
+     ],
+     [
+      389.945,
+      -502.383
+     ],
+     [
+      391.508,
+      -503.789
+     ],
+     [
+      391.82,
+      -503.945
+     ],
+     [
+      392.289,
+      -504.414
+     ],
+     [
+      392.68,
+      -504.57
+     ],
+     [
+      393.148,
+      -504.414
+     ],
+     [
+      393.227,
+      -504.492
+     ],
+     [
+      393.07,
+      -504.648
+     ],
+     [
+      393.07,
+      -504.961
+     ],
+     [
+      393.93,
+      -505.82
+     ],
+     [
+      394.008,
+      -505.82
+     ],
+     [
+      394.789,
+      -506.602
+     ],
+     [
+      395.18,
+      -506.836
+     ],
+     [
+      395.57,
+      -507.227
+     ],
+     [
+      395.883,
+      -507.305
+     ],
+     [
+      396.195,
+      -507.539
+     ],
+     [
+      397.211,
+      -508.633
+     ],
+     [
+      398.383,
+      -509.57
+     ],
+     [
+      399.164,
+      -510.352
+     ],
+     [
+      399.242,
+      -510.352
+     ],
+     [
+      401.117,
+      -511.992
+     ],
+     [
+      396.195,
+      -517.695
+     ],
+     [
+      396.195,
+      -518.008
+     ],
+     [
+      396.508,
+      -518.32
+     ],
+     [
+      396.586,
+      -518.32
+     ],
+     [
+      398.852,
+      -520.273
+     ],
+     [
+      399.086,
+      -520.352
+     ],
+     [
+      399.398,
+      -520.273
+     ],
+     [
+      400.883,
+      -518.477
+     ],
+     [
+      401.117,
+      -518.242
+     ],
+     [
+      401.273,
+      -518.242
+     ],
+     [
+      401.586,
+      -517.852
+     ],
+     [
+      401.742,
+      -517.852
+     ],
+     [
+      402.055,
+      -517.539
+     ],
+     [
+      402.211,
+      -517.305
+     ],
+     [
+      402.211,
+      -516.992
+     ],
+     [
+      402.289,
+      -516.836
+     ],
+     [
+      404.945,
+      -513.789
+     ],
+     [
+      405.492,
+      -514.18
+     ],
+     [
+      405.961,
+      -514.336
+     ],
+     [
+      409.008,
+      -516.992
+     ],
+     [
+      409.32,
+      -517.07
+     ],
+     [
+      409.555,
+      -516.992
+     ],
+     [
+      409.711,
+      -516.836
+     ],
+     [
+      409.789,
+      -516.914
+     ],
+     [
+      409.711,
+      -517.07
+     ],
+     [
+      409.711,
+      -517.461
+     ],
+     [
+      410.336,
+      -518.164
+     ],
+     [
+      410.414,
+      -518.164
+     ],
+     [
+      411.977,
+      -519.57
+     ],
+     [
+      412.289,
+      -519.648
+     ],
+     [
+      412.68,
+      -520.039
+     ],
+     [
+      412.758,
+      -520.039
+     ],
+     [
+      413.773,
+      -521.055
+     ],
+     [
+      415.492,
+      -522.461
+     ],
+     [
+      416.039,
+      -523.008
+     ],
+     [
+      416.039,
+      -527.852
+     ],
+     [
+      414.086,
+      -530.039
+     ],
+     [
+      413.695,
+      -530.039
+     ],
+     [
+      413.617,
+      -529.961
+     ],
+     [
+      413.539,
+      -530.039
+     ],
+     [
+      413.07,
+      -530.117
+     ],
+     [
+      412.836,
+      -530.352
+     ],
+     [
+      412.836,
+      -530.664
+     ],
+     [
+      415.18,
+      -532.852
+     ],
+     [
+      415.492,
+      -532.93
+     ],
+     [
+      415.727,
+      -532.852
+     ],
+     [
+      415.961,
+      -532.617
+     ],
+     [
+      415.961,
+      -530.039
+     ],
+     [
+      416.039,
+      -529.961
+     ],
+     [
+      419.477,
+      -529.961
+     ],
+     [
+      419.711,
+      -529.883
+     ],
+     [
+      420.023,
+      -529.57
+     ],
+     [
+      420.258,
+      -529.805
+     ],
+     [
+      420.648,
+      -529.961
+     ],
+     [
+      423.227,
+      -529.961
+     ],
+     [
+      424.945,
+      -531.289
+     ],
+     [
+      425.18,
+      -531.367
+     ],
+     [
+      425.648,
+      -531.367
+     ],
+     [
+      425.727,
+      -531.445
+     ],
+     [
+      427.055,
+      -531.445
+     ],
+     [
+      427.289,
+      -531.367
+     ],
+     [
+      427.523,
+      -531.133
+     ],
+     [
+      427.523,
+      -530.352
+     ],
+     [
+      427.68,
+      -529.961
+     ],
+     [
+      432.602,
+      -529.961
+     ],
+     [
+      432.68,
+      -530.039
+     ],
+     [
+      432.68,
+      -530.43
+     ],
+     [
+      432.914,
+      -530.664
+     ],
+     [
+      433.461,
+      -530.742
+     ],
+     [
+      433.539,
+      -530.82
+     ],
+     [
+      435.023,
+      -530.82
+     ],
+     [
+      435.102,
+      -530.898
+     ],
+     [
+      437.758,
+      -530.977
+     ],
+     [
+      437.992,
+      -530.898
+     ],
+     [
+      438.305,
+      -530.586
+     ],
+     [
+      440.805,
+      -530.664
+     ],
+     [
+      440.883,
+      -530.742
+     ],
+     [
+      442.445,
+      -530.742
+     ],
+     [
+      442.523,
+      -530.82
+     ],
+     [
+      443.148,
+      -530.82
+     ],
+     [
+      443.227,
+      -530.898
+     ],
+     [
+      443.227,
+      -531.914
+     ],
+     [
+      443.461,
+      -532.148
+     ],
+     [
+      443.695,
+      -532.227
+     ],
+     [
+      443.852,
+      -532.148
+     ],
+     [
+      444.164,
+      -532.305
+     ],
+     [
+      445.023,
+      -532.305
+     ],
+     [
+      445.102,
+      -532.227
+     ],
+     [
+      445.258,
+      -532.305
+     ],
+     [
+      445.492,
+      -532.227
+     ],
+     [
+      445.648,
+      -532.07
+     ],
+     [
+      446.039,
+      -532.461
+     ],
+     [
+      446.039,
+      -533.633
+     ],
+     [
+      445.961,
+      -533.711
+     ],
+     [
+      445.961,
+      -534.258
+     ],
+     [
+      446.195,
+      -534.492
+     ],
+     [
+      446.039,
+      -534.805
+     ],
+     [
+      446.039,
+      -535.117
+     ],
+     [
+      446.273,
+      -535.352
+     ],
+     [
+      446.898,
+      -535.43
+     ],
+     [
+      446.977,
+      -535.508
+     ],
+     [
+      446.977,
+      -535.977
+     ],
+     [
+      447.211,
+      -536.211
+     ],
+     [
+      447.445,
+      -536.289
+     ],
+     [
+      448.852,
+      -536.367
+     ],
+     [
+      449.086,
+      -536.289
+     ],
+     [
+      449.477,
+      -535.82
+     ],
+     [
+      449.711,
+      -535.742
+     ],
+     [
+      450.102,
+      -535.352
+     ],
+     [
+      450.023,
+      -534.805
+     ],
+     [
+      450.18,
+      -534.648
+     ],
+     [
+      450.414,
+      -534.57
+     ],
+     [
+      450.57,
+      -534.648
+     ],
+     [
+      450.883,
+      -534.492
+     ],
+     [
+      451.039,
+      -534.648
+     ],
+     [
+      451.273,
+      -534.727
+     ],
+     [
+      451.508,
+      -534.648
+     ],
+     [
+      451.82,
+      -534.336
+     ],
+     [
+      451.82,
+      -534.023
+     ],
+     [
+      451.742,
+      -533.789
+     ],
+     [
+      451.586,
+      -533.633
+     ],
+     [
+      451.82,
+      -533.555
+     ],
+     [
+      452.055,
+      -533.32
+     ],
+     [
+      452.211,
+      -533.398
+     ],
+     [
+      452.211,
+      -533.555
+     ],
+     [
+      452.445,
+      -533.789
+     ],
+     [
+      452.68,
+      -533.867
+     ],
+     [
+      453.07,
+      -533.711
+     ],
+     [
+      453.227,
+      -533.789
+     ],
+     [
+      453.617,
+      -533.633
+     ],
+     [
+      453.852,
+      -533.398
+     ],
+     [
+      453.852,
+      -533.164
+     ],
+     [
+      453.93,
+      -533.086
+     ],
+     [
+      454.008,
+      -533.164
+     ],
+     [
+      454.242,
+      -533.164
+     ],
+     [
+      454.711,
+      -533.008
+     ],
+     [
+      454.867,
+      -532.852
+     ],
+     [
+      456.117,
+      -532.148
+     ],
+     [
+      456.273,
+      -532.461
+     ],
+     [
+      456.586,
+      -532.773
+     ],
+     [
+      457.055,
+      -532.93
+     ],
+     [
+      457.133,
+      -532.852
+     ],
+     [
+      457.211,
+      -532.93
+     ],
+     [
+      457.289,
+      -533.164
+     ],
+     [
+      457.055,
+      -533.477
+     ],
+     [
+      457.055,
+      -533.789
+     ],
+     [
+      457.211,
+      -533.945
+     ],
+     [
+      457.289,
+      -534.18
+     ],
+     [
+      457.602,
+      -534.492
+     ],
+     [
+      457.836,
+      -534.57
+     ],
+     [
+      458.148,
+      -534.492
+     ],
+     [
+      458.305,
+      -534.336
+     ],
+     [
+      458.383,
+      -534.414
+     ],
+     [
+      458.383,
+      -534.57
+     ],
+     [
+      458.539,
+      -534.805
+     ],
+     [
+      458.383,
+      -535.195
+     ],
+     [
+      458.227,
+      -535.352
+     ],
+     [
+      458.227,
+      -535.742
+     ],
+     [
+      458.539,
+      -536.289
+     ],
+     [
+      458.852,
+      -536.602
+     ],
+     [
+      459.086,
+      -536.68
+     ],
+     [
+      459.32,
+      -536.602
+     ],
+     [
+      459.711,
+      -536.992
+     ],
+     [
+      459.945,
+      -537.07
+     ],
+     [
+      460.336,
+      -536.992
+     ],
+     [
+      460.492,
+      -537.148
+     ],
+     [
+      460.492,
+      -537.461
+     ],
+     [
+      460.258,
+      -537.695
+     ],
+     [
+      460.258,
+      -538.008
+     ],
+     [
+      460.648,
+      -538.32
+     ],
+     [
+      460.727,
+      -538.555
+     ],
+     [
+      460.961,
+      -538.789
+     ],
+     [
+      460.883,
+      -538.867
+     ],
+     [
+      460.883,
+      -539.18
+     ],
+     [
+      460.961,
+      -539.336
+     ],
+     [
+      461.664,
+      -540.039
+     ],
+     [
+      461.898,
+      -540.117
+     ],
+     [
+      462.133,
+      -540.039
+     ],
+     [
+      462.289,
+      -539.883
+     ],
+     [
+      463.305,
+      -539.336
+     ],
+     [
+      463.539,
+      -539.102
+     ],
+     [
+      463.539,
+      -538.711
+     ],
+     [
+      461.82,
+      -536.68
+     ],
+     [
+      461.43,
+      -536.602
+     ],
+     [
+      461.117,
+      -536.367
+     ],
+     [
+      460.336,
+      -535.352
+     ],
+     [
+      459.789,
+      -534.805
+     ],
+     [
+      459.398,
+      -534.648
+     ],
+     [
+      459.398,
+      -534.258
+     ],
+     [
+      459.32,
+      -534.18
+     ],
+     [
+      460.57,
+      -532.852
+     ],
+     [
+      460.57,
+      -532.617
+     ],
+     [
+      461.039,
+      -532.227
+     ],
+     [
+      461.039,
+      -531.758
+     ],
+     [
+      460.883,
+      -531.523
+     ],
+     [
+      461.117,
+      -531.445
+     ],
+     [
+      461.352,
+      -531.211
+     ],
+     [
+      461.352,
+      -531.055
+     ],
+     [
+      461.664,
+      -530.664
+     ],
+     [
+      461.977,
+      -531.055
+     ],
+     [
+      462.211,
+      -531.133
+     ],
+     [
+      462.445,
+      -531.055
+     ],
+     [
+      464.086,
+      -529.727
+     ],
+     [
+      464.086,
+      -529.414
+     ],
+     [
+      464.242,
+      -529.023
+     ],
+     [
+      464.477,
+      -529.102
+     ],
+     [
+      464.477,
+      -529.492
+     ],
+     [
+      464.711,
+      -529.727
+     ],
+     [
+      464.945,
+      -529.805
+     ],
+     [
+      465.18,
+      -529.727
+     ],
+     [
+      465.961,
+      -529.023
+     ],
+     [
+      465.961,
+      -528.555
+     ],
+     [
+      466.195,
+      -528.32
+     ],
+     [
+      466.742,
+      -528.164
+     ],
+     [
+      467.133,
+      -527.695
+     ],
+     [
+      467.289,
+      -527.695
+     ],
+     [
+      467.68,
+      -527.305
+     ],
+     [
+      467.836,
+      -527.07
+     ],
+     [
+      467.836,
+      -526.68
+     ],
+     [
+      467.758,
+      -526.602
+     ],
+     [
+      467.836,
+      -526.445
+     ],
+     [
+      468.148,
+      -526.602
+     ],
+     [
+      468.461,
+      -526.523
+     ],
+     [
+      468.695,
+      -526.289
+     ],
+     [
+      468.695,
+      -525.977
+     ],
+     [
+      468.773,
+      -525.898
+     ],
+     [
+      468.93,
+      -526.055
+     ],
+     [
+      469.164,
+      -526.133
+     ],
+     [
+      469.398,
+      -526.055
+     ],
+     [
+      470.805,
+      -524.883
+     ],
+     [
+      472.445,
+      -526.836
+     ],
+     [
+      472.68,
+      -526.914
+     ],
+     [
+      472.914,
+      -526.836
+     ],
+     [
+      473.148,
+      -526.602
+     ],
+     [
+      473.148,
+      -526.289
+     ],
+     [
+      471.82,
+      -524.727
+     ],
+     [
+      471.664,
+      -524.414
+     ],
+     [
+      473.617,
+      -522.852
+     ],
+     [
+      474.242,
+      -522.227
+     ],
+     [
+      475.023,
+      -521.602
+     ],
+     [
+      475.102,
+      -521.445
+     ],
+     [
+      475.102,
+      -521.133
+     ],
+     [
+      474.711,
+      -520.664
+     ],
+     [
+      476.117,
+      -519.57
+     ],
+     [
+      476.508,
+      -519.18
+     ],
+     [
+      476.898,
+      -519.648
+     ],
+     [
+      477.133,
+      -519.727
+     ],
+     [
+      477.445,
+      -519.648
+     ],
+     [
+      477.68,
+      -519.492
+     ],
+     [
+      477.914,
+      -519.258
+     ],
+     [
+      477.914,
+      -518.867
+     ],
+     [
+      477.836,
+      -518.711
+     ],
+     [
+      478.148,
+      -518.398
+     ],
+     [
+      478.148,
+      -518.164
+     ],
+     [
+      478.227,
+      -518.086
+     ],
+     [
+      478.461,
+      -518.32
+     ],
+     [
+      478.695,
+      -518.398
+     ],
+     [
+      479.008,
+      -518.32
+     ],
+     [
+      479.164,
+      -518.164
+     ],
+     [
+      479.398,
+      -518.086
+     ],
+     [
+      480.336,
+      -517.227
+     ],
+     [
+      480.336,
+      -517.07
+     ],
+     [
+      480.492,
+      -516.914
+     ],
+     [
+      480.883,
+      -516.602
+     ],
+     [
+      481.273,
+      -516.523
+     ],
+     [
+      482.367,
+      -515.664
+     ],
+     [
+      482.836,
+      -515.195
+     ],
+     [
+      482.836,
+      -515.039
+     ],
+     [
+      483.539,
+      -514.414
+     ],
+     [
+      483.539,
+      -514.023
+     ],
+     [
+      483.617,
+      -513.945
+     ],
+     [
+      483.695,
+      -514.023
+     ],
+     [
+      484.242,
+      -513.945
+     ],
+     [
+      484.789,
+      -513.398
+     ],
+     [
+      485.023,
+      -513.242
+     ],
+     [
+      485.102,
+      -513.32
+     ],
+     [
+      485.336,
+      -513.242
+     ],
+     [
+      486.508,
+      -512.227
+     ],
+     [
+      486.977,
+      -511.914
+     ],
+     [
+      487.211,
+      -511.68
+     ],
+     [
+      487.211,
+      -511.367
+     ],
+     [
+      486.82,
+      -510.82
+     ],
+     [
+      487.602,
+      -510.117
+     ],
+     [
+      488.461,
+      -509.492
+     ],
+     [
+      489.008,
+      -508.945
+     ],
+     [
+      490.336,
+      -507.93
+     ],
+     [
+      490.57,
+      -507.695
+     ],
+     [
+      490.57,
+      -507.539
+     ],
+     [
+      491.039,
+      -507.07
+     ],
+     [
+      491.586,
+      -506.914
+     ],
+     [
+      492.914,
+      -505.742
+     ],
+     [
+      492.914,
+      -505.43
+     ],
+     [
+      492.836,
+      -505.273
+     ],
+     [
+      490.414,
+      -502.383
+     ],
+     [
+      490.414,
+      -502.305
+     ],
+     [
+      490.883,
+      -501.836
+     ],
+     [
+      494.008,
+      -499.336
+     ],
+     [
+      496.117,
+      -501.992
+     ],
+     [
+      496.586,
+      -502.461
+     ],
+     [
+      496.82,
+      -502.539
+     ],
+     [
+      497.055,
+      -502.461
+     ],
+     [
+      497.445,
+      -502.07
+     ],
+     [
+      498.305,
+      -501.445
+     ],
+     [
+      500.805,
+      -499.336
+     ],
+     [
+      501.117,
+      -499.18
+     ],
+     [
+      501.898,
+      -498.555
+     ],
+     [
+      502.445,
+      -498.008
+     ],
+     [
+      502.445,
+      -497.617
+     ],
+     [
+      501.82,
+      -496.914
+     ],
+     [
+      501.82,
+      -496.68
+     ],
+     [
+      502.914,
+      -495.664
+     ],
+     [
+      502.914,
+      -495.352
+     ],
+     [
+      503.148,
+      -495.117
+     ],
+     [
+      503.227,
+      -495.195
+     ],
+     [
+      503.695,
+      -495.117
+     ],
+     [
+      504.789,
+      -494.102
+     ],
+     [
+      506.117,
+      -493.086
+     ],
+     [
+      507.367,
+      -491.992
+     ],
+     [
+      507.367,
+      -491.68
+     ],
+     [
+      507.133,
+      -491.445
+     ],
+     [
+      507.133,
+      -491.289
+     ],
+     [
+      506.977,
+      -491.133
+     ],
+     [
+      507.289,
+      -490.664
+     ],
+     [
+      507.68,
+      -491.055
+     ],
+     [
+      507.992,
+      -491.133
+     ],
+     [
+      508.227,
+      -491.055
+     ],
+     [
+      509.555,
+      -489.961
+     ],
+     [
+      509.633,
+      -490.039
+     ],
+     [
+      509.945,
+      -489.961
+     ],
+     [
+      510.336,
+      -489.57
+     ],
+     [
+      510.336,
+      -489.336
+     ],
+     [
+      510.57,
+      -489.102
+     ],
+     [
+      511.039,
+      -488.789
+     ],
+     [
+      511.43,
+      -488.398
+     ],
+     [
+      511.508,
+      -488.477
+     ],
+     [
+      511.742,
+      -488.398
+     ],
+     [
+      511.977,
+      -488.164
+     ],
+     [
+      511.977,
+      -487.852
+     ],
+     [
+      511.586,
+      -487.539
+     ],
+     [
+      511.898,
+      -487.227
+     ],
+     [
+      511.977,
+      -487.461
+     ],
+     [
+      512.211,
+      -487.695
+     ],
+     [
+      512.445,
+      -487.773
+     ],
+     [
+      512.836,
+      -487.617
+     ],
+     [
+      513.227,
+      -487.227
+     ],
+     [
+      514.555,
+      -486.211
+     ],
+     [
+      515.961,
+      -484.883
+     ],
+     [
+      515.961,
+      -483.242
+     ],
+     [
+      516.117,
+      -483.086
+     ],
+     [
+      516.195,
+      -483.086
+     ],
+     [
+      516.273,
+      -483.242
+     ],
+     [
+      517.289,
+      -484.18
+     ],
+     [
+      517.758,
+      -484.883
+     ],
+     [
+      518.305,
+      -485.43
+     ],
+     [
+      518.539,
+      -485.508
+     ],
+     [
+      518.773,
+      -485.43
+     ],
+     [
+      525.492,
+      -479.961
+     ],
+     [
+      527.758,
+      -479.961
+     ],
+     [
+      528.07,
+      -479.805
+     ],
+     [
+      528.461,
+      -479.883
+     ],
+     [
+      529.164,
+      -479.648
+     ],
+     [
+      529.711,
+      -479.102
+     ],
+     [
+      529.867,
+      -479.102
+     ],
+     [
+      530.258,
+      -478.711
+     ],
+     [
+      530.336,
+      -478.711
+     ],
+     [
+      530.727,
+      -478.242
+     ],
+     [
+      531.508,
+      -477.695
+     ],
+     [
+      533.148,
+      -476.211
+     ],
+     [
+      533.305,
+      -476.211
+     ],
+     [
+      533.617,
+      -475.977
+     ],
+     [
+      534.477,
+      -475.039
+     ],
+     [
+      534.477,
+      -474.805
+     ],
+     [
+      534.555,
+      -474.727
+     ],
+     [
+      534.633,
+      -474.805
+     ],
+     [
+      534.867,
+      -474.805
+     ],
+     [
+      535.414,
+      -474.492
+     ],
+     [
+      535.805,
+      -474.883
+     ],
+     [
+      536.117,
+      -475.352
+     ],
+     [
+      536.508,
+      -475.664
+     ],
+     [
+      536.508,
+      -475.82
+     ],
+     [
+      537.602,
+      -476.992
+     ],
+     [
+      538.617,
+      -478.32
+     ],
+     [
+      539.164,
+      -478.867
+     ],
+     [
+      539.398,
+      -478.945
+     ],
+     [
+      539.633,
+      -478.867
+     ],
+     [
+      541.273,
+      -477.383
+     ],
+     [
+      541.273,
+      -476.914
+     ],
+     [
+      539.633,
+      -474.961
+     ],
+     [
+      538.383,
+      -473.32
+     ],
+     [
+      537.992,
+      -472.93
+     ],
+     [
+      537.68,
+      -472.461
+     ],
+     [
+      537.445,
+      -472.227
+     ],
+     [
+      537.055,
+      -472.07
+     ],
+     [
+      537.055,
+      -471.758
+     ],
+     [
+      536.898,
+      -471.523
+     ],
+     [
+      537.133,
+      -471.289
+     ],
+     [
+      537.211,
+      -470.977
+     ],
+     [
+      538.461,
+      -469.883
+     ],
+     [
+      538.773,
+      -469.727
+     ],
+     [
+      539.242,
+      -469.258
+     ],
+     [
+      539.477,
+      -469.18
+     ],
+     [
+      539.867,
+      -468.789
+     ],
+     [
+      541.977,
+      -467.148
+     ],
+     [
+      542.211,
+      -466.914
+     ],
+     [
+      542.211,
+      -466.68
+     ],
+     [
+      542.445,
+      -466.445
+     ],
+     [
+      542.445,
+      -466.211
+     ],
+     [
+      542.523,
+      -466.133
+     ],
+     [
+      542.836,
+      -466.289
+     ],
+     [
+      543.07,
+      -466.211
+     ],
+     [
+      543.852,
+      -465.586
+     ],
+     [
+      544.32,
+      -465.352
+     ],
+     [
+      545.883,
+      -464.023
+     ],
+     [
+      546.273,
+      -463.867
+     ],
+     [
+      547.055,
+      -462.93
+     ],
+     [
+      548.93,
+      -461.445
+     ],
+     [
+      549.32,
+      -461.523
+     ],
+     [
+      550.648,
+      -463.086
+     ],
+     [
+      550.961,
+      -463.555
+     ],
+     [
+      551.273,
+      -463.867
+     ],
+     [
+      551.43,
+      -463.867
+     ],
+     [
+      551.586,
+      -464.023
+     ],
+     [
+      551.898,
+      -464.414
+     ],
+     [
+      551.977,
+      -464.805
+     ],
+     [
+      553.383,
+      -466.445
+     ],
+     [
+      553.617,
+      -466.523
+     ],
+     [
+      553.93,
+      -466.445
+     ],
+     [
+      556.508,
+      -464.336
+     ],
+     [
+      556.898,
+      -464.102
+     ],
+     [
+      557.523,
+      -463.555
+     ],
+     [
+      557.523,
+      -463.242
+     ],
+     [
+      556.742,
+      -462.383
+     ],
+     [
+      556.352,
+      -461.758
+     ],
+     [
+      555.336,
+      -460.508
+     ],
+     [
+      554.789,
+      -459.961
+     ],
+     [
+      554.555,
+      -459.883
+     ],
+     [
+      554.32,
+      -459.961
+     ],
+     [
+      554.242,
+      -459.883
+     ],
+     [
+      554.398,
+      -459.727
+     ],
+     [
+      554.398,
+      -459.336
+     ],
+     [
+      554.164,
+      -458.945
+     ],
+     [
+      553.305,
+      -457.93
+     ],
+     [
+      555.258,
+      -456.289
+     ],
+     [
+      556.117,
+      -455.898
+     ],
+     [
+      556.664,
+      -455.273
+     ],
+     [
+      556.898,
+      -455.195
+     ],
+     [
+      558.461,
+      -453.945
+     ],
+     [
+      559.789,
+      -452.539
+     ],
+     [
+      561.43,
+      -451.289
+     ],
+     [
+      562.602,
+      -450.273
+     ],
+     [
+      563.07,
+      -450.039
+     ],
+     [
+      565.023,
+      -448.398
+     ],
+     [
+      565.492,
+      -448.32
+     ],
+     [
+      565.961,
+      -448.086
+     ],
+     [
+      565.961,
+      -380.039
+     ],
+     [
+      387.836,
+      -380.039
+     ]
+    ]
+   ],
+   "footprint_area_m2": 24311.49,
+   "centroid": [
+    459.799,
+    -445.987
+   ],
+   "front_nodes": [
+    "P05"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 14.42,
+   "note": null,
+   "d_legal_m": 0.84,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D09",
+   "name": "Large lawn with trees",
+   "source": "labels.json",
+   "label_id": "lab11",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 0.0,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      450.102,
+      -628.867
+     ],
+     [
+      450.258,
+      -629.336
+     ],
+     [
+      450.258,
+      -629.648
+     ],
+     [
+      450.18,
+      -629.727
+     ],
+     [
+      450.336,
+      -629.961
+     ],
+     [
+      565.961,
+      -629.961
+     ],
+     [
+      565.961,
+      -502.07
+     ],
+     [
+      565.648,
+      -502.07
+     ],
+     [
+      564.711,
+      -502.461
+     ],
+     [
+      561.82,
+      -504.805
+     ],
+     [
+      561.43,
+      -505.039
+     ],
+     [
+      555.961,
+      -509.414
+     ],
+     [
+      553.461,
+      -511.523
+     ],
+     [
+      551.117,
+      -513.32
+     ],
+     [
+      550.648,
+      -513.789
+     ],
+     [
+      548.07,
+      -515.742
+     ],
+     [
+      547.289,
+      -516.445
+     ],
+     [
+      546.117,
+      -517.305
+     ],
+     [
+      545.648,
+      -517.773
+     ],
+     [
+      544.164,
+      -518.867
+     ],
+     [
+      543.695,
+      -519.336
+     ],
+     [
+      541.508,
+      -520.977
+     ],
+     [
+      541.039,
+      -521.445
+     ],
+     [
+      539.945,
+      -522.227
+     ],
+     [
+      539.398,
+      -522.773
+     ],
+     [
+      539.086,
+      -522.93
+     ],
+     [
+      538.305,
+      -523.633
+     ],
+     [
+      537.523,
+      -524.18
+     ],
+     [
+      536.742,
+      -525.039
+     ],
+     [
+      536.273,
+      -525.195
+     ],
+     [
+      535.57,
+      -526.055
+     ],
+     [
+      535.023,
+      -526.211
+     ],
+     [
+      534.633,
+      -526.602
+     ],
+     [
+      531.977,
+      -528.711
+     ],
+     [
+      530.805,
+      -529.883
+     ],
+     [
+      530.727,
+      -529.883
+     ],
+     [
+      529.555,
+      -530.977
+     ],
+     [
+      527.602,
+      -532.461
+     ],
+     [
+      525.336,
+      -534.336
+     ],
+     [
+      524.945,
+      -534.57
+     ],
+     [
+      523.07,
+      -536.133
+     ],
+     [
+      522.68,
+      -536.367
+     ],
+     [
+      521.977,
+      -536.992
+     ],
+     [
+      521.586,
+      -537.227
+     ],
+     [
+      520.883,
+      -538.008
+     ],
+     [
+      520.883,
+      -538.164
+     ],
+     [
+      520.727,
+      -538.398
+     ],
+     [
+      520.727,
+      -539.258
+     ],
+     [
+      521.195,
+      -540.117
+     ],
+     [
+      522.445,
+      -541.68
+     ],
+     [
+      522.758,
+      -542.305
+     ],
+     [
+      522.758,
+      -542.539
+     ],
+     [
+      523.383,
+      -543.32
+     ],
+     [
+      522.68,
+      -543.867
+     ],
+     [
+      521.352,
+      -545.117
+     ],
+     [
+      516.977,
+      -548.555
+     ],
+     [
+      515.336,
+      -550.117
+     ],
+     [
+      514.32,
+      -551.367
+     ],
+     [
+      513.148,
+      -552.227
+     ],
+     [
+      512.211,
+      -553.086
+     ],
+     [
+      511.117,
+      -553.867
+     ],
+     [
+      510.727,
+      -554.258
+     ],
+     [
+      510.102,
+      -554.648
+     ],
+     [
+      506.508,
+      -557.539
+     ],
+     [
+      505.805,
+      -558.008
+     ],
+     [
+      504.945,
+      -558.789
+     ],
+     [
+      504.555,
+      -559.023
+     ],
+     [
+      503.773,
+      -559.727
+     ],
+     [
+      498.305,
+      -564.023
+     ],
+     [
+      497.758,
+      -564.57
+     ],
+     [
+      490.883,
+      -569.961
+     ],
+     [
+      490.414,
+      -570.43
+     ],
+     [
+      489.711,
+      -570.898
+     ],
+     [
+      488.695,
+      -571.758
+     ],
+     [
+      488.07,
+      -572.07
+     ],
+     [
+      487.133,
+      -572.852
+     ],
+     [
+      486.273,
+      -571.914
+     ],
+     [
+      485.805,
+      -571.602
+     ],
+     [
+      484.945,
+      -570.742
+     ],
+     [
+      484.945,
+      -570.664
+     ],
+     [
+      484.164,
+      -569.805
+     ],
+     [
+      483.305,
+      -569.18
+     ],
+     [
+      482.992,
+      -568.867
+     ],
+     [
+      482.836,
+      -568.555
+     ],
+     [
+      482.523,
+      -568.867
+     ],
+     [
+      482.367,
+      -568.789
+     ],
+     [
+      482.289,
+      -569.023
+     ],
+     [
+      482.133,
+      -569.102
+     ],
+     [
+      482.133,
+      -569.18
+     ],
+     [
+      481.742,
+      -569.57
+     ],
+     [
+      481.195,
+      -569.883
+     ],
+     [
+      480.102,
+      -570.977
+     ],
+     [
+      479.945,
+      -570.977
+     ],
+     [
+      480.023,
+      -571.055
+     ],
+     [
+      479.945,
+      -571.211
+     ],
+     [
+      479.945,
+      -571.523
+     ],
+     [
+      479.633,
+      -572.227
+     ],
+     [
+      479.32,
+      -572.539
+     ],
+     [
+      479.164,
+      -572.617
+     ],
+     [
+      478.852,
+      -572.617
+     ],
+     [
+      478.383,
+      -573.242
+     ],
+     [
+      478.383,
+      -573.555
+     ],
+     [
+      478.148,
+      -573.945
+     ],
+     [
+      478.148,
+      -574.414
+     ],
+     [
+      477.992,
+      -574.727
+     ],
+     [
+      477.68,
+      -575.039
+     ],
+     [
+      477.133,
+      -575.195
+     ],
+     [
+      476.742,
+      -575.586
+     ],
+     [
+      476.508,
+      -575.977
+     ],
+     [
+      475.727,
+      -576.836
+     ],
+     [
+      475.727,
+      -576.914
+     ],
+     [
+      474.867,
+      -577.773
+     ],
+     [
+      474.789,
+      -577.773
+     ],
+     [
+      472.367,
+      -580.039
+     ],
+     [
+      472.289,
+      -580.039
+     ],
+     [
+      471.117,
+      -581.211
+     ],
+     [
+      470.883,
+      -581.68
+     ],
+     [
+      470.414,
+      -582.148
+     ],
+     [
+      470.102,
+      -582.227
+     ],
+     [
+      469.555,
+      -582.773
+     ],
+     [
+      469.555,
+      -582.852
+     ],
+     [
+      468.617,
+      -583.789
+     ],
+     [
+      468.617,
+      -583.867
+     ],
+     [
+      467.602,
+      -584.961
+     ],
+     [
+      466.43,
+      -586.68
+     ],
+     [
+      465.727,
+      -588.086
+     ],
+     [
+      465.648,
+      -588.477
+     ],
+     [
+      465.336,
+      -589.18
+     ],
+     [
+      465.336,
+      -589.414
+     ],
+     [
+      465.258,
+      -589.492
+     ],
+     [
+      465.258,
+      -589.727
+     ],
+     [
+      465.023,
+      -590.43
+     ],
+     [
+      464.945,
+      -591.445
+     ],
+     [
+      464.867,
+      -591.523
+     ],
+     [
+      464.867,
+      -592.227
+     ],
+     [
+      464.789,
+      -592.305
+     ],
+     [
+      464.789,
+      -592.852
+     ],
+     [
+      464.711,
+      -592.93
+     ],
+     [
+      464.711,
+      -593.398
+     ],
+     [
+      464.633,
+      -593.477
+     ],
+     [
+      464.633,
+      -593.945
+     ],
+     [
+      464.555,
+      -594.023
+     ],
+     [
+      464.555,
+      -594.414
+     ],
+     [
+      464.477,
+      -594.492
+     ],
+     [
+      464.32,
+      -595.586
+     ],
+     [
+      464.242,
+      -595.664
+     ],
+     [
+      463.852,
+      -597.461
+     ],
+     [
+      463.617,
+      -598.008
+     ],
+     [
+      463.617,
+      -598.242
+     ],
+     [
+      463.148,
+      -599.648
+     ],
+     [
+      462.992,
+      -599.883
+     ],
+     [
+      462.914,
+      -600.273
+     ],
+     [
+      462.367,
+      -601.445
+     ],
+     [
+      462.367,
+      -601.602
+     ],
+     [
+      461.977,
+      -602.305
+     ],
+     [
+      461.977,
+      -602.461
+     ],
+     [
+      460.883,
+      -604.57
+     ],
+     [
+      460.023,
+      -605.898
+     ],
+     [
+      459.867,
+      -606.289
+     ],
+     [
+      459.477,
+      -606.758
+     ],
+     [
+      459.398,
+      -606.68
+     ],
+     [
+      459.164,
+      -606.758
+     ],
+     [
+      459.164,
+      -606.914
+     ],
+     [
+      458.93,
+      -606.992
+     ],
+     [
+      458.852,
+      -607.227
+     ],
+     [
+      458.617,
+      -606.992
+     ],
+     [
+      458.461,
+      -607.227
+     ],
+     [
+      458.305,
+      -607.07
+     ],
+     [
+      458.383,
+      -606.992
+     ],
+     [
+      458.227,
+      -606.992
+     ],
+     [
+      458.07,
+      -607.305
+     ],
+     [
+      458.148,
+      -607.383
+     ],
+     [
+      458.148,
+      -607.695
+     ],
+     [
+      458.227,
+      -607.852
+     ],
+     [
+      458.461,
+      -607.852
+     ],
+     [
+      458.539,
+      -607.93
+     ],
+     [
+      458.305,
+      -608.086
+     ],
+     [
+      458.148,
+      -607.93
+     ],
+     [
+      457.992,
+      -607.93
+     ],
+     [
+      457.836,
+      -607.773
+     ],
+     [
+      457.836,
+      -607.617
+     ],
+     [
+      457.758,
+      -607.617
+     ],
+     [
+      457.758,
+      -607.773
+     ],
+     [
+      457.602,
+      -608.008
+     ],
+     [
+      457.602,
+      -608.242
+     ],
+     [
+      457.758,
+      -608.477
+     ],
+     [
+      457.68,
+      -608.711
+     ],
+     [
+      457.523,
+      -608.789
+     ],
+     [
+      457.445,
+      -608.945
+     ],
+     [
+      457.602,
+      -609.18
+     ],
+     [
+      457.367,
+      -609.336
+     ],
+     [
+      457.055,
+      -609.961
+     ],
+     [
+      454.398,
+      -612.617
+     ],
+     [
+      452.758,
+      -614.648
+     ],
+     [
+      452.367,
+      -615.352
+     ],
+     [
+      452.055,
+      -615.742
+     ],
+     [
+      451.664,
+      -616.602
+     ],
+     [
+      451.508,
+      -616.758
+     ],
+     [
+      451.43,
+      -617.07
+     ],
+     [
+      450.883,
+      -618.164
+     ],
+     [
+      450.414,
+      -619.57
+     ],
+     [
+      450.414,
+      -619.805
+     ],
+     [
+      450.258,
+      -620.117
+     ],
+     [
+      450.18,
+      -620.664
+     ],
+     [
+      450.102,
+      -620.742
+     ],
+     [
+      449.945,
+      -621.992
+     ],
+     [
+      449.867,
+      -622.07
+     ],
+     [
+      449.867,
+      -622.617
+     ],
+     [
+      449.789,
+      -622.695
+     ],
+     [
+      449.789,
+      -623.555
+     ],
+     [
+      449.711,
+      -623.633
+     ],
+     [
+      449.711,
+      -625.43
+     ],
+     [
+      449.789,
+      -625.508
+     ],
+     [
+      449.789,
+      -626.367
+     ],
+     [
+      449.867,
+      -626.445
+     ],
+     [
+      449.867,
+      -626.992
+     ],
+     [
+      449.945,
+      -627.07
+     ],
+     [
+      449.945,
+      -627.539
+     ],
+     [
+      450.023,
+      -627.617
+     ],
+     [
+      450.023,
+      -628.086
+     ],
+     [
+      450.102,
+      -628.164
+     ],
+     [
+      450.102,
+      -628.633
+     ],
+     [
+      450.18,
+      -628.711
+     ],
+     [
+      450.102,
+      -628.867
+     ]
+    ]
+   ],
+   "footprint_area_m2": 8847.73,
+   "centroid": [
+    521.872,
+    -585.11
+   ],
+   "front_nodes": [
+    "P09"
+   ],
+   "access": "on_way",
+   "front_gap_m": 0.0,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D10",
+   "name": "Grey sculpture (west)",
+   "source": "labels.json+env_objects",
+   "label_id": "lab12",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 1.1,
+   "objects": [
+    "SM_Sculpture01_248_SM_0",
+    "SM_Sculpture2_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      533.898,
+      -585.423
+     ],
+     [
+      532.925,
+      -579.872
+     ],
+     [
+      527.374,
+      -580.845
+     ],
+     [
+      527.431,
+      -581.171
+     ],
+     [
+      527.26,
+      -581.171
+     ],
+     [
+      527.258,
+      -586.807
+     ],
+     [
+      532.894,
+      -586.809
+     ],
+     [
+      532.894,
+      -585.599
+     ],
+     [
+      533.898,
+      -585.423
+     ]
+    ]
+   ],
+   "footprint_area_m2": 39.19,
+   "centroid": [
+    530.385,
+    -583.586
+   ],
+   "front_nodes": [
+    "P11"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 50.46,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D11",
+   "name": "White sculpture (north)",
+   "source": "labels.json+env_objects",
+   "label_id": "lab13",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 0.13,
+   "objects": [
+    "SM_Sculpture3_SM_0",
+    "SM_Sculpture4_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      542.691,
+      -567.638
+     ],
+     [
+      538.697,
+      -563.662
+     ],
+     [
+      535.346,
+      -567.028
+     ],
+     [
+      534.221,
+      -567.821
+     ],
+     [
+      537.468,
+      -572.428
+     ],
+     [
+      538.666,
+      -571.583
+     ],
+     [
+      538.715,
+      -571.632
+     ],
+     [
+      538.994,
+      -571.352
+     ],
+     [
+      542.075,
+      -569.181
+     ],
+     [
+      541.693,
+      -568.64
+     ],
+     [
+      542.691,
+      -567.638
+     ]
+    ]
+   ],
+   "footprint_area_m2": 38.55,
+   "centroid": [
+    538.465,
+    -568.078
+   ],
+   "front_nodes": [
+    "P07"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 13.87,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D12",
+   "name": "White sculpture (south)",
+   "source": "labels.json+env_objects",
+   "label_id": "lab14",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 1.1,
+   "objects": [
+    "SM_Sculpture5_SM_0",
+    "SM_Sculpture6_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      538.735,
+      -603.227
+     ],
+     [
+      537.762,
+      -597.676
+     ],
+     [
+      532.211,
+      -598.649
+     ],
+     [
+      532.268,
+      -598.975
+     ],
+     [
+      532.097,
+      -598.975
+     ],
+     [
+      532.095,
+      -604.611
+     ],
+     [
+      537.731,
+      -604.613
+     ],
+     [
+      537.731,
+      -603.403
+     ],
+     [
+      538.735,
+      -603.227
+     ]
+    ]
+   ],
+   "footprint_area_m2": 39.19,
+   "centroid": [
+    535.222,
+    -601.39
+   ],
+   "front_nodes": [
+    "P12"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 18.49,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D13",
+   "name": "Grey sculpture (east)",
+   "source": "labels.json+env_objects",
+   "label_id": "lab15",
+   "label_kind": "place",
+   "map_anchor_to_footprint_m": 1.22,
+   "objects": [
+    "SM_Sculpture7_SM_0",
+    "SM_Sculpture8_SM_0"
+   ],
+   "object_types": [
+    "Static"
+   ],
+   "footprint": [
+    [
+     [
+      568.989,
+      -575.1
+     ],
+     [
+      568.548,
+      -572.584
+     ],
+     [
+      568.549,
+      -569.996
+     ],
+     [
+      568.095,
+      -569.996
+     ],
+     [
+      568.016,
+      -569.549
+     ],
+     [
+      565.471,
+      -569.995
+     ],
+     [
+      562.913,
+      -569.994
+     ],
+     [
+      562.913,
+      -570.443
+     ],
+     [
+      562.465,
+      -570.522
+     ],
+     [
+      562.912,
+      -573.073
+     ],
+     [
+      562.911,
+      -575.63
+     ],
+     [
+      563.36,
+      -575.63
+     ],
+     [
+      563.438,
+      -576.073
+     ],
+     [
+      565.96,
+      -575.631
+     ],
+     [
+      568.547,
+      -575.632
+     ],
+     [
+      568.547,
+      -575.178
+     ],
+     [
+      568.989,
+      -575.1
+     ]
+    ]
+   ],
+   "footprint_area_m2": 34.09,
+   "centroid": [
+    565.729,
+    -572.812
+   ],
+   "front_nodes": [
+    "P08"
+   ],
+   "access": "open_area_edge",
+   "front_gap_m": 27.34,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  },
+  {
+   "id": "D14",
+   "name": "East parking",
+   "source": "labels.json",
+   "label_id": "lab16",
+   "label_kind": "area",
+   "map_anchor_to_footprint_m": 1.38,
+   "objects": [],
+   "object_types": [],
+   "footprint": [
+    [
+     [
+      512.685,
+      -543.804
+     ],
+     [
+      491.547,
+      -560.421
+     ],
+     [
+      483.064,
+      -567.845
+     ],
+     [
+      486.664,
+      -572.227
+     ],
+     [
+      486.82,
+      -572.227
+     ],
+     [
+      487.211,
+      -571.914
+     ],
+     [
+      487.602,
+      -571.523
+     ],
+     [
+      488.07,
+      -571.211
+     ],
+     [
+      488.461,
+      -570.82
+     ],
+     [
+      488.93,
+      -570.508
+     ],
+     [
+      489.32,
+      -570.117
+     ],
+     [
+      489.789,
+      -569.805
+     ],
+     [
+      490.18,
+      -569.414
+     ],
+     [
+      490.648,
+      -569.102
+     ],
+     [
+      494.477,
+      -565.898
+     ],
+     [
+      495.336,
+      -565.273
+     ],
+     [
+      495.727,
+      -564.883
+     ],
+     [
+      496.195,
+      -564.57
+     ],
+     [
+      496.586,
+      -564.18
+     ],
+     [
+      497.055,
+      -563.867
+     ],
+     [
+      497.445,
+      -563.477
+     ],
+     [
+      497.914,
+      -563.164
+     ],
+     [
+      498.305,
+      -562.773
+     ],
+     [
+      498.773,
+      -562.461
+     ],
+     [
+      499.164,
+      -562.07
+     ],
+     [
+      499.633,
+      -561.758
+     ],
+     [
+      500.023,
+      -561.367
+     ],
+     [
+      500.492,
+      -561.055
+     ],
+     [
+      500.883,
+      -560.664
+     ],
+     [
+      501.352,
+      -560.352
+     ],
+     [
+      501.742,
+      -559.961
+     ],
+     [
+      502.211,
+      -559.648
+     ],
+     [
+      506.039,
+      -556.445
+     ],
+     [
+      506.898,
+      -555.82
+     ],
+     [
+      507.289,
+      -555.43
+     ],
+     [
+      507.758,
+      -555.117
+     ],
+     [
+      508.148,
+      -554.727
+     ],
+     [
+      508.617,
+      -554.414
+     ],
+     [
+      512.445,
+      -551.211
+     ],
+     [
+      513.305,
+      -550.586
+     ],
+     [
+      515.414,
+      -548.789
+     ],
+     [
+      516.117,
+      -548.32
+     ],
+     [
+      521.432,
+      -544.021
+     ],
+     [
+      518.012,
+      -539.804
+     ],
+     [
+      512.685,
+      -543.804
+     ]
+    ]
+   ],
+   "footprint_area_m2": 261.5,
+   "centroid": [
+    501.962,
+    -556.058
+   ],
+   "front_nodes": [
+    "P10"
+   ],
+   "access": "snapped",
+   "front_gap_m": 1.33,
+   "note": null,
+   "d_legal_m": 0.0,
+   "eligible": true,
+   "eligibility_reason": null
+  }
+ ],
+ "components": [
+  {
+   "id": 0,
+   "n_nodes": 38,
+   "total_length_m": 943.94
+  },
+  {
+   "id": 1,
+   "n_nodes": 2,
+   "total_length_m": 18.8
+  }
+ ],
+ "stats": {
+  "n_nodes": 40,
+  "n_edges": 38,
+  "nodes_by_kind": {
+   "junction": 11,
+   "boundary_exit": 8,
+   "dead_end": 2,
+   "place_front": 15,
+   "waypoint": 4
+  },
+  "edges_by_kind": {
+   "walkway": 22,
+   "crossing": 4,
+   "open_area": 12
+  },
+  "length_m_by_kind": {
+   "walkway": 747.03,
+   "crossing": 59.24,
+   "open_area": 156.46
+  },
+  "total_length_m": 962.73,
+  "n_destinations": 15,
+  "n_destinations_with_front": 15,
+  "n_destinations_eligible": 14,
+  "n_components": 2,
+  "walkable_area_m2": 16180.2,
+  "way_area_m2": 1950.6,
+  "crossing_area_m2": 242.5,
+  "n_crossings": 8,
+  "n_traffic_islands": 2
+ }
+}

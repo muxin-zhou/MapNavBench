@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/check.schema.json",
+  "title": "mapnav.events/1 check",
+  "description": "One decision-model verdict (the step check, the blocked check, later the arrival judge). role names the decision role.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "check"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question",
+        "verdict",
+        "confidence",
+        "probabilities",
+        "record",
+        "error"
+      ],
+      "properties": {
+        "question": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "verdict": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "confidence": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "probabilities": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "record": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/error"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "error": {
+                "type": "null"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verdict": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

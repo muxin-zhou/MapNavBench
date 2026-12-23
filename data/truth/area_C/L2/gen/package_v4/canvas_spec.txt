@@ -1,0 +1,8 @@
+Canvas: 2000 x 1760 px. SVG root: width="2000" height="1760" viewBox="0 0 2000 1760". Origin at the top-left corner, x to the right, y down.
+Map frame (the only place where ground is drawn): the square x 40..1640, y 110..1710. Every coordinate in the package is already a canvas pixel of this canvas.
+Scale: none; the warp of this level changes lengths by a factor between about 0.7 and 1.2 from place to place. Draw no scale bar and write no distances.
+Orientation: canvas up is approximately north; local directions are turned by up to about 13 degrees (90th percentile). A north arrow, if any, points straight up and is marked as approximate.
+Outside the frame: a title band (y 0..100) and a side panel (x 1660..1990) for the title and the legend. Clip the ground to the frame.
+The map is rasterized with CairoSVG at exactly this size: plain SVG 1.1 shapes, paths, text and clip paths; generic font families only (sans-serif, serif, or cursive for a hand-drawn look); no external files, images, scripts, filters or CSS imports.
+Label budget: at most 16 names on the ground, the required landmarks included.
+Type: names at least 18 px high, the title at least 36 px, with a light halo where they cross other drawing; the map is also viewed downscaled to about 1500 px wide.

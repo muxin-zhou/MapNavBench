@@ -1,0 +1,68 @@
+Your map as a list, one line per node (a place, a junction, a bend or a way off the map): id | name | kind | ways: way id:node it leads to/kind of way. "/uncertain" after a way means the map may not really draw it.
+exit_n_carpark_walk | Walkway continues off the map (top, east edge of car park) | boundary_exit | ways: a1:carpark/walkway
+carpark | Large car park | place | ways: a2:a_jog/walkway, cp1:exit_n_carpark_nw/open_area/uncertain, a1:exit_n_carpark_walk/walkway, cp2:exit_w_carpark_n/open_area/uncertain
+a_jog | Jog in car park walkway | waypoint | ways: a3:a_mid/walkway, a2:carpark/walkway
+exit_n_carpark_nw | Walkway continues off the map (top, north-west of car park) | boundary_exit | ways: cp1:carpark/open_area/uncertain
+exit_w_carpark_n | Walkway continues off the map (west side of car park) | boundary_exit | ways: cp2:carpark/open_area/uncertain
+a_mid | Walkway between car park and white-roofed building | waypoint | ways: a3:a_jog/walkway, a4:a_south_end/walkway
+a_south_end | South end of car park walkway | junction | ways: a4:a_mid/walkway, a5:bldg1/open_area, cp3:exit_w_carpark_s/open_area/uncertain
+bldg1 | Long white-roofed building | place | ways: a5:a_south_end/open_area, a6:b_west_jn/open_area
+exit_w_carpark_s | Walkway continues off the map (south-west of car park) | boundary_exit | ways: cp3:a_south_end/open_area/uncertain
+b_west_jn | West end of north walkway of western road | junction | ways: b1:b_xw_n/walkway, a6:bldg1/open_area, b0:exit_w_road_n/walkway
+b_xw_n | North end of far-west zebra crossing | junction | ways: b2:b_step/walkway, b1:b_west_jn/walkway, xw1:xw_median/crossing
+exit_w_road_n | Walkway continues off the map (west, north side of western road) | boundary_exit | ways: b0:b_west_jn/walkway
+b_step | Step in north walkway of western road | waypoint | ways: b3:b_corner/walkway, b2:b_xw_n/walkway
+xw_median | Median between far-west zebra crossings | waypoint | ways: xw1:b_xw_n/crossing, xw2:xw_s/crossing
+b_corner | Corner at roadside parking bays | waypoint | ways: b3:b_step/walkway, b4:b_yard_jn/walkway
+xw_s | South end of far-west zebra crossing | junction | ways: d0:d_start/walkway/uncertain, xw2:xw_median/crossing
+b_yard_jn | Junction to Walled yard path | junction | ways: b5:b_bend/walkway, b4:b_corner/walkway, yd:walled_yard/open_area
+d_start | Start of south walkway of western road | waypoint | ways: d1:bus_stop/walkway, d0:xw_s/walkway/uncertain
+b_bend | Bend at end of roadside parking bays | waypoint | ways: b5:b_yard_jn/walkway, b6:rb_nw_jn/walkway
+walled_yard | Walled yard | place | ways: yd:b_yard_jn/open_area
+bus_stop | Bus stop shelter | place | ways: d2:d_mid/walkway, d1:d_start/walkway
+rb_nw_jn | Roundabout north-west corner | junction | ways: b6:b_bend/walkway, c1:c_west/walkway, xnw1:xnw_median/crossing
+d_mid | South walkway of western road | waypoint | ways: d2:bus_stop/walkway, d3:rb_w_jn/walkway
+c_west | Walkway north of roundabout (west) | waypoint | ways: c1:rb_nw_jn/walkway, c2:roundabout/walkway
+xnw_median | Median between north-west zebra crossings | waypoint | ways: xnw1:rb_nw_jn/crossing, xnw2:rb_w_jn/crossing
+rb_w_jn | Roundabout west corner | junction | ways: d3:d_mid/walkway, d4:d_west_1/walkway, xnw2:xnw_median/crossing
+roundabout | Roundabout | place | ways: c3:c_east/walkway, c2:c_west/walkway
+d_west_1 | Walkway west of roundabout | waypoint | ways: d5:d_west_2/walkway, d4:rb_w_jn/walkway
+c_east | Walkway north-east of roundabout | waypoint | ways: c4:rb_ne_jn/walkway, c3:roundabout/walkway
+d_west_2 | Walkway south-west of roundabout | waypoint | ways: d5:d_west_1/walkway, d6:rb_sw_jn/walkway
+rb_ne_jn | Roundabout north-east corner | junction | ways: c4:c_east/walkway, c5:c_mid/walkway, xne1:xne_median/crossing
+rb_sw_jn | Roundabout south-west corner | junction | ways: d7:d_sw/walkway, d6:d_west_2/walkway, xsw:island_jn/crossing
+c_mid | Walkway along eastern road | waypoint | ways: c6:c_red_jn/walkway, c5:rb_ne_jn/walkway
+xne_median | Median between north-east zebra crossings | waypoint | ways: xne2:rb_e_jn/crossing, xne1:rb_ne_jn/crossing
+d_sw | Walkway along south-western road | waypoint | ways: d8:exit_sw/walkway, d7:rb_sw_jn/walkway
+island_jn | South end of south-west zebra crossing | junction | ways: e1:e_corner/walkway, e3:e_top/walkway, xsw:rb_sw_jn/crossing
+c_red_jn | Junction to Red-roofed building path | junction | ways: c7:c_jog/walkway, c6:c_mid/walkway, rd:red_roofed/open_area
+rb_e_jn | North-west corner of Large lawn | junction | ways: f1:f_1/walkway, l1:lawn/open_area, xne2:xne_median/crossing
+exit_sw | Walkway continues off the map (south-west) | boundary_exit | ways: d8:d_sw/walkway
+e_corner | Corner by roadside parking bays | waypoint | ways: e2:exit_s_west/walkway, e1:island_jn/walkway
+e_top | Walkway south of roundabout | waypoint | ways: e4:e_bend/walkway, e3:island_jn/walkway
+c_jog | Jog in eastern road walkway | waypoint | ways: c7:c_red_jn/walkway, c8:exit_e_road_n/walkway
+red_roofed | Red-roofed building | place | ways: rd:c_red_jn/open_area
+f_1 | Walkway south-east of roundabout | waypoint | ways: f2:f_2/walkway, f1:rb_e_jn/walkway
+lawn | Large lawn | place | ways: l1:rb_e_jn/open_area, l2:sculptures/open_area
+exit_s_west | Walkway continues off the map (south, by parking bays) | boundary_exit | ways: e2:e_corner/walkway
+e_bend | Bend on west side of southern road | waypoint | ways: e4:e_top/walkway, e5:e_xs_w/walkway
+exit_e_road_n | Walkway continues off the map (east) | boundary_exit | ways: c8:c_jog/walkway
+f_2 | Walkway along west edge of Large lawn | waypoint | ways: f2:f_1/walkway, f3:f_3/walkway
+sculptures | Tall sculptures | place | ways: l2:lawn/open_area, l3:sc_bend/open_area, l5:sc_south_end/open_area
+e_xs_w | West end of southern zebra crossing | junction | ways: e5:e_bend/walkway, e6:exit_s_mid/walkway, xs:f_xs_e/crossing/uncertain
+f_3 | Bend on east side of southern road | waypoint | ways: f3:f_2/walkway, f4:f_xs_e/walkway
+sc_bend | Bend below white sculpture | waypoint | ways: l4:sc_east_end/open_area, l3:sculptures/open_area
+sc_south_end | End of dotted way by south white sculpture | waypoint | ways: l5:sculptures/open_area
+exit_s_mid | Walkway continues off the map (south, west of southern road) | boundary_exit | ways: e6:e_xs_w/walkway
+f_xs_e | East end of southern zebra crossing | junction | ways: xs:e_xs_w/crossing/uncertain, f5:exit_s_east/walkway, f4:f_3/walkway
+sc_east_end | End of dotted way by east dark sculpture | waypoint | ways: l4:sc_bend/open_area
+exit_s_east | Walkway continues off the map (south, east of southern road) | boundary_exit | ways: f5:f_xs_e/walkway
+Named places: name | its nodes | what the map says about it
+Long white-roofed building | bldg1 | Place 1: long, curved building with a white roof in the north-west, between the Large car park and the Walled yard, with a raised platform along its north-west side. Its arrival circle is on the dotted way at its south-west tip.
+Large car park | carpark, a_mid, a_south_end | Place 2: large area of parking bays in the north-west corner. The walkway on its east side runs north to the top frame; the arrival circle is on that walkway.
+Bus stop shelter | bus_stop | Place 3: shelter icon on the south sidewalk of the western road, west of the roundabout.
+Walled yard | walled_yard | Place 4: large hatched yard with high walls behind the row of buildings north of the roads. Its arrival circle is on its south edge, at the end of a dotted way from the western road's north walkway.
+Roundabout | roundabout, d_west_1, e_top, f_1 | Place 5: central roundabout with a grassy island and trees; no way leads onto the island. The arrival circle is on the walkway along its north side; the other nodes face it from the west, south and east.
+Red-roofed building | red_roofed | Place 6: building with a red roof on the north side of the eastern road. Its arrival circle is at the end of a short dotted way from the walkway.
+Large lawn | lawn, rb_e_jn, f_2 | Place 7: large grass area with many trees in the south-east. Its west edge runs along the walkway beside the southern road, and dotted ways cross it from its north-west corner.
+Tall sculptures | sculptures, sc_bend, sc_east_end, sc_south_end | Place 8: four column sculptures (two white, two dark) on the Large lawn. Dotted ways lead from the arrival circle to beside the north-east, east and south sculptures.

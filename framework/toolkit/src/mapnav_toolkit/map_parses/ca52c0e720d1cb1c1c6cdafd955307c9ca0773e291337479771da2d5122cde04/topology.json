@@ -1,0 +1,742 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Rough hand-drawn floor plan of one level, seen from above, in blue pen on off-white paper. It is loosely to scale and has a hand-drawn bar marked '~5 m'. Wobbly single blue lines are walls, and lines often overshoot at corners. Small closed boxes with handwritten names are furniture: Table, Refrigerator, Large couch, Piano, Tv and Long desk. One small box between the Piano and the wall below the Tv has no label. Blank paper between walls is floor. Rooms are not named. A gap in the right-hand wall with a short diagonal stroke and an arrow pointing right marks the way out. The drawing fills the lower part of the page; the top ~38% of the page is blank.",
+  "scale_bar": {
+   "present": true,
+   "text": "~5 m",
+   "units": "m",
+   "meters_per_image_width": 21.5
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "No way reaches the image frame; the whole sketch lies inside it with wide blank margins. The only marked continuation is the arrow pointing right from the gap in the right-hand wall. It shows the way out of the drawn rooms, stops well short of the right edge, and nothing beyond it is drawn. Elsewhere walls simply end without closing. The space between the left room and the couch room is open at its lower end, and the ground around the Long desk has no walls. There is also no wall between the right end of the slanted wall and the left end of the top wall above the Table, around the Refrigerator. The map does not say whether these blank areas are floor or outside, or how far they reach.",
+  "floors": [],
+  "distortion_warnings": [
+   "Hand-drawn sketch: walls wobble and are not exactly straight, parallel or square, and lines overshoot at corners. All positions and lengths are approximate.",
+   "The scale bar is hand-drawn and marked as approximate ('~5 m'), so lengths derived from it are rough.",
+   "Furniture looks oversized for the bar: Refrigerator about 1.7 x 1.6 m, Tv about 3.5 m long, Large couch and Long desk each about 4 m long. Object sizes and the free space around them are unreliable.",
+   "Some strips between furniture and walls look narrower than a person and are not used as ways: left of the Large couch, below it, and between the Piano and the couch.",
+   "Several walls stop short or leave small gaps that may be drawing imprecision rather than real openings, e.g. the ~0.5 m gap at the left room's top-right corner."
+  ],
+  "other": "Terms used in labels: 'left room' = the empty L-shaped walled room at the left, wide at the top with its lower-left corner cut away. 'Slanted wall' = the long wall that rises gently from the left room's right side to the top of the couch room's left wall. 'Space under the slanted wall' = the blank area between the left room and the couch room. 'Couch room' = the walled room holding the Large couch, Piano and Tv, which has no wall along its top and opens there to the area with the Refrigerator and Table. 'Double wall' = the two close parallel lines, capped at the top, between the couch room and the lower-right room. 'Lower-right room' = the empty walled room right of the double wall, open along its top. Left/right/up/down (above/below) mean image directions; there is no north arrow. Lengths are measured with the '~5 m' bar, which spans about 23% of the image width (about 21.5 m across the full image). There are no written distances or walking times. Unexplained marks: a small ')'-shaped stroke left of the top of the Table; a small tick and a short dash in a row along the top of the lower-right room (perhaps a dashed partial divider); a short diagonal stroke just outside the right-hand doorway (perhaps a door leaf). The left part (left room, space under the slanted wall, Long desk) and the right part (couch room, Refrigerator and Table area, lower-right room, way out) are not joined by any clearly drawn opening; the couch room's left wall is unbroken. This graph joins them only by an uncertain route: through the narrow gap at the left room's top-right corner, then over the blank ground above the slanted wall to the Refrigerator. A route round the outside of the walls is not drawn and not included. The space under the slanted wall and the ground beside the Long desk continue downwards onto blank paper of unknown extent."
+ },
+ "nodes": [
+  {
+   "id": "left_room_mid",
+   "label": "Middle of the empty left room",
+   "kind": "waypoint",
+   "fx": 0.163,
+   "fy": 0.643,
+   "names": [],
+   "description": "Middle of the empty L-shaped walled room at the left of the drawing, wide at the top with its lower-left corner cut away. No furniture is drawn inside it.",
+   "visible_landmarks": [
+    "walls of the left room",
+    "doorway in the left room's right-hand wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "left_room_r",
+   "label": "Right-hand side of the left room",
+   "kind": "junction",
+   "fx": 0.234,
+   "fy": 0.614,
+   "names": [],
+   "description": "Floor inside the left room near its right-hand wall. Here the way to the doorway in that wall and the way to the narrow gap at the room's top-right corner split.",
+   "visible_landmarks": [
+    "doorway in the right-hand wall",
+    "narrow gap at the top-right corner",
+    "top wall of the left room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "left_room_door",
+   "label": "Doorway in the left room's right-hand wall",
+   "kind": "entrance",
+   "fx": 0.264,
+   "fy": 0.629,
+   "names": [],
+   "description": "Gap of about 1.4 m in the left room's right-hand wall, between the left end of the slanted wall and the top of the lower part of that wall. No door leaf is drawn.",
+   "visible_landmarks": [
+    "start of the slanted wall just above",
+    "inside of the left room",
+    "space under the slanted wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "left_room_gap",
+   "label": "Narrow gap at the left room's top-right corner",
+   "kind": "entrance",
+   "fx": 0.262,
+   "fy": 0.59,
+   "names": [],
+   "description": "Gap of about 0.5 m between the right end of the left room's top wall and the left end of the slanted wall, leading onto blank ground above the slanted wall. It may be only a drawing gap, not a real opening.",
+   "visible_landmarks": [
+    "right end of the left room's top wall",
+    "left end of the slanted wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_upper",
+   "label": "Space under the slanted wall, by the left room's doorway",
+   "kind": "junction",
+   "fx": 0.332,
+   "fy": 0.631,
+   "names": [],
+   "description": "Blank floor between the left room's right-hand wall and the couch room's left-hand wall, below the slanted wall and opposite the left room's doorway.",
+   "visible_landmarks": [
+    "slanted wall",
+    "doorway of the left room",
+    "left-hand wall of the couch room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_lower",
+   "label": "Open lower end of the space under the slanted wall",
+   "kind": "junction",
+   "fx": 0.338,
+   "fy": 0.805,
+   "names": [],
+   "description": "Lower end of the space between the left room and the couch room, near the level of the left room's lower-right corner and the couch room's lower-left corner. No wall closes it and blank paper continues below. The way to the Long desk turns left here.",
+   "visible_landmarks": [
+    "lower-right corner of the left room",
+    "lower-left corner of the couch room",
+    "Long desk to the left"
+   ],
+   "floor": null
+  },
+  {
+   "id": "desk_front",
+   "label": "Long desk",
+   "kind": "place",
+   "fx": 0.132,
+   "fy": 0.79,
+   "names": [
+    "Long desk"
+   ],
+   "description": "Blank floor beside the right-hand long side of the tall narrow box labelled 'Long desk', just below the stepped bottom walls of the left room. No walls enclose this ground, and the desk's other sides also face blank paper.",
+   "visible_landmarks": [
+    "Long desk",
+    "stepped bottom walls of the left room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "above_slant",
+   "label": "Blank ground above the slanted wall",
+   "kind": "waypoint",
+   "fx": 0.366,
+   "fy": 0.561,
+   "names": [],
+   "description": "Blank, undrawn ground on the upper side of the slanted wall. The map does not show whether it is floor or outside.",
+   "visible_landmarks": [
+    "slanted wall",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "slant_end_gap",
+   "label": "Between the slanted wall's end and the Refrigerator",
+   "kind": "waypoint",
+   "fx": 0.478,
+   "fy": 0.553,
+   "names": [],
+   "description": "Space about 1 m wide between the right end of the slanted wall and the lower-left corner of the Refrigerator box. The wall ends where it meets the top of the couch room's left-hand wall. Here the blank ground above the slanted wall meets the open top of the couch room.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "right end of the slanted wall",
+    "top of the couch room's left-hand wall",
+    "Large couch"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fridge_front",
+   "label": "Refrigerator",
+   "kind": "place",
+   "fx": 0.541,
+   "fy": 0.573,
+   "names": [
+    "Refrigerator"
+   ],
+   "description": "Floor below the bottom side of the box labelled 'Refrigerator', at the open top of the couch room. No wall is drawn across it.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "Large couch",
+    "Table",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_room_top",
+   "label": "Open floor between Refrigerator, Table and couch room",
+   "kind": "junction",
+   "fx": 0.603,
+   "fy": 0.565,
+   "names": [],
+   "description": "Open floor where the strip below the Refrigerator and the Table meets two ways: the open top of the couch room and the narrow gap between the Refrigerator and the Table.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "Table",
+    "Large couch",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fridge_table_gap",
+   "label": "Gap between Refrigerator and Table",
+   "kind": "place",
+   "fx": 0.599,
+   "fy": 0.5,
+   "names": [
+    "Refrigerator",
+    "Table"
+   ],
+   "description": "Narrow gap, about 0.7 m, between the right side of the Refrigerator (drawn with a doubled line) and the left side of the Table. Above, it opens onto blank, undrawn ground.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "Table",
+    "small ')'-shaped stroke above"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_room_mid",
+   "label": "Floor between Large couch and Tv",
+   "kind": "junction",
+   "fx": 0.611,
+   "fy": 0.698,
+   "names": [],
+   "description": "Open floor in the couch room between the Large couch on the left and the Tv on the right, above the Piano.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tv",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch_front",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.58,
+   "fy": 0.705,
+   "names": [
+    "Large couch"
+   ],
+   "description": "Beside the right-hand long side of the box labelled 'Large couch'. The couch stands along the couch room's left-hand wall, facing the Tv.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tv",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv_front",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.642,
+   "fy": 0.69,
+   "names": [
+    "Tv"
+   ],
+   "description": "Beside the left side of the tall narrow box labelled 'Tv'. The Tv stands against the couch room's right-hand wall, opposite the Large couch.",
+   "visible_landmarks": [
+    "Tv",
+    "Large couch",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "piano_front",
+   "label": "Piano",
+   "kind": "place",
+   "fx": 0.614,
+   "fy": 0.74,
+   "names": [
+    "Piano"
+   ],
+   "description": "Above the top side of the box labelled 'Piano'. The Piano sits against the couch room's bottom wall, between the lower end of the Large couch and a small unlabelled box below the Tv.",
+   "visible_landmarks": [
+    "Piano",
+    "Large couch",
+    "Tv",
+    "small unlabelled box below the Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_bottom",
+   "label": "Table (lower end)",
+   "kind": "place",
+   "fx": 0.651,
+   "fy": 0.544,
+   "names": [
+    "Table"
+   ],
+   "description": "Floor below the lower end of the tall box labelled 'Table'.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator",
+    "capped top of the double wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_corner",
+   "label": "Past the Table's lower-right corner",
+   "kind": "junction",
+   "fx": 0.704,
+   "fy": 0.538,
+   "names": [],
+   "description": "Floor just beyond the Table's lower-right corner and just above the capped top of the double wall between the couch room and the lower-right room. Three ways meet here: along the Table's lower end, up its right side, and across to the doorway.",
+   "visible_landmarks": [
+    "Table",
+    "capped top of the double wall",
+    "lower-right room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table_right",
+   "label": "Table (right side)",
+   "kind": "place",
+   "fx": 0.713,
+   "fy": 0.46,
+   "names": [
+    "Table"
+   ],
+   "description": "Open floor beside the right-hand long side of the Table, in the large empty area below the top wall.",
+   "visible_landmarks": [
+    "Table",
+    "top wall",
+    "right-hand wall",
+    "doorway with arrow"
+   ],
+   "floor": null
+  },
+  {
+   "id": "door_floor",
+   "label": "Floor in front of the right-hand doorway",
+   "kind": "junction",
+   "fx": 0.789,
+   "fy": 0.545,
+   "names": [],
+   "description": "Open floor in the right part of the drawing, in front of the gap in the right-hand wall and just above the open top of the lower-right room.",
+   "visible_landmarks": [
+    "doorway with arrow",
+    "lower-right room",
+    "Table",
+    "small tick and dash marks"
+   ],
+   "floor": null
+  },
+  {
+   "id": "right_doorway",
+   "label": "Doorway in the right-hand wall",
+   "kind": "entrance",
+   "fx": 0.893,
+   "fy": 0.545,
+   "names": [],
+   "description": "Gap of about 2 m in the right-hand wall. Just outside it are a short diagonal stroke (perhaps a door leaf) and an arrow pointing right, out of the drawn rooms.",
+   "visible_landmarks": [
+    "arrow pointing right",
+    "diagonal stroke",
+    "Table",
+    "lower-right room"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_arrow",
+   "label": "Arrow pointing out to the right",
+   "kind": "boundary_exit",
+   "fx": 0.951,
+   "fy": 0.519,
+   "names": [],
+   "description": "Head of the arrow drawn outside the right-hand doorway. It marks the way out; nothing beyond it is drawn.",
+   "visible_landmarks": [
+    "arrow",
+    "doorway in the right-hand wall",
+    "diagonal stroke"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lower_right_mid",
+   "label": "Middle of the empty lower-right room",
+   "kind": "waypoint",
+   "fx": 0.814,
+   "fy": 0.631,
+   "names": [],
+   "description": "Middle of the empty room walled on its left (double wall), bottom and right. Its top side has no wall, only a small tick and a short dash, and opens to the area with the Table.",
+   "visible_landmarks": [
+    "walls of the lower-right room",
+    "tick and dash marks along its top",
+    "doorway in the right-hand wall"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "u": "left_room_mid",
+   "v": "left_room_r",
+   "kind": "open_area",
+   "length": {
+    "value": 1.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the empty left room from its middle towards its right-hand wall."
+  },
+  {
+   "id": "e2",
+   "u": "left_room_r",
+   "v": "left_room_door",
+   "kind": "open_area",
+   "length": {
+    "value": 0.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "A few steps inside the left room to the doorway in its right-hand wall."
+  },
+  {
+   "id": "e3",
+   "u": "left_room_r",
+   "v": "left_room_gap",
+   "kind": "open_area",
+   "length": {
+    "value": 0.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Inside the left room up to the narrow gap at its top-right corner."
+  },
+  {
+   "id": "e4",
+   "u": "left_room_door",
+   "v": "hall_upper",
+   "kind": "open_area",
+   "length": {
+    "value": 1.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Through the doorway out of the left room into the blank space under the slanted wall."
+  },
+  {
+   "id": "e5",
+   "u": "hall_upper",
+   "v": "hall_lower",
+   "kind": "open_area",
+   "length": {
+    "value": 4.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down the space between the left room's right-hand wall and the couch room's unbroken left-hand wall to its lower end, which no wall closes."
+  },
+  {
+   "id": "e6",
+   "u": "hall_lower",
+   "v": "desk_front",
+   "kind": "open_area",
+   "length": {
+    "value": 4.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Left across blank, unwalled ground just below the left room's stepped bottom walls to the right side of the Long desk. This ground is not bounded on the map, so the way is inferred."
+  },
+  {
+   "id": "e7",
+   "u": "left_room_gap",
+   "v": "above_slant",
+   "kind": "open_area",
+   "length": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Out through the roughly 0.5 m corner gap, which may be only a drawing gap, and along the upper side of the slanted wall over blank ground."
+  },
+  {
+   "id": "e8",
+   "u": "above_slant",
+   "v": "slant_end_gap",
+   "kind": "open_area",
+   "length": {
+    "value": 2.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Along the upper side of the slanted wall over blank, undrawn ground to the wall's right end, by the Refrigerator."
+  },
+  {
+   "id": "e9",
+   "u": "slant_end_gap",
+   "v": "fridge_front",
+   "kind": "open_area",
+   "length": {
+    "value": 1.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Round the right end of the slanted wall and past the Refrigerator's lower-left corner to the floor below the Refrigerator. No wall is drawn on this side, so it is unclear whether this is a real way."
+  },
+  {
+   "id": "e10",
+   "u": "fridge_front",
+   "v": "couch_room_top",
+   "kind": "open_area",
+   "length": {
+    "value": 1.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the lower side of the Refrigerator to the open floor between it, the Table and the couch room."
+  },
+  {
+   "id": "e11",
+   "u": "couch_room_top",
+   "v": "table_bottom",
+   "kind": "open_area",
+   "length": {
+    "value": 1.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short way across open floor to the lower end of the Table."
+  },
+  {
+   "id": "e12",
+   "u": "couch_room_top",
+   "v": "fridge_table_gap",
+   "kind": "open_area",
+   "length": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up into the narrow gap between the Refrigerator and the Table."
+  },
+  {
+   "id": "e13",
+   "u": "couch_room_top",
+   "v": "couch_room_mid",
+   "kind": "open_area",
+   "length": {
+    "value": 3.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down into the couch room past the top ends of the Large couch and the Tv to the floor between them."
+  },
+  {
+   "id": "e14",
+   "u": "couch_room_mid",
+   "v": "couch_front",
+   "kind": "open_area",
+   "length": {
+    "value": 0.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short step left to the right side of the Large couch."
+  },
+  {
+   "id": "e15",
+   "u": "couch_room_mid",
+   "v": "tv_front",
+   "kind": "open_area",
+   "length": {
+    "value": 0.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short step right to the left side of the Tv."
+  },
+  {
+   "id": "e16",
+   "u": "couch_room_mid",
+   "v": "piano_front",
+   "kind": "open_area",
+   "length": {
+    "value": 1.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down to the top side of the Piano."
+  },
+  {
+   "id": "e17",
+   "u": "table_bottom",
+   "v": "table_corner",
+   "kind": "open_area",
+   "length": {
+    "value": 1.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Right along the lower end of the Table to just past its lower-right corner, above the capped top of the double wall."
+  },
+  {
+   "id": "e18",
+   "u": "table_corner",
+   "v": "table_right",
+   "kind": "open_area",
+   "length": {
+    "value": 1.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up along the right side of the Table."
+  },
+  {
+   "id": "e19",
+   "u": "table_corner",
+   "v": "door_floor",
+   "kind": "open_area",
+   "length": {
+    "value": 1.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Right across open floor, just above the capped top of the double wall, to the floor in front of the doorway."
+  },
+  {
+   "id": "e20",
+   "u": "table_right",
+   "v": "door_floor",
+   "kind": "open_area",
+   "length": {
+    "value": 2.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Diagonally down across the large empty area right of the Table to the floor in front of the doorway."
+  },
+  {
+   "id": "e21",
+   "u": "door_floor",
+   "v": "right_doorway",
+   "kind": "open_area",
+   "length": {
+    "value": 2.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Right across open floor to the gap in the right-hand wall, passing above the tick and dash marks."
+  },
+  {
+   "id": "e22",
+   "u": "right_doorway",
+   "v": "exit_arrow",
+   "kind": "door",
+   "length": {
+    "value": 1.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Out through the gap past the diagonal stroke, following the arrow. What lies beyond is not drawn."
+  },
+  {
+   "id": "e23",
+   "u": "door_floor",
+   "v": "lower_right_mid",
+   "kind": "open_area",
+   "length": {
+    "value": 2.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Down into the empty lower-right room across its open top side, where a small tick and a short dash might mark a partial divider."
+  }
+ ],
+ "places": [
+  {
+   "name": "Table",
+   "nodes": [
+    "table_right",
+    "table_bottom",
+    "fridge_table_gap"
+   ],
+   "description": "Tall box labelled 'Table' just below the top wall in the right part of the drawing, left of a large empty area. It can be reached from its right side, from its lower end, and through a narrow gap on its left side."
+  },
+  {
+   "name": "Refrigerator",
+   "nodes": [
+    "fridge_front",
+    "fridge_table_gap"
+   ],
+   "description": "Box labelled 'Refrigerator' (label written to its left), standing left of and below the Table, just above the open top of the couch room. It can be reached from its lower side and from the narrow gap on its right side."
+  },
+  {
+   "name": "Large couch",
+   "nodes": [
+    "couch_front"
+   ],
+   "description": "Long box labelled 'Large couch' along the left-hand wall of the couch room, facing the Tv across the room."
+  },
+  {
+   "name": "Tv",
+   "nodes": [
+    "tv_front"
+   ],
+   "description": "Tall narrow box labelled 'Tv' against the right-hand wall of the couch room, opposite the Large couch."
+  },
+  {
+   "name": "Piano",
+   "nodes": [
+    "piano_front"
+   ],
+   "description": "Box labelled 'Piano' against the bottom wall of the couch room, below the floor between the Large couch and the Tv."
+  },
+  {
+   "name": "Long desk",
+   "nodes": [
+    "desk_front"
+   ],
+   "description": "Long narrow box labelled 'Long desk', drawn below the lower-left wall of the left room and outside it. It is reached from its right side over unwalled ground."
+  }
+ ]
+}

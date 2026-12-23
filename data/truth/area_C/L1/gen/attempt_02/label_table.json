@@ -1,0 +1,271 @@
+{
+ "title": "Roundabout area - map for walkers",
+ "labels": [
+  {
+   "text": "Long white-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    148,
+    420
+   ],
+   "object_ids": [
+    "B01"
+   ],
+   "feature_ids": [
+    "B01",
+    "SW3"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "North-west car park",
+   "kind": "area",
+   "anchor_px": [
+    192,
+    330
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Bus stop shelter",
+   "kind": "place",
+   "anchor_px": [
+    188,
+    1007
+   ],
+   "object_ids": [
+    "L01"
+   ],
+   "feature_ids": [
+    "L01",
+    "SW1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "West parking",
+   "kind": "area",
+   "anchor_px": [
+    480,
+    1062
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK2"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Roundabout",
+   "kind": "way",
+   "anchor_px": [
+    788,
+    1250
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "IS1",
+    "RD1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "UAB panel",
+   "kind": "place",
+   "anchor_px": [
+    802,
+    1582
+   ],
+   "object_ids": [
+    "L06"
+   ],
+   "feature_ids": [
+    "L06",
+    "IS1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "South parking",
+   "kind": "area",
+   "anchor_px": [
+    505,
+    1686
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK4"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Red-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    1372,
+    928
+   ],
+   "object_ids": [
+    "B04"
+   ],
+   "feature_ids": [
+    "B04",
+    "OG5"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Recycling bins (glass, plastic)",
+   "kind": "place",
+   "anchor_px": [
+    1515,
+    842
+   ],
+   "object_ids": [
+    "M28",
+    "M29",
+    "M31"
+   ],
+   "feature_ids": [
+    "M28",
+    "M29",
+    "M31",
+    "SW2"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Walled yard (enclosed by 2-7 m walls)",
+   "kind": "area",
+   "anchor_px": [
+    960,
+    560
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "OG1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large lawn with trees",
+   "kind": "area",
+   "anchor_px": [
+    1010,
+    1460
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "GR1"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Grey sculpture (west)",
+   "kind": "place",
+   "anchor_px": [
+    1385,
+    1413
+   ],
+   "object_ids": [
+    "L02"
+   ],
+   "feature_ids": [
+    "L02",
+    "GR1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "White sculpture (north)",
+   "kind": "place",
+   "anchor_px": [
+    1437,
+    1314
+   ],
+   "object_ids": [
+    "L03"
+   ],
+   "feature_ids": [
+    "L03",
+    "GR1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "White sculpture (south)",
+   "kind": "place",
+   "anchor_px": [
+    1416,
+    1527
+   ],
+   "object_ids": [
+    "L04"
+   ],
+   "feature_ids": [
+    "L04",
+    "GR1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Grey sculpture (east)",
+   "kind": "place",
+   "anchor_px": [
+    1612,
+    1344
+   ],
+   "object_ids": [
+    "L05"
+   ],
+   "feature_ids": [
+    "L05",
+    "GR1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "East parking",
+   "kind": "area",
+   "anchor_px": [
+    1250,
+    1256
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK3"
+   ],
+   "basis": "appearance"
+  }
+ ],
+ "legend": [
+  "sand band: footway / sidewalk (incl. kerbs of islands and medians)",
+  "light beige: open paved ground",
+  "hatched area with dark border: walled yard, walls 2-7 m high, no entrance from the streets",
+  "tan area with brown edge: raised platform, 0.8 m step at its edge, 4 m drop at its north-east end",
+  "grey: road (carriageway)",
+  "blue-grey: parking bays (part of the road surface)",
+  "white block with dark bars: zebra crossing",
+  "light green: grass / lawn",
+  "translucent green circle: tree canopy",
+  "grey block: building",
+  "white / dark red block: building with a white or dark red roof",
+  "thick dark brown line: wall",
+  "orange line: low fence or garden wall",
+  "dark grey or white circle with a dot: sculpture, 27-46 m tall",
+  "blue bar: bus stop shelter",
+  "small tan rectangle: information panel",
+  "small green square: recycling bin",
+  "grey triangle at the frame: road continues beyond the map edge",
+  "sand triangle at the frame: footway continues beyond the map edge",
+  "green disc in a grey ring: roundabout, a one-way circular road around a planted island",
+  "italic text: name of an area",
+  "scale bar: 0-40 m (10 m = 64 px)",
+  "N arrow: north is straight up"
+ ],
+ "notes": "Level L1: every feature is drawn at the package coordinates (6.4 px = 1 m, north up). Road, parking, sidewalk, island, grass, open-ground, building and crossing outlines use the package polygons without changes. Zebra crossings are their stripe blocks, with bars drawn along the crossing direction. OG2-OG8 have the same surface as the frame background (open paved ground), so they are covered by the background fill. OG1 is hatched and edged with a wall line because of its measured access note (walled off, lower than the platform). That is why its label anchor is only its centre: it has no public entrance. B02 (Crag Ramp) is drawn as a raised platform, and its step heights are in the legend. B01 (metadata 'Crag') is labelled from its look, a long white-roofed building, and its anchor is on sidewalk SW3 beside it because it is surrounded by the platform and the walled yard. The UAB panel stands on the roundabout island and no crossing reaches it; its anchor is on the island just inside the south kerb. The four sculptures are told apart by colour and relative position. L05 is cut by the east frame edge. Left out as clutter: trees with canopy radius under 3 m, street lights, signs, posts and bollards, speed humps, low wall-filler pieces, the electric box and small props. All recycling bins are drawn, but only the glass/plastic group is labelled. Exit marks for every frame exit (E01-E18) are small triangles just outside the frame: grey for roads, sand for footways. The B10/B17 roofs look teal in the RGB but are listed as grey, so they were not used for naming. 16 ground labels are used, which is the full budget."
+}

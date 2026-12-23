@@ -1,0 +1,55 @@
+{
+  "schema": "mapnav_harness.carrier/1",
+  "label": "a collision-aware point with no robot in the simulator: an upright capsule that walks ramps, kerbs and stairs and stops only at solids, gaps and drops; not a legged-robot result",
+  "params": {
+    "radius_m": 0.155,
+    "height_m": 0.4,
+    "base_height_m": 0.325,
+    "max_step_up_m": 0.165,
+    "max_step_down_m": 0.16,
+    "max_slope_deg": 30.0,
+    "clearance_m": 0.01,
+    "slide_limit_deg": 45.0,
+    "sample_spacing_m": 0.02,
+    "velocity_tau_s": 0.1,
+    "max_speed_m_s": 0.6,
+    "max_yaw_rate_rad_s": 1.0,
+    "source": "capsule_from_shape/1 from the BIM corpus shape 'go2' (width 0.31 m, height 0.4 m, step 0.16 m, slope 30 degrees; tools/robots.json at a1fb815b, untrusted numbers): radius max(width/2, height/4), height max(height, 2 x radius), step down the step and step up the step plus point-carrier.json's lift margin, slope the shape's; camera height, clearance, slide, spacing, response and speeds point-carrier.json's (mapnav_eval.sim.carrier.capsules)"
+  },
+  "params_sha256": "fbbe97667b7a8117eade181691cf970bc2e4ecc461bc32f91ba6f5ca7d4da5a1",
+  "provenance": {
+    "rule": "capsule_from_shape/1",
+    "shape": "go2",
+    "shape_fields": {
+      "type": "ground",
+      "class": "legged",
+      "width_m": 0.31,
+      "length_m": 0.7,
+      "height_m": 0.4,
+      "step_m": 0.16,
+      "max_slope_deg": 30,
+      "max_rough_m": 0.08,
+      "stairs": true,
+      "max_stair_slope_deg": 38
+    },
+    "not_mapped": [
+      "length_m",
+      "stairs",
+      "max_stair_slope_deg",
+      "max_rough_m",
+      "class"
+    ],
+    "shapes_file": "../shapes.json",
+    "corpus": {
+      "repo": "private BIM-USD corpus (not distributed in this release)",
+      "repo_type": "dataset",
+      "revision": "a1fb815b",
+      "path": "tools/robots.json",
+      "sha256": "53ae3170d5b1e95be1447bd9cc09da55a52615973f9cd52cf69674a254d3256f",
+      "schema": "m10-robots-1"
+    },
+    "template": "../../point-carrier.json",
+    "template_params_sha256": "4eddad196adf7de6bc1d45852c053ceb1255e7cdb4ee8979c7035b899b4edeee",
+    "robot_model": "capsule"
+  }
+}

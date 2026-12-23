@@ -1,0 +1,8 @@
+{
+  "schema": "mapnav.body/1",
+  "body": "point",
+  "summary": "the point (owner decision D, fw-26): it ignores geometry and goes where it is told, to test a plan in isolation; the isolation point robot's motion core in a one-step window (mapnav_eval.sim.carrier.point: it passes through every solid, never refuses a move and never falls; its height follows the ground its one ray finds within one step up or down and holds where none is found, over a void), so it keeps the floor height and its cameras see from the capsule's camera height; told the ideal point's card; its method files are the capsule's, since a method's geometry cannot be size-free; not a robot result",
+  "kind": "same_as",
+  "same_as": "capsule",
+  "why": "the method is told it is the capsule (the same size and cameras), as the isolation point robot is told it is the point carrier: the method is unchanged and only the executor's failures are removed"
+}

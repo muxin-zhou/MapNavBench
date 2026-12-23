@@ -1,0 +1,536 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/rig/2/rig.schema.json",
+  "title": "mapnav.rig/2: the robot's sensors as declared channels",
+  "description": "Sensors of any kind (camera, lidar, imu, contact; a plug-in may register more, which this file does not list), each with named channels; a camera's channels are Isaac's data types. A channel is <sensor id>.<channel>, with a dtype, a shape, a frame (its sensor) and a privilege: method (what a robot has), oracle (ground-truth labels: segmentation, instance ids; a labelled oracle row only) or eval (never on the simulator socket). The loader is mapnav_eval.sim.rig (sim.sensors holds the kinds); framework/eval's tests keep them and this schema in agreement. A camera keeps every mapnav.rig/1 camera field but rgb and depth, which are channels, and gives at least one of them. rig_sha256 = sha256 of the canonical JSON of {schema, sensors} resolved. The loader also refuses: repeating sensor ids; at least one camera; a privilege below the channel's own; the v1 camera checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "name",
+    "sensors"
+  ],
+  "properties": {
+    "schema": {
+      "const": "mapnav.rig/2"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_.-]{0,63}$"
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "sensors": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/definitions/camera"
+          },
+          {
+            "$ref": "#/definitions/lidar"
+          },
+          {
+            "$ref": "#/definitions/imu"
+          },
+          {
+            "$ref": "#/definitions/contact"
+          }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "channels",
+        "width",
+        "height",
+        "mount",
+        "height_m"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "hfov_deg"
+          ]
+        },
+        {
+          "required": [
+            "intrinsics"
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,31}$",
+          "not": {
+            "enum": [
+              "all"
+            ]
+          },
+          "description": "a plain name, unique in the rig; never 'all' (every camera, in a role's camera option)"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 8192
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 8192
+        },
+        "hfov_deg": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 179,
+          "description": "a centred pinhole with square pixels of this horizontal field of view"
+        },
+        "intrinsics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fx",
+            "fy",
+            "cx",
+            "cy"
+          ],
+          "description": "the full pinhole intrinsics in pixels (pixel centres at integer coordinates)",
+          "properties": {
+            "fx": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "fy": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "cx": {
+              "type": "number",
+              "minimum": -0.5
+            },
+            "cy": {
+              "type": "number",
+              "minimum": -0.5
+            }
+          }
+        },
+        "mount": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "forward_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "left_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "up_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360,
+              "default": 0.0
+            },
+            "pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90,
+              "default": 0.0
+            },
+            "roll_deg": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "default": 0.0
+            }
+          }
+        },
+        "height_m": {
+          "oneOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 3
+            },
+            {
+              "const": "derived"
+            }
+          ]
+        },
+        "near_clip_m": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 0.02
+        },
+        "far_clip_m": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 2000.0
+        },
+        "kind": {
+          "const": "camera"
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "rgb",
+              "rgba",
+              "depth",
+              "distance_to_image_plane",
+              "distance_to_camera",
+              "normals",
+              "motion_vectors",
+              "semantic_segmentation",
+              "instance_segmentation_fast",
+              "instance_id_segmentation_fast"
+            ]
+          }
+        },
+        "privilege": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "method",
+              "oracle",
+              "eval"
+            ]
+          },
+          "description": "raises a channel's privilege above its kind's default (never lowers it; the loader checks)"
+        },
+        "rate_hz": {
+          "type": "null",
+          "default": null,
+          "description": "reserved: no backend reads a sensor at a rate yet (every read is on demand), so the loader refuses a number"
+        }
+      }
+    },
+    "lidar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "channels"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,31}$",
+          "not": {
+            "enum": [
+              "all"
+            ]
+          },
+          "description": "a plain name, unique in the rig; never 'all' (every camera, in a role's camera option)"
+        },
+        "kind": {
+          "const": "lidar"
+        },
+        "mount": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "forward_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "left_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "up_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360,
+              "default": 0.0
+            },
+            "pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90,
+              "default": 0.0
+            },
+            "roll_deg": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "default": 0.0
+            }
+          }
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "ranges",
+              "points"
+            ]
+          }
+        },
+        "privilege": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "method",
+              "oracle",
+              "eval"
+            ]
+          },
+          "description": "raises a channel's privilege above its kind's default (never lowers it; the loader checks)"
+        },
+        "rate_hz": {
+          "type": "null",
+          "default": null,
+          "description": "reserved: no backend reads a sensor at a rate yet (every read is on demand), so the loader refuses a number"
+        },
+        "rays": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65536,
+          "default": 360
+        },
+        "hfov_deg": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 360,
+          "default": 360.0
+        },
+        "min_range_m": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000,
+          "default": 0.05
+        },
+        "max_range_m": {
+          "type": "number",
+          "minimum": 0.01,
+          "maximum": 1000,
+          "default": 30.0
+        }
+      }
+    },
+    "imu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "channels"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,31}$",
+          "not": {
+            "enum": [
+              "all"
+            ]
+          },
+          "description": "a plain name, unique in the rig; never 'all' (every camera, in a role's camera option)"
+        },
+        "kind": {
+          "const": "imu"
+        },
+        "mount": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "forward_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "left_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "up_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360,
+              "default": 0.0
+            },
+            "pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90,
+              "default": 0.0
+            },
+            "roll_deg": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "default": 0.0
+            }
+          }
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "lin_acc",
+              "ang_vel",
+              "quat"
+            ]
+          }
+        },
+        "privilege": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "method",
+              "oracle",
+              "eval"
+            ]
+          },
+          "description": "raises a channel's privilege above its kind's default (never lowers it; the loader checks)"
+        },
+        "rate_hz": {
+          "type": "null",
+          "default": null,
+          "description": "reserved: no backend reads a sensor at a rate yet (every read is on demand), so the loader refuses a number"
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "channels"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,31}$",
+          "not": {
+            "enum": [
+              "all"
+            ]
+          },
+          "description": "a plain name, unique in the rig; never 'all' (every camera, in a role's camera option)"
+        },
+        "kind": {
+          "const": "contact"
+        },
+        "mount": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "forward_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "left_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "up_m": {
+              "type": "number",
+              "minimum": -2,
+              "maximum": 2,
+              "default": 0.0
+            },
+            "yaw_deg": {
+              "type": "number",
+              "minimum": -360,
+              "maximum": 360,
+              "default": 0.0
+            },
+            "pitch_deg": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90,
+              "default": 0.0
+            },
+            "roll_deg": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "default": 0.0
+            }
+          }
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "net_forces"
+            ]
+          }
+        },
+        "privilege": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "method",
+              "oracle",
+              "eval"
+            ]
+          },
+          "description": "raises a channel's privilege above its kind's default (never lowers it; the loader checks)"
+        },
+        "rate_hz": {
+          "type": "null",
+          "default": null,
+          "description": "reserved: no backend reads a sensor at a rate yet (every read is on demand), so the loader refuses a number"
+        }
+      }
+    }
+  }
+}

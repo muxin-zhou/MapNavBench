@@ -1,0 +1,39 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "mapnav.robot/1",
+ "title": "One robot: what runs (sim), what was measured or declared (limits), what a model may be told (card)",
+ "description": "Built by framework/runner/src/mapnav_runner/robots.py (robot_record) from bodies/<body>/body.json, the harness's body registry and cards/<id>.json; never written by hand. A card-only robot has sim and limits null: it can be told, not executed.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["schema", "robot", "sim", "limits", "card"],
+ "properties": {
+  "schema": {"const": "mapnav.robot/1"},
+  "robot": {"type": "string", "minLength": 1},
+  "sim": {
+   "anyOf": [{"type": "null"}, {
+    "type": "object", "additionalProperties": false,
+    "required": ["body", "backend_names", "label", "execution_rung"],
+    "properties": {
+     "body": {"type": "string"},
+     "backend_names": {"type": "object", "additionalProperties": {"type": "string"}},
+     "label": {"type": ["string", "null"]},
+     "execution_rung": {"type": ["string", "null"], "pattern": "^E[0-9]+$"}
+    }}]
+  },
+  "limits": {
+   "anyOf": [{"type": "null"}, {
+    "type": "object", "additionalProperties": false,
+    "required": ["geometry", "capability", "derived_from"],
+    "properties": {
+     "geometry": {"type": "object"},
+     "capability": {"type": ["object", "null"]},
+     "derived_from": {"type": "object"}
+    }}]
+  },
+  "card": {
+   "anyOf": [{"type": "null"}, {
+    "type": "object", "additionalProperties": false, "required": ["id", "sha256"],
+    "properties": {"id": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}]
+  }
+ }
+}

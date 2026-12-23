@@ -1,0 +1,69 @@
+{
+  "kind": "map_approval (NOT a spending approval; it authorises no model call or paid run)",
+  "area": "area_C",
+  "approved_levels": {
+    "L0": {
+      "map": "maps/area_C/L0/map.png",
+      "sha256": "1aa49addf3f0fe30a42bb6293ed9f484e1fcf7faac0d48441cb86586a472e6d6",
+      "decision": 1
+    },
+    "L1": {
+      "map": "maps/area_C/L1/map.png",
+      "sha256": "0892f678599c596bf931bd03c8a49ded9ebf319b39cc5055848770cfc27b3f74",
+      "attempt": "truth/area_C/L1/gen/attempt_04",
+      "parse": "areas/area_C/L1/prior/topology.json",
+      "parse_sha256": "9ca77651555d4444085241cadc93ea2aa332c4846557343b7dd7bdb3037e42a0",
+      "decision": 1
+    },
+    "L2": {
+      "map": "maps/area_C/L2/map.png",
+      "sha256": "e10f012007893c2fde160b945607f60806c106c38831efa11a428e65d01b1f9e",
+      "svg_sha256": "0fe0a1a4c528e801b0e4a24e3692d28c3b7b39cf2a782a19a3b0e4da537f8d24",
+      "attempt": "truth/area_C/L2/gen/attempt_04",
+      "package_manifest": "truth/area_C/L2/gen/package_v4/package_manifest.json",
+      "package_manifest_sha256": "ab4d2268934dcef598c1cb0d7a9ad64302cf96ec082db339585888527c985c11",
+      "parse": "areas/area_C/L2/prior/topology.json",
+      "parse_sha256": "83f47e711dfdee3dab79ec3ffe7ed7ed1a52fd002601fb7d973b11929769e461",
+      "commit": "d796c2e",
+      "decision": 2
+    }
+  },
+  "decisions": [
+    {
+      "id": 1,
+      "levels": [
+        "L0",
+        "L1"
+      ],
+      "user_choice_verbatim": "Approve L0 + L1",
+      "option_text_verbatim": "L0 and L1 are accepted. L2 gets its own look when it lands (it is drawing now).",
+      "source": "the owner, after reviewing the maps on a private review page; recorded by the desktop1 lead",
+      "decided_at_local": "2026-10-14 ~01:20 (+04)",
+      "decided_at_note": "time as reported with the decision; the decision reached the desktop1 lead at 2026-10-13T21:08:40Z (01:08:40 +04), so it was made before that",
+      "recorded_by": "the desktop1 lead",
+      "recorded_at_utc": "2026-10-13T21:09:08Z"
+    },
+    {
+      "id": 2,
+      "levels": [
+        "L2"
+      ],
+      "user_choice_verbatim": "Approve L2 as is (Recommended)",
+      "option_text_verbatim": "The paper's definition treats names and symbols as drawing style, and every method gets the same map. L2 is approved like L0 and L1.",
+      "shown_to_the_user_first": [
+        "(a) the extra names \"Roundabout\" and \"Red-roofed building\" (dropped from Λ; never a goal; no request mentions it)",
+        "(b) the arrival rings that L1 does not have"
+      ],
+      "source": "the owner, after a private review page showed the L2 map and points (a) and (b) first; recorded by the desktop1 lead",
+      "decided_at_local": "2026-10-14 ~01:35 (+04), as reported with the decision",
+      "relay_received_utc": "2026-10-13T21:29:53Z",
+      "recorded_by": "the desktop1 lead",
+      "recorded_at_utc": "2026-10-13T21:31:56Z"
+    }
+  ],
+  "landmarks": "truth/area_C/landmarks_proposal.json (Λ v3)",
+  "landmarks_sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45",
+  "prompt_P_gen_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+  "level_definitions": "prompts/level_definitions.md",
+  "level_definitions_sha256": "ad1de642e5333ed4121183ef0e31e0224328f712da7c53edffd790bc5ccd1ab6"
+}

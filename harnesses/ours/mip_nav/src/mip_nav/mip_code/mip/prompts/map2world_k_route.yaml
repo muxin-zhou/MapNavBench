@@ -1,0 +1,27 @@
+# Briefing: map2world, the start and its route told (the labelled oracle row oracle-start-route): setting K's briefing, the map marking the start, and the route on the map from the start to the goal. The ??? are the run's: the relay tells them at the start.
+start_fx: ???  # percent of the map's width
+start_fy: ???  # percent of the map's height
+start_h: ???   # whole degrees clockwise from the map's up direction
+route: ???     # the told route's points in order, joined by "; "
+first_message: ${prompts.fragments.first_message}
+system: |
+  ${prompts.fragments.head}
+  ${prompts.fragments.observe_line}${prompts.fragments.observe_map}
+  ${prompts.fragments.step_line}
+
+  ${prompts.fragments.task}
+
+  "{instruction}"
+
+  Your map marks your start: the blue arrow is where you stand and points the way you face (you start ${prompts.start_fx}% of the way across the map from its left edge and ${prompts.start_fy}% of the way down from its top edge, facing ${prompts.start_h} degrees clockwise from the map's up direction).
+
+  Your route on the map, from your start to the goal, passes these points in order: ${prompts.route}. A point that is a node of the topological map of your map is given by its id and label; any other point is given by its place on the map, in percent of the map's width from its left edge and of its height from its top edge.
+
+  Rules:
+  ${prompts.fragments.rule_alternate}
+  ${prompts.fragments.rule_arrival}
+  ${prompts.fragments.rule_turn_in_place}
+  ${prompts.fragments.rule_autonomous}
+tools:
+  observe: ${prompts.fragments.tool_observe}
+  step: ${prompts.fragments.tool_step}

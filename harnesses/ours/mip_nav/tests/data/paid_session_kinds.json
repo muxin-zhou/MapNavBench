@@ -1,0 +1,2765 @@
+{
+ "sessions": {
+  "area_C-L2-dev-0007-r0-20261111T032958Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 12
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 24
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 33
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 11
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 12
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 11
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 11
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 22
+   }
+  },
+  "area_C-L2-dev-0010-r0-20261111T034510Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 20
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 40
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 36
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 20
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 24
+   }
+  },
+  "area_C-L2-dev-0014-r0-20261111T033331Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 14
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 28
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 36
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 14
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 24
+   }
+  },
+  "area_C-L2-dev-0019-r0-20261111T035043Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 8
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 16
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 18
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 8
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 12
+   }
+  },
+  "area_C-L2-dev-0029-r0-20261110T110110Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 6
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 12
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 17
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 7
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 6
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 13
+   }
+  },
+  "area_C-L2-dev-0029-r0-20261110T111416Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 50
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 100
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 91
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 21
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 50
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 21
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 21
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 60
+   }
+  },
+  "area_C-L2-dev-0032-r0-20261111T032402Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 13
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 26
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 21
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 10
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 13
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 10
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 10
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 14
+   }
+  },
+  "area_C-L2-dev-0045-r0-20261111T033835Z": {
+   "api-request": {
+    "fields": [
+     "base",
+     "cacheControl",
+     "id",
+     "keep",
+     "params",
+     "querySource",
+     "requestDigest",
+     "sessionId",
+     "shapeHash",
+     "tail",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 18
+   },
+   "api-request-blob": {
+    "fields": [
+     "hash",
+     "message",
+     "sessionId",
+     "type"
+    ],
+    "rows": 36
+   },
+   "api-request-shape": {
+    "fields": [
+     "sessionId",
+     "shape",
+     "shapeHash",
+     "timestamp",
+     "type",
+     "version"
+    ],
+    "rows": 1
+   },
+   "assistant": {
+    "fields": [
+     "apiBlockIndex",
+     "attributionMcpServer",
+     "attributionMcpTool",
+     "cwd",
+     "effort",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "perTurnEffort",
+     "promptCacheRequested",
+     "requestId",
+     "requestRef",
+     "requestedModel",
+     "sessionId",
+     "thinkingDisplay",
+     "thinkingDurationMs",
+     "timestamp",
+     "toolInputStreamMs",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 50
+   },
+   "atis-latch": {
+    "fields": [
+     "atis",
+     "sessionId",
+     "type"
+    ],
+    "rows": 17
+   },
+   "attachment:budget_usd": {
+    "attachment_fields": [
+     "remaining",
+     "total",
+     "type",
+     "used"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 18
+   },
+   "attachment:credential_org": {
+    "attachment_fields": [
+     "organizationUuid",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 1
+   },
+   "attachment:date": {
+    "attachment_fields": [
+     "date",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:environment": {
+    "attachment_fields": [
+     "snapshot",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:model": {
+    "attachment_fields": [
+     "identity",
+     "text",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "system"
+    ],
+    "rows": 1
+   },
+   "attachment:prompt_snapshot": {
+    "attachment_fields": [
+     "cliPrefix",
+     "contextRendering",
+     "echoWireToolInputs",
+     "inlineTools",
+     "keptReminders",
+     "reminderFold",
+     "systemPrompt",
+     "systemTurns",
+     "toolChangeHeader",
+     "tools",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "not rendered"
+    ],
+    "rows": 2
+   },
+   "attachment:session_context": {
+    "attachment_fields": [
+     "context",
+     "type"
+    ],
+    "fields": [
+     "attachment",
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "parentUuid",
+     "rendered",
+     "renderedRole",
+     "sessionId",
+     "timestamp",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rendered_roles": [
+     "user"
+    ],
+    "rows": 1
+   },
+   "cost-state": {
+    "fields": [
+     "hasUnknownModelCost",
+     "modelUsage",
+     "sessionId",
+     "startTime",
+     "totalAPIDuration",
+     "totalAPIDurationWithoutRetries",
+     "totalCostUSD",
+     "totalDuration",
+     "totalLinesAdded",
+     "totalLinesRemoved",
+     "totalToolDuration",
+     "type"
+    ],
+    "rows": 1
+   },
+   "last-prompt": {
+    "fields": [
+     "lastPrompt",
+     "leafUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 17
+   },
+   "queue-operation": {
+    "fields": [
+     "content",
+     "operation",
+     "sessionId",
+     "timestamp",
+     "type"
+    ],
+    "rows": 2
+   },
+   "session-owner": {
+    "fields": [
+     "accountUuid",
+     "organizationUuid",
+     "sessionId",
+     "type"
+    ],
+    "rows": 17
+   },
+   "tools-used": {
+    "fields": [
+     "sessionId",
+     "tools",
+     "type"
+    ],
+    "rows": 2
+   },
+   "user": {
+    "fields": [
+     "cwd",
+     "entrypoint",
+     "gitBranch",
+     "isSidechain",
+     "message",
+     "parentUuid",
+     "permissionDecision",
+     "permissionMode",
+     "promptId",
+     "promptSource",
+     "sessionId",
+     "sourceToolAssistantUUID",
+     "timestamp",
+     "toolUseResult",
+     "turnOrigin",
+     "turnPosition",
+     "type",
+     "userType",
+     "uuid",
+     "version"
+    ],
+    "rows": 35
+   }
+  }
+ },
+ "what": "the row kinds, system subtypes and attachment kinds, each with its field names and row count, of the Claude CLI session files eight paid mip_nav trips kept (method/mip/cli_session, a subscription login): the two of 10 Nov 2026 (runs/mip_nav/area_C-L2-dev-0029-r0-20261110T110110Z and ...T111416Z, CLI 2.1.322) and the six pilot trips of 11 Nov 2026 (runs/mip_nav/area_C-L2-dev-{0007,0010,0014,0019,0032,0045}-r0-20261111T*, CLI 2.1.321): no content"
+}

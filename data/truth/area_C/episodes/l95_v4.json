@@ -1,0 +1,34 @@
+{
+ "schema_version": "wg-l95-1",
+ "area": "area_C",
+ "percentile": 95,
+ "value_m": 293.4,
+ "value_unrounded_m": 293.4325,
+ "method": "linear interpolation (numpy.percentile default, method='linear') over the sample's reference_m",
+ "nearest_rank_m": 293.43,
+ "sample_file": "class_bounds_v4_sample.json",
+ "sample_sha256": "c35c44db7c6bf8d300f51c5b518e90d67295f6e7eb1f79aff94f010f86ad91bc",
+ "sample_column": "reference_m",
+ "n_sample": 2000,
+ "class_bounds_file": "class_bounds_v4.json",
+ "class_bounds_sha256": "75d5597b704f1ebacacebc6634de0e9386ee406e300b57a8406c623a15cab388",
+ "reference_raster": {
+  "extent": "frame + 20 m band",
+  "file": "truth/area_C/gt_graph/band_20m/walkable_classes_band20.png",
+  "sha256": "b1a0edc6dae41f65b9ce84716ee3bccc41839d8d8a9f4c8e152a5a28744e2685",
+  "grid": "truth/area_C/gt_graph/band_20m/band_20m_classes.json",
+  "grid_sha256": "ac23753e0c0022a312379f5845287f92bd0e6a154cfd0c7cf3ee93e8b4e32ff9",
+  "frame_offset_px": [
+   256,
+   256
+  ],
+  "legal_classes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "use": "the class-free constant for method-internal limits (review m4); the formulas that use it are PREREG section 4c's",
+ "sha256": "0d772da48709dd37771c9e4ad1b9479ca27cdb1f656950cf7c5c65acebe3cd9e",
+ "created": "2026-10-14T14:22:31+04:00"
+}

@@ -1,0 +1,50 @@
+{
+ "format": "wg-parse-record-1",
+ "prompt_id": "P-parse",
+ "template_path": "/home/user/Documents/work/map/prompts/P-parse.md",
+ "template_sha256": "2d80afcf407e7db4b22589a5d86686d50b6de8b8bd5792e14670da9d0c0fdfcc",
+ "rendered_sha256": "d3dc0c53439cf6f3f0921dbd26cf428341b095133e7ba7e4319b2763e7665405",
+ "schema_sha256": "935ee35ec28ca1d34787f621b0d8c4fa3b4413a3d125258e0acc0f94a3070826",
+ "map_image": "/home/user/Documents/work/map/maps/area_C/L2/map.png",
+ "map_image_sha256": "e10f012007893c2fde160b945607f60806c106c38831efa11a428e65d01b1f9e",
+ "inputs_given_to_the_model": [
+  "the map image (one file)",
+  "P-parse filled with output_schema and size_bound"
+ ],
+ "size_bound": "at most 80 nodes",
+ "model": "claude-opus-5-5",
+ "effort": "max",
+ "started_utc": "2026-10-13T21:05:01.340780+00:00",
+ "ended_utc": "2026-10-13T21:23:08.238261+00:00",
+ "calls": [
+  {
+   "call_id": "20261013T210501340Z_P-parse_8ba8d1",
+   "ok": true,
+   "error": null,
+   "model_requested": "claude-opus-5-5",
+   "model_reported": "claude-opus-5-5",
+   "effort": "max",
+   "effort_set_by": "--effort CLI flag (inherited CLAUDE*/ANTHROPIC_* env vars removed from the child process)",
+   "tokens_in": 20169,
+   "tokens_out": 128065,
+   "thinking_tokens": 108842,
+   "latency_s": 1086.868,
+   "cost_usd_reported": 2.6429044,
+   "log_path": "/home/user/Documents/work/map/logs/model_calls/20261013T210501340Z_P-parse.json",
+   "prompt_sha256": "6d2344e3fcc6d38814d58eba830adeff3619a680714d484bde08dc8744ffbcc8",
+   "rendered_prompt_sha256": "d3dc0c53439cf6f3f0921dbd26cf428341b095133e7ba7e4319b2763e7665405",
+   "template_sha256": "2d80afcf407e7db4b22589a5d86686d50b6de8b8bd5792e14670da9d0c0fdfcc"
+  }
+ ],
+ "first_check_errors": [],
+ "final_check_errors": [],
+ "repair_calls": 0,
+ "ok": true,
+ "infrastructure_failure": false,
+ "counts": {
+  "nodes": 58,
+  "edges": 59,
+  "places": 8
+ },
+ "topology_sha256": "83f47e711dfdee3dab79ec3ffe7ed7ed1a52fd002601fb7d973b11929769e461"
+}

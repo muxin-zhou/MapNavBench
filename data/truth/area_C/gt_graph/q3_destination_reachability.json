@@ -1,0 +1,343 @@
+{
+ "created": "2026-10-13T20:30:39+04:00",
+ "inputs": {
+  "topdown_tags.png": "e8a9b2b69e0fc55368a2cdf8a3c28c3f9265354b470f320d707f9b36b58f2237",
+  "gt_graph.json": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2"
+ },
+ "destination_source": "truth/area_C/L1/labels.json",
+ "stand_radius_m": 3.0,
+ "diff_threshold": 0.2,
+ "reference": {
+  "node": "J03",
+  "x": 406.977,
+  "y": -556.133,
+  "rule": "closeness centre of the GT junctions"
+ },
+ "legal_area_m2": {
+  "A": 15687.1,
+  "B": 25135.2
+ },
+ "rows": [
+  {
+   "id": "D00",
+   "name": "Long white-roofed building",
+   "footprint_area_m2": 1930.5,
+   "front_node": "P01",
+   "front_to_footprint_m": 4.15,
+   "A": {
+    "d_legal_m": 0.77,
+    "stand_ok": true,
+    "path_m": 105.5,
+    "path_nearest_m": 107.9
+   },
+   "B": {
+    "d_legal_m": 0.77,
+    "stand_ok": true,
+    "path_m": 102.5,
+    "path_nearest_m": 104.9
+   },
+   "A_over_B": 1.029,
+   "flag": null
+  },
+  {
+   "id": "D01",
+   "name": "North-west car park",
+   "footprint_area_m2": 933.6,
+   "front_node": "P00",
+   "front_to_footprint_m": 1.29,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 148.2,
+    "path_nearest_m": 193.0
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 144.6,
+    "path_nearest_m": 223.1
+   },
+   "A_over_B": 1.025,
+   "flag": null
+  },
+  {
+   "id": "D02",
+   "name": "Bus stop shelter",
+   "footprint_area_m2": 21.6,
+   "front_node": "P04",
+   "front_to_footprint_m": 0.49,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 83.0,
+    "path_nearest_m": 94.4
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 74.1,
+    "path_nearest_m": 85.6
+   },
+   "A_over_B": 1.12,
+   "flag": null
+  },
+  {
+   "id": "D03",
+   "name": "West parking",
+   "footprint_area_m2": 330.1,
+   "front_node": "P06",
+   "front_to_footprint_m": 1.3,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 1.6,
+    "path_nearest_m": 62.7
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 1.6,
+    "path_nearest_m": 59.1
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D04",
+   "name": "UAB panel",
+   "footprint_area_m2": 0.8,
+   "front_node": "P13",
+   "front_to_footprint_m": 17.43,
+   "A": {
+    "d_legal_m": 15.51,
+    "stand_ok": false,
+    "path_m": null,
+    "path_nearest_m": 129.3
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 59.4,
+    "path_nearest_m": 63.0
+   },
+   "flag": "reachable within the stand radius only under B"
+  },
+  {
+   "id": "D05",
+   "name": "South parking",
+   "footprint_area_m2": 163.6,
+   "front_node": "P14",
+   "front_to_footprint_m": 1.3,
+   "A": {
+    "d_legal_m": 0.08,
+    "stand_ok": true,
+    "path_m": 62.8,
+    "path_nearest_m": 68.1
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 62.2,
+    "path_nearest_m": 65.4
+   },
+   "A_over_B": 1.01,
+   "flag": null
+  },
+  {
+   "id": "D06",
+   "name": "Red-roofed building",
+   "footprint_area_m2": 538.7,
+   "front_node": "P03",
+   "front_to_footprint_m": 1.43,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 124.7,
+    "path_nearest_m": 152.6
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 124.7,
+    "path_nearest_m": 152.6
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D07",
+   "name": "Recycling bins (glass, plastic)",
+   "footprint_area_m2": 13.1,
+   "front_node": "P02",
+   "front_to_footprint_m": 0.0,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 166.9,
+    "path_nearest_m": 177.2
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 166.9,
+    "path_nearest_m": 177.2
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D08",
+   "name": "Walled yard (enclosed by 2-7 m walls)",
+   "footprint_area_m2": 24311.5,
+   "front_node": "P05",
+   "front_to_footprint_m": 1.44,
+   "A": {
+    "d_legal_m": 0.84,
+    "stand_ok": true,
+    "path_m": 23.4,
+    "path_nearest_m": 78.3
+   },
+   "B": {
+    "d_legal_m": 0.84,
+    "stand_ok": true,
+    "path_m": 23.4,
+    "path_nearest_m": 78.3
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D09",
+   "name": "Large lawn with trees",
+   "footprint_area_m2": 8847.7,
+   "front_node": "P09",
+   "front_to_footprint_m": 2.25,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 75.6,
+    "path_nearest_m": 194.4
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 68.7,
+    "path_nearest_m": 185.0
+   },
+   "A_over_B": 1.1,
+   "flag": null
+  },
+  {
+   "id": "D10",
+   "name": "Grey sculpture (west)",
+   "footprint_area_m2": 39.2,
+   "front_node": "P11",
+   "front_to_footprint_m": 1.54,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 127.4,
+    "path_nearest_m": 135.7
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 127.4,
+    "path_nearest_m": 135.7
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D11",
+   "name": "White sculpture (north)",
+   "footprint_area_m2": 38.6,
+   "front_node": "P07",
+   "front_to_footprint_m": 1.47,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 132.5,
+    "path_nearest_m": 142.0
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 128.8,
+    "path_nearest_m": 134.8
+   },
+   "A_over_B": 1.029,
+   "flag": null
+  },
+  {
+   "id": "D12",
+   "name": "White sculpture (south)",
+   "footprint_area_m2": 39.2,
+   "front_node": "P12",
+   "front_to_footprint_m": 1.5,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 139.6,
+    "path_nearest_m": 148.0
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 139.6,
+    "path_nearest_m": 148.0
+   },
+   "A_over_B": 1.0,
+   "flag": null
+  },
+  {
+   "id": "D13",
+   "name": "Grey sculpture (east)",
+   "footprint_area_m2": 34.1,
+   "front_node": "P08",
+   "front_to_footprint_m": 1.55,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 159.4,
+    "path_nearest_m": 166.6
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 158.2,
+    "path_nearest_m": 164.6
+   },
+   "A_over_B": 1.008,
+   "flag": null
+  },
+  {
+   "id": "D14",
+   "name": "East parking",
+   "footprint_area_m2": 261.5,
+   "front_node": "P10",
+   "front_to_footprint_m": 2.8,
+   "A": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 81.1,
+    "path_nearest_m": 84.5
+   },
+   "B": {
+    "d_legal_m": 0.0,
+    "stand_ok": true,
+    "path_m": 77.6,
+    "path_nearest_m": 121.8
+   },
+   "A_over_B": 1.045,
+   "flag": null
+  }
+ ],
+ "drop_under_option_A": [
+  {
+   "id": "D04",
+   "name": "UAB panel",
+   "d_legal_m": 15.51
+  }
+ ]
+}

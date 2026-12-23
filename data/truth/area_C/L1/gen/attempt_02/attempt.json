@@ -1,0 +1,527 @@
+{
+ "attempt": 2,
+ "reason": "regeneration decided by the user (Q20: 'No instructions; redo L1'): P-gen v2 (map text describes, never instructs) with package_v2 (local ground from street-level objects; WP7 probe access evidence: the raised platform is not walkable, the large paved area is walled off)",
+ "created_utc": "2026-10-13T15:49:40.730335+00:00",
+ "package_dir": "truth/area_C/L1/gen/package_v2",
+ "call_id": "20261013T151407562Z_P-gen_ea123d",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T151407562Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 113027,
+ "tokens_out": 232135,
+ "thinking_tokens": 211852,
+ "latency_s": 2133.143,
+ "cost_usd_reported": 5.0611002,
+ "prompt_template_sha256": "bd1668d39c10d299c627ec894897829db783cfb185afd9d647043ca76aac97e3",
+ "rendered_prompt_sha256": "e821af5606a97f801a38254d6e02bf05a9b2f031cb74346ce3e8876d882b2ec5",
+ "status": "superseded",
+ "svg_stats": {
+  "bytes": 32910,
+  "elements": 353,
+  "by_tag": {
+   "circle": 113,
+   "clipPath": 1,
+   "defs": 1,
+   "g": 18,
+   "line": 13,
+   "path": 72,
+   "pattern": 1,
+   "polygon": 21,
+   "rect": 34,
+   "svg": 1,
+   "text": 78
+  }
+ },
+ "svg_texts": [
+  {
+   "text": "Roundabout area - map for walkers",
+   "x": 40.0,
+   "y": 58.0,
+   "transforms": []
+  },
+  {
+   "text": "Footways, zebra crossings, car parks, buildings, the walled yard and the large lawn with sculptures around a planted roundabout. Ground shown: 250 m x 250 m.",
+   "x": 40.0,
+   "y": 90.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed",
+   "x": 289.0,
+   "y": 463.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 289.0,
+   "y": 486.0,
+   "transforms": []
+  },
+  {
+   "text": "North-west car park",
+   "x": 145.0,
+   "y": 337.0,
+   "transforms": [
+    "rotate(-61.3 145 330)"
+   ]
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 135.0,
+   "y": 1112.0,
+   "transforms": []
+  },
+  {
+   "text": "West parking",
+   "x": 470.0,
+   "y": 1100.0,
+   "transforms": [
+    "rotate(41 470 1093)"
+   ]
+  },
+  {
+   "text": "Roundabout",
+   "x": 788.0,
+   "y": 1459.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 802.0,
+   "y": 1553.0,
+   "transforms": []
+  },
+  {
+   "text": "South parking",
+   "x": 480.0,
+   "y": 1673.0,
+   "transforms": [
+    "rotate(-24.8 480 1666)"
+   ]
+  },
+  {
+   "text": "Red-roofed",
+   "x": 1318.0,
+   "y": 862.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 1318.0,
+   "y": 884.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling bins",
+   "x": 1490.0,
+   "y": 735.0,
+   "transforms": []
+  },
+  {
+   "text": "(glass, plastic)",
+   "x": 1490.0,
+   "y": 757.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 960.0,
+   "y": 480.0,
+   "transforms": []
+  },
+  {
+   "text": "(enclosed by 2-7 m walls)",
+   "x": 960.0,
+   "y": 508.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn with trees",
+   "x": 1320.0,
+   "y": 1652.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculpture (west)",
+   "x": 1388.0,
+   "y": 1420.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (north)",
+   "x": 1470.0,
+   "y": 1287.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (south)",
+   "x": 1443.0,
+   "y": 1574.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculpture (east)",
+   "x": 1630.0,
+   "y": 1386.0,
+   "transforms": []
+  },
+  {
+   "text": "East parking",
+   "x": 1232.0,
+   "y": 1243.0,
+   "transforms": [
+    "rotate(-38.8 1232 1236)"
+   ]
+  },
+  {
+   "text": "Long white-roofed",
+   "x": 289.0,
+   "y": 463.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 289.0,
+   "y": 486.0,
+   "transforms": []
+  },
+  {
+   "text": "North-west car park",
+   "x": 145.0,
+   "y": 337.0,
+   "transforms": [
+    "rotate(-61.3 145 330)"
+   ]
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 135.0,
+   "y": 1112.0,
+   "transforms": []
+  },
+  {
+   "text": "West parking",
+   "x": 470.0,
+   "y": 1100.0,
+   "transforms": [
+    "rotate(41 470 1093)"
+   ]
+  },
+  {
+   "text": "Roundabout",
+   "x": 788.0,
+   "y": 1459.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 802.0,
+   "y": 1553.0,
+   "transforms": []
+  },
+  {
+   "text": "South parking",
+   "x": 480.0,
+   "y": 1673.0,
+   "transforms": [
+    "rotate(-24.8 480 1666)"
+   ]
+  },
+  {
+   "text": "Red-roofed",
+   "x": 1318.0,
+   "y": 862.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 1318.0,
+   "y": 884.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling bins",
+   "x": 1490.0,
+   "y": 735.0,
+   "transforms": []
+  },
+  {
+   "text": "(glass, plastic)",
+   "x": 1490.0,
+   "y": 757.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 960.0,
+   "y": 480.0,
+   "transforms": []
+  },
+  {
+   "text": "(enclosed by 2-7 m walls)",
+   "x": 960.0,
+   "y": 508.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn with trees",
+   "x": 1320.0,
+   "y": 1652.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculpture (west)",
+   "x": 1388.0,
+   "y": 1420.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (north)",
+   "x": 1470.0,
+   "y": 1287.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture (south)",
+   "x": 1443.0,
+   "y": 1574.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculpture (east)",
+   "x": 1630.0,
+   "y": 1386.0,
+   "transforms": []
+  },
+  {
+   "text": "East parking",
+   "x": 1232.0,
+   "y": 1243.0,
+   "transforms": [
+    "rotate(-38.8 1232 1236)"
+   ]
+  },
+  {
+   "text": "Legend",
+   "x": 1676.0,
+   "y": 146.0,
+   "transforms": []
+  },
+  {
+   "text": "Footway / sidewalk",
+   "x": 1728.0,
+   "y": 188.0,
+   "transforms": []
+  },
+  {
+   "text": "Open paved ground",
+   "x": 1728.0,
+   "y": 224.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard: walls 2-7 m,",
+   "x": 1728.0,
+   "y": 253.0,
+   "transforms": []
+  },
+  {
+   "text": "no entrance from the streets",
+   "x": 1728.0,
+   "y": 271.0,
+   "transforms": []
+  },
+  {
+   "text": "Raised platform: 0.8 m step",
+   "x": 1728.0,
+   "y": 301.0,
+   "transforms": []
+  },
+  {
+   "text": "at edge, 4 m drop at NE end",
+   "x": 1728.0,
+   "y": 319.0,
+   "transforms": []
+  },
+  {
+   "text": "Road (carriageway)",
+   "x": 1728.0,
+   "y": 356.0,
+   "transforms": []
+  },
+  {
+   "text": "Parking bays (road surface)",
+   "x": 1728.0,
+   "y": 392.0,
+   "transforms": []
+  },
+  {
+   "text": "Zebra crossing",
+   "x": 1728.0,
+   "y": 428.0,
+   "transforms": []
+  },
+  {
+   "text": "Grass / lawn",
+   "x": 1728.0,
+   "y": 464.0,
+   "transforms": []
+  },
+  {
+   "text": "Tree canopy",
+   "x": 1728.0,
+   "y": 500.0,
+   "transforms": []
+  },
+  {
+   "text": "Building",
+   "x": 1728.0,
+   "y": 536.0,
+   "transforms": []
+  },
+  {
+   "text": "Building, white or red roof",
+   "x": 1728.0,
+   "y": 572.0,
+   "transforms": []
+  },
+  {
+   "text": "Wall",
+   "x": 1728.0,
+   "y": 608.0,
+   "transforms": []
+  },
+  {
+   "text": "Low fence or garden wall",
+   "x": 1728.0,
+   "y": 644.0,
+   "transforms": []
+  },
+  {
+   "text": "Sculpture, 27-46 m tall",
+   "x": 1728.0,
+   "y": 672.0,
+   "transforms": []
+  },
+  {
+   "text": "(dark grey or white)",
+   "x": 1728.0,
+   "y": 690.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 1728.0,
+   "y": 728.0,
+   "transforms": []
+  },
+  {
+   "text": "Information panel",
+   "x": 1728.0,
+   "y": 764.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling bin",
+   "x": 1728.0,
+   "y": 800.0,
+   "transforms": []
+  },
+  {
+   "text": "Road continues beyond edge",
+   "x": 1728.0,
+   "y": 836.0,
+   "transforms": []
+  },
+  {
+   "text": "Footway continues beyond edge",
+   "x": 1728.0,
+   "y": 872.0,
+   "transforms": []
+  },
+  {
+   "text": "Roundabout: one-way circular",
+   "x": 1728.0,
+   "y": 902.0,
+   "transforms": []
+  },
+  {
+   "text": "road around a planted island",
+   "x": 1728.0,
+   "y": 920.0,
+   "transforms": []
+  },
+  {
+   "text": "Abc",
+   "x": 1678.0,
+   "y": 958.0,
+   "transforms": []
+  },
+  {
+   "text": "Italic text: name of an area",
+   "x": 1728.0,
+   "y": 958.0,
+   "transforms": []
+  },
+  {
+   "text": "N",
+   "x": 1825.0,
+   "y": 1010.0,
+   "transforms": []
+  },
+  {
+   "text": "Scale",
+   "x": 1690.0,
+   "y": 1132.0,
+   "transforms": []
+  },
+  {
+   "text": "0",
+   "x": 1690.0,
+   "y": 1172.0,
+   "transforms": []
+  },
+  {
+   "text": "10",
+   "x": 1754.0,
+   "y": 1172.0,
+   "transforms": []
+  },
+  {
+   "text": "20",
+   "x": 1818.0,
+   "y": 1172.0,
+   "transforms": []
+  },
+  {
+   "text": "30",
+   "x": 1882.0,
+   "y": 1172.0,
+   "transforms": []
+  },
+  {
+   "text": "40 m",
+   "x": 1946.0,
+   "y": 1172.0,
+   "transforms": []
+  },
+  {
+   "text": "Positions, shapes and distances",
+   "x": 1676.0,
+   "y": 1210.0,
+   "transforms": []
+  },
+  {
+   "text": "are true to scale; north is up.",
+   "x": 1676.0,
+   "y": 1228.0,
+   "transforms": []
+  }
+ ],
+ "problems": [],
+ "review": "P-gen v2 regeneration (user decision Q20). Visual check of map.png and an overlay of package_v2 outlines at full resolution (attempt_02/overlay_check.png): roads, sidewalks, crossings, all buildings, the raised platform and the sculptures lie at the package coordinates. Objective check (attempt_02/fidelity_check.json): colour share inside true footprints roads 0.960, sidewalks 0.989, parking 0.855, grass 0.566 (trees on top), buildings 0.661 (B01, B02, B04 drawn in their roof colours: white, tan platform, dark red; see legend); all 16 label anchors within 9.7 px (1.5 m) of their features. Map-text lint (tests/test_map_text_lint.py detector): 0 violations; the walled area and the raised platform are described, not instructed. Scale bar 0-40 m with 10 m = 64 px (correct); north arrow up. Accepted; no second call needed. Labels rebuilt with footprints from object_ids (the named objects), not from the arrival ground (no model call).",
+ "reviewed_utc": "2026-10-13T19:00:59.808615+00:00",
+ "superseded_by": 4
+}

@@ -1,0 +1,222 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/model_call.schema.json",
+  "title": "mapnav.events/1 model_call",
+  "description": "One frontier-model ask, written by the recording gateway wrapper around every gateway.ask (ADDENDUM B4). A call is pending while the trip's last row is a model_call with phase start: the watchdog's one rule. role names the asking role.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    },
+    {
+      "required": [
+        "role"
+      ]
+    },
+    {
+      "if": {
+        "properties": {
+          "phase": {
+            "const": "start"
+          }
+        },
+        "required": [
+          "phase"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "$ref": "#/definitions/start"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "data": {
+            "$ref": "#/definitions/end"
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "model_call"
+    }
+  },
+  "definitions": {
+    "start": {
+      "description": "before the ask: why (the harness's word; a re-ask's is its conversation's first word + '_reask', mapnav_agent.events.reask_reason), the session it goes to, the turn's own pictures (count and bytes) and the sha256 of the turn's own text, and the session's picture bytes before it. These describe the turn, not the whole request: on a session's first call the gateway also sends the static prefix (its text and pictures) and any handoff; what was sent in full is the call record's prompt.txt, whose sha256 is the end row's usage.prompt_sha256; and, optionally, its channels",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "session_index",
+        "first_in_session",
+        "images",
+        "image_bytes",
+        "session_image_bytes",
+        "text_sha256"
+      ],
+      "properties": {
+        "reason": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/word"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "first_in_session": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "images": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "image_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "session_image_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "text_sha256": {
+          "$ref": "../envelope.schema.json#/definitions/sha256"
+        },
+        "channels": {
+          "description": "optional: what the call shows the model, sorted (mapnav_agent.channels; the static prefix's and a handoff's included on a session's first call), checked against the role's declaration before the call",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z]+)*(:[A-Za-z0-9][A-Za-z0-9_.-]*)?$"
+          }
+        }
+      }
+    },
+    "end": {
+      "description": "after the ask: ok, the gateway's call index and record folder (null when the gateway refused before a call was made), its usage row, the reply hash; a failure's error (error.kind is the GatewayError kind) with call_model's attempt and whether it was the last (this replaces today's gateway_error)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ok",
+        "call_index",
+        "record",
+        "usage",
+        "reply_sha256",
+        "error",
+        "attempt",
+        "final"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "call_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "record": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "usage": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/usage_row"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reply_sha256": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/error"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attempt": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "final": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "ok": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "error": {
+                "type": "null"
+              },
+              "reply_sha256": {
+                "$ref": "../envelope.schema.json#/definitions/sha256"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "error": {
+                "$ref": "../envelope.schema.json#/definitions/error"
+              },
+              "reply_sha256": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

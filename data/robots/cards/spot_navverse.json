@@ -1,0 +1,30 @@
+{
+  "schema": "mapnav.robot_card/1",
+  "id": "spot_navverse",
+  "name": "Spot",
+  "kind": "legged",
+  "summary": "Boston Dynamics' Spot, driven by the walking policy that ships with the NavVerse benchmark.",
+  "environments": {"value": ["simulation"], "source": "Spot with NavVerse's simulation policy; the simulation roster is Spot, Go2 and G1 (owner, 2026-10-19)"},
+  "body": [
+    {"text": "About 1.1 m long and 0.5 m wide; it walks with its body about 0.6 m above the ground.", "source": "Boston Dynamics Spot SDK 'About Spot', https://dev.bostondynamics.com/docs/concepts/about_spot (Length 1100 mm, Width 500 mm); product page https://bostondynamics.com/products/spot/ (Default Height (Walking) 610 mm); both fetched 2026-10-19"},
+    {"text": "It weighs about 33 kg.", "source": "Boston Dynamics product page: 'Net Mass/Weight (Spot with battery) 33.8 kg'; SDK 'About Spot': 'Net weight 32.5 kg'"},
+    {"text": "It has four legs with three joints each, and no arm.", "source": "Isaac Sim 5.1 asset Robots/BostonDynamics/spot/spot.usd, 12 DOF (https://docs.isaacsim.omniverse.nvidia.com/5.1.0/assets/usd_assets_robots.html); NavVerse loads it through Isaac Lab's SPOT_CFG (NavVerse-Benchmark 8b89bfe navverse/robots/spot/spot_rough_env_cfg.py:25; isaaclab_assets/robots/spot.py:136)"},
+    {"text": "Under its maker's own controller, the real Spot climbs single steps up to 0.3 m, slopes up to 30 degrees, and stairs built to US building code (a rise of about 18 cm).", "source": "Boston Dynamics product page ('Max Step Height 300 mm', 'Max Slope ±30°'); SDK 'About Spot' ('Stairways: Stair dimensions that meet US building code standards, typically with 7 in. rise for 10-11 in. run')"}
+  ],
+  "policy": {
+    "name": "NavVerse's Spot walking policy",
+    "facts": [
+      {"text": "It was trained in simulation on flat ground, on uneven ground with 2 to 5 cm bumps, and on stairs up and down with steps of 5 to 25 cm on 0.5 m treads.", "source": "NavVerse-Benchmark 8b89bfe navverse/robots/base_env_cfg.py:14-44 (COBBLESTONE_ROAD_CFG, the configuration shipped with model_dec7.pt; that training used exactly this configuration cannot be verified from the checkpoint)"},
+      {"text": "It was never trained on slopes or ramps.", "source": "base_env_cfg.py:14-44: no slope terrain among the four kinds"},
+      {"text": "It walks by feel: it has no scan of the ground ahead.", "source": "base_env_cfg.py:180 (scene.height_scanner = None); spot_rough_env_cfg.py:52-74 (policy inputs: body velocities, gravity, command, joint states, last action)"}
+    ]
+  },
+  "limits": {
+    "stairs": {"value": true, "source": "trained on stairs up and down (base_env_cfg.py:29-42)"},
+    "max_step_up_m": {"value": 0.25, "source": "the highest training step (base_env_cfg.py:31, 38: step_height_range up to 0.25 m); the body's own limit is 0.30 m (Boston Dynamics)"},
+    "max_step_down_m": {"value": 0.25, "source": "the highest training step, down stairs (base_env_cfg.py:31)"},
+    "rough_ground": {"value": true, "source": "trained on uneven ground with 2-5 cm bumps (base_env_cfg.py:26-28)"},
+    "doors": {"value": "open_doorways_only", "source": "no arm (spot.usd, 12 DOF)"},
+    "lift": {"value": false, "source": "inference: no arm to call a lift (spot.usd, 12 DOF)"}
+  }
+}

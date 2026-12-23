@@ -1,0 +1,545 @@
+{
+ "attempt": 4,
+ "reason": "paper ladder, Lambda v3, reviewer G* rule (package_v4): L2 guide drawing (redo after the usage limit; infrastructure, not a retry)",
+ "created_utc": "2026-10-13T21:04:27.826486+00:00",
+ "package_dir": "truth/area_C/L2/gen/package_v4",
+ "call_id": "20261013T202404953Z_P-gen_ee063b",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T202404953Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 313232,
+ "tokens_out": 262348,
+ "thinking_tokens": 237916,
+ "latency_s": 2422.846,
+ "cost_usd_reported": 6.7639154,
+ "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+ "rendered_prompt_sha256": "7d05eb5c5351aba0b5585164e18a0dc0a075d7d4451a215089627ef2860209dd",
+ "status": "accepted",
+ "svg_stats": {
+  "bytes": 39681,
+  "elements": 432,
+  "by_tag": {
+   "circle": 92,
+   "clipPath": 1,
+   "defs": 1,
+   "ellipse": 8,
+   "g": 45,
+   "path": 132,
+   "pattern": 3,
+   "rect": 28,
+   "svg": 1,
+   "text": 46,
+   "use": 75
+  }
+ },
+ "svg_texts": [
+  {
+   "text": "Visitor Guide: the Roundabout and the Large Lawn",
+   "x": 40.0,
+   "y": 64.0,
+   "transforms": []
+  },
+  {
+   "text": "Illustrated guide map - not to scale",
+   "x": 1960.0,
+   "y": 62.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed building",
+   "x": -145.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(331 401) rotate(-41.5)"
+   ]
+  },
+  {
+   "text": "Large car park",
+   "x": -73.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(152 318) rotate(-56)"
+   ]
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": -85.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(170 1110)"
+   ]
+  },
+  {
+   "text": "Walled yard",
+   "x": -55.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(900 470)"
+   ]
+  },
+  {
+   "text": "Roundabout",
+   "x": -55.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(800 1350)"
+   ]
+  },
+  {
+   "text": "Red-roofed building",
+   "x": -103.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(1160 872)"
+   ]
+  },
+  {
+   "text": "Large lawn",
+   "x": -49.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(1320 1548)"
+   ]
+  },
+  {
+   "text": "Tall sculptures",
+   "x": -76.0,
+   "y": 7.0,
+   "transforms": [
+    "translate(1529 1372)"
+   ]
+  },
+  {
+   "text": "Places",
+   "x": 1680.0,
+   "y": 148.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed building",
+   "x": 1718.0,
+   "y": 186.0,
+   "transforms": []
+  },
+  {
+   "text": "Large car park",
+   "x": 1718.0,
+   "y": 218.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 1718.0,
+   "y": 250.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 1718.0,
+   "y": 282.0,
+   "transforms": []
+  },
+  {
+   "text": "Roundabout",
+   "x": 1718.0,
+   "y": 314.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1718.0,
+   "y": 346.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn",
+   "x": 1718.0,
+   "y": 378.0,
+   "transforms": []
+  },
+  {
+   "text": "Tall sculptures",
+   "x": 1718.0,
+   "y": 410.0,
+   "transforms": []
+  },
+  {
+   "text": "Legend",
+   "x": 1680.0,
+   "y": 452.0,
+   "transforms": []
+  },
+  {
+   "text": "Road (carriageway)",
+   "x": 1732.0,
+   "y": 485.0,
+   "transforms": []
+  },
+  {
+   "text": "Car parking bays",
+   "x": 1732.0,
+   "y": 518.0,
+   "transforms": []
+  },
+  {
+   "text": "Sidewalk / kerb",
+   "x": 1732.0,
+   "y": 551.0,
+   "transforms": []
+  },
+  {
+   "text": "Zebra crossing",
+   "x": 1732.0,
+   "y": 584.0,
+   "transforms": []
+  },
+  {
+   "text": "Walkway along a sidewalk",
+   "x": 1732.0,
+   "y": 617.0,
+   "transforms": []
+  },
+  {
+   "text": "Way over a marked crossing",
+   "x": 1732.0,
+   "y": 650.0,
+   "transforms": []
+  },
+  {
+   "text": "Way across open ground / lawn",
+   "x": 1732.0,
+   "y": 683.0,
+   "transforms": []
+  },
+  {
+   "text": "Open paved ground",
+   "x": 1732.0,
+   "y": 716.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard (high walls)",
+   "x": 1732.0,
+   "y": 749.0,
+   "transforms": []
+  },
+  {
+   "text": "Building (in perspective)",
+   "x": 1732.0,
+   "y": 782.0,
+   "transforms": []
+  },
+  {
+   "text": "Raised platform, stepped edge",
+   "x": 1732.0,
+   "y": 815.0,
+   "transforms": []
+  },
+  {
+   "text": "Grass / lawn",
+   "x": 1732.0,
+   "y": 848.0,
+   "transforms": []
+  },
+  {
+   "text": "Trees",
+   "x": 1732.0,
+   "y": 881.0,
+   "transforms": []
+  },
+  {
+   "text": "Sculpture (tall column)",
+   "x": 1732.0,
+   "y": 914.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 1732.0,
+   "y": 947.0,
+   "transforms": []
+  },
+  {
+   "text": "Fence / garden wall",
+   "x": 1732.0,
+   "y": 980.0,
+   "transforms": []
+  },
+  {
+   "text": "Road continues off the map",
+   "x": 1732.0,
+   "y": 1013.0,
+   "transforms": []
+  },
+  {
+   "text": "Walkway continues off the map",
+   "x": 1732.0,
+   "y": 1046.0,
+   "transforms": []
+  },
+  {
+   "text": "Arrival point of a place",
+   "x": 1732.0,
+   "y": 1079.0,
+   "transforms": []
+  },
+  {
+   "text": "Numbered place (see list)",
+   "x": 1732.0,
+   "y": 1112.0,
+   "transforms": []
+  },
+  {
+   "text": "N",
+   "x": 1825.0,
+   "y": 1142.0,
+   "transforms": []
+  },
+  {
+   "text": "(approximate)",
+   "x": 1825.0,
+   "y": 1232.0,
+   "transforms": []
+  },
+  {
+   "text": "Not to scale",
+   "x": 1825.0,
+   "y": 1285.0,
+   "transforms": []
+  },
+  {
+   "text": "Ways and places keep their",
+   "x": 1825.0,
+   "y": 1312.0,
+   "transforms": []
+  },
+  {
+   "text": "true arrangement; lengths",
+   "x": 1825.0,
+   "y": 1332.0,
+   "transforms": []
+  },
+  {
+   "text": "and directions are approximate.",
+   "x": 1825.0,
+   "y": 1352.0,
+   "transforms": []
+  }
+ ],
+ "problems": [],
+ "map_checks": {
+  "landmarks_file": {
+   "path": "truth/area_C/landmarks_proposal.json",
+   "sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45",
+   "current": true
+  },
+  "lambda_named_and_placed": {
+   "ok": true,
+   "landmarks": [
+    {
+     "id": "LM1",
+     "name": "Long white-roofed building",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 0.0,
+     "tolerance_px": 226.7
+    },
+    {
+     "id": "LM2",
+     "name": "Large car park",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 0.0,
+     "tolerance_px": 185.4
+    },
+    {
+     "id": "LM3",
+     "name": "Bus stop shelter",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 23.8,
+     "tolerance_px": 160.2
+    },
+    {
+     "id": "LM5",
+     "name": "Walled yard",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 0.0,
+     "tolerance_px": 160.0
+    },
+    {
+     "id": "LM6",
+     "name": "Large lawn",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 0.0,
+     "tolerance_px": 160.0
+    },
+    {
+     "id": "LM7",
+     "name": "Tall sculptures",
+     "named": true,
+     "placed": true,
+     "how": "label",
+     "distance_px": 9.5,
+     "tolerance_px": 172.7
+    }
+   ],
+   "missing": [],
+   "misplaced": []
+  },
+  "map_text_lint": {
+   "ok": true,
+   "violations": []
+  },
+  "ground_names": {
+   "count": 8,
+   "names": [
+    "Long white-roofed building",
+    "Large car park",
+    "Bus stop shelter",
+    "Walled yard",
+    "Roundabout",
+    "Red-roofed building",
+    "Large lawn",
+    "Tall sculptures"
+   ]
+  },
+  "H_ways_checked": {
+   "ways": 37,
+   "context_outside_gstar": []
+  },
+  "walkway_residual_info": {
+   "samples": 902,
+   "walkway_rgb": [
+    163,
+    68,
+    26
+   ],
+   "method": "walkway-symbol-colour-2 (best F1 at r = 8 px among the commonest colours next to pi(E))",
+   "candidates": [
+    {
+     "rgb": [
+      163,
+      68,
+      26
+     ],
+     "recall": 0.843,
+     "precision": 0.351,
+     "f1": 0.496,
+     "pixels": 37849
+    },
+    {
+     "rgb": [
+      242,
+      195,
+      160
+     ],
+     "recall": 0.845,
+     "precision": 0.063,
+     "f1": 0.118,
+     "pixels": 729818
+    },
+    {
+     "rgb": [
+      169,
+      209,
+      142
+     ],
+     "recall": 0.175,
+     "precision": 0.031,
+     "f1": 0.053,
+     "pixels": 248226
+    },
+    {
+     "rgb": [
+      236,
+      186,
+      150
+     ],
+     "recall": 0.84,
+     "precision": 0.065,
+     "f1": 0.12,
+     "pixels": 732806
+    },
+    {
+     "rgb": [
+      233,
+      223,
+      200
+     ],
+     "recall": 0.337,
+     "precision": 0.005,
+     "f1": 0.011,
+     "pixels": 1304460
+    },
+    {
+     "rgb": [
+      31,
+      107,
+      40
+     ],
+     "recall": 0.228,
+     "precision": 0.284,
+     "f1": 0.253,
+     "pixels": 5632
+    },
+    {
+     "rgb": [
+      172,
+      84,
+      42
+     ],
+     "recall": 0.847,
+     "precision": 0.338,
+     "f1": 0.483,
+     "pixels": 43826
+    },
+    {
+     "rgb": [
+      241,
+      193,
+      158
+     ],
+     "recall": 0.845,
+     "precision": 0.064,
+     "f1": 0.118,
+     "pixels": 730295
+    }
+   ],
+   "sidewalk_fill_rgb": [
+    242,
+    195,
+    160
+   ],
+   "dist_px_p50": 0.0,
+   "dist_px_p95": 52.97,
+   "p95_share_of_extent": 0.0331,
+   "limit_share": 0.02,
+   "similarity_fit": {
+    "scale": 0.9991,
+    "rotation_deg": 0.418,
+    "rms_px": 23.79,
+    "rms_share_of_extent": 0.0149
+   },
+   "note": "information only: L2 keeps no metric"
+  },
+  "gate": [
+   "lambda_named_and_placed",
+   "map_text_lint"
+  ],
+  "ok": true,
+  "checked_utc": "2026-10-13T21:04:41.202048+00:00"
+ },
+ "map_checks_ok": true,
+ "review": "paper ladder L2 (Λ v3, G* rule, package_v4): package checks all pass (H = G* 38 nodes / 37 ways; Homeo+: fold-free jmin 0.412, cyclic order 12 nodes, landmark sides 6, exit border sides 8, no crossing added); map checks pass: 6/6 Λ names placed (0-24 px), map-text lint clean; 8 names on the ground (Λ + Roundabout, Red-roofed building as ordinary extra names)",
+ "reviewed_utc": "2026-10-13T21:04:56.251637+00:00"
+}

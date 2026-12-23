@@ -1,0 +1,118 @@
+{
+ "title": "Roundabout area: visitor map",
+ "labels": [
+  {
+   "text": "Long white-roofed building",
+   "kind": "place",
+   "anchor_px": [
+    57,
+    632
+   ],
+   "object_ids": [
+    "B01"
+   ],
+   "feature_ids": [
+    "B01"
+   ],
+   "basis": "appearance"
+  },
+  {
+   "text": "Large car park",
+   "kind": "area",
+   "anchor_px": [
+    195,
+    335
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "PK1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Bus stop shelter",
+   "kind": "place",
+   "anchor_px": [
+    194,
+    1013
+   ],
+   "object_ids": [
+    "L01"
+   ],
+   "feature_ids": [
+    "L01"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Walled yard",
+   "kind": "area",
+   "anchor_px": [
+    567,
+    1016
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "OG1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Large lawn",
+   "kind": "area",
+   "anchor_px": [
+    1136,
+    1358
+   ],
+   "object_ids": [],
+   "feature_ids": [
+    "GR1"
+   ],
+   "basis": "metadata"
+  },
+  {
+   "text": "Tall sculptures",
+   "kind": "place",
+   "anchor_px": [
+    1383,
+    1394
+   ],
+   "object_ids": [
+    "L02",
+    "L03",
+    "L04",
+    "L05"
+   ],
+   "feature_ids": [
+    "L02",
+    "L03",
+    "L04",
+    "L05"
+   ],
+   "basis": "metadata"
+  }
+ ],
+ "legend": [
+  "Red solid line: walkway along a sidewalk",
+  "Red line with white casing: way over a marked crossing",
+  "Red dotted line: path across open ground or lawn",
+  "Light orange fill: sidewalk / kerb",
+  "Beige fill: open paved / bare ground",
+  "Grey fill: road; the circular road around the planted island is one-way",
+  "Blue-grey fill: car parking bays",
+  "White block with dark stripes: zebra crossing",
+  "Light green fill: grass / lawn",
+  "Translucent green circle: tree canopy",
+  "Dark grey fill: building",
+  "Tan fill: raised platform with a 0.8 m step at its edge and a 4.2 m drop at its north-east end",
+  "Grey fill with thick brown border: walled yard, closed off by walls 2.2-6.7 m high on all public sides",
+  "Orange line: fence / garden wall",
+  "Blue bar: bus stop shelter",
+  "Purple dot: sculpture, 27-46 m tall",
+  "Grey arrow at the map edge: road continues beyond the map",
+  "Red arrow at the map edge: sidewalk continues beyond the map",
+  "Black and white bar: scale, 0-40 m",
+  "Arrow N: north"
+ ],
+ "notes": "Level L1: every feature is drawn at the package canvas coordinates (6.4 px = 1 m, north up), with nothing moved or simplified beyond the package outlines. Only the six required landmark names are on the ground (6 of the 16 allowed); no other names were added. All 38 ways of the pedestrian graph are drawn: walkways as solid lines, the 4 crossing ways as white-cased lines and the 12 open_area ways as dotted lines. The walkway along the car-park median (e008) is not connected to the rest of the graph in the package and is drawn as given. The open-ground pieces OG2-OG8 are shown by the beige base fill, which per the package covers all otherwise uncovered ground. OG1 is drawn as the walled yard, with its boundary as a wall line; the parts of that boundary on the frame edge are not drawn as wall. Only trees with a canopy radius of at least 4 m are drawn. Signs, street lights, posts, bins, recycling containers, wall fillers and the small panel are left out. Label anchors are the nearest graph place nodes: car park P00 (195,335) on the sidewalk beside it; long building P01 (57,632) on open ground at its south-west end; bus stop P04 (194,1013); walled yard P05 (567,1016), the public point at the fence closing the yard between two buildings; lawn P10 (1136,1358) at its north-west edge; sculptures P11 (1383,1394) beside the tallest sculpture (46 m). The labels for the long building, the car park and the bus stop are rotated along the building, the parking strip and the roadway beside the shelter. Frame-exit arrows sit just outside the frame: grey for roads (E01-E08) and red for sidewalks (E09-E18). The four sculptures and the bus stop shelter are drawn as symbols at their package positions; the sculpture at the right edge is drawn whole, extending slightly past the frame."
+}

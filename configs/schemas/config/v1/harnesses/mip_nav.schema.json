@@ -1,0 +1,505 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/harness_config/1/harnesses/mip_nav.schema.json",
+  "title": "mip_nav's part of mapnav.harness_config/1",
+  "description": "Generated from mip_nav's contract (describe) and budgets by mapnav_agent.harness_config.harness_schema; regenerate with ./mapnav config-schemas --write. Root: a resolved config; #/definitions/variant: a variant file.",
+  "allOf": [
+    {
+      "$ref": "../harness_config.schema.json"
+    }
+  ],
+  "properties": {
+    "harness": {
+      "const": "mip_nav"
+    },
+    "setting": {
+      "enum": [
+        "U",
+        "K",
+        "oracle-pose",
+        "oracle-start-route",
+        "oracle-ask-where"
+      ]
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "navigator"
+      ],
+      "properties": {
+        "navigator": {
+          "$ref": "../harness_config.schema.json#/definitions/cli_role"
+        }
+      }
+    },
+    "tools": {
+      "enum": [
+        {
+          "navigator": [
+            "observe",
+            "step"
+          ]
+        },
+        {
+          "navigator": [
+            "observe",
+            "step",
+            "map"
+          ]
+        },
+        {
+          "navigator": [
+            "observe",
+            "step",
+            "odometry"
+          ]
+        },
+        {
+          "navigator": [
+            "observe",
+            "step",
+            "ask_where"
+          ]
+        }
+      ]
+    },
+    "prompts": {
+      "const": {
+        "name": "mip_nav/mip_code",
+        "sha256": "c76dcc2bc1a5cd4c856418c1ac20ba619e010c9dc5db8f27db5960230e0dde71"
+      }
+    },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "longest_walk_m",
+        "max_step_actions",
+        "session_percent"
+      ],
+      "properties": {
+        "longest_walk_m": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max_step_actions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "session_percent": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "map_condition",
+        "view_size",
+        "navigator_cameras",
+        "cell",
+        "tool_input",
+        "robot_words",
+        "show_limits",
+        "localize",
+        "declare_unreachable",
+        "map_text",
+        "open_door",
+        "working_map",
+        "position",
+        "odometry",
+        "go_to",
+        "arrival_mark",
+        "map_gap",
+        "trip_rules",
+        "route_form",
+        "ask_where",
+        "map_reader"
+      ],
+      "properties": {
+        "map_condition": {
+          "enum": [
+            "shown",
+            "blank",
+            "withheld"
+          ]
+        },
+        "view_size": {
+          "enum": [
+            "640x360",
+            "full"
+          ]
+        },
+        "navigator_cameras": {
+          "type": "string",
+          "pattern": "^(all|[a-z][a-z0-9_]{0,31}(,[a-z][a-z0-9_]{0,31})*)$"
+        },
+        "cell": {
+          "enum": [
+            "map2world_minimal",
+            "map2world_free_depth",
+            "map2world_free_jev",
+            "map2world_free_no_arrival",
+            "map2world_free_routes",
+            "map2world_free_tool",
+            "map2world_free_walk",
+            "map2world_jev",
+            "map2world_loc_vo",
+            "map2world_loc_vo_mvl",
+            "map2world_routes"
+          ]
+        },
+        "tool_input": {
+          "enum": [
+            "rgb",
+            "rgbd"
+          ]
+        },
+        "robot_words": {
+          "enum": [
+            "card",
+            "small_robot"
+          ]
+        },
+        "show_limits": {
+          "enum": [
+            "no",
+            "yes"
+          ]
+        },
+        "localize": {
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "declare_unreachable": {
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "map_text": {
+          "enum": [
+            "parse",
+            "none",
+            "list",
+            "list_xy"
+          ]
+        },
+        "open_door": {
+          "enum": [
+            "no",
+            "yes"
+          ]
+        },
+        "working_map": {
+          "enum": [
+            "off",
+            "on",
+            "graph"
+          ]
+        },
+        "position": {
+          "enum": [
+            "off",
+            "tracked"
+          ]
+        },
+        "odometry": {
+          "enum": [
+            "off",
+            "line",
+            "tool"
+          ]
+        },
+        "go_to": {
+          "enum": [
+            "off",
+            "point"
+          ]
+        },
+        "arrival_mark": {
+          "enum": [
+            "off",
+            "depth"
+          ]
+        },
+        "map_gap": {
+          "enum": [
+            "off",
+            "stated",
+            "stated_reading"
+          ]
+        },
+        "trip_rules": {
+          "enum": [
+            "untold",
+            "told"
+          ]
+        },
+        "route_form": {
+          "enum": [
+            "list",
+            "drawn",
+            "suggested",
+            "checkpoints"
+          ]
+        },
+        "ask_where": {
+          "enum": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "map_reader": {
+          "enum": [
+            "model",
+            "drawn"
+          ]
+        }
+      }
+    }
+  },
+  "definitions": {
+    "variant": {
+      "allOf": [
+        {
+          "$ref": "../harness_config.schema.json#/definitions/variant"
+        }
+      ],
+      "properties": {
+        "harness": {
+          "const": "mip_nav"
+        },
+        "setting": {
+          "enum": [
+            "U",
+            "K",
+            "oracle-pose",
+            "oracle-start-route",
+            "oracle-ask-where"
+          ]
+        },
+        "roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "navigator": {
+              "$ref": "../harness_config.schema.json#/definitions/cli_role_overlay"
+            }
+          }
+        },
+        "tools": {
+          "enum": [
+            {
+              "navigator": [
+                "observe",
+                "step"
+              ]
+            },
+            {
+              "navigator": [
+                "observe",
+                "step",
+                "map"
+              ]
+            },
+            {
+              "navigator": [
+                "observe",
+                "step",
+                "odometry"
+              ]
+            },
+            {
+              "navigator": [
+                "observe",
+                "step",
+                "ask_where"
+              ]
+            }
+          ]
+        },
+        "prompts": {
+          "const": {
+            "name": "mip_nav/mip_code",
+            "sha256": "c76dcc2bc1a5cd4c856418c1ac20ba619e010c9dc5db8f27db5960230e0dde71"
+          }
+        },
+        "budgets": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "longest_walk_m": {
+              "type": "number",
+              "minimum": 0
+            },
+            "max_step_actions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "session_percent": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "options": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "map_condition": {
+              "enum": [
+                "shown",
+                "blank",
+                "withheld"
+              ]
+            },
+            "view_size": {
+              "enum": [
+                "640x360",
+                "full"
+              ]
+            },
+            "navigator_cameras": {
+              "type": "string",
+              "pattern": "^(all|[a-z][a-z0-9_]{0,31}(,[a-z][a-z0-9_]{0,31})*)$"
+            },
+            "cell": {
+              "enum": [
+                "map2world_minimal",
+                "map2world_free_depth",
+                "map2world_free_jev",
+                "map2world_free_no_arrival",
+                "map2world_free_routes",
+                "map2world_free_tool",
+                "map2world_free_walk",
+                "map2world_jev",
+                "map2world_loc_vo",
+                "map2world_loc_vo_mvl",
+                "map2world_routes"
+              ]
+            },
+            "tool_input": {
+              "enum": [
+                "rgb",
+                "rgbd"
+              ]
+            },
+            "robot_words": {
+              "enum": [
+                "card",
+                "small_robot"
+              ]
+            },
+            "show_limits": {
+              "enum": [
+                "no",
+                "yes"
+              ]
+            },
+            "localize": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            },
+            "declare_unreachable": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            },
+            "map_text": {
+              "enum": [
+                "parse",
+                "none",
+                "list",
+                "list_xy"
+              ]
+            },
+            "open_door": {
+              "enum": [
+                "no",
+                "yes"
+              ]
+            },
+            "working_map": {
+              "enum": [
+                "off",
+                "on",
+                "graph"
+              ]
+            },
+            "position": {
+              "enum": [
+                "off",
+                "tracked"
+              ]
+            },
+            "odometry": {
+              "enum": [
+                "off",
+                "line",
+                "tool"
+              ]
+            },
+            "go_to": {
+              "enum": [
+                "off",
+                "point"
+              ]
+            },
+            "arrival_mark": {
+              "enum": [
+                "off",
+                "depth"
+              ]
+            },
+            "map_gap": {
+              "enum": [
+                "off",
+                "stated",
+                "stated_reading"
+              ]
+            },
+            "trip_rules": {
+              "enum": [
+                "untold",
+                "told"
+              ]
+            },
+            "route_form": {
+              "enum": [
+                "list",
+                "drawn",
+                "suggested",
+                "checkpoints"
+              ]
+            },
+            "ask_where": {
+              "enum": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            "map_reader": {
+              "enum": [
+                "model",
+                "drawn"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

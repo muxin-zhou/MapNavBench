@@ -1,0 +1,50 @@
+{
+ "schema": "mapnav.rig/1",
+ "name": "front_pair",
+ "description": "Example: a stereo-like forward pair 0.12 m apart at the head mount, with different intrinsics (the left camera 1280x720 at HFOV 90 deg; the right camera 640x480 with full pinhole intrinsics, fx = fy = 400 px, about HFOV 77 deg). Not measured on a robot: an example of the format.",
+ "cameras": [
+  {
+   "id": "left_eye",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": 0.06,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "right_eye",
+   "width": 640,
+   "height": 480,
+   "intrinsics": {
+    "fx": 400.0,
+    "fy": 400.0,
+    "cx": 319.5,
+    "cy": 239.5
+   },
+   "mount": {
+    "forward_m": 0.345,
+    "left_m": -0.06,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  }
+ ]
+}

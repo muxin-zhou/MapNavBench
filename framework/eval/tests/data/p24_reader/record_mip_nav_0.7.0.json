@@ -1,0 +1,82 @@
+{
+ "schema_version": "mapnav-episode-6",
+ "ids": {
+  "method": "mip_nav",
+  "method_commit": null,
+  "code_sha256": null,
+  "harness_version": null,
+  "harness_tag": null,
+  "episode_set_key": "es-7777777777777777",
+  "episode_id": "area_C-L1-dev-0001",
+  "seed": 1,
+  "repeat": 0,
+  "setting": "U",
+  "area": "C",
+  "body": "point",
+  "map_level": "L1",
+  "trip_sequence_id": null,
+  "trip_index": null,
+  "memory_mode": "none",
+  "models": {},
+  "run_id": "old-mip-nav-0.7.0",
+  "t_start": null,
+  "t_end": null,
+  "oracle_channels": [],
+  "row_label": "U"
+ },
+ "outcome": {
+  "declared_arrival": null,
+  "end_reason": null,
+  "rescues": null,
+  "rerun": null,
+  "supersedes": null,
+  "success": true,
+  "false_arrival": null,
+  "success_middle_zone": null,
+  "success_outer_zone": null,
+  "success_zones": null,
+  "success_goal_node": null,
+  "d_footprint_m": null,
+  "d_goal_node_m": null,
+  "spl": 1.0,
+  "path_length_m": null,
+  "ref_length_m": null,
+  "success_oracle_autostop": null,
+  "carriageway_off_crossing_m": null,
+  "unmarked_crossings": null
+ },
+ "localization": {
+  "initial": null,
+  "moving_steps": null
+ },
+ "cost": {
+  "calls": null,
+  "tokens_in": null,
+  "tokens_out": null,
+  "latency_s": null,
+  "sim_time_s": null,
+  "wall_time_s": null,
+  "usd_list_equiv": null
+ },
+ "identity": {
+  "config_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "perception_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "skill_bundle_sha256": null,
+  "rig_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "robot_told": "point",
+  "robot_executed": "point",
+  "world_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "sandbox_level": "L0",
+  "harness_version": "0.7.0",
+  "seat": "navigator=mip:cc",
+  "seat_client_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+ },
+ "integrity": {
+  "leak_scan": "clean",
+  "leak_hits": null,
+  "pictures": null,
+  "channel_reads": null
+ },
+ "failure_class": null,
+ "failure": null
+}

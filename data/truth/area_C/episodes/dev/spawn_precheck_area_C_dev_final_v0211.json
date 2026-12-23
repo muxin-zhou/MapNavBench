@@ -1,0 +1,2429 @@
+{
+ "schema_version": "mapnav-spawn-precheck-1",
+ "harness": {
+  "version": "0.2.11",
+  "tag": "v0.2.11",
+  "commit": "d42cbb32075669f236e80a30e4dda6974da30ef0",
+  "dirty": false,
+  "root": "/tmp/wp7/harness-v0.2.11"
+ },
+ "spawn_code_sha256": "584e9968f0ad4357b09a6b23024605351afd96ea09d23ad14a02feba0735adcf",
+ "spawn_params": {
+  "normal_min_z": 0.8191520442889918,
+  "clearance_min_m": 0.6,
+  "overhang_min_m": 2.0,
+  "roof_margin_m": 1.0,
+  "level_radius_m": 4.0,
+  "grid_m": 1.0,
+  "base_nominal_m": 0.31,
+  "base_tol_m": 0.1,
+  "tilt_max_deg": 10.0,
+  "surface_match_m": 0.25
+ },
+ "area": "area_C",
+ "area_manifest": "/home/user/Documents/work/isaac_runs/ref_root/C/transplant_manifest.json",
+ "gt_dir": "/home/user/Documents/work/map/truth/area_C/gt_graph",
+ "backend": "isaac",
+ "loaded_identity": {
+  "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4",
+  "stage_root_layer": "/home/user/Documents/work/carla/isaac_transplant_0915/C/isaac/area_C.usda",
+  "stage_files": 3053,
+  "used_layers": 1764,
+  "used_layers_outside_closure": [],
+  "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+  "policy_path": "/home/user/Documents/work/carla/policies/go2_upright_curb_isaaclab/model_2298.pt",
+  "computed_from": "the files this server opened, hashed at load",
+  "area_rule_sha256": null
+ },
+ "created": "2026-10-14T14:42:30+0400",
+ "episode_file": {
+  "path": "/home/user/Documents/work/map/truth/area_C/episodes/dev/episodes.jsonl",
+  "sha256": "b7fb1d49fd3f21840ff90bc95e52214dad8d98e0ecccd0cfc056d642340c16e0",
+  "schema_version": "wg-episodes-2"
+ },
+ "stance_thresholds": {
+  "tilt_max_deg": 10.0,
+  "base_nominal_m": 0.31,
+  "base_tol_m": 0.1,
+  "surface_match_m": 0.25,
+  "clearance_min_m": 0.6,
+  "headroom_min_m": 0.15,
+  "note": "the run-time stance check (sim.spawn.verify), unchanged; 'pass' of each result"
+ },
+ "margin_rule": {
+  "tilt_max_deg": 8.0,
+  "base_nominal_m": 0.31,
+  "base_tol_m": 0.07,
+  "source": "baselines_check, accepted (map 85e6307): a pre-checked start is ACCEPTED only with |roll| and |pitch| <= 8 deg and base 0.31 +- 0.07 m; stricter than the run-time stance check"
+ },
+ "n": 50,
+ "n_pass": 50,
+ "n_fail": 0,
+ "n_margin_pass": 50,
+ "n_margin_excluded": 0,
+ "sources": {
+  "carried_over": {
+   "path": "/home/user/Documents/work/map/truth/area_C/episodes/dev/spawn_precheck_area_C_dev_v0211.json",
+   "sha256": "7df98e439a6233fb020dbc988c02daaef172e1c45fad4128626fd5e9a1c2af45",
+   "n": 49,
+   "note": "the same code and identity (harness v0.2.11 d42cbb32, stage, policy)"
+  },
+  "new": {
+   "path": "/home/user/Documents/work/isaac_runs/precheck_v0211_dev-0021/precheck_raw.json",
+   "sha256": "f0391cd41fabd3a89b7b4e0ac163c78a31dc2f96412237c244821c29bc1ffe3c",
+   "episode_ids": [
+    "area_C-L1-dev-0021"
+   ],
+   "server_log_sha256": "00509916cb31bde63bb8222c4df8348b06490046463a136cf0ed0d4ba9505ac9",
+   "wall_s": 38
+  }
+ },
+ "results": [
+  {
+   "episode_id": "area_C-L1-dev-0001",
+   "start_hash": "4a5ab613cffabdbbf4cdaf76226de00d250d9c13ca93a4b9328ddf1b932bbef4",
+   "pass": true,
+   "z_ground": 126.5605,
+   "msg": null,
+   "level": 126.5684,
+   "candidates": [
+    {
+     "z": 126.5605,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2956,
+    "base_height_m": 0.2987,
+    "base_ok": true,
+    "roll_deg": 0.2,
+    "pitch_deg": -3.08,
+    "tilt_ok": true,
+    "surface_below_z": 126.5574,
+    "surface_below_minus_spawn_m": -0.0031,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.16,
+   "wp4_start_hash": "4a5ab613cffabdbbf4cdaf76226de00d250d9c13ca93a4b9328ddf1b932bbef4",
+   "start_pose_id": "sp-4a5ab613cffabdbb",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.08,
+    "base_height_m": 0.2987,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0002",
+   "start_hash": "8d97a397eaf353d2febcb888ec434357023edd55dc1aebee22e465d4da2e304d",
+   "pass": true,
+   "z_ground": 114.9955,
+   "msg": null,
+   "level": 114.9891,
+   "candidates": [
+    {
+     "z": 114.9955,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2491,
+    "base_height_m": 0.2473,
+    "base_ok": true,
+    "roll_deg": 0.58,
+    "pitch_deg": -0.62,
+    "tilt_ok": true,
+    "surface_below_z": 114.9973,
+    "surface_below_minus_spawn_m": 0.0018,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.13,
+   "wp4_start_hash": "8d97a397eaf353d2febcb888ec434357023edd55dc1aebee22e465d4da2e304d",
+   "start_pose_id": "sp-8d97a397eaf353d2",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 0.62,
+    "base_height_m": 0.2473,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0003",
+   "start_hash": "b80a387139e4cb1e6068dafc3a50f12f7d5979b9c0dcfac755bc3e5a928b8879",
+   "pass": true,
+   "z_ground": 115.34,
+   "msg": null,
+   "level": 115.3416,
+   "candidates": [
+    {
+     "z": 115.34,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.302,
+    "base_height_m": 0.3022,
+    "base_ok": true,
+    "roll_deg": -0.22,
+    "pitch_deg": -1.1,
+    "tilt_ok": true,
+    "surface_below_z": 115.3398,
+    "surface_below_minus_spawn_m": -0.0002,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.92,
+   "wp4_start_hash": "b80a387139e4cb1e6068dafc3a50f12f7d5979b9c0dcfac755bc3e5a928b8879",
+   "start_pose_id": "sp-b80a387139e4cb1e",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.1,
+    "base_height_m": 0.3022,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0004",
+   "start_hash": "5d909c1fcb872cc1b7216ddf1c702045bdc97c1b60c962ac58e34169753cd865",
+   "pass": true,
+   "z_ground": 117.7531,
+   "msg": null,
+   "level": 117.7625,
+   "candidates": [
+    {
+     "z": 117.7531,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2952,
+    "base_height_m": 0.2959,
+    "base_ok": true,
+    "roll_deg": -1.79,
+    "pitch_deg": -2.27,
+    "tilt_ok": true,
+    "surface_below_z": 117.7524,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.96,
+   "wp4_start_hash": "5d909c1fcb872cc1b7216ddf1c702045bdc97c1b60c962ac58e34169753cd865",
+   "start_pose_id": "sp-5d909c1fcb872cc1",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.27,
+    "base_height_m": 0.2959,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0005",
+   "start_hash": "27432c7edd4001051ba0e6477a276c719fc743a62cccf4e1cf9f8429629d5049",
+   "pass": true,
+   "z_ground": 116.901,
+   "msg": null,
+   "level": 116.9048,
+   "candidates": [
+    {
+     "z": 116.901,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2959,
+    "base_height_m": 0.2962,
+    "base_ok": true,
+    "roll_deg": -2.15,
+    "pitch_deg": -1.66,
+    "tilt_ok": true,
+    "surface_below_z": 116.9007,
+    "surface_below_minus_spawn_m": -0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.95,
+   "wp4_start_hash": "27432c7edd4001051ba0e6477a276c719fc743a62cccf4e1cf9f8429629d5049",
+   "start_pose_id": "sp-27432c7edd400105",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.15,
+    "base_height_m": 0.2962,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0006",
+   "start_hash": "05d1c50815d24546c758516015b2b417ac43535a4ade39115994752ea24cdfe0",
+   "pass": true,
+   "z_ground": 123.6451,
+   "msg": null,
+   "level": 123.709,
+   "candidates": [
+    {
+     "z": 123.6451,
+     "normal_z": 0.969,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3064,
+    "base_height_m": 0.2906,
+    "base_ok": true,
+    "roll_deg": -1.14,
+    "pitch_deg": 0.87,
+    "tilt_ok": true,
+    "surface_below_z": 123.6609,
+    "surface_below_minus_spawn_m": 0.0158,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.96,
+   "wp4_start_hash": "05d1c50815d24546c758516015b2b417ac43535a4ade39115994752ea24cdfe0",
+   "start_pose_id": "sp-05d1c50815d24546",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.14,
+    "base_height_m": 0.2906,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0007",
+   "start_hash": "dd26f7954ffee22cdbe3b29ec243316ec73d1b3f585fd1e19addd1c5c229a650",
+   "pass": true,
+   "z_ground": 127.6603,
+   "msg": null,
+   "level": 127.6613,
+   "candidates": [
+    {
+     "z": 127.6603,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3063,
+    "base_height_m": 0.3023,
+    "base_ok": true,
+    "roll_deg": -0.9,
+    "pitch_deg": -0.54,
+    "tilt_ok": true,
+    "surface_below_z": 127.6644,
+    "surface_below_minus_spawn_m": 0.0041,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.96,
+   "wp4_start_hash": "dd26f7954ffee22cdbe3b29ec243316ec73d1b3f585fd1e19addd1c5c229a650",
+   "start_pose_id": "sp-dd26f7954ffee22c",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 0.9,
+    "base_height_m": 0.3023,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0008",
+   "start_hash": "ae83b83d0ddb72959f03dd5ef9dc3e271af655a45051cd194dbf4589fcc0c431",
+   "pass": true,
+   "z_ground": 128.3825,
+   "msg": null,
+   "level": 128.3909,
+   "candidates": [
+    {
+     "z": 128.3825,
+     "normal_z": 0.996,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2949,
+    "base_height_m": 0.2952,
+    "base_ok": true,
+    "roll_deg": -1.71,
+    "pitch_deg": -3.17,
+    "tilt_ok": true,
+    "surface_below_z": 128.3821,
+    "surface_below_minus_spawn_m": -0.0004,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.07,
+   "wp4_start_hash": "ae83b83d0ddb72959f03dd5ef9dc3e271af655a45051cd194dbf4589fcc0c431",
+   "start_pose_id": "sp-ae83b83d0ddb7295",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.17,
+    "base_height_m": 0.2952,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0009",
+   "start_hash": "8884ce645164982fc6edf3cddc0da1882afda7eaf4aa25101ae4c464f6c3fa4a",
+   "pass": true,
+   "z_ground": 117.4113,
+   "msg": null,
+   "level": 117.4191,
+   "candidates": [
+    {
+     "z": 117.4113,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3012,
+    "base_height_m": 0.3013,
+    "base_ok": true,
+    "roll_deg": -0.28,
+    "pitch_deg": -1.28,
+    "tilt_ok": true,
+    "surface_below_z": 117.4112,
+    "surface_below_minus_spawn_m": -0.0001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.97,
+   "wp4_start_hash": "8884ce645164982fc6edf3cddc0da1882afda7eaf4aa25101ae4c464f6c3fa4a",
+   "start_pose_id": "sp-8884ce645164982f",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.28,
+    "base_height_m": 0.3013,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0010",
+   "start_hash": "8ad997c5dab5f9380fceac6f531482fa6ed1301f6da696bb0b9024164aa51e86",
+   "pass": true,
+   "z_ground": 123.7921,
+   "msg": null,
+   "level": 123.8225,
+   "candidates": [
+    {
+     "z": 123.7921,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2948,
+    "base_height_m": 0.2951,
+    "base_ok": true,
+    "roll_deg": -2.04,
+    "pitch_deg": -3.09,
+    "tilt_ok": true,
+    "surface_below_z": 123.7918,
+    "surface_below_minus_spawn_m": -0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.02,
+   "wp4_start_hash": "8ad997c5dab5f9380fceac6f531482fa6ed1301f6da696bb0b9024164aa51e86",
+   "start_pose_id": "sp-8ad997c5dab5f938",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.09,
+    "base_height_m": 0.2951,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0011",
+   "start_hash": "a2d1307fdaa66ed9482e9829ba7373f6e1172c895bb8ce75edddbc0cf98e0812",
+   "pass": true,
+   "z_ground": 121.4749,
+   "msg": null,
+   "level": 121.4671,
+   "candidates": [
+    {
+     "z": 121.4749,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2928,
+    "base_height_m": 0.2934,
+    "base_ok": true,
+    "roll_deg": -3.35,
+    "pitch_deg": -1.33,
+    "tilt_ok": true,
+    "surface_below_z": 121.4742,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.07,
+   "wp4_start_hash": "a2d1307fdaa66ed9482e9829ba7373f6e1172c895bb8ce75edddbc0cf98e0812",
+   "start_pose_id": "sp-a2d1307fdaa66ed9",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.35,
+    "base_height_m": 0.2934,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0012",
+   "start_hash": "bbf9ae94f2146363162467df5fe4700bc8ed8aecebc149509bd4221d7a3f17c9",
+   "pass": true,
+   "z_ground": 121.0014,
+   "msg": null,
+   "level": 121.002,
+   "candidates": [
+    {
+     "z": 121.0014,
+     "normal_z": 0.999,
+     "clearance_m": 3.565,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3218,
+    "base_height_m": 0.3244,
+    "base_ok": true,
+    "roll_deg": -1.22,
+    "pitch_deg": -3.59,
+    "tilt_ok": true,
+    "surface_below_z": 120.9988,
+    "surface_below_minus_spawn_m": -0.0026,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 2.393,
+    "room_m": 2.715,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.94,
+   "wp4_start_hash": "bbf9ae94f2146363162467df5fe4700bc8ed8aecebc149509bd4221d7a3f17c9",
+   "start_pose_id": "sp-bbf9ae94f2146363",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.59,
+    "base_height_m": 0.3244,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0013",
+   "start_hash": "b10ee71fbf2f9425ae0913cc335f7518502681303660048590c7bd1084d8d894",
+   "pass": true,
+   "z_ground": 115.486,
+   "msg": null,
+   "level": 115.493,
+   "candidates": [
+    {
+     "z": 115.486,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2986,
+    "base_height_m": 0.299,
+    "base_ok": true,
+    "roll_deg": -0.83,
+    "pitch_deg": -1.71,
+    "tilt_ok": true,
+    "surface_below_z": 115.4856,
+    "surface_below_minus_spawn_m": -0.0004,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.99,
+   "wp4_start_hash": "b10ee71fbf2f9425ae0913cc335f7518502681303660048590c7bd1084d8d894",
+   "start_pose_id": "sp-b10ee71fbf2f9425",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.71,
+    "base_height_m": 0.299,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0014",
+   "start_hash": "4d5dc76b0e632594e4ee35406e6f2ad7eb2bfbb62d88e8dac04613b412ae3bde",
+   "pass": true,
+   "z_ground": 117.4006,
+   "msg": null,
+   "level": 117.3667,
+   "candidates": [
+    {
+     "z": 117.4006,
+     "normal_z": 0.996,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3039,
+    "base_height_m": 0.304,
+    "base_ok": true,
+    "roll_deg": 0.57,
+    "pitch_deg": -1.81,
+    "tilt_ok": true,
+    "surface_below_z": 117.4005,
+    "surface_below_minus_spawn_m": -0.0001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.96,
+   "wp4_start_hash": "4d5dc76b0e632594e4ee35406e6f2ad7eb2bfbb62d88e8dac04613b412ae3bde",
+   "start_pose_id": "sp-4d5dc76b0e632594",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.81,
+    "base_height_m": 0.304,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0015",
+   "start_hash": "6baf3f4b7f3bdeb34e76f2f8fed3e60a041447a16f9f524b49eac6f6d463022b",
+   "pass": true,
+   "z_ground": 115.9964,
+   "msg": null,
+   "level": 115.9542,
+   "candidates": [
+    {
+     "z": 115.9964,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3035,
+    "base_height_m": 0.3034,
+    "base_ok": true,
+    "roll_deg": -0.54,
+    "pitch_deg": -0.97,
+    "tilt_ok": true,
+    "surface_below_z": 115.9965,
+    "surface_below_minus_spawn_m": 0.0001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.01,
+   "wp4_start_hash": "6baf3f4b7f3bdeb34e76f2f8fed3e60a041447a16f9f524b49eac6f6d463022b",
+   "start_pose_id": "sp-6baf3f4b7f3bdeb3",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 0.97,
+    "base_height_m": 0.3034,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0016",
+   "start_hash": "aa8209115207bffd1ea66617f16a2c10cfbc66515828b8f0d4f33572264ff689",
+   "pass": true,
+   "z_ground": 120.632,
+   "msg": null,
+   "level": 120.6291,
+   "candidates": [
+    {
+     "z": 120.632,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2978,
+    "base_height_m": 0.2975,
+    "base_ok": true,
+    "roll_deg": -2.34,
+    "pitch_deg": -0.9,
+    "tilt_ok": true,
+    "surface_below_z": 120.6323,
+    "surface_below_minus_spawn_m": 0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.94,
+   "wp4_start_hash": "aa8209115207bffd1ea66617f16a2c10cfbc66515828b8f0d4f33572264ff689",
+   "start_pose_id": "sp-aa8209115207bffd",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.34,
+    "base_height_m": 0.2975,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0017",
+   "start_hash": "4d02e9949796c5fea69cbd8d0bdddf324fc093c4f9d4a6623c7e4561020b6a90",
+   "pass": true,
+   "z_ground": 119.5549,
+   "msg": null,
+   "level": 119.5535,
+   "candidates": [
+    {
+     "z": 119.5549,
+     "normal_z": 0.997,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2978,
+    "base_height_m": 0.2982,
+    "base_ok": true,
+    "roll_deg": -3.5,
+    "pitch_deg": -0.96,
+    "tilt_ok": true,
+    "surface_below_z": 119.5545,
+    "surface_below_minus_spawn_m": -0.0004,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.0,
+   "wp4_start_hash": "4d02e9949796c5fea69cbd8d0bdddf324fc093c4f9d4a6623c7e4561020b6a90",
+   "start_pose_id": "sp-4d02e9949796c5fe",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.5,
+    "base_height_m": 0.2982,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0018",
+   "start_hash": "e3eb16d8ad76d166fd252979ee6013ff210f1b862fbed3074c9e76b585dd9a93",
+   "pass": true,
+   "z_ground": 131.1805,
+   "msg": null,
+   "level": 131.3332,
+   "candidates": [
+    {
+     "z": 131.1805,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3117,
+    "base_height_m": 0.307,
+    "base_ok": true,
+    "roll_deg": -0.35,
+    "pitch_deg": -3.09,
+    "tilt_ok": true,
+    "surface_below_z": 131.1852,
+    "surface_below_minus_spawn_m": 0.0047,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.07,
+   "wp4_start_hash": "e3eb16d8ad76d166fd252979ee6013ff210f1b862fbed3074c9e76b585dd9a93",
+   "start_pose_id": "sp-e3eb16d8ad76d166",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.09,
+    "base_height_m": 0.307,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0019",
+   "start_hash": "55ce89817856a25c5d75c8e740eabafa434b134ed0afdd2978c1461f7319c7cc",
+   "pass": true,
+   "z_ground": 120.739,
+   "msg": null,
+   "level": 120.7394,
+   "candidates": [
+    {
+     "z": 120.739,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2963,
+    "base_height_m": 0.2965,
+    "base_ok": true,
+    "roll_deg": -2.49,
+    "pitch_deg": -1.25,
+    "tilt_ok": true,
+    "surface_below_z": 120.7388,
+    "surface_below_minus_spawn_m": -0.0002,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.02,
+   "wp4_start_hash": "55ce89817856a25c5d75c8e740eabafa434b134ed0afdd2978c1461f7319c7cc",
+   "start_pose_id": "sp-55ce89817856a25c",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.49,
+    "base_height_m": 0.2965,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0020",
+   "start_hash": "fde293c0da9adcbb4cfed54de98374a591a4446f85d8058378dc132db210a819",
+   "pass": true,
+   "z_ground": 117.1492,
+   "msg": null,
+   "level": 117.1491,
+   "candidates": [
+    {
+     "z": 117.1492,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2967,
+    "base_height_m": 0.2977,
+    "base_ok": true,
+    "roll_deg": -0.94,
+    "pitch_deg": -2.22,
+    "tilt_ok": true,
+    "surface_below_z": 117.1482,
+    "surface_below_minus_spawn_m": -0.001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.95,
+   "wp4_start_hash": "fde293c0da9adcbb4cfed54de98374a591a4446f85d8058378dc132db210a819",
+   "start_pose_id": "sp-fde293c0da9adcbb",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.22,
+    "base_height_m": 0.2977,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0021",
+   "start_hash": "a37e89aea8f9a2ac0f814274d01dd3421801291941b1f67b711ebd604514536d",
+   "pass": true,
+   "z_ground": 116.3512,
+   "msg": null,
+   "level": 116.3482,
+   "candidates": [
+    {
+     "z": 116.3512,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3004,
+    "base_height_m": 0.2999,
+    "base_ok": true,
+    "roll_deg": -1.13,
+    "pitch_deg": -0.83,
+    "tilt_ok": true,
+    "surface_below_z": 116.3516,
+    "surface_below_minus_spawn_m": 0.0004,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.88,
+   "wp4_start_hash": "a37e89aea8f9a2ac0f814274d01dd3421801291941b1f67b711ebd604514536d",
+   "start_pose_id": "sp-a37e89aea8f9a2ac",
+   "source": "new run",
+   "margin": {
+    "tilt_abs_max_deg": 1.13,
+    "base_height_m": 0.2999,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0022",
+   "start_hash": "fe61721da5e525547b9ae170a005de0b1c2145dc6a5946cd0a79f95c9c74eb8b",
+   "pass": true,
+   "z_ground": 123.6883,
+   "msg": null,
+   "level": 123.6063,
+   "candidates": [
+    {
+     "z": 123.6883,
+     "normal_z": 0.996,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2948,
+    "base_height_m": 0.2954,
+    "base_ok": true,
+    "roll_deg": -1.27,
+    "pitch_deg": -3.55,
+    "tilt_ok": true,
+    "surface_below_z": 123.6877,
+    "surface_below_minus_spawn_m": -0.0006,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.02,
+   "wp4_start_hash": "fe61721da5e525547b9ae170a005de0b1c2145dc6a5946cd0a79f95c9c74eb8b",
+   "start_pose_id": "sp-fe61721da5e52554",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.55,
+    "base_height_m": 0.2954,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0023",
+   "start_hash": "85c1ff8aa04c3b20635537e6039ea4caa2aa7429b05131733e623e0bb7d96b31",
+   "pass": true,
+   "z_ground": 126.0238,
+   "msg": null,
+   "level": 126.024,
+   "candidates": [
+    {
+     "z": 126.0238,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.302,
+    "base_height_m": 0.3004,
+    "base_ok": true,
+    "roll_deg": -1.59,
+    "pitch_deg": -0.11,
+    "tilt_ok": true,
+    "surface_below_z": 126.0254,
+    "surface_below_minus_spawn_m": 0.0016,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.02,
+   "wp4_start_hash": "85c1ff8aa04c3b20635537e6039ea4caa2aa7429b05131733e623e0bb7d96b31",
+   "start_pose_id": "sp-85c1ff8aa04c3b20",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.59,
+    "base_height_m": 0.3004,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0024",
+   "start_hash": "e8fe9fe8f0ad338964252606473b3b79f11c0ffc8d3b2259b324030f1b4b6a5a",
+   "pass": true,
+   "z_ground": 130.4429,
+   "msg": null,
+   "level": 130.5637,
+   "candidates": [
+    {
+     "z": 130.4429,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2939,
+    "base_height_m": 0.2974,
+    "base_ok": true,
+    "roll_deg": -3.14,
+    "pitch_deg": -3.9,
+    "tilt_ok": true,
+    "surface_below_z": 130.4393,
+    "surface_below_minus_spawn_m": -0.0036,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.79,
+   "wp4_start_hash": "e8fe9fe8f0ad338964252606473b3b79f11c0ffc8d3b2259b324030f1b4b6a5a",
+   "start_pose_id": "sp-e8fe9fe8f0ad3389",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.9,
+    "base_height_m": 0.2974,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0025",
+   "start_hash": "44e0032fdc1e4749a1eea764af5ff5221976f2b33c356ec1b3f58d1793512d37",
+   "pass": true,
+   "z_ground": 118.3025,
+   "msg": null,
+   "level": 118.2893,
+   "candidates": [
+    {
+     "z": 118.3025,
+     "normal_z": 0.998,
+     "clearance_m": 0.999,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2963,
+    "base_height_m": 0.297,
+    "base_ok": true,
+    "roll_deg": -1.29,
+    "pitch_deg": -2.88,
+    "tilt_ok": true,
+    "surface_below_z": 118.3018,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 0.698,
+    "room_m": 0.994,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.74,
+   "wp4_start_hash": "44e0032fdc1e4749a1eea764af5ff5221976f2b33c356ec1b3f58d1793512d37",
+   "start_pose_id": "sp-44e0032fdc1e4749",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.88,
+    "base_height_m": 0.297,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0026",
+   "start_hash": "b84dd02617947af8050b87ec0acb301482166271a0868f371d82caf59d3f865e",
+   "pass": true,
+   "z_ground": 116.3192,
+   "msg": null,
+   "level": 116.3085,
+   "candidates": [
+    {
+     "z": 122.2766,
+     "normal_z": 0.922,
+     "clearance_m": 13.665,
+     "standable": true,
+     "rejected": [
+      "overhang (5.96 m above a standable surface)",
+      "roof (5.97 m above the local legal-ground level)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 116.3192,
+     "normal_z": 0.999,
+     "clearance_m": 5.809,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3268,
+    "base_height_m": 0.323,
+    "base_ok": true,
+    "roll_deg": 1.95,
+    "pitch_deg": 1.1,
+    "tilt_ok": true,
+    "surface_below_z": 116.323,
+    "surface_below_minus_spawn_m": 0.0038,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 5.469,
+    "room_m": 5.796,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.55,
+   "wp4_start_hash": "b84dd02617947af8050b87ec0acb301482166271a0868f371d82caf59d3f865e",
+   "start_pose_id": "sp-b84dd02617947af8",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.95,
+    "base_height_m": 0.323,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0027",
+   "start_hash": "13da2bfd6be9fb50e74d046f95a076b559f7d23b2bc8c8963df2eb39a9615113",
+   "pass": true,
+   "z_ground": 116.9724,
+   "msg": null,
+   "level": 116.956,
+   "candidates": [
+    {
+     "z": 116.9724,
+     "normal_z": 0.997,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2943,
+    "base_height_m": 0.2956,
+    "base_ok": true,
+    "roll_deg": -1.91,
+    "pitch_deg": -2.59,
+    "tilt_ok": true,
+    "surface_below_z": 116.9711,
+    "surface_below_minus_spawn_m": -0.0013,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.7,
+   "wp4_start_hash": "13da2bfd6be9fb50e74d046f95a076b559f7d23b2bc8c8963df2eb39a9615113",
+   "start_pose_id": "sp-13da2bfd6be9fb50",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.59,
+    "base_height_m": 0.2956,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0028",
+   "start_hash": "b5c6f96344e222985d6a9c6c41f87159b2b8db77cc6efee7e0aa41f9f1c3b490",
+   "pass": true,
+   "z_ground": 118.2378,
+   "msg": null,
+   "level": 118.2508,
+   "candidates": [
+    {
+     "z": 118.2378,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2996,
+    "base_height_m": 0.3011,
+    "base_ok": true,
+    "roll_deg": -0.95,
+    "pitch_deg": -2.28,
+    "tilt_ok": true,
+    "surface_below_z": 118.2363,
+    "surface_below_minus_spawn_m": -0.0015,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.43,
+   "wp4_start_hash": "b5c6f96344e222985d6a9c6c41f87159b2b8db77cc6efee7e0aa41f9f1c3b490",
+   "start_pose_id": "sp-b5c6f96344e22298",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.28,
+    "base_height_m": 0.3011,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0029",
+   "start_hash": "4daccbdbb7a0ce56ef0204f2da80671c1e5965307bc7f2a4dfb38e01529959ed",
+   "pass": true,
+   "z_ground": 121.0363,
+   "msg": null,
+   "level": 121.1463,
+   "candidates": [
+    {
+     "z": 121.0363,
+     "normal_z": 0.997,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.316,
+    "base_height_m": 0.3114,
+    "base_ok": true,
+    "roll_deg": -4.39,
+    "pitch_deg": -0.47,
+    "tilt_ok": true,
+    "surface_below_z": 121.0409,
+    "surface_below_minus_spawn_m": 0.0046,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.86,
+   "wp4_start_hash": "4daccbdbb7a0ce56ef0204f2da80671c1e5965307bc7f2a4dfb38e01529959ed",
+   "start_pose_id": "sp-4daccbdbb7a0ce56",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 4.39,
+    "base_height_m": 0.3114,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0030",
+   "start_hash": "a99f8e680544480068baf35c68094a710c5d57770109f15c913774f8feb1898c",
+   "pass": true,
+   "z_ground": 115.1095,
+   "msg": null,
+   "level": 115.1136,
+   "candidates": [
+    {
+     "z": 115.1095,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.1918,
+    "base_height_m": 0.358,
+    "base_ok": true,
+    "roll_deg": -2.62,
+    "pitch_deg": -6.46,
+    "tilt_ok": true,
+    "surface_below_z": 114.9433,
+    "surface_below_minus_spawn_m": -0.1662,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.91,
+   "wp4_start_hash": "a99f8e680544480068baf35c68094a710c5d57770109f15c913774f8feb1898c",
+   "start_pose_id": "sp-a99f8e6805444800",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 6.46,
+    "base_height_m": 0.358,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0031",
+   "start_hash": "8cf981c7323f4706862a3e03a771e734e838229ba0ebdc03974f37c19f80e51e",
+   "pass": true,
+   "z_ground": 115.9176,
+   "msg": null,
+   "level": 115.9196,
+   "candidates": [
+    {
+     "z": 115.9176,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2955,
+    "base_height_m": 0.2975,
+    "base_ok": true,
+    "roll_deg": -0.43,
+    "pitch_deg": -2.88,
+    "tilt_ok": true,
+    "surface_below_z": 115.9156,
+    "surface_below_minus_spawn_m": -0.002,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 1.75,
+   "wp4_start_hash": "8cf981c7323f4706862a3e03a771e734e838229ba0ebdc03974f37c19f80e51e",
+   "start_pose_id": "sp-8cf981c7323f4706",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.88,
+    "base_height_m": 0.2975,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0032",
+   "start_hash": "ebde350566c22cab37a24ac0b86896aa1abcdddb681cc49fffa43cb2970bfe73",
+   "pass": true,
+   "z_ground": 118.0296,
+   "msg": null,
+   "level": 118.0297,
+   "candidates": [
+    {
+     "z": 118.0296,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2983,
+    "base_height_m": 0.299,
+    "base_ok": true,
+    "roll_deg": -0.45,
+    "pitch_deg": -1.95,
+    "tilt_ok": true,
+    "surface_below_z": 118.0289,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.52,
+   "wp4_start_hash": "ebde350566c22cab37a24ac0b86896aa1abcdddb681cc49fffa43cb2970bfe73",
+   "start_pose_id": "sp-ebde350566c22cab",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.95,
+    "base_height_m": 0.299,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0033",
+   "start_hash": "510eced35a77d05796b6aec04ae75bcb038fe7e2dde7c96da8db61a28372f264",
+   "pass": true,
+   "z_ground": 120.6198,
+   "msg": null,
+   "level": 120.6075,
+   "candidates": [
+    {
+     "z": 120.6198,
+     "normal_z": 0.996,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2947,
+    "base_height_m": 0.2955,
+    "base_ok": true,
+    "roll_deg": -0.99,
+    "pitch_deg": -3.67,
+    "tilt_ok": true,
+    "surface_below_z": 120.6191,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.72,
+   "wp4_start_hash": "510eced35a77d05796b6aec04ae75bcb038fe7e2dde7c96da8db61a28372f264",
+   "start_pose_id": "sp-510eced35a77d057",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.67,
+    "base_height_m": 0.2955,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0034",
+   "start_hash": "73d61274ffe6d1d9064ae28c1308fb8e83645f8a691640afba5ad49c10977f3c",
+   "pass": true,
+   "z_ground": 130.5248,
+   "msg": null,
+   "level": 130.4777,
+   "candidates": [
+    {
+     "z": 130.5248,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3032,
+    "base_height_m": 0.3012,
+    "base_ok": true,
+    "roll_deg": -1.35,
+    "pitch_deg": 0.06,
+    "tilt_ok": true,
+    "surface_below_z": 130.5267,
+    "surface_below_minus_spawn_m": 0.0019,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.88,
+   "wp4_start_hash": "73d61274ffe6d1d9064ae28c1308fb8e83645f8a691640afba5ad49c10977f3c",
+   "start_pose_id": "sp-73d61274ffe6d1d9",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.35,
+    "base_height_m": 0.3012,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0035",
+   "start_hash": "89f911787db8563536a6fbde8bcf0702591a807c79a78228984c7269b93d6dbd",
+   "pass": true,
+   "z_ground": 117.2375,
+   "msg": null,
+   "level": 117.237,
+   "candidates": [
+    {
+     "z": 117.2375,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2985,
+    "base_height_m": 0.2981,
+    "base_ok": true,
+    "roll_deg": -2.21,
+    "pitch_deg": -0.79,
+    "tilt_ok": true,
+    "surface_below_z": 117.2378,
+    "surface_below_minus_spawn_m": 0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.2,
+   "wp4_start_hash": "89f911787db8563536a6fbde8bcf0702591a807c79a78228984c7269b93d6dbd",
+   "start_pose_id": "sp-89f911787db85635",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.21,
+    "base_height_m": 0.2981,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0036",
+   "start_hash": "fc765edab7c74080b5fef938052f0fc67f54a6c1c0455eab7be253d7d07a986a",
+   "pass": true,
+   "z_ground": 120.2807,
+   "msg": null,
+   "level": 120.2814,
+   "candidates": [
+    {
+     "z": 128.1355,
+     "normal_z": 0.563,
+     "clearance_m": 1.0,
+     "standable": false,
+     "rejected": [
+      "slope (normal_z 0.56)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 120.2807,
+     "normal_z": 0.999,
+     "clearance_m": 2.709,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2958,
+    "base_height_m": 0.2963,
+    "base_ok": true,
+    "roll_deg": -1.68,
+    "pitch_deg": -2.03,
+    "tilt_ok": true,
+    "surface_below_z": 120.2802,
+    "surface_below_minus_spawn_m": -0.0005,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 2.475,
+    "room_m": 2.771,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.68,
+   "wp4_start_hash": "fc765edab7c74080b5fef938052f0fc67f54a6c1c0455eab7be253d7d07a986a",
+   "start_pose_id": "sp-fc765edab7c74080",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.03,
+    "base_height_m": 0.2963,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0037",
+   "start_hash": "a26b08af044f9d528e0a397874bbed81cdc00a3e855d8075cd1eaa53a9fe8713",
+   "pass": true,
+   "z_ground": 121.2096,
+   "msg": null,
+   "level": 121.2173,
+   "candidates": [
+    {
+     "z": 129.9501,
+     "normal_z": 0.735,
+     "clearance_m": null,
+     "standable": false,
+     "rejected": [
+      "slope (normal_z 0.73)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 121.2096,
+     "normal_z": 0.999,
+     "clearance_m": 8.614,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3021,
+    "base_height_m": 0.3012,
+    "base_ok": true,
+    "roll_deg": -0.7,
+    "pitch_deg": -1.09,
+    "tilt_ok": true,
+    "surface_below_z": 121.2106,
+    "surface_below_minus_spawn_m": 0.001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 8.341,
+    "room_m": 8.643,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.57,
+   "wp4_start_hash": "a26b08af044f9d528e0a397874bbed81cdc00a3e855d8075cd1eaa53a9fe8713",
+   "start_pose_id": "sp-a26b08af044f9d52",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.09,
+    "base_height_m": 0.3012,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0038",
+   "start_hash": "73265b7c8c574bd44eb32927026d11891d12b2d7f49d4faad23a0400f0293d44",
+   "pass": true,
+   "z_ground": 117.5227,
+   "msg": null,
+   "level": 117.5679,
+   "candidates": [
+    {
+     "z": 117.5227,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3004,
+    "base_height_m": 0.3011,
+    "base_ok": true,
+    "roll_deg": 0.17,
+    "pitch_deg": -1.95,
+    "tilt_ok": true,
+    "surface_below_z": 117.522,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.63,
+   "wp4_start_hash": "73265b7c8c574bd44eb32927026d11891d12b2d7f49d4faad23a0400f0293d44",
+   "start_pose_id": "sp-73265b7c8c574bd4",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.95,
+    "base_height_m": 0.3011,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0039",
+   "start_hash": "cb667e9bec89d94fe8a080d172b1eb9336b0c44c9fae8fe2d4a899c71575b19b",
+   "pass": true,
+   "z_ground": 124.5291,
+   "msg": null,
+   "level": 124.4163,
+   "candidates": [
+    {
+     "z": 124.5291,
+     "normal_z": 0.994,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3051,
+    "base_height_m": 0.305,
+    "base_ok": true,
+    "roll_deg": 0.55,
+    "pitch_deg": -1.71,
+    "tilt_ok": true,
+    "surface_below_z": 124.5291,
+    "surface_below_minus_spawn_m": 0.0,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.5,
+   "wp4_start_hash": "cb667e9bec89d94fe8a080d172b1eb9336b0c44c9fae8fe2d4a899c71575b19b",
+   "start_pose_id": "sp-cb667e9bec89d94f",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.71,
+    "base_height_m": 0.305,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0040",
+   "start_hash": "1f5d4ea6ee63d04de04ef8cc06e5d81e2d4cb07ec4a862d7198881f9c4fd5522",
+   "pass": true,
+   "z_ground": 116.3873,
+   "msg": null,
+   "level": 116.391,
+   "candidates": [
+    {
+     "z": 116.3873,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2962,
+    "base_height_m": 0.2965,
+    "base_ok": true,
+    "roll_deg": -1.86,
+    "pitch_deg": -1.7,
+    "tilt_ok": true,
+    "surface_below_z": 116.387,
+    "surface_below_minus_spawn_m": -0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.72,
+   "wp4_start_hash": "1f5d4ea6ee63d04de04ef8cc06e5d81e2d4cb07ec4a862d7198881f9c4fd5522",
+   "start_pose_id": "sp-1f5d4ea6ee63d04d",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.86,
+    "base_height_m": 0.2965,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0041",
+   "start_hash": "4e2273de5dbdf55ddc9e8bfb7ce49ea9139cf712b07ca54e5862b8d5e6561416",
+   "pass": true,
+   "z_ground": 128.9881,
+   "msg": null,
+   "level": 128.9646,
+   "candidates": [
+    {
+     "z": 128.9881,
+     "normal_z": 0.992,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3049,
+    "base_height_m": 0.3058,
+    "base_ok": true,
+    "roll_deg": 0.91,
+    "pitch_deg": -1.8,
+    "tilt_ok": true,
+    "surface_below_z": 128.9873,
+    "surface_below_minus_spawn_m": -0.0008,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.49,
+   "wp4_start_hash": "4e2273de5dbdf55ddc9e8bfb7ce49ea9139cf712b07ca54e5862b8d5e6561416",
+   "start_pose_id": "sp-4e2273de5dbdf55d",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.8,
+    "base_height_m": 0.3058,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0042",
+   "start_hash": "ded3d93d9385710910f9915092e9e54b2bb462f8bcc863d333e2a3bb510fa269",
+   "pass": true,
+   "z_ground": 115.6163,
+   "msg": null,
+   "level": 115.6204,
+   "candidates": [
+    {
+     "z": 115.6163,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2963,
+    "base_height_m": 0.2966,
+    "base_ok": true,
+    "roll_deg": -1.93,
+    "pitch_deg": -1.69,
+    "tilt_ok": true,
+    "surface_below_z": 115.616,
+    "surface_below_minus_spawn_m": -0.0003,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.36,
+   "wp4_start_hash": "ded3d93d9385710910f9915092e9e54b2bb462f8bcc863d333e2a3bb510fa269",
+   "start_pose_id": "sp-ded3d93d93857109",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.93,
+    "base_height_m": 0.2966,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0043",
+   "start_hash": "3b1ae536cb74fc7c46b115489c30b803b960ff018505730ef621db93e0464ca4",
+   "pass": true,
+   "z_ground": 124.0142,
+   "msg": null,
+   "level": 124.0464,
+   "candidates": [
+    {
+     "z": 124.0142,
+     "normal_z": 0.994,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2943,
+    "base_height_m": 0.2956,
+    "base_ok": true,
+    "roll_deg": -0.82,
+    "pitch_deg": -3.93,
+    "tilt_ok": true,
+    "surface_below_z": 124.0129,
+    "surface_below_minus_spawn_m": -0.0013,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.8,
+   "wp4_start_hash": "3b1ae536cb74fc7c46b115489c30b803b960ff018505730ef621db93e0464ca4",
+   "start_pose_id": "sp-3b1ae536cb74fc7c",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.93,
+    "base_height_m": 0.2956,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0044",
+   "start_hash": "2212972df22c92d101038531c6b8370f5552b28236cc7a59bd3913881bd27eef",
+   "pass": true,
+   "z_ground": 118.4356,
+   "msg": null,
+   "level": 118.4582,
+   "candidates": [
+    {
+     "z": 118.4356,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3,
+    "base_height_m": 0.3014,
+    "base_ok": true,
+    "roll_deg": -1.01,
+    "pitch_deg": -2.41,
+    "tilt_ok": true,
+    "surface_below_z": 118.4342,
+    "surface_below_minus_spawn_m": -0.0014,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.74,
+   "wp4_start_hash": "2212972df22c92d101038531c6b8370f5552b28236cc7a59bd3913881bd27eef",
+   "start_pose_id": "sp-2212972df22c92d1",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.41,
+    "base_height_m": 0.3014,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0045",
+   "start_hash": "dc67ba654825465f541f4faee92ea1ab87eaddcc13d3b55d04e8907bdf80bf9a",
+   "pass": true,
+   "z_ground": 130.1567,
+   "msg": null,
+   "level": 130.1556,
+   "candidates": [
+    {
+     "z": 130.1567,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2953,
+    "base_height_m": 0.2953,
+    "base_ok": true,
+    "roll_deg": -3.25,
+    "pitch_deg": -1.11,
+    "tilt_ok": true,
+    "surface_below_z": 130.1566,
+    "surface_below_minus_spawn_m": -0.0001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.78,
+   "wp4_start_hash": "dc67ba654825465f541f4faee92ea1ab87eaddcc13d3b55d04e8907bdf80bf9a",
+   "start_pose_id": "sp-dc67ba654825465f",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 3.25,
+    "base_height_m": 0.2953,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0046",
+   "start_hash": "4b97966c9ab9455c7dca27c234d0465246ace74ad505e5d2f0ec1cd766f40a76",
+   "pass": true,
+   "z_ground": 134.4683,
+   "msg": null,
+   "level": 134.3851,
+   "candidates": [
+    {
+     "z": 134.4683,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    },
+    {
+     "z": 133.9168,
+     "normal_z": 0.998,
+     "clearance_m": 0.551,
+     "standable": false,
+     "rejected": [
+      "no room above (0.55 m)"
+     ],
+     "eligible": false,
+     "chosen": false
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2936,
+    "base_height_m": 0.294,
+    "base_ok": true,
+    "roll_deg": 0.34,
+    "pitch_deg": -1.43,
+    "tilt_ok": true,
+    "surface_below_z": 134.4679,
+    "surface_below_minus_spawn_m": -0.0004,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.89,
+   "wp4_start_hash": "4b97966c9ab9455c7dca27c234d0465246ace74ad505e5d2f0ec1cd766f40a76",
+   "start_pose_id": "sp-4b97966c9ab9455c",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.43,
+    "base_height_m": 0.294,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0047",
+   "start_hash": "6bb37d397ff2d10cb77a5f2462911ca2361aaf9e66d0eecde302b2526ae74967",
+   "pass": true,
+   "z_ground": 116.6869,
+   "msg": null,
+   "level": 116.6782,
+   "candidates": [
+    {
+     "z": 116.6869,
+     "normal_z": 0.999,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3002,
+    "base_height_m": 0.3005,
+    "base_ok": true,
+    "roll_deg": -0.32,
+    "pitch_deg": -1.48,
+    "tilt_ok": true,
+    "surface_below_z": 116.6867,
+    "surface_below_minus_spawn_m": -0.0002,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.67,
+   "wp4_start_hash": "6bb37d397ff2d10cb77a5f2462911ca2361aaf9e66d0eecde302b2526ae74967",
+   "start_pose_id": "sp-6bb37d397ff2d10c",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.48,
+    "base_height_m": 0.3005,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0048",
+   "start_hash": "465653826ea2588bb99456062833f7736b1724f7ea928d49a46d5a3af15d6a74",
+   "pass": true,
+   "z_ground": 118.7118,
+   "msg": null,
+   "level": 118.7064,
+   "candidates": [
+    {
+     "z": 118.7118,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2977,
+    "base_height_m": 0.2988,
+    "base_ok": true,
+    "roll_deg": 0.03,
+    "pitch_deg": -1.71,
+    "tilt_ok": true,
+    "surface_below_z": 118.7107,
+    "surface_below_minus_spawn_m": -0.0011,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.47,
+   "wp4_start_hash": "465653826ea2588bb99456062833f7736b1724f7ea928d49a46d5a3af15d6a74",
+   "start_pose_id": "sp-465653826ea2588b",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 1.71,
+    "base_height_m": 0.2988,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0049",
+   "start_hash": "7e97c6f9820959bc91f32fd3f4ed42377165bea004f85830145301916b206e18",
+   "pass": true,
+   "z_ground": 129.5097,
+   "msg": null,
+   "level": 129.4421,
+   "candidates": [
+    {
+     "z": 129.5097,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3061,
+    "base_height_m": 0.302,
+    "base_ok": true,
+    "roll_deg": -0.92,
+    "pitch_deg": -0.35,
+    "tilt_ok": true,
+    "surface_below_z": 129.5138,
+    "surface_below_minus_spawn_m": 0.0041,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.69,
+   "wp4_start_hash": "7e97c6f9820959bc91f32fd3f4ed42377165bea004f85830145301916b206e18",
+   "start_pose_id": "sp-7e97c6f9820959bc",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 0.92,
+    "base_height_m": 0.302,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "episode_id": "area_C-L1-dev-0050",
+   "start_hash": "edb1001980e54c14a5d6763d59b4c64babfdf7b3e0bdb5a0fa796365a4df7de9",
+   "pass": true,
+   "z_ground": 117.2539,
+   "msg": null,
+   "level": 117.2515,
+   "candidates": [
+    {
+     "z": 117.2539,
+     "normal_z": 1.0,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2961,
+    "base_height_m": 0.2963,
+    "base_ok": true,
+    "roll_deg": -2.13,
+    "pitch_deg": -1.48,
+    "tilt_ok": true,
+    "surface_below_z": 117.2537,
+    "surface_below_minus_spawn_m": -0.0002,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 2.74,
+   "wp4_start_hash": "edb1001980e54c14a5d6763d59b4c64babfdf7b3e0bdb5a0fa796365a4df7de9",
+   "start_pose_id": "sp-edb1001980e54c14",
+   "source": "carried over",
+   "margin": {
+    "tilt_abs_max_deg": 2.13,
+    "base_height_m": 0.2963,
+    "tilt_ok": true,
+    "base_ok": true,
+    "pass": true
+   }
+  }
+ ],
+ "note": "THE --spawn-precheck file of the current dev file; spawn_precheck_area_C_dev_v0211.json, _rule3, _final and _v025 are history"
+}

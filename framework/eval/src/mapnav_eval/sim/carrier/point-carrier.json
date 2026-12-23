@@ -1,0 +1,38 @@
+{
+  "schema": "mapnav_harness.carrier/1",
+  "label": "a collision-aware point with no robot in the simulator: an upright capsule that walks ramps, kerbs and stairs and stops only at solids, gaps and drops; not a legged-robot result",
+  "params": {
+    "radius_m": 0.15,
+    "height_m": 0.45,
+    "base_height_m": 0.325,
+    "max_step_up_m": 0.35,
+    "max_step_down_m": 0.345,
+    "max_slope_deg": 50.0,
+    "clearance_m": 0.01,
+    "slide_limit_deg": 45.0,
+    "sample_spacing_m": 0.02,
+    "velocity_tau_s": 0.1,
+    "max_speed_m_s": 0.6,
+    "max_yaw_rate_rad_s": 1.0,
+    "source": "chosen 31 Oct and 1 Nov 2026 on area C's real stage, awaiting the owner (O73). Radius and height: the box before it, its 0.10 m half-width with its 0.05 m margin and its 0.4252 m top, rounded up. Step up 0.35 m: over the stage's 0.153 m kerbs and any stair's riser, short of a wall or a bench. Step down 0.345 m: under what that step up's lift reaches, so that one check, the landing's, decides a step both ways: the highest riser it walks up and the deepest ledge it walks down are both 0.345 m at every heading. Clearance 0.01 m, slide 45 degrees and spacing 0.02 m: the terrain course's lanes pass with them. Measured by the motion core on area C's six true routes, hopping past each refusal, step down 0.345 m and 0.40 m alike: 37 refusals, none too_steep at slope 50 degrees: 17 low_ceiling and 5 obstacle at solids (bushes, trees, bins, a trash can, a post), and 15 excessive_drop (2 on C-1, 1 on C-4, 6 on C-5, 6 on C-6), each from a height the body had reached on a solid, by climbing it or by the hop, such as 1.66 m at a recycling bin on C-5. That does not show that no ground is ever refused. Camera height, speeds and response as every run before."
+  },
+  "params_sha256": "4eddad196adf7de6bc1d45852c053ceb1255e7cdb4ee8979c7035b899b4edeee",
+  "provenance": {
+    "camera": {
+      "height_m": 0.325,
+      "mount_up_m": 0.0,
+      "rig": "centre"
+    },
+    "derived_from": "this file before the terrain-following point (params_sha256 710cc550b6cd7ab858515562d7fb7cb90fb639746ee944b5c2c498e1b4259f39), whose speeds, response and camera height it keeps",
+    "removed": [
+      "x_min_m",
+      "x_max_m",
+      "y_min_m",
+      "y_max_m",
+      "top_m",
+      "margin_m",
+      "drop_limit_m"
+    ],
+    "robot_model": "point"
+  }
+}

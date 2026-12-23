@@ -1,0 +1,10 @@
+# map2world_free_walk: the real CLI and bridge on MIP's scripted endpoint: no model, no tokens. It looks, reads the map, walks, tries a walk
+# past the bound and declares arrival, whatever it sees: it checks the wiring, and says nothing of any model.
+
+defaults:
+  - map2world_minimal
+  - override api: fake
+  - _self_
+
+api:
+  gateway_script: '[["observe",{"target":"world"}],["observe",{"target":"map"}],["step",{"actions":[{"turn":-30},{"walk":6}]}],["observe",{"target":"world"}],["step",{"actions":[{"walk":500}]}],["step",{"actions":[{"declare_arrival":"scripted: no model read this"}]}]]'

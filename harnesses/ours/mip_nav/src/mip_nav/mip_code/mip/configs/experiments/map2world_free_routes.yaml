@@ -1,0 +1,11 @@
+# map2world_free_routes: map2world_routes on MIP's scripted endpoint: no model, no tokens. It asks for routes before localizing (refused),
+# localizes at a point its script names ([200, 150]: the stand-in parse's s_start on the tests' 400 x 300 map; inside any map as
+# sent), asks for routes, and declares arrival, whatever it sees: it checks the wiring, and says nothing of any model.
+
+defaults:
+  - map2world_routes
+  - override api: fake
+  - _self_
+
+api:
+  gateway_script: '[["observe",{"target":"map"}],["observe",{"target":"routes","value":{"to":"g_lib"}}],["step",{"actions":[{"localize":[200,150]}]}],["observe",{"target":"routes","value":{"to":"Library"}}],["step",{"actions":[{"declare_arrival":"scripted: no model read this"}]}]]'

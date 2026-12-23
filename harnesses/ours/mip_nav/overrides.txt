@@ -1,0 +1,6 @@
+# mip_nav's departures from MIP's pins, applied over mip_code/requirements.txt (kept byte for byte as upstream) by
+# setup.sh with `uv pip install --overrides`. One, round 2 (10 Nov 2026): the Agent SDK, whose bundled Claude Code CLI
+# is what MIP's cc seat runs. Upstream's 0.2.110 bundles CLI 2.1.191, which the API refuses for claude-opus-5-5
+# ("version 2.1.280 or newer is required"); 0.2.180 bundles CLI 2.1.321 (its _cli_version.py), recorded beside the
+# minimum as mip_nav.trip.CC_SDK_PIN. README.md, "Interpreter". A default pending the owner's review.
+claude-agent-sdk==0.2.180

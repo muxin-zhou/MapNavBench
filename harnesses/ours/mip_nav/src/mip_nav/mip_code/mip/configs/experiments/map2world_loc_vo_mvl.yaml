@@ -1,0 +1,52 @@
+# Approved for test rows (O108, MAINTAINING 9.3): behind trip.LOCALIZER_WORDS_APPROVED (trip.localizer_refusal).
+defaults:
+- map2world_minimal
+- _self_
+agent:
+  tools:
+    word: loc_vo_mvl
+    inside:
+      servers:
+        vo:
+          command:
+          - python
+          - mip/tools/map2world/localizers/vo_dead_reckoning.py
+          - --profile
+          - sim_declared
+        mvl:
+          command:
+          - python
+          - mip/tools/map2world/localizers/map_visual_localizer.py
+          start_timeout_s: 60
+      observe:
+      - target: vo
+        server: vo
+        tool: vo
+        pass:
+          trace: $odom.trace
+      - target: vo_anchor
+        server: vo
+        tool: vo_anchor
+        pass:
+          value: $value
+          trace: $odom.trace
+      - target: map_match
+        server: mvl
+        tool: map_match
+        pass:
+          value: $value
+          map_path: $map.path
+          views: $look.views_depth
+prompts:
+  fragments:
+    tool_observe:
+      more_targets: ' target "vo": the robot''s visual odometry since its anchor (or the start): metres ahead and to the right
+        of the way it faced then, degrees turned clockwise and metres walked, each with its error (one sigma); when the anchor
+        was set on the map, also the pose it implies on the map, in pixels. It drifts: the error grows as the robot moves.
+        target "vo_anchor" takes {} or {"xy": [x, y], "heading_deg": h, "m_per_px": s}: set the odometry''s anchor at the
+        robot''s present pose; with a map point, the robot''s facing on the map (degrees clockwise from the picture''s up)
+        and the map''s metres per pixel, later "vo" readings also give a pose on the map. It does not move the robot. target
+        "map_match" takes {} or {"k": n, "prior": {"xy": [x, y], "sd_px": s}, "m_per_px": m}: up to n (1-5, default 3) places
+        on the map where the last look''s pictures could have been taken, found by matching the names and signs the pictures
+        show against the map''s own labels, each with its facing when known, its spread in pixels and a score; it can be wrong,
+        and it answers none when nothing matches.'

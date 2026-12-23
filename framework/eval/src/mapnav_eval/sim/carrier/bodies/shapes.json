@@ -1,0 +1,62 @@
+{
+  "schema": "mapnav.robot_shapes/1",
+  "source": {
+    "repo": "private BIM-USD corpus (not distributed in this release)",
+    "repo_type": "dataset",
+    "revision": "a1fb815b",
+    "path": "tools/robots.json",
+    "sha256": "53ae3170d5b1e95be1447bd9cc09da55a52615973f9cd52cf69674a254d3256f",
+    "schema": "m10-robots-1"
+  },
+  "trust": "untrusted numbers (P26 principle T): the corpus says they are vendors' public data sheets, rounded; nothing here checked them against a data sheet or an asset. Copied field for field for the four ground shapes P26 C phase 1 builds (fw-26): go2, spot, anymal_c, humanoid_g1. Left out: jackal, jetbot and nova_carter, the small wheeled robots (owner, 2026-11-09: the corpus's height data are quantised at 5 cm vertically, so step judgments for them are dropped for now); the two drones (out of scope: floor navigation); isaac_asset (the corpus's internal path)",
+  "shapes": {
+    "go2": {
+      "type": "ground",
+      "class": "legged",
+      "width_m": 0.31,
+      "length_m": 0.7,
+      "height_m": 0.4,
+      "step_m": 0.16,
+      "max_slope_deg": 30,
+      "max_rough_m": 0.08,
+      "stairs": true,
+      "max_stair_slope_deg": 38
+    },
+    "spot": {
+      "type": "ground",
+      "class": "legged",
+      "width_m": 0.5,
+      "length_m": 1.1,
+      "height_m": 0.72,
+      "step_m": 0.3,
+      "max_slope_deg": 30,
+      "max_rough_m": 0.15,
+      "stairs": true,
+      "max_stair_slope_deg": 38
+    },
+    "anymal_c": {
+      "type": "ground",
+      "class": "legged",
+      "width_m": 0.53,
+      "length_m": 0.93,
+      "height_m": 0.8,
+      "step_m": 0.25,
+      "max_slope_deg": 30,
+      "max_rough_m": 0.12,
+      "stairs": true,
+      "max_stair_slope_deg": 38
+    },
+    "humanoid_g1": {
+      "type": "ground",
+      "class": "legged_humanoid",
+      "width_m": 0.45,
+      "length_m": 0.3,
+      "height_m": 1.32,
+      "step_m": 0.2,
+      "max_slope_deg": 20,
+      "max_rough_m": 0.08,
+      "stairs": true,
+      "max_stair_slope_deg": 38
+    }
+  }
+}

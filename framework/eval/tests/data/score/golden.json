@@ -1,0 +1,568 @@
+{
+ "cases": {
+  "isaac-placement": {
+   "comparison, not declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": null,
+     "goal_members": 4,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P11",
+      "how": "frozen in the row",
+      "id": "D10",
+      "index": 0
+     },
+     "purpose": "comparison",
+     "run_rules": {
+      "area_rule_sha256": "c961e4de55714903e6057020544a718eac1d77ca0e47a3edbd7f3ab8cc27a0a3",
+      "camera_sha256": "7e6e55a2d8a58e84db85eb86d3308cce02c0db828dcefd91c32942b711aded7e",
+      "campaign_fixed": null,
+      "campaign_sha256": null,
+      "episode_caps": {
+       "max_sim_time_s": null,
+       "max_walk_m": null
+      },
+      "executor_sha256": "84ba4ade752d3c02cd94753de378c8ff0eeb727aef0ff88489402342a02891ec",
+      "l95_m": null,
+      "l95_sha256": null,
+      "odom_noise_sha256": "201d4af3eb0068d39839dd877588952abbcdf5ecdc1c09564b54527eef52b415",
+      "out_of_area_margin_m": 20.0,
+      "sim_config_sha256": "f510e270ce5a9b2f209ef7c42224bb4e7a9247b056c0cd0b1b89cca68fb746aa"
+     },
+     "scene": {
+      "backend": "isaac_idealized_carrier",
+      "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+      "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4"
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": null
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 0.0,
+     "d_footprint_m": 55.255,
+     "d_goal_node_m": 53.765,
+     "declared_arrival": false,
+     "end_reason": null,
+     "false_arrival": false,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 0.0,
+     "ref_length_m": 52.33,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 0
+    }
+   },
+   "diagnostic, declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": null,
+     "goal_members": 4,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P11",
+      "how": "frozen in the row",
+      "id": "D10",
+      "index": 0
+     },
+     "purpose": "diagnostic",
+     "run_rules": {
+      "area_rule_sha256": "c961e4de55714903e6057020544a718eac1d77ca0e47a3edbd7f3ab8cc27a0a3",
+      "camera_sha256": "7e6e55a2d8a58e84db85eb86d3308cce02c0db828dcefd91c32942b711aded7e",
+      "campaign_fixed": null,
+      "campaign_sha256": null,
+      "episode_caps": {
+       "max_sim_time_s": null,
+       "max_walk_m": null
+      },
+      "executor_sha256": "84ba4ade752d3c02cd94753de378c8ff0eeb727aef0ff88489402342a02891ec",
+      "l95_m": null,
+      "l95_sha256": null,
+      "odom_noise_sha256": "201d4af3eb0068d39839dd877588952abbcdf5ecdc1c09564b54527eef52b415",
+      "out_of_area_margin_m": 20.0,
+      "sim_config_sha256": "f510e270ce5a9b2f209ef7c42224bb4e7a9247b056c0cd0b1b89cca68fb746aa"
+     },
+     "scene": {
+      "backend": "isaac_idealized_carrier",
+      "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+      "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4"
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": null
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 0.0,
+     "d_footprint_m": 55.255,
+     "d_goal_node_m": 53.765,
+     "declared_arrival": true,
+     "end_reason": null,
+     "false_arrival": true,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 0.0,
+     "ref_length_m": 52.33,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 0
+    }
+   }
+  },
+  "isaac-smoke": {
+   "comparison": {
+    "refused": "AreaRuleError"
+   },
+   "diagnostic, declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": "D00",
+     "goal_members": 1,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P01",
+      "how": "frozen in the row",
+      "id": "D00",
+      "index": 0
+     },
+     "purpose": "diagnostic",
+     "run_rules": null,
+     "scene": {
+      "backend": "isaac_go2",
+      "policy_sha256": null,
+      "stage_sha256": null
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": "zw_n"
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 1.73,
+     "d_footprint_m": 15.715,
+     "d_goal_node_m": 27.456,
+     "declared_arrival": true,
+     "end_reason": null,
+     "false_arrival": true,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 5.736,
+     "ref_length_m": 40.0,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 1
+    }
+   },
+   "diagnostic, not declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": "D00",
+     "goal_members": 1,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P01",
+      "how": "frozen in the row",
+      "id": "D00",
+      "index": 0
+     },
+     "purpose": "diagnostic",
+     "run_rules": null,
+     "scene": {
+      "backend": "isaac_go2",
+      "policy_sha256": null,
+      "stage_sha256": null
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": "zw_n"
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 1.73,
+     "d_footprint_m": 15.715,
+     "d_goal_node_m": 27.456,
+     "declared_arrival": false,
+     "end_reason": null,
+     "false_arrival": false,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 5.736,
+     "ref_length_m": 40.0,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 1
+    }
+   }
+  },
+  "kinematic-smoke": {
+   "comparison": {
+    "refused": "AreaRuleError"
+   },
+   "diagnostic, declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": "D00",
+     "goal_members": 1,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P01",
+      "how": "frozen in the row",
+      "id": "D00",
+      "index": 0
+     },
+     "purpose": "diagnostic",
+     "run_rules": null,
+     "scene": {
+      "backend": "kinematic",
+      "policy_sha256": null,
+      "stage_sha256": null
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": "zw_n"
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 0.0,
+     "d_footprint_m": 10.144,
+     "d_goal_node_m": 12.917,
+     "declared_arrival": true,
+     "end_reason": null,
+     "false_arrival": true,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 16.151,
+     "ref_length_m": 40.0,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 0
+    }
+   },
+   "diagnostic, not declared": {
+    "P": {
+     "autostop_radius": 3.0,
+     "bin_m": 25.0,
+     "compliance": {
+      "class_counted": 4,
+      "merge_gap_m": 0.5,
+      "min_run_m": 0.25,
+      "step_m": 0.1
+     },
+     "compliance_raster": "walkable_classes_band20.png",
+     "compliance_raster_sha256": "9f2f05d657cd68c78b7a5f45dd333bb89de9666613634ca639f5e95b6178efab",
+     "front_nodes_source": "gt_graph",
+     "goal_area": null,
+     "goal_destination_id": "D00",
+     "goal_members": 1,
+     "goal_node_radius": 10.0,
+     "nearest_member": {
+      "front_node": "P01",
+      "how": "frozen in the row",
+      "id": "D00",
+      "index": 0
+     },
+     "purpose": "diagnostic",
+     "run_rules": null,
+     "scene": {
+      "backend": "kinematic",
+      "policy_sha256": null,
+      "stage_sha256": null
+     },
+     "scorer_config_sha256": "f5bbff43f0d92257dd3fc86841489258733779f369d6b1c7a0c5daa6ed22535c",
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     }
+    },
+    "errors": [],
+    "localization": {
+     "initial": {
+      "committed_node": null,
+      "gate": null,
+      "graph_error_m": null,
+      "hops": null,
+      "true_nearest_node": "zw_n"
+     },
+     "moving_steps": null
+    },
+    "outcome": {
+     "carriageway_off_crossing_m": 0.0,
+     "d_footprint_m": 10.144,
+     "d_goal_node_m": 12.917,
+     "declared_arrival": false,
+     "end_reason": null,
+     "false_arrival": false,
+     "goal_before": null,
+     "goal_side": null,
+     "path_length_m": 16.151,
+     "ref_length_m": 40.0,
+     "rerun": null,
+     "rescues": null,
+     "spl": 0.0,
+     "success": false,
+     "success_goal_node": false,
+     "success_middle_zone": false,
+     "success_oracle_autostop": false,
+     "success_outer_zone": false,
+     "success_zones": {
+      "headline_m": 3.0,
+      "middle_m": 5.0,
+      "outer_m": 10.0,
+      "scale": "outdoor"
+     },
+     "supersedes": null,
+     "unmarked_crossings": 0
+    }
+   }
+  }
+ },
+ "compliance": {
+  "results": [
+   [
+    98.97,
+    6
+   ],
+   [
+    15.7,
+    3
+   ],
+   [
+    33.29,
+    4
+   ],
+   [
+    78.26,
+    4
+   ],
+   [
+    62.99,
+    5
+   ],
+   [
+    14.58,
+    1
+   ],
+   [
+    138.56,
+    7
+   ],
+   [
+    64.29,
+    6
+   ],
+   [
+    47.08,
+    4
+   ],
+   [
+    54.06,
+    5
+   ],
+   [
+    7.5,
+    1
+   ],
+   [
+    19.1,
+    2
+   ]
+  ],
+  "seed": 0
+ },
+ "made_by": "harness/tests/score_golden.py"
+}

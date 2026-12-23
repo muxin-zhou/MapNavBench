@@ -1,0 +1,17 @@
+# map2world_free_jev: map2world_jev on MIP's scripted endpoint and the stand-in Jev (mapnav_agent.jev_tool.stand_in), which answers the
+# first option with probability 1 and sends nothing: Jev as a tool from the bridge through the env to the ledger and the records, with
+# no model and no request leaving the machine. The script also gives a value Jev's tool refuses and a value to a target that takes none.
+
+defaults:
+  - map2world_jev
+  - override api: fake
+  - _self_
+
+agent:
+  tools:
+    word: free_jev
+    inside:
+      observe:
+        - {target: jev, server: harness, tool: jev, pass: {ask: $value, stand_in: true}}
+api:
+  gateway_script: '[["observe",{"target":"world"}],["observe",{"target":"jev","value":{"question":"scripted: which one?","options":["one","two","three"]}}],["observe",{"target":"jev","value":{"question":"scripted: one option","options":["one"]}}],["observe",{"target":"map","value":{"question":"scripted","options":["one","two"]}}],["step",{"actions":[{"walk":1}]}],["step",{"actions":[{"declare_arrival":"scripted: no model read this"}]}]]'

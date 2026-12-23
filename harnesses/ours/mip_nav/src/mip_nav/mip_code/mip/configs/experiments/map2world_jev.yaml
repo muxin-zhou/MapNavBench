@@ -1,0 +1,20 @@
+# map2world_jev: Jev as a tool the model asks inside observe's parentheses (owner decision O85; mx, 2 Nov: "observe("jev",
+# {question, options}) ok"): observe("jev", {"question": ..., "options": [...]}) puts one question to Jev, which answers how likely it
+# finds each option (mapnav_agent.jev_tool). The harness serves it (server: harness, mip_nav.env.Map2WorldEnv.jev), so Jev's key stays
+# in the harness's process and each request is charged on the run ledger under the run's caps; the runner reads the key only for a
+# run of this cell (mip_nav's contract, option_providers). Its words are the owner's approved ones (O85; mip_nav's tests hold them).
+
+defaults:
+  - map2world_minimal
+  - _self_
+
+agent:
+  tools:
+    word: jev
+    inside:
+      observe:
+        - {target: jev, server: harness, tool: jev, pass: {ask: $value}}
+prompts:
+  fragments:
+    tool_observe:
+      more_targets: ' target "jev": put one question to another model, Jev, as value {"question": "...", "options": ["...", "..."]}, with two or more options. Jev sees your question and the pictures of your last look${prompts.tools.observe.with_map}; it writes no text, only how likely it finds each option.'

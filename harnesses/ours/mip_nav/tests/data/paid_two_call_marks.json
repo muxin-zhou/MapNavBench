@@ -1,0 +1,106 @@
+{
+ "about": "The cache marks the pinned Claude CLI wrote on a paid trip whose model asked for two tools in one reply: the first paid check trip of the clean round (practice building, 19 Dec 2026). Per request: its count of messages, its last message's count of blocks, and the paths of its cacheControl marks in order (each value the paid login's, ttl 1h). Nothing else of the session is here: no text, no id, no address.",
+ "client": "2.1.339",
+ "requests": [
+  {
+   "messages": 2,
+   "last_message_blocks": 1,
+   "marks": [
+    [
+     "system",
+     0
+    ],
+    [
+     "system",
+     1
+    ],
+    [
+     "messages",
+     1,
+     "content",
+     0
+    ]
+   ]
+  },
+  {
+   "messages": 4,
+   "last_message_blocks": 2,
+   "marks": [
+    [
+     "system",
+     0
+    ],
+    [
+     "system",
+     1
+    ],
+    [
+     "messages",
+     3,
+     "content",
+     1
+    ]
+   ]
+  },
+  {
+   "messages": 6,
+   "last_message_blocks": 2,
+   "marks": [
+    [
+     "system",
+     0
+    ],
+    [
+     "system",
+     1
+    ],
+    [
+     "messages",
+     5,
+     "content",
+     1
+    ]
+   ]
+  },
+  {
+   "messages": 8,
+   "last_message_blocks": 2,
+   "marks": [
+    [
+     "system",
+     0
+    ],
+    [
+     "system",
+     1
+    ],
+    [
+     "messages",
+     7,
+     "content",
+     1
+    ]
+   ]
+  },
+  {
+   "messages": 10,
+   "last_message_blocks": 1,
+   "marks": [
+    [
+     "system",
+     0
+    ],
+    [
+     "system",
+     1
+    ],
+    [
+     "messages",
+     9,
+     "content",
+     0
+    ]
+   ]
+  }
+ ]
+}

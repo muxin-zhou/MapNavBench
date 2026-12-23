@@ -1,0 +1,390 @@
+{
+ "schema_version": "mapnav-spawn-precheck-1",
+ "created": "2026-10-14T14:28:42+0400",
+ "harness": {
+  "version": "0.2.11",
+  "tag": "v0.2.11",
+  "commit": "d42cbb32075669f236e80a30e4dda6974da30ef0",
+  "dirty": false,
+  "root": "/tmp/wp7/harness-v0.2.11"
+ },
+ "spawn_code_sha256": "584e9968f0ad4357b09a6b23024605351afd96ea09d23ad14a02feba0735adcf",
+ "spawn_params": {
+  "normal_min_z": 0.8191520442889918,
+  "clearance_min_m": 0.6,
+  "overhang_min_m": 2.0,
+  "roof_margin_m": 1.0,
+  "level_radius_m": 4.0,
+  "grid_m": 1.0,
+  "base_nominal_m": 0.31,
+  "base_tol_m": 0.1,
+  "tilt_max_deg": 10.0,
+  "surface_match_m": 0.25
+ },
+ "episode_file": {
+  "path": "/home/user/Documents/work/map/truth/area_C/episodes/dev/episodes.jsonl",
+  "sha256": "8f1d729616d5790c1b721f658d8bb9f8bdcb99d07ad9699208966850544bba82",
+  "schema_version": "wg-episodes-2"
+ },
+ "area": "area_C",
+ "area_manifest": "/home/user/Documents/work/isaac_runs/ref_root/C/transplant_manifest.json",
+ "gt_dir": "/home/user/Documents/work/map/truth/area_C/gt_graph",
+ "backend": "isaac",
+ "loaded_identity": {
+  "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4",
+  "stage_root_layer": "/home/user/Documents/work/carla/isaac_transplant_0915/C/isaac/area_C.usda",
+  "stage_files": 3053,
+  "used_layers": 1764,
+  "used_layers_outside_closure": [],
+  "policy_sha256": "1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f",
+  "policy_path": "/home/user/Documents/work/carla/policies/go2_upright_curb_isaaclab/model_2298.pt",
+  "computed_from": "the files this server opened, hashed at load",
+  "area_rule_sha256": null
+ },
+ "n": 8,
+ "n_pass": 6,
+ "n_fail": 2,
+ "results": [
+  {
+   "episode_id": "area_C-L1-dev-0007",
+   "start_hash": "dd26f7954ffee22cdbe3b29ec243316ec73d1b3f585fd1e19addd1c5c229a650",
+   "pass": true,
+   "z_ground": 127.6603,
+   "msg": null,
+   "level": 127.6613,
+   "candidates": [
+    {
+     "z": 127.6603,
+     "normal_z": 0.995,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3063,
+    "base_height_m": 0.3023,
+    "base_ok": true,
+    "roll_deg": -0.9,
+    "pitch_deg": -0.54,
+    "tilt_ok": true,
+    "surface_below_z": 127.6644,
+    "surface_below_minus_spawn_m": 0.0041,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.95,
+   "wp4_start_hash": "dd26f7954ffee22cdbe3b29ec243316ec73d1b3f585fd1e19addd1c5c229a650",
+   "start_pose_id": "sp-dd26f7954ffee22c"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0013",
+   "start_hash": "b84346c92ff7cd265d38a2ceaf84f98e0d5e2074dba6660ea8588cace7d80c0d",
+   "pass": false,
+   "z_ground": null,
+   "msg": "no standable surface at the start: the episode is not run (class-D infrastructure failure)",
+   "level": 116.1933,
+   "candidates": [
+    {
+     "z": 118.8149,
+     "normal_z": 0.622,
+     "clearance_m": 4.885,
+     "standable": false,
+     "rejected": [
+      "slope (normal_z 0.62)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 118.6268,
+     "normal_z": 0.361,
+     "clearance_m": 0.188,
+     "standable": false,
+     "rejected": [
+      "slope (normal_z 0.36)",
+      "no room above (0.19 m)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 116.2057,
+     "normal_z": 0.999,
+     "clearance_m": 0.22,
+     "standable": false,
+     "rejected": [
+      "no room above (0.22 m)"
+     ],
+     "eligible": false,
+     "chosen": false
+    }
+   ],
+   "verification": null,
+   "wall_s": 0.01,
+   "wp4_start_hash": "b84346c92ff7cd265d38a2ceaf84f98e0d5e2074dba6660ea8588cace7d80c0d",
+   "start_pose_id": "sp-b84346c92ff7cd26"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0021",
+   "start_hash": "71fdf2d512504dc0ab6c9437cc17579fb142403e1fdf7922c4107d71d87fda9b",
+   "pass": true,
+   "z_ground": 116.2327,
+   "msg": null,
+   "level": 116.2021,
+   "candidates": [
+    {
+     "z": 116.2327,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3778,
+    "base_height_m": 0.3807,
+    "base_ok": true,
+    "roll_deg": 0.82,
+    "pitch_deg": -9.56,
+    "tilt_ok": true,
+    "surface_below_z": 116.2298,
+    "surface_below_minus_spawn_m": -0.0029,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.93,
+   "wp4_start_hash": "71fdf2d512504dc0ab6c9437cc17579fb142403e1fdf7922c4107d71d87fda9b",
+   "start_pose_id": "sp-71fdf2d512504dc0"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0028",
+   "start_hash": "b5c6f96344e222985d6a9c6c41f87159b2b8db77cc6efee7e0aa41f9f1c3b490",
+   "pass": true,
+   "z_ground": 118.2378,
+   "msg": null,
+   "level": 118.2508,
+   "candidates": [
+    {
+     "z": 118.2378,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.2996,
+    "base_height_m": 0.3011,
+    "base_ok": true,
+    "roll_deg": -0.95,
+    "pitch_deg": -2.28,
+    "tilt_ok": true,
+    "surface_below_z": 118.2363,
+    "surface_below_minus_spawn_m": -0.0015,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.96,
+   "wp4_start_hash": "b5c6f96344e222985d6a9c6c41f87159b2b8db77cc6efee7e0aa41f9f1c3b490",
+   "start_pose_id": "sp-b5c6f96344e22298"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0037",
+   "start_hash": "a26b08af044f9d528e0a397874bbed81cdc00a3e855d8075cd1eaa53a9fe8713",
+   "pass": true,
+   "z_ground": 121.2096,
+   "msg": null,
+   "level": 121.2173,
+   "candidates": [
+    {
+     "z": 129.9501,
+     "normal_z": 0.735,
+     "clearance_m": null,
+     "standable": false,
+     "rejected": [
+      "slope (normal_z 0.73)"
+     ],
+     "eligible": false,
+     "chosen": false
+    },
+    {
+     "z": 121.2096,
+     "normal_z": 0.999,
+     "clearance_m": 8.614,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3021,
+    "base_height_m": 0.3012,
+    "base_ok": true,
+    "roll_deg": -0.7,
+    "pitch_deg": -1.09,
+    "tilt_ok": true,
+    "surface_below_z": 121.2106,
+    "surface_below_minus_spawn_m": 0.001,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": 8.341,
+    "room_m": 8.643,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.9,
+   "wp4_start_hash": "a26b08af044f9d528e0a397874bbed81cdc00a3e855d8075cd1eaa53a9fe8713",
+   "start_pose_id": "sp-a26b08af044f9d52"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0038",
+   "start_hash": "73265b7c8c574bd44eb32927026d11891d12b2d7f49d4faad23a0400f0293d44",
+   "pass": true,
+   "z_ground": 117.5227,
+   "msg": null,
+   "level": 117.5679,
+   "candidates": [
+    {
+     "z": 117.5227,
+     "normal_z": 0.998,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3004,
+    "base_height_m": 0.3011,
+    "base_ok": true,
+    "roll_deg": 0.17,
+    "pitch_deg": -1.95,
+    "tilt_ok": true,
+    "surface_below_z": 117.522,
+    "surface_below_minus_spawn_m": -0.0007,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.94,
+   "wp4_start_hash": "73265b7c8c574bd44eb32927026d11891d12b2d7f49d4faad23a0400f0293d44",
+   "start_pose_id": "sp-73265b7c8c574bd4"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0039",
+   "start_hash": "cb667e9bec89d94fe8a080d172b1eb9336b0c44c9fae8fe2d4a899c71575b19b",
+   "pass": true,
+   "z_ground": 124.5291,
+   "msg": null,
+   "level": 124.4163,
+   "candidates": [
+    {
+     "z": 124.5291,
+     "normal_z": 0.994,
+     "clearance_m": null,
+     "standable": true,
+     "rejected": [],
+     "eligible": true,
+     "chosen": true
+    }
+   ],
+   "verification": {
+    "base_above_spawn_m": 0.3051,
+    "base_height_m": 0.305,
+    "base_ok": true,
+    "roll_deg": 0.55,
+    "pitch_deg": -1.71,
+    "tilt_ok": true,
+    "surface_below_z": 124.5291,
+    "surface_below_minus_spawn_m": 0.0,
+    "surface_ok": true,
+    "overlaps": [],
+    "headroom_m": null,
+    "room_m": null,
+    "overlap_ok": true,
+    "ok": true
+   },
+   "wall_s": 0.98,
+   "wp4_start_hash": "cb667e9bec89d94fe8a080d172b1eb9336b0c44c9fae8fe2d4a899c71575b19b",
+   "start_pose_id": "sp-cb667e9bec89d94f"
+  },
+  {
+   "episode_id": "area_C-L1-dev-0050",
+   "start_hash": "fe537e8a3ccaeff420796d9c9b332dcc1e252e20b53f201cca3929df34c7414a",
+   "pass": false,
+   "z_ground": null,
+   "msg": "no standable surface at the start: the episode is not run (class-D infrastructure failure)",
+   "level": 116.3838,
+   "candidates": [
+    {
+     "z": 116.3989,
+     "normal_z": 0.999,
+     "clearance_m": 0.226,
+     "standable": false,
+     "rejected": [
+      "no room above (0.23 m)"
+     ],
+     "eligible": false,
+     "chosen": false
+    }
+   ],
+   "verification": null,
+   "wall_s": 0.01,
+   "wp4_start_hash": "fe537e8a3ccaeff420796d9c9b332dcc1e252e20b53f201cca3929df34c7414a",
+   "start_pose_id": "sp-fe537e8a3ccaeff4"
+  }
+ ],
+ "input_file": {
+  "path": "/home/user/Documents/work/isaac_runs/precheck_rule3/episodes_rule3_8.jsonl",
+  "sha256": "55826d393c3df0a727d9ace2d391972028d90e71b0dc78fd26e7cea6c23cb39b",
+  "schema_version": "wg-episodes-2"
+ },
+ "subset": {
+  "episode_ids": [
+   "area_C-L1-dev-0007",
+   "area_C-L1-dev-0013",
+   "area_C-L1-dev-0021",
+   "area_C-L1-dev-0028",
+   "area_C-L1-dev-0037",
+   "area_C-L1-dev-0038",
+   "area_C-L1-dev-0039",
+   "area_C-L1-dev-0050"
+  ],
+  "why": "the 8 dev starts re-drawn by WP4's rule #3 (user: 'Drop all, as decided'; map dfa9554); the other 42 starts are unchanged and stay covered by spawn_precheck_area_C_dev_final.json",
+  "redraw_log": "/home/user/Documents/work/map/truth/area_C/episodes/dev/redraw_log.jsonl",
+  "redraw_log_sha256": "9e4360177693aae95c602faf5400adadeb54958aaf961355f1f51b0ca8ff9d05",
+  "rows_sha256": "55826d393c3df0a727d9ace2d391972028d90e71b0dc78fd26e7cea6c23cb39b"
+ },
+ "run": {
+  "t_start": 1791973680,
+  "t_end": 1791973722,
+  "wall_s": 42,
+  "gpu_lock": "/tmp/mapnav_gpu.lock (flock, launch_server's default)",
+  "server_log_sha256": "eb779df86b3cbb3b2626fdaefa32d0401d6917cc1f7665fb849ea80460e2e3ac",
+  "scratch_dir": "/home/user/Documents/work/isaac_runs/precheck_rule3"
+ }
+}

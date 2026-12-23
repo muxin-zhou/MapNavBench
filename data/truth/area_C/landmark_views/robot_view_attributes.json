@@ -1,0 +1,240 @@
+{
+ "what": "robot-viewpoint side colours of the rendered landmark candidates (truth side, no model call)",
+ "method": {
+  "version": "robot-side-colour-1",
+  "view": "view 0 (aimed at the landmark footprint)",
+  "camera": "pinhole from the frame intrinsics; 0.345 m ahead of and 0.325 m above the base footprint, pitch 0",
+  "mask": "convex hull of the projected footprint prism, clipped to 0.2 m in front of the camera, rows above the horizon (cy - 4) only",
+  "statistic": "median RGB of the mask -> gen.layout.color_name",
+  "min_mask_share": 0.02
+ },
+ "index": {
+  "path": "/tmp/landmark_views/index.json",
+  "sha256": "9ed66c7dcb548c2dca6aba7802ea5c5aca4a01192b9cbfcf26f95ffc119f76d2"
+ },
+ "inputs": {
+  "L1_labels": {
+   "path": "truth/area_C/L1/labels.json",
+   "sha256": "60a2efdec185e134100002e3acb999ea662db3ea5433f8b23fb22cac3168505b"
+  },
+  "layout": {
+   "path": "truth/area_C/L1/gen/package_v2/layout.json",
+   "sha256": "9f3418f7f985bcada4fd04021cb8f5d94459c7727f02688dd4c8e9dee81abd3f"
+  }
+ },
+ "renders": [
+  {
+   "render_id": "LM1",
+   "landmark_id": "LM1",
+   "render_node": "P01",
+   "member_dest_id": "D00",
+   "feature_ids": [
+    "B01"
+   ],
+   "height_m": 21.0,
+   "view0": {
+    "file": "LM1_v0.png",
+    "sha256": "b76b5468f153e6076c3b1cfec2022601a86b966c0fb84b00087864baffa3fed0"
+   },
+   "side_rgb": [
+    78,
+    86,
+    95
+   ],
+   "side_colour": "dark grey",
+   "mask_share": 0.3752
+  },
+  {
+   "render_id": "LM2",
+   "landmark_id": "LM2",
+   "render_node": "P00",
+   "member_dest_id": "D01",
+   "feature_ids": [
+    "PK1"
+   ],
+   "height_m": null,
+   "view0": {
+    "file": "LM2_v0.png",
+    "sha256": "177ae17af611174d605eb30cf593751095197a37e42db7b085fa16ac5dd1cd52"
+   },
+   "side_rgb": null,
+   "side_colour": null,
+   "mask_share": 0.0,
+   "why_null": "ground area: no side"
+  },
+  {
+   "render_id": "LM3",
+   "landmark_id": "LM3",
+   "render_node": "P04",
+   "member_dest_id": "D02",
+   "feature_ids": [
+    "L01"
+   ],
+   "height_m": 2.2,
+   "view0": {
+    "file": "LM3_v0.png",
+    "sha256": "5f78c685721e67728d43e0c2d7bcb033995dc3e08c1bccdab95de31d50a31dc7"
+   },
+   "side_rgb": [
+    77,
+    80,
+    88
+   ],
+   "side_colour": "dark grey",
+   "mask_share": 0.4931
+  },
+  {
+   "render_id": "LM4",
+   "landmark_id": "LM4",
+   "render_node": "P03",
+   "member_dest_id": "D06",
+   "feature_ids": [
+    "B04"
+   ],
+   "height_m": 12.1,
+   "view0": {
+    "file": "LM4_v0.png",
+    "sha256": "3e7880373f33e762c464fe21942fe97d499749b61ae12bf0e8f0491359e25f27"
+   },
+   "side_rgb": [
+    50,
+    55,
+    68
+   ],
+   "side_colour": "dark grey",
+   "mask_share": 0.4931
+  },
+  {
+   "render_id": "LM5",
+   "landmark_id": "LM5",
+   "render_node": "P05",
+   "member_dest_id": "D08",
+   "feature_ids": [
+    "OG1"
+   ],
+   "height_m": null,
+   "view0": {
+    "file": "LM5_v0.png",
+    "sha256": "e6dce1c7836840528cad9456357ac41dcb3c33eed44b7102c8519f818681042f"
+   },
+   "side_rgb": null,
+   "side_colour": null,
+   "mask_share": 0.0,
+   "why_null": "ground area: no side"
+  },
+  {
+   "render_id": "LM6",
+   "landmark_id": "LM6",
+   "render_node": "P09",
+   "member_dest_id": "D09",
+   "feature_ids": [
+    "GR1"
+   ],
+   "height_m": null,
+   "view0": {
+    "file": "LM6_v0.png",
+    "sha256": "c3346485dee0f5d44a204c2d65e17b44108b3c00a216cd8d84a095c123f48fea"
+   },
+   "side_rgb": null,
+   "side_colour": null,
+   "mask_share": 0.0,
+   "why_null": "ground area: no side"
+  },
+  {
+   "render_id": "LM7_P11",
+   "landmark_id": "LM7",
+   "render_node": "P11",
+   "member_dest_id": "D10",
+   "feature_ids": [
+    "L02"
+   ],
+   "height_m": 45.7,
+   "view0": {
+    "file": "LM7_P11_v0.png",
+    "sha256": "d26b11b77e0337ffab2bc1cc751b9880dfae2dde156103ca27c5179594216ba4"
+   },
+   "side_rgb": [
+    136,
+    136,
+    136
+   ],
+   "side_colour": "grey",
+   "mask_share": 0.327
+  },
+  {
+   "render_id": "LM7_P08",
+   "landmark_id": "LM7",
+   "render_node": "P08",
+   "member_dest_id": "D13",
+   "feature_ids": [
+    "L05"
+   ],
+   "height_m": 27.0,
+   "view0": {
+    "file": "LM7_P08_v0.png",
+    "sha256": "8f725060b8360c761adf7f539a2e1c29d5ff3f5b67a923d32f6c639318f2d5d1"
+   },
+   "side_rgb": [
+    106,
+    105,
+    106
+   ],
+   "side_colour": "grey",
+   "mask_share": 0.3817
+  },
+  {
+   "render_id": "LM8_P07",
+   "landmark_id": "LM8",
+   "render_node": "P07",
+   "member_dest_id": "D11",
+   "feature_ids": [
+    "L03"
+   ],
+   "height_m": 36.1,
+   "view0": {
+    "file": "LM8_P07_v0.png",
+    "sha256": "700e4dc81123cb42990b1630db2be7873b4f39c60b96b0080a8e48bc6e589d7b"
+   },
+   "side_rgb": [
+    112,
+    111,
+    112
+   ],
+   "side_colour": "grey",
+   "mask_share": 0.4014
+  },
+  {
+   "render_id": "LM8_P12",
+   "landmark_id": "LM8",
+   "render_node": "P12",
+   "member_dest_id": "D12",
+   "feature_ids": [
+    "L04"
+   ],
+   "height_m": 34.1,
+   "view0": {
+    "file": "LM8_P12_v0.png",
+    "sha256": "9af509cc9b6ce4956371102cdecce14a17949f04fefe00def1340b114133d720"
+   },
+   "side_rgb": [
+    96,
+    95,
+    96
+   ],
+   "side_colour": "dark grey",
+   "mask_share": 0.3282
+  }
+ ],
+ "by_feature": {
+  "B01": "dark grey",
+  "PK1": null,
+  "L01": "dark grey",
+  "B04": "dark grey",
+  "OG1": null,
+  "GR1": null,
+  "L02": "grey",
+  "L05": "grey",
+  "L03": "grey",
+  "L04": "dark grey"
+ }
+}

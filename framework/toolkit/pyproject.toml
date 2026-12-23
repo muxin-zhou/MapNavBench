@@ -1,0 +1,22 @@
+[project]
+name = "map2world-toolkit"
+dynamic = ["version"]
+description = "The shared toolkit of map2world's harnesses: the map parse, the point controller, perception families, robot cards, decisions, the plug-in helper."
+requires-python = ">=3.10"
+dependencies = ["map2world-eval", "numpy>=1.24", "jsonschema>=4.18", "pillow==12.3.0", "scipy>=1.10"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "mapnav_toolkit.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mapnav_toolkit = ["schemas/*.json", "parse_step/*", "map_parses/*/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

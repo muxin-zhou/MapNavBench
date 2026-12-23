@@ -1,0 +1,28 @@
+{
+  "schema": "mapnav.robot_card/1",
+  "id": "ideal_point",
+  "name": "Ideal point robot",
+  "kind": "point",
+  "summary": "An idealized robot that can go wherever a person on foot can.",
+  "environments": {"value": ["simulation", "real_world"], "source": "the control card: it describes no particular body or walking policy (harnesses/ours/hm_rd/EMBODIMENT.md)"},
+  "body": [
+    {"text": "It has no size: it fits through any gap a person can walk through.", "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"},
+    {"text": "It uses every way a person on foot can use: stairs, ramps, lifts, escalators, doors, road crossings and open ground.", "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"}
+  ],
+  "policy": {
+    "name": "ideal motion",
+    "facts": [
+      {"text": "It goes wherever it is sent and never slips, trips or falls.", "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"}
+    ]
+  },
+  "limits": {
+    "stairs": {"value": true, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"},
+    "max_step_up_m": {"value": 1.0, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: any step a person can climb"},
+    "max_step_down_m": {"value": 1.0, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: any step a person can climb"},
+    "max_slope_deg": {"value": 45.0, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: any slope a person can walk"},
+    "rough_ground": {"value": true, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"},
+    "doors": {"value": "push_open", "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"},
+    "lift": {"value": true, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"},
+    "escalator": {"value": true, "source": "harnesses/ours/hm_rd/EMBODIMENT.md §1: the control card's definition"}
+  }
+}

@@ -1,0 +1,37 @@
+# Prompt fragments: the sentences and facts every map2world briefing shares. Variant files (../map2world_*.yaml) interpolate them
+# with ${prompts.fragments.<key>}. The ??? are the run's facts: the trip gives each on the command line (mip_nav.trip), from its
+# first capture and its budgets, so a sentence never guesses one.
+camera_height: ???    # meters, one decimal
+camera_views: ???     # "four camera views"
+view_directions: ???  # "ahead, right, behind and left"
+first_direction: ???  # "ahead"
+view_width: ???       # degrees
+max_walk: ???         # meters: the longest walk action
+arrival_radius: ???   # meters: the radius the run is scored at
+observe_before: ???   # observe's description up to an attached tool's words: the registry's (mapnav_agent.tools.observe_parts)
+observe_after: ???    # ... and after them
+step_before: ???      # step's description up to an attached tool's actions: the registry's (mapnav_agent.tools.step_parts)
+step_after: ???       # ... and after them
+head: "You are controlling a small robot in a photorealistic 3D simulation of a real place. Its cameras are about ${prompts.fragments.camera_height} m above the ground. You interact only through these tools:"
+observe_line: "- observe(target): look, without moving. observe(\"world\") returns the robot's ${prompts.fragments.camera_views}: ${prompts.fragments.view_directions}, each ${prompts.fragments.view_width} degrees wide, each picture marked in its top-left corner with its look and its direction (such as \"look 1: ${prompts.fragments.first_direction}\")."
+observe_map: " observe(\"map\") returns the map you were given."
+step_line: "- step(actions): execute actions in order. {\"walk\": m} = walk straight ahead up to m meters (at most ${prompts.fragments.max_walk}; the robot steps around small obstacles and stops early if its way is blocked), {\"turn\": d} = turn in place d degrees (positive turns right, negative turns left), {\"declare_arrival\": \"<what shows you are there>\"} = permanently end the episode, declaring you have reached the destination."
+task: "Your task is to go to the place this request asks for:"
+rule_alternate: "- Alternate observing and stepping: look, decide where to go next, move, look again."
+rule_arrival: "- You succeed only if you declare arrival while within ${prompts.fragments.arrival_radius} meters of the destination (standing on it counts). Arrival is permanent — declare it only when you believe you are there."
+rule_turn_in_place: "- Turning in place (e.g. step([{\"turn\": 90}])) and observing again is a cheap way to look around when unsure."
+rule_autonomous: "- Work autonomously until you declare arrival; nobody can answer questions."
+first_message: "Begin navigating. Call observe(\"world\") first to see where you are."
+# Tool slots: each tool's description is the registry's text (mapnav_agent.tools: observe_parts, step_parts, our_mip's tool lines too),
+# which the trip gives as the facts before and after the place an attached tool's words go (its module's template: mip/tools/map2world/).
+# A cell that attaches an outside tool gives its words in more_targets or more_actions (mip/configs/experiments/map2world_free_tool.yaml),
+# and may name the map in them through ${prompts.tools.observe.with_map}, which is empty with no map (O85).
+tool_observe:
+  before: ${prompts.fragments.observe_before}
+  with_map: " and your map"
+  more_targets: ""
+  after: ${prompts.fragments.observe_after}
+tool_step:
+  before: ${prompts.fragments.step_before}
+  more_actions: ""
+  after: ${prompts.fragments.step_after}

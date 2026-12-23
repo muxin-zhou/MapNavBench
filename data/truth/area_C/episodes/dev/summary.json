@@ -1,0 +1,126 @@
+{
+ "n_episodes": 50,
+ "checks": {
+  "all_starts_on_legal_ground": true,
+  "all_goals_eligible": true,
+  "all_goals_reachable": true,
+  "starts_inside_success_region": 0,
+  "all_requests_from_pinned_file": true
+ },
+ "route_length_m": {
+  "min": 21.5,
+  "p10": 64.7,
+  "p25": 113.0,
+  "median": 188.6,
+  "p75": 244.8,
+  "p90": 274.2,
+  "max": 314.8,
+  "mean": 180.9
+ },
+ "route_class_counts": {
+  "short": 15,
+  "medium": 14,
+  "long": 21
+ },
+ "class_bounds_m": [
+  128.7,
+  226.4
+ ],
+ "class_bounds_sha256": "75d5597b704f1ebacacebc6634de0e9386ee406e300b57a8406c623a15cab388",
+ "class_bounds_inputs_match_current_gt": true,
+ "goal_counts": {
+  "LM1 Long white-roofed building": 10,
+  "LM2 Large car park": 10,
+  "LM3 Bus stop shelter": 10,
+  "LM6 Large lawn": 10,
+  "LM7 Tall sculptures": 10
+ },
+ "starts_redrawn": 29,
+ "min_reference_route_m": 21.5,
+ "legal_area_m2": 15687.1,
+ "levels": [
+  "L1",
+  "L2"
+ ],
+ "seed": 20261013,
+ "split": "dev",
+ "goal_mode": "balanced",
+ "goal_set": "landmarks landmarks_proposal.json (APPROVED v3 v3)",
+ "goals": [
+  "LM1",
+  "LM2",
+  "LM3",
+  "LM6",
+  "LM7"
+ ],
+ "n_goals": 5,
+ "min_ref_m": 20.0,
+ "success_radius_m": 3.0,
+ "reference_rule": "shortest legal path from the start to the success region (legal ground within the success radius) of the goal member nearest along the legal path",
+ "request_provider": "option-C v2",
+ "request_source": "option-C v2, sha 82904558cc1f",
+ "goal_uniformity_chi2_p": 1.0,
+ "spawn_checks": [
+  {
+   "check": "truth/area_C/episodes/dev/spawn_precheck_area_C_dev_v025.json",
+   "check_sha256": "806c884461c40652a6ce8625b0c1bbf63d9c2d3a457cb17fd6ae0ca6eb3e559f",
+   "swaps": 1,
+   "drops": 0,
+   "dropped_episode_ids": []
+  },
+  {
+   "check": "truth/area_C/episodes/dev/spawn_precheck_area_C_dev_rule3.json",
+   "check_sha256": "4b5baab06277480fd2f5e247c56a2234c3db5fc0fd1e82a5fe345a705b7e7bc2",
+   "swaps": 2,
+   "drops": 0,
+   "dropped_episode_ids": []
+  },
+  {
+   "check": "truth/area_C/episodes/dev/spawn_precheck_area_C_dev_v0211.json",
+   "check_sha256": "7df98e439a6233fb020dbc988c02daaef172e1c45fad4128626fd5e9a1c2af45",
+   "swaps": 1,
+   "drops": 0,
+   "margin_failures": [
+    "area_C-L1-dev-0021"
+   ],
+   "dropped_episode_ids": []
+  }
+ ],
+ "class_bounds_file": "class_bounds_v4.json",
+ "reference_raster": {
+  "extent": "frame + 20 m band",
+  "file": "truth/area_C/gt_graph/band_20m/walkable_classes_band20.png",
+  "sha256": "b1a0edc6dae41f65b9ce84716ee3bccc41839d8d8a9f4c8e152a5a28744e2685",
+  "grid": "truth/area_C/gt_graph/band_20m/band_20m_classes.json",
+  "grid_sha256": "ac23753e0c0022a312379f5845287f92bd0e6a154cfd0c7cf3ee93e8b4e32ff9",
+  "frame_offset_px": [
+   256,
+   256
+  ],
+  "legal_classes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "n_reference_below_min_ref_m": 0,
+ "n_reference_leaves_frame": 0,
+ "leaves_frame_rule": {
+  "rule": "rule #3 (user, 2026-10-14: 'Drop all, as decided'; PREREG v0.35): a draw whose shortest legal walk (frame + band: reference_route.leaves_frame) leaves the frame AT ALL (tolerance 0 m) is re-drawn from its own seed stream, like the min_ref_m rule; for every area, the test areas too",
+  "tolerance_m": 0.0
+ },
+ "requests_active": {
+  "path": "truth/area_C/requests/requests_v3.json",
+  "version": "option-C v3",
+  "content_sha256": "39279341223a23a83366c3373ac4dda83fabfc84d4d4612aed9016e1e0fb7b9d"
+ },
+ "r10_rule": {
+  "runtime": "the harness's run-time stance check (unchanged)",
+  "acceptance_margin": {
+   "tilt_max_deg": 8.0,
+   "base_nominal_m": 0.31,
+   "base_tol_m": 0.07
+  },
+  "rule": "R10 acceptance margin (baselines_check accepted, 2026-10-14): the pre-check passes a start only with |roll| and |pitch| <= tilt_max_deg and |base_height_m - base_nominal_m| <= base_tol_m, stricter than the unchanged run-time stance check; every split and area, every method"
+ }
+}

@@ -1,0 +1,15 @@
+# What the offline tests and the evaluation tools import (scripts/setup.sh installs it). Minimum versions, but one pin
+# (Pillow); the comments name the versions the suites last passed with (2026-10-19, Python 3.10).
+numpy>=1.24          # 2.2.6
+scipy>=1.10          # 1.15.3: mapnav_eval/score/warp_model.py's piecewise warp
+shapely>=2.0         # 2.1.2: goal footprints (the scorer)
+networkx>=3.0        # 3.4.2: topology graphs (the scorer)
+jsonschema>=4.18     # 4.26.0: the JSON schemas (episode record, topology, event envelope)
+pyyaml>=6            # 6.0.3: the experiment files (mapnav_runner.experiment, experiments/*.yaml)
+pillow==12.3.0       # pinned (owner decision C1, 2026-10-21): its resize makes the pixels the perception models see
+                     # (the shared preprocessing, grounding_dino's preparation); grounding_dino's RUNTIME pins it too
+matplotlib>=3.7      # 3.10.9: the evaluation tools' plots (analysis/<h>/isaac/, mapnav_eval.scenes.probe)
+pytest>=7            # 9.1.1
+usd-core>=25.5       # 26.11: map2world's stage truth reads a stage's colliders (mapnav_eval.stage_truth.extract, P26)
+opencv-python-headless>=5.0.0.93  # 5.0.0.93: framework/plugins' yolo_world tests read cv2; never opencv-python
+                     # next to it (the plug-in refuses to load when any other distribution provides cv2)

@@ -1,0 +1,610 @@
+{
+ "schema_version": "mapnav-frame-band-1",
+ "created": "2026-10-14T01:07:21+0400",
+ "what": "READ-ONLY Isaac probe: collision-ray height map of the 20 m band outside area C's frame (+5 m inside)",
+ "frame_carla": {
+  "x0": 316.0,
+  "x1": 566.0,
+  "y0": 380.0,
+  "y1": 630.0
+ },
+ "band_m": 20.0,
+ "inner_margin_m": 5.0,
+ "grid": {
+  "x0": 296.0,
+  "y0": 360.0,
+  "metres_per_pixel": 0.25,
+  "shape_hw": [
+   1160,
+   1160
+  ],
+  "pixel_to_carla": "x = 296.0 + (u + 0.5) * 0.25, y = 360.0 + (v + 0.5) * 0.25 (u = col, v = row)",
+  "carla_to_isaac": {
+   "M": [
+    [
+     1.00000001,
+     8.7e-08,
+     -2.09e-07
+    ],
+    [
+     8.7e-08,
+     -1.00000001,
+     -2.33e-07
+    ],
+    [
+     2.09e-07,
+     -2.33e-07,
+     1.00000001
+    ]
+   ],
+   "t": [
+    -8e-06,
+    -4e-06,
+    2.5e-05
+   ],
+   "det": -1.000000029
+  },
+  "same_convention_as": "truth/area_C/gt_graph/walkable_classes.png"
+ },
+ "arrays": {
+  "height_m": "z of the chosen walkable surface (the R7 rule), NaN = none or not computed",
+  "normal_z": "its normal's z",
+  "floor_m": "lowest standable surface",
+  "n_surfaces": "upward hits",
+  "roof": "a standable surface rejected as a roof (> 1.0 m above the local level)",
+  "semantic": "class index of the chosen surface (classes list; the stage's semantics:labels:class)",
+  "mask_flat": "flat walkable: chosen surface exists AND slope <= 15 deg",
+  "max_step4_m": "max |dz| to the 4-neighbours that are also flat walkable",
+  "computed": "cells probed (the band ring + the 5 m inner margin)",
+  "outside": "cells outside the frame",
+  "mask_walkable": "flat walkable AND not building/car/static/vegetation/pole",
+  "mask_no_carriageway": "mask_walkable AND not roads"
+ },
+ "rule": {
+  "walkable_surface": "R7 (mapnav_harness.sim.spawn): standable = normal_z >= cos 35 deg and >= 0.6 m free above (both-sides upward ray); the highest standable surface that is not an overhang (>= 2.0 m above another standable one) nor a roof (> 1.0 m above the local level = median floor within ~4 m, 1 m blocks, NO legal mask outside the frame)",
+  "flat": "slope <= 15.0 deg",
+  "edge": "two 8-neighbour flat cells join when |dz| <= 0.2 m",
+  "steps_reported": "|dz| > 0.1 m between consecutive path cells",
+  "walkable_no_objects": "mask_flat AND the chosen surface's class is not one of building, car, static, vegetation, pole (the R7 roof rule has no legal mask outside the frame: large flat roofs would pass it)",
+  "no_carriageway": "walkable_no_objects AND class != roads (roadline cells, e.g. zebra bars, allowed)"
+ },
+ "classes": [
+  "none",
+  "terrain",
+  "building",
+  "unlabelled",
+  "car",
+  "roads",
+  "roadline",
+  "sidewalks",
+  "static",
+  "vegetation",
+  "pole"
+ ],
+ "joins": {
+  "B02-B03": {
+   "nodes_carla": {
+    "B02": [
+     316.039,
+     495.977
+    ],
+    "B03": [
+     321.039,
+     505.195
+    ]
+   },
+   "straight_line_m": 10.487,
+   "sidewalk_level_z": 134.619,
+   "sidewalk_level_rule": "median z of flat sidewalk cells within 6 m of the first node",
+   "geometric_flat": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 5.16,
+    "length_m": 9.25,
+    "steps_over_0.10m": [],
+    "n_steps_over_0.10m": 0,
+    "metres_by_class": {
+     "roads": 2.25,
+     "roadline": 1.25,
+     "unlabelled": 0.5,
+     "sidewalks": 2.75,
+     "terrain": 2.5
+    },
+    "z_min": 134.04,
+    "z_max": 134.506,
+    "dz_from_sidewalk_level_min_max": [
+     -0.579,
+     -0.113
+    ],
+    "metres_below_sidewalk_level_by_0.10m": 9.25,
+    "polyline_carla": [
+     [
+      315.88,
+      495.88
+     ],
+     [
+      315.88,
+      496.88
+     ],
+     [
+      315.88,
+      497.88
+     ],
+     [
+      315.88,
+      498.88
+     ],
+     [
+      315.88,
+      499.88
+     ],
+     [
+      315.88,
+      500.88
+     ],
+     [
+      315.88,
+      501.88
+     ],
+     [
+      315.88,
+      502.88
+     ],
+     [
+      315.88,
+      503.88
+     ],
+     [
+      315.88,
+      504.88
+     ],
+     [
+      315.88,
+      505.12
+     ]
+    ]
+   },
+   "walkable_no_objects": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 5.16,
+    "length_m": 9.25,
+    "steps_over_0.10m": [],
+    "n_steps_over_0.10m": 0,
+    "metres_by_class": {
+     "roads": 2.25,
+     "roadline": 1.25,
+     "unlabelled": 0.5,
+     "sidewalks": 2.75,
+     "terrain": 2.5
+    },
+    "z_min": 134.04,
+    "z_max": 134.506,
+    "dz_from_sidewalk_level_min_max": [
+     -0.579,
+     -0.113
+    ],
+    "metres_below_sidewalk_level_by_0.10m": 9.25,
+    "polyline_carla": [
+     [
+      315.88,
+      495.88
+     ],
+     [
+      315.88,
+      496.88
+     ],
+     [
+      315.88,
+      497.88
+     ],
+     [
+      315.88,
+      498.88
+     ],
+     [
+      315.88,
+      499.88
+     ],
+     [
+      315.88,
+      500.88
+     ],
+     [
+      315.88,
+      501.88
+     ],
+     [
+      315.88,
+      502.88
+     ],
+     [
+      315.88,
+      503.88
+     ],
+     [
+      315.88,
+      504.88
+     ],
+     [
+      315.88,
+      505.12
+     ]
+    ]
+   },
+   "no_carriageway": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 5.16,
+    "length_m": null,
+    "no_path_with_steps_le_0.20m": true,
+    "length_with_steps_up_to_2m": null
+   }
+  },
+  "B06-B07": {
+   "nodes_carla": {
+    "B06": [
+     425.961,
+     629.961
+    ],
+    "B07": [
+     445.023,
+     629.961
+    ]
+   },
+   "straight_line_m": 19.062,
+   "sidewalk_level_z": 122.276,
+   "sidewalk_level_rule": "median z of flat sidewalk cells within 6 m of the first node",
+   "geometric_flat": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 0.19,
+    "length_m": 19.25,
+    "steps_over_0.10m": [
+     {
+      "at_carla": [
+       427.12,
+       630.12
+      ],
+      "dz_m": -0.16,
+      "from": "sidewalks",
+      "to": "sidewalks"
+     }
+    ],
+    "n_steps_over_0.10m": 1,
+    "metres_by_class": {
+     "sidewalks": 1.5,
+     "roads": 9.25,
+     "roadline": 8.5
+    },
+    "z_min": 122.134,
+    "z_max": 122.294,
+    "dz_from_sidewalk_level_min_max": [
+     -0.142,
+     0.018
+    ],
+    "metres_below_sidewalk_level_by_0.10m": 9.75,
+    "polyline_carla": [
+     [
+      425.88,
+      630.12
+     ],
+     [
+      426.88,
+      630.12
+     ],
+     [
+      427.88,
+      630.12
+     ],
+     [
+      428.88,
+      630.12
+     ],
+     [
+      429.88,
+      630.12
+     ],
+     [
+      430.88,
+      630.12
+     ],
+     [
+      431.88,
+      630.12
+     ],
+     [
+      432.88,
+      630.12
+     ],
+     [
+      433.88,
+      630.12
+     ],
+     [
+      434.88,
+      630.12
+     ],
+     [
+      435.88,
+      630.12
+     ],
+     [
+      436.88,
+      630.12
+     ],
+     [
+      437.88,
+      630.12
+     ],
+     [
+      438.88,
+      630.12
+     ],
+     [
+      439.88,
+      630.12
+     ],
+     [
+      440.88,
+      630.12
+     ],
+     [
+      441.88,
+      630.12
+     ],
+     [
+      442.88,
+      630.12
+     ],
+     [
+      443.88,
+      630.12
+     ],
+     [
+      444.88,
+      630.12
+     ],
+     [
+      445.12,
+      630.12
+     ]
+    ]
+   },
+   "walkable_no_objects": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 0.19,
+    "length_m": 19.25,
+    "steps_over_0.10m": [
+     {
+      "at_carla": [
+       427.12,
+       630.12
+      ],
+      "dz_m": -0.16,
+      "from": "sidewalks",
+      "to": "sidewalks"
+     }
+    ],
+    "n_steps_over_0.10m": 1,
+    "metres_by_class": {
+     "sidewalks": 1.5,
+     "roads": 9.25,
+     "roadline": 8.5
+    },
+    "z_min": 122.134,
+    "z_max": 122.294,
+    "dz_from_sidewalk_level_min_max": [
+     -0.142,
+     0.018
+    ],
+    "metres_below_sidewalk_level_by_0.10m": 9.75,
+    "polyline_carla": [
+     [
+      425.88,
+      630.12
+     ],
+     [
+      426.88,
+      630.12
+     ],
+     [
+      427.88,
+      630.12
+     ],
+     [
+      428.88,
+      630.12
+     ],
+     [
+      429.88,
+      630.12
+     ],
+     [
+      430.88,
+      630.12
+     ],
+     [
+      431.88,
+      630.12
+     ],
+     [
+      432.88,
+      630.12
+     ],
+     [
+      433.88,
+      630.12
+     ],
+     [
+      434.88,
+      630.12
+     ],
+     [
+      435.88,
+      630.12
+     ],
+     [
+      436.88,
+      630.12
+     ],
+     [
+      437.88,
+      630.12
+     ],
+     [
+      438.88,
+      630.12
+     ],
+     [
+      439.88,
+      630.12
+     ],
+     [
+      440.88,
+      630.12
+     ],
+     [
+      441.88,
+      630.12
+     ],
+     [
+      442.88,
+      630.12
+     ],
+     [
+      443.88,
+      630.12
+     ],
+     [
+      444.88,
+      630.12
+     ],
+     [
+      445.12,
+      630.12
+     ]
+    ]
+   },
+   "no_carriageway": {
+    "node_to_first_cell_m": 0.19,
+    "last_cell_to_node_m": 0.19,
+    "length_m": null,
+    "no_path_with_steps_le_0.20m": true,
+    "length_with_steps_up_to_2m": null
+   }
+  }
+ },
+ "renders": {
+  "left": {
+   "file": "topdown_left.png",
+   "x0_carla": 296.0,
+   "y0_carla": 360.0,
+   "metres_per_pixel": 0.1,
+   "px": [
+    250,
+    2900
+   ],
+   "mean_rgb": [
+    96.8,
+    95.8,
+    97.6
+   ],
+   "image_axes": "image right = CARLA +x, image down = CARLA +y (same as topdown_rgb.png)"
+  },
+  "right": {
+   "file": "topdown_right.png",
+   "x0_carla": 561.0,
+   "y0_carla": 360.0,
+   "metres_per_pixel": 0.1,
+   "px": [
+    250,
+    2900
+   ],
+   "mean_rgb": [
+    110.0,
+    97.4,
+    74.9
+   ],
+   "image_axes": "image right = CARLA +x, image down = CARLA +y (same as topdown_rgb.png)"
+  },
+  "near": {
+   "file": "topdown_near.png",
+   "x0_carla": 296.0,
+   "y0_carla": 360.0,
+   "metres_per_pixel": 0.1,
+   "px": [
+    2900,
+    250
+   ],
+   "mean_rgb": [
+    98.9,
+    96.7,
+    98.4
+   ],
+   "image_axes": "image right = CARLA +x, image down = CARLA +y (same as topdown_rgb.png)"
+  },
+  "far": {
+   "file": "topdown_far.png",
+   "x0_carla": 296.0,
+   "y0_carla": 625.0,
+   "metres_per_pixel": 0.1,
+   "px": [
+    2900,
+    250
+   ],
+   "mean_rgb": [
+    117.4,
+    103.7,
+    73.1
+   ],
+   "image_axes": "image right = CARLA +x, image down = CARLA +y (same as topdown_rgb.png)"
+  }
+ },
+ "provenance": {
+  "harness": {
+   "version": "0.2.5",
+   "tag": "v0.2.5",
+   "commit": "0e89a07cc1f3d0bd52955e6515d316bffdb8a912",
+   "dirty": false,
+   "root": "/home/user/Documents/work/harness"
+  },
+  "stage": {
+   "root_layer": "/home/user/Documents/work/carla/isaac_transplant_0915/C/isaac/area_C.usda",
+   "stage_sha256": "8fa505984f23f439d69b716315c232ab757637d518e6de0b826913bd8e95bec4",
+   "files": 3053
+  },
+  "probe_script_sha256": "cdb047ef65b83d443499d01baacdc94a566332db160b5830446fa482b31b61b6",
+  "spawn_params": {
+   "normal_min_z": 0.8191520442889918,
+   "clearance_min_m": 0.6,
+   "overhang_min_m": 2.0,
+   "roof_margin_m": 1.0,
+   "level_radius_m": 4.0,
+   "grid_m": 1.0,
+   "base_nominal_m": 0.31,
+   "base_tol_m": 0.1,
+   "tilt_max_deg": 10.0,
+   "surface_match_m": 0.25
+  },
+  "postprocess_script_sha256": "f50e1c685d7c23e54c045bd88e679d995e3af5822937cfa41494d045c3f232d9"
+ },
+ "counts": {
+  "computed": 424000,
+  "outside": 345600,
+  "outside_flat_walkable": 337993,
+  "outside_by_class": {
+   "none": 0,
+   "terrain": 278093,
+   "building": 4320,
+   "unlabelled": 11854,
+   "car": 1499,
+   "roads": 28953,
+   "roadline": 1541,
+   "sidewalks": 11171,
+   "static": 269,
+   "vegetation": 289,
+   "pole": 4
+  },
+  "outside_walkable_no_objects": 331612,
+  "outside_no_carriageway": 302659
+ },
+ "wall_s": 44.9,
+ "joins_v1_note": "superseded by 'joins' (the first run's no-carriageway filter used 'Roads'; the stage's class names are lower case)"
+}

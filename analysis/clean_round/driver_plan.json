@@ -1,0 +1,1271 @@
+{
+ "schema": "clean_round.plan/3",
+ "about": "The clean round's plan: scripts/clean_round.py turns it into the schedule (see scripts/clean_round_README.md). The lead of the repair approves it by its sha256 (dry-run prints it) in the file state_dir/APPROVED, after the report on the status page and within the money limit the owner set (at most $1,200, 17 Dec 2026). An arm is one line: switch it on or off or change its options here, never in the driver. Groups run in the order listed, each in blocks of its own (one trip, every arm of the group, both models), so the money limit cuts the groups listed last. A changed plan is a new plan (new sha256, new state_dir). Paths: ~ and ${CLEAN_ROUND} (each machine sets it to its clean-round folder) keep machine facts out of the repository.",
+ "about_split": "Each cell once (the blocked ways' cells twice), in this order of spending (decided by the lead of the repair, 18 Dec 2026; W8's analysis plan, reports/W8_scores.md section 5): a. the check trips, $60, never analysed (money.other_expected_usd); b. group main, one trip a block, 26 runs: none (withheld), U L0-L4, oracle-pose L0-L4 and the choice block_b on L3 and L4, both models; c. group closures, one mlN02 closure pair a block, 8 runs: M0 and its silent map in W0 and W_c, the position told; each cell twice (the coordinator, 18 Dec 2026: W8's chance to confirm B1 or B2 at the pilot's gain, 54 % with one run, 73 % with two, for 10 pairs): every pair's run 1 (cell id r0), then every pair's run 2 (r1), before group d; d. group start: the other arm of the choice on L3 and L4, 4 runs a block, as far as the money goes; e. group start-L0: K on L0, only if $90 is left when it is reached.",
+ "seed": 20261218,
+ "passes": [
+  "astra",
+  "opus"
+ ],
+ "halves_alone": [
+  "main"
+ ],
+ "about_passes": "Two passes (the coordinator, 18 Dec 2026, with the stage-2 review's five points): the schedule runs Astra's half of every group (main, the blocked ways, K on L3/L4, K on L0, in that order), then Opus's half of the same groups in the same order; a block is one model's half of a trip (13, 4, 2 and 1 runs), its twin the other model's half of the same trip. An Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and a margin of one reservation (K on L0 also only with start_if_left_usd left after everything owed); else it waits (G6), holding every later block's start but never an owed run, and it is cut when money spent alone leaves too little, or at Astra's last day. An Opus half-block runs once its twin has finished (every cell done or lost: a lost cell holds nothing back), within each group the paired blocks first; in halves_alone (main) also when its twin was cut by Astra's last day (such trips count per model only), never when it was cut for the money: then the pair is cut, in every group (the coordinator, 18 Dec 2026); elsewhere such a pair is cut; from the last day the journal's row last_day keeps each cut's kind. The money rule is the driver's Count (its README, 'The money rule'). Every planned contrast compares arms within one model, block-paired within each pass; a comparison between the two models carries a calendar-day caveat, for Astra's runs come days before Opus's. The results file says each cell's pass, twin block and twin state. The pooled rule (the coordinator, 18 Dec 2026, as W8's tables read it): a trip enters the pooled numbers when both its halves have ended, that is, every cell of both is done, void or lost (block state complete or with_losses); a trip with a void or lost cell is left out of the comparisons that need that cell, and that cell is a failure in the missing-as-failures table.",
+ "state_dir": "${CLEAN_ROUND}/run_state",
+ "checkout": "${CLEAN_ROUND}/official/round",
+ "area_manifests": "data/mapladder",
+ "runner": [
+  "./mapnav",
+  "run"
+ ],
+ "run_flags": [
+  "--harness",
+  "mip_nav",
+  "--body",
+  "capsule",
+  "--mode",
+  "full",
+  "--purpose",
+  "comparison"
+ ],
+ "choices": {
+  "block_b": "ask_where"
+ },
+ "about_choices": "block_b: the arm block b holds on L3 and L4 beside the main arms, ask_where (W6's skill) or K (the start told once); the other one runs in group start (d). The check trips decide it before the plan is frozen: if a model never asks, write K here (decided by the lead of the repair).",
+ "trip_sets": {
+  "main": {
+   "episode": "area_ml{area}-{level}-test-{slot}",
+   "trips": [
+    "I13-0006",
+    "I24-0001",
+    "D-0008",
+    "I36-0009",
+    "BUDAPEST1-0001",
+    "T1-0009",
+    "I13-0005",
+    "I24-0008",
+    "D-0009",
+    "I36-0001",
+    "BUDAPEST1-0005",
+    "T1-0007",
+    "I13-0002",
+    "I24-0007",
+    "D-0004",
+    "I36-0008",
+    "BUDAPEST1-0002",
+    "I13-0004",
+    "D-0007",
+    "I36-0007",
+    "I13-0001",
+    "D-0012",
+    "I13-0003",
+    "I36-0011",
+    "BUDAPEST1-0003",
+    "T1-0010",
+    "I24-0012",
+    "I36-0012",
+    "BUDAPEST1-0006",
+    "T1-0008",
+    "I24-0010"
+   ],
+   "order_file": {
+    "file": "analysis/clean_round/trip_order.csv",
+    "column": "trip",
+    "by": "block"
+   },
+   "about": "The final set (the lead of the repair, 21 Dec 2026): the trips the checkout's pinned judgment derives by the trip set's rule (analysis.trip_rule; data/clean_round/judgment.json: final, every trip that passes the rules has its judged free walk of the official pass, whose marker gates.walks_marker_sha256 pins): 31 trips and 22 goals (BUDAPEST1 5, D 5, I13 6, I24 5, I36 6, T1 4), in the order of analysis/clean_round/trip_order.csv (cr_goals.py choose --judgment, seed 20261218). The gate derives the set again from the judgment in the checkout and refuses a list that differs from it, or from that file's order"
+  },
+  "N02-closures": {
+   "episode": "area_ml{area}-{level}-dev-{slot}",
+   "closures": "N02",
+   "with_silent_map": true,
+   "order": "closure_rounds",
+   "trip_ids": [
+    "n69-n89",
+    "n8-n89",
+    "n88-n89",
+    "n52-n89",
+    "n15-n89",
+    "n22-n89",
+    "n67-n89",
+    "n34-n89"
+   ],
+   "about": "mlN02's closure record (data/mapladder/closure_trips_mlN02.json, pinned by its manifest). The cell key is the pair (its start and goal, and its closure): each pair gets its own run of each of its four cells (the way drawn, M0, or left out, its silent map M0-; the world open or blocked), per model, oracle-pose (the position told always), map_reader drawn; a plan in which two pairs share a run is refused unless this set says \"shared_runs\": \"on purpose\". Rounds of one pair per closure. The final pairs (the lead of the repair, 18 Dec 2026): the 8 pairs of the final record on its four closures (e21: three, g203: two, g54_3: two, g146: one), chosen by the gated draw on the final drawn texts; each cell run twice (the arms' repeats); no trip under two closures. trip_ids names them by their record ids, in the record's order"
+  }
+ },
+ "groups": [
+  {
+   "name": "main",
+   "trips": "main",
+   "order": "listed",
+   "about": "b: 26 runs a trip, 13 a half-block (one model's)"
+  },
+  {
+   "name": "closures",
+   "trips": "N02-closures",
+   "order": "listed",
+   "about": "c: 8 runs a pair and run, 4 a half-block; each cell twice (the arms' repeats 2): the rounds of run 1 (r0), then the same rounds again (r1), each run's halves twins of each other"
+  },
+  {
+   "name": "start",
+   "trips": "main",
+   "order": "listed",
+   "about": "d: 4 runs a trip, 2 a half-block; each Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and the margin (about_passes)"
+  },
+  {
+   "name": "start-L0",
+   "trips": "main",
+   "order": "listed",
+   "start_if_left_usd": 90,
+   "about": "e: 2 runs a trip, 1 a half-block; each Astra half-block starts only if the money left after everything owed covers both its halves at the high guess and the margin, the group's first only with $90 left after everything owed (decided by the lead of the repair)"
+  }
+ ],
+ "arms": [
+  {
+   "id": "none",
+   "group": "main",
+   "setting": "U",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_condition": "withheld"
+   },
+   "repeats": 1,
+   "note": "no map: the no-map briefing, no map tool, no map read (W4)"
+  },
+  {
+   "id": "U-L0",
+   "group": "main",
+   "setting": "U",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L1",
+   "group": "main",
+   "setting": "U",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L2",
+   "group": "main",
+   "setting": "U",
+   "level": "L2",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L3",
+   "group": "main",
+   "setting": "U",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "U-L4",
+   "group": "main",
+   "setting": "U",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L0",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L1",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L1",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L2",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L2",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L3",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "pose-L4",
+   "site": "desktop1",
+   "group": "main",
+   "setting": "oracle-pose",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  },
+  {
+   "id": "ask-L3",
+   "site": "desktop1",
+   "group": {
+    "by": "block_b",
+    "ask_where": "main",
+    "K": "start"
+   },
+   "setting": "oracle-ask-where",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn",
+    "ask_where": "1"
+   },
+   "repeats": 1,
+   "note": "W6's skill: the robot may ask a person where it is (its labelled row oracle-ask-where, cr/skills 32bb3220)"
+  },
+  {
+   "id": "ask-L4",
+   "site": "desktop1",
+   "group": {
+    "by": "block_b",
+    "ask_where": "main",
+    "K": "start"
+   },
+   "setting": "oracle-ask-where",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn",
+    "ask_where": "1"
+   },
+   "repeats": 1,
+   "note": "W6's skill: the robot may ask a person where it is (its labelled row oracle-ask-where, cr/skills 32bb3220)"
+  },
+  {
+   "id": "K-L3",
+   "group": {
+    "by": "block_b",
+    "ask_where": "start",
+    "K": "main"
+   },
+   "setting": "K",
+   "level": "L3",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1,
+   "note": "the start told once"
+  },
+  {
+   "id": "K-L4",
+   "group": {
+    "by": "block_b",
+    "ask_where": "start",
+    "K": "main"
+   },
+   "setting": "K",
+   "level": "L4",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1,
+   "note": "the start told once"
+  },
+  {
+   "id": "N02-M0-open",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "world": "open",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-M0-closed",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "L0",
+   "world": "closure",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-silent-open",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "silent",
+   "world": "open",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "N02-silent-closed",
+   "site": "desktop1",
+   "group": "closures",
+   "setting": "oracle-pose",
+   "level": "silent",
+   "world": "closure",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 2
+  },
+  {
+   "id": "K-L0",
+   "group": "start-L0",
+   "setting": "K",
+   "level": "L0",
+   "options": {
+    "cell": "map2world_minimal",
+    "map_reader": "drawn"
+   },
+   "repeats": 1
+  }
+ ],
+ "models": [
+  {
+   "key": "opus",
+   "model": "claude-opus-5-5",
+   "backend": "claude",
+   "effort": "xhigh",
+   "program": "claude"
+  },
+  {
+   "key": "astra",
+   "model": "gpt-6-astra",
+   "backend": "codex",
+   "effort": "xhigh",
+   "program": "codex",
+   "available_until": "2026-12-28",
+   "about": "GPT-6 Astra's access ends on 28 December: its pass runs first (passes); from that day none of its cells starts and its half-blocks not finished are cut; an Opus half whose Astra half was cut by that day runs only in main (halves_alone, counted per model only), elsewhere the pair is cut; a pair whose Astra half was cut for the money is cut in every group"
+  }
+ ],
+ "money": {
+  "limit_usd": 1200,
+  "reserve_per_run_usd": 7.5,
+  "about_reserve": "a run's cost cap is $5 (list price), checked by the run's ledger at each call's start: on the Claude seat a run ends at most one call past $5, on the Codex seat at most three (its usage rows come one response late, two after a row written twice; W6, 18 Dec 2026: in round 1 5 runs passed $5, all on the Codex seat, at $5.02 to $5.08). The largest old single calls, Opus $0.80 at up to 170,000 context tokens and Astra $0.45 at up to 141,110, scaled to the new 231,200 are about $1.09 and $0.74: a run costs at most about $6.09 (Opus) and $7.22 (Astra). A running try is counted at $7.50 (or its cell's high guess, if larger); a run that costs more than its reservation is charged its cost and stops its lane (exit 7)",
+  "price_table": "framework/agent/src/mapnav_agent/seats/models.json",
+  "about_prices": "the repository's one pinned table, read in the checkout: MIP prices its calls by it and the run ledger's $5 cap counts them; a finished run is charged the larger of its report's cost and its tokens at these prices",
+  "old_costs": "clean_round_old_costs.csv",
+  "other_expected_usd": 0,
+  "about_other": "the first paid check trips, at most $30, never analysed, on the practice area only (no trip of the six test areas) (the coordinator of the clean round, 18 Dec 2026; the list: reports/W5/check_trips.csv); new map texts are expected to cost nothing (W7 writes them with our own program); book each with guard or charge; the frozen plan (the lead of the repair, 21 Dec 2026): the check trips' money is read from the check journal named in previous_journals (the 13 check runs of 19 Dec, $10.90, booked there with charge, and the rehearsal's runs through its own plan, whose limit is $30), so other_expected_usd is 0",
+  "previous_journals": [
+   "/path/to/data/clean_round/check_state/journal.jsonl"
+  ],
+  "about_previous_journals": "the round's earlier journals, whose money counts against this limit: the check trips' (run through guard in a state folder of their own; then other_expected_usd is 0) and a plan's before it changed; the gate refuses a journal beside the state folder that is not named here"
+ },
+ "retry": {
+  "technical_max": 2,
+  "technical_wait_s": 300,
+  "busy_wait_s": 60,
+  "busy_max_in_a_row": 30,
+  "idle_wait_s": 30,
+  "about": "class D (the provider's or the simulator's failure, a run its lane lost) is never run again by a lane: its cell is parked with its cause named from its records, and the lane goes on; a second class D within class_d_window_runs runs of the lane, or a cause not named, stops the lane (exit 12); the coordinator writes his line (cause) and rerun-parked runs each parked cell once, a provider's failure with --rerun-of (RUNS.md 4; the coordinator's standing decision of 18 Dec 2026); other technical failures and void runs of this run only: at most 2 more tries (decided by the lead of the repair); a run with a result or the method's own failure never again",
+  "class_d_window_runs": 10
+ },
+ "watch": {
+  "bad_in_a_row": 3,
+  "min_path_m": 0.5,
+  "dark_mean": 2,
+  "dark_std": 3,
+  "pictures_max": 48,
+  "model_reported_backends": [
+   "claude"
+  ],
+  "model_in_session": {
+   "codex": {
+    "provider": "openai"
+   }
+  },
+  "about_model_in_session": "decision 51 (19 Dec 2026): the Codex client names no model in its calls (a run's report shows models.navigator.reported empty), so a run of a backend named here is held to the planned model by the client's own record of the session, the one rollout file under the run's private home (method/mip/run/codex_home/*/sessions/): one file; a turn at least; every turn names the planned model and the planned effort, and so do the turn's collaboration settings, the thread's settings (model, effort, provider, and the thread's own collaboration settings: model and effort) and the session's state (the model, in two places) where they name one (a text that is not empty); the session names this provider; every response whose usage the record holds belongs to a turn it names. Else the run is void (session_model) and its lane stops at once, as for a provider that reported another model. What the record cannot show: the model name in the provider's own replies (the client does not write it down). A plan with a model whose backend neither model_reported_backends nor this key names is refused",
+  "map_reading_must_be_cached": true,
+  "rescore": true,
+  "coordinate_rule": 2,
+  "about_coordinate_rule": "the leak scan's coordinate rule (cr/score: two numbers written as one point, COORD_RULE = 2 in framework/runner/src/mapnav_runner/leak_scan.py): the gate reads it in the checkout; a run whose record was scanned by another rule is void (leak_rule) and stops the lane",
+  "check_python": ".venv/bin/python",
+  "check_timeout_s": 900,
+  "sim_code_must_match": true,
+  "gpu_used_mib_max": 2048,
+  "about_gpu_used_mib_max": "decision 44 (19 Dec 2026): a run on a GPU other work already uses never counts. A run whose report shows more than 2048 MiB in use on its job's GPU when the job started (sim.site.job.gpus; a free card shows 35 to 362 MiB) is void (gpu_in_use) and tried again within its tries; its node, or the node of a busy try the site's start wrapper refused, goes on the list of a lane with nodes, whose later launches leave it out (MAPNAV_SIM_EXCLUDE); a lane with local_gpu reads its own GPU before each start and starts nothing above the limit",
+  "about": "The class of every finished run (a result or the method's own failure), decided before any outcome is read (the coordinator's final rule, 18 Dec 2026): void for a reason of this run only (client text not pinned, manifest not finalized, map reading changed, no session inputs, no record, cannot be scored again): kept and tried again within the same tries; void for a fault that would hit other runs too (every other reason: the framework's integrity_refusal, e.g. a leak-scan hit, channel reads, pictures; its like_key, e.g. another stage, scorer or commit; the plan's trip, setting, repeat, options, model, effort, provider's model (a seat that names none in its calls: its own session record, about_model_in_session), program, map, map text, world, words, simulator code): kept, and the lane stops at once; the score computed again differs: never run again, the lane stops; else it counts, with notes (moved little, dark pictures), which count for bad_in_a_row as void runs and failures do Recorded decision (21 Dec 2026, before the approval; proposed by Claude, decided and run by the release leader): dark_mean 8 -> 2. Of 1,984 pictures of 175 free runs on three machines, 30 are below mean 8 and every one is a true view of the scene (the same on two or three machines); two trips of the plan start with such a view (48 planned runs), so each of their runs would be noted and each lane would stop after three of them. Below mean 2: 2 pictures, of a trip that is not in the plan. A noted run counts as it is; no number of the round reads this value. dark_std stays 3.",
+  "scene_pins": {
+   "BUDAPEST1": {
+    "stage_sha256": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+    "backend": "isaac_capsule"
+   },
+   "D": {
+    "stage_sha256": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+    "backend": "isaac_capsule"
+   },
+   "I13": {
+    "stage_sha256": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+    "backend": "isaac_capsule"
+   },
+   "I24": {
+    "stage_sha256": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+    "backend": "isaac_capsule"
+   },
+   "I36": {
+    "stage_sha256": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+    "backend": "isaac_capsule"
+   },
+   "T1": {
+    "stage_sha256": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+    "backend": "isaac_capsule"
+   },
+   "N02": {
+    "stage_sha256": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+    "backend": "isaac_capsule"
+   }
+  },
+  "about_scene_pins": "the loaded scene each run's like key must name (pairing.like_key: stage_sha256, backend). The six test areas: round 1's, one per area at every site (1,601 runs: desktop1, lab, desktop2 agree), the same on desktop1 on 18 Dec (scripts/clean_round_stages.py: the prepared manifests' stage_identity, the transplants hashed again). N02: the practice building's stage identity since its doors were opened (framework/eval/tests/test_isaac_envs.py, OFFICE_IDENTITY; a test holds this pin to it), which its runs of 19 Dec 2026 loaded on desktop1 and at the lab (until the freeze this pin held the hash from before the doors were opened). The sites' copies are checked with the same script before the round",
+  "looks": {
+   "folder": "${CLEAN_ROUND}/reference_looks",
+   "limits": {
+    "BUDAPEST1": {
+     "mean_abs_diff": 6.0,
+     "largest_abs_diff": 10.0,
+     "largest_share_off": 0.15
+    },
+    "D": {
+     "mean_abs_diff": 13.8,
+     "largest_abs_diff": 31.9,
+     "largest_share_off": 0.59
+    },
+    "I13": {
+     "mean_abs_diff": 7.9,
+     "largest_abs_diff": 10.0,
+     "largest_share_off": 0.15
+    },
+    "I24": {
+     "mean_abs_diff": 7.2,
+     "largest_abs_diff": 12.6,
+     "largest_share_off": 0.15
+    },
+    "I36": {
+     "mean_abs_diff": 6.0,
+     "largest_abs_diff": 10.0,
+     "largest_share_off": 0.15
+    },
+    "N02": {
+     "mean_abs_diff": 6.0,
+     "largest_abs_diff": 10.0,
+     "largest_share_off": 0.15
+    },
+    "T1": {
+     "mean_abs_diff": 20.5,
+     "largest_abs_diff": 28.3,
+     "largest_share_off": 0.43
+    }
+   },
+   "refs": {
+    "BUDAPEST1-0001|W0": {
+     "run": "area_mlBUDAPEST1-L0-test-0001-r0-20261219T150657Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+     "start": "bcc6e819c48bd90147a066f2eb6aeef0d9b914f819e0d32670643f5a6475652c",
+     "pictures": {
+      "front_b000": "72682c02067da7f3a3f9497af04b5b10917555bef3dc95d26dfa848a27b21515",
+      "front_b090": "f3dbe7e27ffc3b0ab85425ccc2ce51e79ce49ce078a81d632e93553e05c9c041",
+      "front_b180": "0e9a689455a218bb244ccaec93961cb9918b1aee9e4f403a581cf080f4b81955",
+      "front_b270": "4eb2622caa6742e78a96b7682f42e926756a113c9a33be38c3f345c6f48f4865"
+     }
+    },
+    "BUDAPEST1-0002|W0": {
+     "run": "area_mlBUDAPEST1-L0-test-0002-r0-20261219T150705Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+     "start": "90def30c5dd59e70ffbe9d20ae9c5f35b7ce1ef1ffc899ac6340d8e4e8803c36",
+     "pictures": {
+      "front_b000": "28bfab0e14a5e6bf6d1e1a0deeb3d12b0347839a035549672304b08e2b6466fa",
+      "front_b090": "64a3d458d46456c2577af5cb5adf2194e08ac1b15502d89200dd97f26f14ed1f",
+      "front_b180": "99389234fcbba9bc2bdf7c764deaa98afe8542d67ec8e2e2627cf1cd997d89ea",
+      "front_b270": "3f7277c4bea7a4661b97d5819c3adaef8635f0bc50115815f210ccea056cd9ab"
+     }
+    },
+    "BUDAPEST1-0003|W0": {
+     "run": "area_mlBUDAPEST1-L0-test-0003-r0-20261219T150856Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+     "start": "7d65cf8f0a9ad2166432d48632ea20bac332db3898243bd602230e69d41dd4aa",
+     "pictures": {
+      "front_b000": "dfee43c56f9b7e9eff009ae5eecca1e58684a3fc45de5da72f6316c3901dbcaf",
+      "front_b090": "c7e8c41de627fb33f3a1a94bcf77f4e8642b7380f775cb983c7e39536d77270d",
+      "front_b180": "84f52c1c9fdccf932e6f7abe153bbcd21f018398ba3f8a56c69d9a2d20c81524",
+      "front_b270": "084724d7580eed3a9f4e8547cae34df8df73312bdb34f08b977f0c99309775ef"
+     }
+    },
+    "BUDAPEST1-0005|W0": {
+     "run": "area_mlBUDAPEST1-L0-test-0005-r0-20261219T151301Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+     "start": "0b5ce2a021bd90fe3569c6b78979293b645a82ce019818b37ab160a01429053f",
+     "pictures": {
+      "front_b000": "cbdef7f1ea770816d2e3c318c59911c6103cd4584750eef38b940a0d901251a6",
+      "front_b090": "c4cbaa882647cf15827dfbaa3b426f33285e0ff55efa1b0ddbe91a58f08bc967",
+      "front_b180": "411c17a3e10b5f662a9bdc22c027c0b73f9de554b9b0f4fa23fa3e1b5217fc3d",
+      "front_b270": "b7e8438e748cce056835900ff821d5b5b9f8c1162e577ffbf244ecd2d2190fd2"
+     }
+    },
+    "BUDAPEST1-0006|W0": {
+     "run": "area_mlBUDAPEST1-L0-test-0006-r0-20261219T151245Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "353ac33d902e1e6e5ba4c6dbeba923f8d0bfd8c1364868cdcf1cb66d329a65ba",
+     "start": "8866ab21bb5393263978c00d935f803b51ce149c62479869e3e17e4d2e4ae8fc",
+     "pictures": {
+      "front_b000": "a6917ecd0d929d23ba2a3666ca45c85274d4c57df7717ae7e0a8dea59d6dff7f",
+      "front_b090": "98b18f263b845c76cde3e14a15d00aba0c15fd1bccbfbe94c5c7d2ec9976e018",
+      "front_b180": "647d098b5028db494c66e958744038b5567795faf0f6aa4878dd85ab8f197ed3",
+      "front_b270": "052880c15226b44d6eaf66a87987c0e0fea80af817dd517a55b2a9397f15f584"
+     }
+    },
+    "D-0004|W0": {
+     "run": "area_mlD-L0-test-0004-r0-20261219T151805Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+     "start": "b621b9dd8faadc1b05bbc2887a3ceb37c5fd521719aa5437e83a38650cfeca6f",
+     "pictures": {
+      "front_b000": "440a1830623dddd6947467b46533ac44c6ab3fad70050fdb5551f104dc53ddef",
+      "front_b090": "85bad1534870c2e61278d02b3978cafaee02e76419ba8436abcdf86094efed7d",
+      "front_b180": "a6b156a89bdbff65159e4dd1ceee2d422822d5f29bb7e7f2f1bbecc81b1ac061",
+      "front_b270": "23d14ed99a01389d9489a1393f53c2c0c2b30bb225d1542c7cc402bb55586c87"
+     }
+    },
+    "D-0007|W0": {
+     "run": "area_mlD-L0-test-0007-r0-20261219T152050Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+     "start": "7d2c37d97280411225eb7ce820d5351455e7e80dc0b1f41ae1884db79f4bd75c",
+     "pictures": {
+      "front_b000": "a3e371a3a9b935c863cfdd02017f12e1ab2e4c1acf2058a899495fe5bc85bc90",
+      "front_b090": "2530eed8d9080d218db256f8a035d5a48fe6570a2e215bbcbf7a721f3176bbe6",
+      "front_b180": "0ef5ba541a117bd3dd9ff88de37e1f33575ee847be57139420ab170cfa919645",
+      "front_b270": "4006a5d3da404dcb50f69c99a5e6ed5e5e73fca1993df8ca2792c453c70137f0"
+     }
+    },
+    "D-0008|W0": {
+     "run": "area_mlD-L0-test-0008-r0-20261219T152104Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+     "start": "be801eddda1e1609699588d44994f84960e10cc1a652d919a787066a30d1d446",
+     "pictures": {
+      "front_b000": "d9eb53531616e6c4d96289e803750f5eb18e7f791d5eaef0bda9c51b66e07215",
+      "front_b090": "f4e15d196e1d20835d02f9a3f7a45b1e675f93989f3be698f5c87c3e34dd7a45",
+      "front_b180": "3178746c1f3987d005d8de60aa343928cc4f432490fd09d9b64476d5f426eafc",
+      "front_b270": "83bb9c67c6a8a369f8afe0c950be97e1f1cedd2ed5c9c1db1af7f5771c601bb7"
+     }
+    },
+    "D-0009|W0": {
+     "run": "area_mlD-L0-test-0009-r0-20261219T152342Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+     "start": "a5c12232fa392b5682d221e958e3d6e12f29b32eef43347863ec0151da234df1",
+     "pictures": {
+      "front_b000": "eac2ddd16e0fa99b57f896bf45daed35177e0e64ccdeeeff0b00e3bed69a5248",
+      "front_b090": "91be06df6337038b58d2e3e64277af43fb477f9822684c5cddc68f935b41fe79",
+      "front_b180": "ed1628253847cc1d42d86984e50d50a96e6b966084d1b3bb017759b751a53304",
+      "front_b270": "87b9d71789cc843c68c2d3eb41eb0a4a0faf3c80184feebf24f250c78d248cbe"
+     }
+    },
+    "D-0012|W0": {
+     "run": "area_mlD-L0-test-0012-r0-20261219T152620Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "1e5d5cbe4be83a4a9d1a0d1abf8952709a0c447a52b87923e28c2e1a03582352",
+     "start": "11e5ea374dfc226ba395de25ea9838b4f73d17fbe32c47ccc782454833b6af48",
+     "pictures": {
+      "front_b000": "cc853c83076e82e0f098ea014700217fe33d3f3b3d65b09abff6865a252ba71e",
+      "front_b090": "ea129fd7b76654e13aa31803aadf729172d4c95ede56979ab9277a8f52fe1591",
+      "front_b180": "f210a48db6e5c46d842f2431bf4d336e6f3fd178c35d9f507378205f5efd8759",
+      "front_b270": "f5ca6f3780efe60ce48e3502aa959d10c698b7ec14566f0c06443dffff490f60"
+     }
+    },
+    "I13-0001|W0": {
+     "run": "area_mlI13-L0-test-0001-r0-20261219T144306Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "d05baaf7b891ea3923baecbf2b5af348b4bce99209fc48bc03f1011c27d78608",
+     "pictures": {
+      "front_b000": "c7b2fd25a56268058a8bdc659516d0c1a112095131e1db4cf76463a370c7a804",
+      "front_b090": "6004587b3c93a7f36ff39d1395f8cb9e6e2cac6d08d96d76cf0a23fa83918b31",
+      "front_b180": "ceca2120b9ff60966de67696a872ef2c9f70cde320747f2345870b7cce906974",
+      "front_b270": "5f672f2db13968d5b038c2513aeceb39c297ea4665ee0d3e547fd15de46f820b"
+     }
+    },
+    "I13-0002|W0": {
+     "run": "area_mlI13-L0-test-0002-r0-20261219T152635Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "47de7a594b3461a2b1988c14e8b4cf608b8d8523d3a1d6e6f65e0a3b61d62838",
+     "pictures": {
+      "front_b000": "ca4c454c0f340966e27b1fae622c636664d756d3f3468afc897f78d7f9ee774b",
+      "front_b090": "97877abf10e614a2d83e1c823f02289557fa074d7d7040df90f7424ba4af6263",
+      "front_b180": "bdfcd68639c157eb3c5ed6bad0a34ed1d7b7b7b874212f347bb541e7fe8f993f",
+      "front_b270": "113f2755e855db3fc9bebbe4da618df57e559ed89d457c1f834b5c4e46ac51dd"
+     }
+    },
+    "I13-0003|W0": {
+     "run": "area_mlI13-L0-test-0003-r0-20261219T152917Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "c3300204c3ee807d9caa0b1fe720249f931bdb3a06fbd1275d2b729149a25af4",
+     "pictures": {
+      "front_b000": "49154a050ae37f5e5117041af61d96c8b17f961357084f053179fb162d29cf65",
+      "front_b090": "d79b497d7902fd9c387274533a262152b8b107488cb79c00433b43b3ec30d1be",
+      "front_b180": "db324f9475146c488ef87a7c41ed3a869ae6dd656cfd56d4bc12a490db8c1d3e",
+      "front_b270": "c879c3891708017547546ef59903bf39a79edde422a34cbd8be4617eb95c48f9"
+     }
+    },
+    "I13-0004|W0": {
+     "run": "area_mlI13-L0-test-0004-r0-20261219T153526Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "5071067020a5b8879e0d1e0db9a23af9c38e597d002ee87dedac3ffa2a089ec6",
+     "pictures": {
+      "front_b000": "4fa4b0aebcad278fb03b4899a98bd4acf0a870b215971f46ea083502bd948e5a",
+      "front_b090": "51230213289574fe7317ff67e30575f6699299cf8da457e8c3556a0e0431cfb6",
+      "front_b180": "35c23761633108c5ea369bbb59b59e0d7ee62914cb756c1db096dd590f854b41",
+      "front_b270": "d46b0af11da8f766b6f5025bce75a4ff219fe7fa28c813bd15d58e367b0a4340"
+     }
+    },
+    "I13-0005|W0": {
+     "run": "area_mlI13-L0-test-0005-r0-20261219T153853Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "fd2e1a70dd2ccbf8dca833c31e0cfc2432d43aa8e6c3a73a40a60cf659894cac",
+     "pictures": {
+      "front_b000": "48614aa6191a3878f6be0342f20f1705bf976094335a5f99bb4388d10ddb5784",
+      "front_b090": "869a065d86fcaf36a09a44767f310b045244e5a5bcc7c5e9d46d4b6fb2c7cd6a",
+      "front_b180": "32eabd586a60cd7ace1b49cc870d12482e6f5d2f8a82bd466ac4a2b358eea79e",
+      "front_b270": "73974f5ae0103aef2358f5c994b95b992859c6eb0bdb2eea14435e50ed6b5e0d"
+     }
+    },
+    "I13-0006|W0": {
+     "run": "area_mlI13-L0-test-0006-r0-20261219T154345Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "724c8d50d2fd91685001f333ed425e3fe9f423fc05346f252da146ac601f8c46",
+     "start": "e4b7399ebd5550155116cce721ac4a3440ae811042c80e42f0787257a3de3ca7",
+     "pictures": {
+      "front_b000": "61da896d5d7808f4e2282bf99494d2100098cb6fe49dea49d61216e41189fd5c",
+      "front_b090": "0cf325d926825e8c09a7a1cbeb0ef989d9a11478ee86b4f55fad1a9d010af170",
+      "front_b180": "a137d0e00652d508f74716abf95e58f97d9978ee536ebe4fd3f7ab702cb31b0e",
+      "front_b270": "1109b78da0fc49083173dc8240b17df844c938e1e340ca515a92024e5536fcd0"
+     }
+    },
+    "I24-0001|W0": {
+     "run": "area_mlI24-L0-test-0001-r0-20261219T145243Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+     "start": "4911e98dff7cda9d59d8a935269bc79b2812ec504f1fac5d4de4d2f6a45472ea",
+     "pictures": {
+      "front_b000": "a95759f1216d909f1cdde0e8a808080c1cf630ce04b39732374df6417c8a1c98",
+      "front_b090": "df54f45e07658a947acbe29bfbf2bb3db7e3bd6962e8da7113710edb7e12b460",
+      "front_b180": "2f04bfd6433a8603f54ffa9736f62b16d2d62276744db464e718d3dd1d0a876f",
+      "front_b270": "0a3ca29e74b571db37606a2a82beee3a24ffa2ef05ca6b0d6940e68d04110402"
+     }
+    },
+    "I24-0007|W0": {
+     "run": "area_mlI24-L0-test-0007-r0-20261219T161026Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+     "start": "dd590c2ed01e7104097666536ec9ef87bba749a3dd8aae2d37fcc366f415a047",
+     "pictures": {
+      "front_b000": "293f5cd27fae0cc2ac95dd33f4d7ee0bdae5f938ecb5ad04c33b86ac38e98dde",
+      "front_b090": "4998a7c05d73b64868db799a98cd1bb82b8e70f76aa9ae880ca5dd5b0e11e52d",
+      "front_b180": "b8a60f216a9cbf292546bd98e13a9ad3407fb0ec16195dea1f68a7c671fd7417",
+      "front_b270": "3e4f37506a224caef676398ce47b42398011dffc31e9816643cbbed4a9700d49"
+     }
+    },
+    "I24-0008|W0": {
+     "run": "area_mlI24-L0-test-0008-r0-20261219T162202Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+     "start": "933cf570cd19e4347be810eddd6c19c711721b4ef2a43a3659bf694b569a144f",
+     "pictures": {
+      "front_b000": "367efc1f1d6b58069e8d1a7768fac5f3ad0fe0179af33275af20f9460d4045e6",
+      "front_b090": "f5b5333f04d0f28b6dfdcc0f06bbdf7e6d2a627c2166d84ebe12fbc8ed0af388",
+      "front_b180": "d03bc73b17e115e3b7685d4adbd832a5b5796606729bc3a9e4b8241d0cf979ce",
+      "front_b270": "13fe4de7e1d1769e2b56c647dd62d78cba243d8ce7f6b523d1a07594dadfb0ef"
+     }
+    },
+    "I24-0010|W0": {
+     "run": "area_mlI24-L0-test-0010-r0-20261219T163312Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+     "start": "a21f907b01c707fc1bab142068acb74acd5424c95c8ab810fc25f558f0efd77b",
+     "pictures": {
+      "front_b000": "3011b6253fc4617f580b1e833db0670bf25b4e886c49f84dc8e5e9dccd9ae4c2",
+      "front_b090": "853471b61090789a407c83109e564d92815de7010652ae5aedb96f365b7fbb7e",
+      "front_b180": "77758ab2f70724518e546e95ed8165e9db303909041121f524f626a987faa4f2",
+      "front_b270": "8fb4c46e412ca5a07c15d326f0e5f5045a1f4440f7323af96a0c7f16af729379"
+     }
+    },
+    "I24-0012|W0": {
+     "run": "area_mlI24-L0-test-0012-r0-20261219T164350Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "5b2c06d2874473cc55228b9c1a0ee93d5a5e1c77eb3ab0b438910b021f1e03cb",
+     "start": "cbd47176f9d774c080ebaa87caf5bcf4c6d1f9984dea2ac079ec0d4d3d2fed75",
+     "pictures": {
+      "front_b000": "2ddcefcae10d0a61e8f4eb251e0dda863fc6cbbd2b6277e82b5f115e1a482d95",
+      "front_b090": "36d223e05237ef3bbf088a8724e42fc62dec20e8cb0e52d903a15489080c8f16",
+      "front_b180": "3aa7a0efa82d898cc15aeda9e315e7ac204bd077afd2c9e4561397151e9727a3",
+      "front_b270": "568566fc4e14fffdacb4f06c1e447d275c6d7cc7b7bbea747a543bd6b464eb76"
+     }
+    },
+    "I36-0001|W0": {
+     "run": "area_mlI36-L0-test-0001-r0-20261219T140542Z",
+     "commit": "e3abdca882196dcef9f32e2e3c026c5245f0d9b0",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "74716eabe8753d9bba53f66ec8b2c3433d2371954570fe038cc45bc33d0233b0",
+     "pictures": {
+      "front_b000": "2d4cbaf10c105009f06bbe86905f43a7485ea31e313611a0a1fff7e9456b01ca",
+      "front_b090": "c61c40a46bdabe859e006c2ad02e277dff623ce137bb88c28b9f7f974280bc6f",
+      "front_b180": "ba25a0b67cd7b882eb7f645605a0197a427b72ef7d5a8619c04bf441e89af8e1",
+      "front_b270": "154abc3581556d6d1a0cda1dfc8407c94e8622df22451a7b54ba66639dec02f5"
+     }
+    },
+    "I36-0007|W0": {
+     "run": "area_mlI36-L0-test-0007-r0-20261219T173104Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "5a18bb5eb161777159965d8300d992d10f1a1e47a12191ec409797df31497446",
+     "pictures": {
+      "front_b000": "c746e27c69d82f125611aec20ed7c06cf40aaa5ffa0c3fd377c3de169c5715e2",
+      "front_b090": "ad43e6509e2c746ea9676a7e9a254f00273c8930321dea0d3c1679415bc479fc",
+      "front_b180": "7a97cfbd51b3ec1ebb06f0aadaeedaaf8c58b1b19318aa0fa624c1efef1ace76",
+      "front_b270": "4474b11d65a349b08704c8ad3b60b243e0423812f4f679989a9786a20a6f9551"
+     }
+    },
+    "I36-0008|W0": {
+     "run": "area_mlI36-L0-test-0008-r0-20261219T173733Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "09db9cb567ae002b397b3d994ea36fa3e871e896baa973a36d5b80d1b489eeb7",
+     "pictures": {
+      "front_b000": "5f34ca293d2aa797b4fcfa12a3b184240a79a71112667d6fa8ab6fd062fe45f7",
+      "front_b090": "1aef8b5cc46cad689f7b5b8fc62e37e6e4ca6be746562b8191ad5799d94debd5",
+      "front_b180": "beeefd04ae1cc9cfabd0915f37eb54f12446d64e09839262c57346c976de001a",
+      "front_b270": "c6dddeacce593099de64e615af29b07d801c3563a4925c3d9420b00e5799fe18"
+     }
+    },
+    "I36-0009|W0": {
+     "run": "area_mlI36-L0-test-0009-r0-20261219T173806Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "ef39752f808ebbd250bb609a9607b428486d86e06f31957250387cd575953d24",
+     "pictures": {
+      "front_b000": "59cef0bf5cc81f0c258c5e5706f98e61e8bd6ea7a566924f38bc04cbafb5b301",
+      "front_b090": "2a47d6a4d492040bca16a0a157d45478cb6a2e20fd7e1544db0d78c618806a9e",
+      "front_b180": "567ad492f60a11486e4c9568247a8241cf5fc57e5c909725cac0f9cbe7f350dc",
+      "front_b270": "8b7138f3dd6f4eb50ddfaa9e3bc381e35d5a60538d3387d0d235744c6af94899"
+     }
+    },
+    "I36-0011|W0": {
+     "run": "area_mlI36-L0-test-0011-r0-20261219T174437Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "c2feee530d20ad98d0668a3c0ed85385a89d09cb3c2a917bc79576d34b5fcc34",
+     "pictures": {
+      "front_b000": "14e42560ff1d89d59c744588a1597d09298fefa07c857e14a7949cacb8a7a467",
+      "front_b090": "af055950842a4f90ec6a051c39a29a6c7f05e1e9aeeddf02cd48e02776c8bf2e",
+      "front_b180": "2414b675488627250cf11192d5cd11d37f787cdd2dc2217792f35f737d05d2d9",
+      "front_b270": "8afce422680b866845d151bec9fa5302ee77b9e101c6640741167e8a1e1d028b"
+     }
+    },
+    "I36-0012|W0": {
+     "run": "area_mlI36-L0-test-0012-r0-20261219T174437Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "c43916ba9962b7219817f86a288a1887fad78fb8f142934ec6df93e7f805cae5",
+     "start": "0ec3ac8a2f38b96ac76f56d0ec329e0e12b6d40bbb0ab3fe30146e574c95709c",
+     "pictures": {
+      "front_b000": "08ea658c3ebd9108f10e024b855a5c02b59c96b4b62b09011ea788ba29351999",
+      "front_b090": "36aa9e9f4f83e2068c0c27d07a2e217336952339db909e95f2e6651562398ec9",
+      "front_b180": "173431a5132e0a375b09eaa5549db234c9d8178a0066fe939a8f4d8b94f5f947",
+      "front_b270": "85cf0c8cb9d0847265f7ba0a3d77ce5aa62665fd8917982f65d3788379f15020"
+     }
+    },
+    "N02-0030|W0": {
+     "run": "area_mlN02-L0-dev-0030-r0-20261219T180520Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "611db0da93d7c537f6060b69dd7f6489bb9030210eaca436b1f36e6cce92c558",
+     "pictures": {
+      "front_b000": "5df6d2273e4dec5e444978b604bc3512bed96be2f494ef7e18a606c84ef6c0f6",
+      "front_b090": "6df8629d77089126e24e45fa4186a3f00a0c9b058f8e6a92b617b0a618e753d1",
+      "front_b180": "1b60f4bada5c4c94b2ca0fca225b974afd4e18a17454a9095126c1d3bc1c0fd3",
+      "front_b270": "5e877d61c00a1812287b422eeffc0a30a7ac1d9d39bd3864605d0d08aa8c3a54"
+     }
+    },
+    "N02-0030|a2029a840443dd8e17511d9a4515adc7316af86334fdebf660a9b5cb35e9c3bb": {
+     "run": "area_mlN02-L0-dev-0030-r0-20261219T180820Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "611db0da93d7c537f6060b69dd7f6489bb9030210eaca436b1f36e6cce92c558",
+     "pictures": {
+      "front_b000": "8d0aa5e3c7b31579a4d78e66e7bdc6bb6ba742ad35c684bfab30dcaa8ebef569",
+      "front_b090": "85329d05351c1c3bc8d1de59d15b10c93b74f01da6ca370c1d99ca328ba1a199",
+      "front_b180": "18b9e44218fb366377c58b209d0735006d315ed73306903ffa54083d73981cc3",
+      "front_b270": "deac8b11175ff008d0f2f9f5de2d57ee288665ba1469f1a5e8f725fbda6364c7"
+     }
+    },
+    "N02-0048|W0": {
+     "run": "area_mlN02-L0-dev-0048-r0-20261219T181146Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "94a61c7e952e6ea0d56e0afc6362ae44fe58e3aefd7e1b99d3aa11e953d35dcc",
+     "pictures": {
+      "front_b000": "1fbd5fab616a5ea0587ca34064020f3d262b10f7fd3051f52a2b35508077dbd0",
+      "front_b090": "771fadc3bf789d9fd9269f9d8144c2a916886bea6af5ece9d477dc963488efd7",
+      "front_b180": "fff0109f02e0a5cebbf2019255d47d8e5aa3da8e03b37badc039ab33370f9989",
+      "front_b270": "71451bbe9db249e569746754a3108020ec2b2406f2eea6ad8a5fc1e1686eb164"
+     }
+    },
+    "N02-0048|fc9434550c7d7923dd99cf30dd425e97bee08dcdfc922bf08c9df9380997b379": {
+     "run": "area_mlN02-L0-dev-0048-r0-20261219T181419Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "94a61c7e952e6ea0d56e0afc6362ae44fe58e3aefd7e1b99d3aa11e953d35dcc",
+     "pictures": {
+      "front_b000": "5bbb0f38549bf1ee7a6d8d7dc6e5f1efabb39a6fcc44943ec4cecf04285fe490",
+      "front_b090": "95a4e5d3e8bcd0c63b3a1b70f98b6545020ee64fa132d8c027777cf0645e44a5",
+      "front_b180": "d043a8ff1512d9ffbf4961d6969b05cebc4f653948e82abe96225f0d932af8f8",
+      "front_b270": "84076cb387364921c8538818ff7da1a0c076cf7088a97721d27f64b610e78c94"
+     }
+    },
+    "N02-0049|1c5436dc8f534a09a5d1f803680b8d69fb2ea37208fc8c3c075f9afffd34d9bd": {
+     "run": "area_mlN02-L0-dev-0049-r0-20261219T181954Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "281dc4b45f8a8049d511a2d644fbf6af1248a61b7a73293b150a507c261ccfb6",
+     "pictures": {
+      "front_b000": "a5ded48b7f9523cfdb97682df841a93e307cd0237e3381bbc2426bdf28171dab",
+      "front_b090": "76178cc2d0b7768804e47454f872bcd9e88327c88dba9bea1f2f76386f53591c",
+      "front_b180": "a9b70cdd941215ebbf06aba83d318cd1635e5ce5acadbf8a59b6f0f9ed16f2ac",
+      "front_b270": "51ae0148cedadf9ec96609b8f86cf3959a0ddd849da4a8a1b9e8d0eb28b27f0d"
+     }
+    },
+    "N02-0049|W0": {
+     "run": "area_mlN02-L0-dev-0049-r0-20261219T181657Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "281dc4b45f8a8049d511a2d644fbf6af1248a61b7a73293b150a507c261ccfb6",
+     "pictures": {
+      "front_b000": "31e17377391d8fbc274c38f71a7fb8fb12eaa7777a3cbe2e3b160c483c831b55",
+      "front_b090": "1c2dc5e5d62f760af0dfc00f38a09b798159a98bb6377e59604fd2558e5b5f92",
+      "front_b180": "175944de11307a4c270c257c004fc8589d372bc3314dda063ed24449eb5d2f74",
+      "front_b270": "036f5c1d84f3d0c7fa1f352a75a4835910340cacb61b287a8fce1ffa4ccd98ec"
+     }
+    },
+    "N02-0051|170bc5823698ed16217b97941a14be523fb1864ccc57d5c781cfc4fe6f3a13a6": {
+     "run": "area_mlN02-L0-dev-0051-r0-20261219T182546Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "b0e6ddd92b9247cf2fe888eac800ca8850bf91999295c5bcead07d8e88ff961d",
+     "pictures": {
+      "front_b000": "5b523cdf13c3122cd7f8d4b7a3e2c3030724b8703fd9c2f9818a1fe846bab62a",
+      "front_b090": "d2c845eb4ff0a00c02e0ff069025b21bda632a83c09ee849122050061f14fa36",
+      "front_b180": "8e082f5adf9cf3caa0feab18e3beb6427dda030ec437bf813bf7237aa18d012c",
+      "front_b270": "f06e71fbeacd94e9ca6366b4a0c5d67d59e2bfe30404ba7bfb708b0c98ff2707"
+     }
+    },
+    "N02-0051|W0": {
+     "run": "area_mlN02-L0-dev-0051-r0-20261219T182242Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "b0e6ddd92b9247cf2fe888eac800ca8850bf91999295c5bcead07d8e88ff961d",
+     "pictures": {
+      "front_b000": "75384133ab57e5bd27cabf08cef02100d2a5ae4daaadece36787970ee7421b85",
+      "front_b090": "2a71568b52a03c482a7a4d3060080ee18b5f12e88875f49487e761700c8a4bfd",
+      "front_b180": "e973ee1b3d01af4549cac7e389e784d0a21a3b46e34502f8de9bf2a008c9822f",
+      "front_b270": "16c2d2440a643eb3340e507bec82c116314d543643385149d53b44f7eb961b47"
+     }
+    },
+    "N02-0052|W0": {
+     "run": "area_mlN02-L0-dev-0052-r0-20261219T182855Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "068b517c5fadc13ae9d739f3451682482db761a96346d09edf277367b9cfa7cf",
+     "pictures": {
+      "front_b000": "9f55a5377005221b168297f617eb86ec9dfdedecc640bbb487f960846cae5bf3",
+      "front_b090": "6e67e67900f8759ae80f2b9e16a4c2c3a22868d7fbcbf6c03ae80b49b9a7839c",
+      "front_b180": "a4c02ff69a6a81ddcf98e2049c29ff37f011363cad6734c339f081620dc9dace",
+      "front_b270": "4bb5d220e4ecc2d1d72a0a0e32d7220deec4b3ae2016fa4d58c30a3834489304"
+     }
+    },
+    "N02-0052|fc9434550c7d7923dd99cf30dd425e97bee08dcdfc922bf08c9df9380997b379": {
+     "run": "area_mlN02-L0-dev-0052-r0-20261219T183129Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "068b517c5fadc13ae9d739f3451682482db761a96346d09edf277367b9cfa7cf",
+     "pictures": {
+      "front_b000": "95616a5b641c3b894146537f4667e4ff6a8b86f3a6bca9d6b41f5ff8e0f4e23f",
+      "front_b090": "f30727d67ef3642a279306a0f26326ef782ba49c24848d30b83fd69c992a92c1",
+      "front_b180": "bd68486d84eb133df40c8e7ebd1458a56f434efe5e8a22815e60baaab5d576c8",
+      "front_b270": "17c6087e10cede52093ca7b8d8e9bd295db6167233a437eb448327973b8c686e"
+     }
+    },
+    "N02-0053|1c5436dc8f534a09a5d1f803680b8d69fb2ea37208fc8c3c075f9afffd34d9bd": {
+     "run": "area_mlN02-L0-dev-0053-r0-20261219T183654Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "a30fd6a118c712a252a8a12d68435fafa277087dcb4499f75ea0b0d0906f4ae0",
+     "pictures": {
+      "front_b000": "79da92c7a830ed5969f080ef7e634eb4e4783b3bb18e4b76663ba736dc1dce58",
+      "front_b090": "a8315059183280d4b252697ef7dfe336d52542de27cfa87e65dc4bfc3e92432d",
+      "front_b180": "18619a68e979721278ede545e4e6d34d7cfd8c330244190318f157cf0173be8e",
+      "front_b270": "a981f8240124f48880eb20d4e697351931e9766246fd128b971f132793f0853f"
+     }
+    },
+    "N02-0053|W0": {
+     "run": "area_mlN02-L0-dev-0053-r0-20261219T183419Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "a30fd6a118c712a252a8a12d68435fafa277087dcb4499f75ea0b0d0906f4ae0",
+     "pictures": {
+      "front_b000": "d3e242d9f070061bee11ba064348234d07aa78410f6a8e7c4b111acba58b9dba",
+      "front_b090": "7c67d1f98986e9dee119576364cf307abb99c8ca8cb2db2c81e5c435521f9ecc",
+      "front_b180": "9702a464e26a7b5ccedc0d62026491eb9e4211ba26b3b8f4d478bf75974ce102",
+      "front_b270": "f7179df1b2f8eb00c0f91452dcda81ae00e2fdc7786235fb6beefc22a183e1fe"
+     }
+    },
+    "N02-0055|170bc5823698ed16217b97941a14be523fb1864ccc57d5c781cfc4fe6f3a13a6": {
+     "run": "area_mlN02-L0-dev-0055-r0-20261219T184230Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "662cc5841adcff10b349fcaa8acfd5c4cf373dfa0e75cb2c7735ba38271cc61a",
+     "pictures": {
+      "front_b000": "01f0bf84da474cc6a4a6ef15116dd4572c3651e93c9d4c5e7a3fa8280ac648ec",
+      "front_b090": "6f13be460153184613af942180599ac24e8c1321541b81455003ad9efdf861fa",
+      "front_b180": "3f9e48d07460974f67a0b32242363eead8e87e69c3e228a528b669a685e7b587",
+      "front_b270": "cfd20a1ad589418ccc9519eec7298bd24e32438c61df195d34ed88fe89101017"
+     }
+    },
+    "N02-0055|W0": {
+     "run": "area_mlN02-L0-dev-0055-r0-20261219T183942Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "662cc5841adcff10b349fcaa8acfd5c4cf373dfa0e75cb2c7735ba38271cc61a",
+     "pictures": {
+      "front_b000": "06a38d0a866204419b3d4765b030f863b64a7a3fb7a0a5d4c188e4038329d961",
+      "front_b090": "1a5c751856a60319f892a6cfc9a3fbaa134e9797b0d862806e4b85ed03ecb832",
+      "front_b180": "cfd7dea5851003d9f65a87c3c5fe808517799c066a4797c79d8320a111a846b2",
+      "front_b270": "2fb003623628bfe1a13dba61d1cc8b786f42acfe1e0e692e5458089e0c9cc6b4"
+     }
+    },
+    "N02-0056|170bc5823698ed16217b97941a14be523fb1864ccc57d5c781cfc4fe6f3a13a6": {
+     "run": "area_mlN02-L0-dev-0056-r0-20261219T184804Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "af0b697b3ebf1c6dc8fd1244139b83b054217eec011c1ab4cfb0bd09cd0e45a4",
+     "pictures": {
+      "front_b000": "71fc92e1e55912d9d1eac380f683f8a7595296583262adabeaaef5f29ee8ae56",
+      "front_b090": "74e24b0137974dff5c2bc00aa3931b3c09fd8ea03416cfbedd9f1c83581cc3cb",
+      "front_b180": "654358fc63ba03a2e2fe2331bd2e0dce06da81f2e3f6124db53a99710f7b2963",
+      "front_b270": "0d0e1858469a855aa0dade3518f69544b9631a4191b77ad28f12a6e6266957a4"
+     }
+    },
+    "N02-0056|W0": {
+     "run": "area_mlN02-L0-dev-0056-r0-20261219T184528Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "b613c3afa5fff536c87df7a908e8b4e54cc39b9d2c6561f7346ee08b5c704f66",
+     "start": "af0b697b3ebf1c6dc8fd1244139b83b054217eec011c1ab4cfb0bd09cd0e45a4",
+     "pictures": {
+      "front_b000": "4f8366fbb703d4e284468876874e6220b98c3cb7cc2950565d31bb208366589d",
+      "front_b090": "1e8e88b600cf0ebd6f0ac80f7f2626d1554c62a1f9cde8dbf81199adb2243e32",
+      "front_b180": "62592122965fff96b31b9561c618da85b81f73c0025fed251d4415728f3c1422",
+      "front_b270": "e4eaabdf4f45cffda732228ff61920e31885848f2a487303e4b5f9aa4ae0e0c9"
+     }
+    },
+    "T1-0007|W0": {
+     "run": "area_mlT1-L0-test-0007-r0-20261219T175642Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+     "start": "2e4a547d77ba108ee5c814e70354248aad0ba3d5e3e006a36496071cfe7e007b",
+     "pictures": {
+      "front_b000": "5d110af00db4c36c24a24f25963bae4160359028259a097da9da88442589ce36",
+      "front_b090": "b20a2808f092b498960cd69f8bf880bfd737663f12a27a3ad6815479352b89ca",
+      "front_b180": "eeebec8587d5474ae1af81ccb88952195d94c039cfbb3a955fb08c4961832f1e",
+      "front_b270": "0501da9a7fcfbd75946243edd494872c9a1b474d636d0dffd7292a8b428cd741"
+     }
+    },
+    "T1-0008|W0": {
+     "run": "area_mlT1-L0-test-0008-r0-20261219T175728Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+     "start": "1dee75f314670aa1a11ab680f140b2f39ae8702205bc7dca608111768a647b90",
+     "pictures": {
+      "front_b000": "353b44cb8c8707e5876e0d28c19f34c3be07ee15caf70d492bc6734fdcefe07c",
+      "front_b090": "45ea194bd3cfc5ce54ec3dea357587faa8c89da52b3d3993918db178f9be7e06",
+      "front_b180": "14fb82ace132558fcc3b17c476743bbb672897a6a5f8480557c3fe586f727479",
+      "front_b270": "edd70c99008b5e1153a4f7622788730033de5657abbf6bbec75013cd4c1d84fb"
+     }
+    },
+    "T1-0009|W0": {
+     "run": "area_mlT1-L0-test-0009-r0-20261219T175933Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+     "start": "ea5dfbf726f4bbf193b992c10ab21d677a82c612d46f4a661f0410dfa959aced",
+     "pictures": {
+      "front_b000": "bb2e798d723ced438e37b3903e691be9092d9b9c31f46585118b545442eb0fda",
+      "front_b090": "15e1aac65d4df4999dc62f74cc537597a21c81552e18477b1103e34f8516868a",
+      "front_b180": "2112af380933739f3a649e6d83f5ad0f5afbd52aa1350645dbba7122dbba00e1",
+      "front_b270": "05365cf143a2080c6554897ea49076404454f2982863dcc726c81c81ab9703c0"
+     }
+    },
+    "T1-0010|W0": {
+     "run": "area_mlT1-L0-test-0010-r0-20261219T180020Z",
+     "commit": "8620d9860d36da9a87ae79331fa6d01c40af1426",
+     "site": "lab_cr",
+     "scene": "0e05bb6fa1425dc1ab7945592c1b82caf553f197db50d1f54fe110a9e6feb201",
+     "start": "134768070cb761904ed006e2df2ca0c5901ba7922f0b737ee499f5c21587c22f",
+     "pictures": {
+      "front_b000": "71f18b91b35753103c6947158a0062e9286d3a2db55e3f377c4c1db3905544c7",
+      "front_b090": "19f3ed69050b1044c9b4692a5e8ec48c0b517eeb0fededa95268a535cc622095",
+      "front_b180": "d786239fa4d41e9c4b2f181c659ef981acb5539ef2290399624fa3263c3810ff",
+      "front_b270": "128aecda2717e4b5810c318c70d3055ed61649e67f101455579d9ca7cdcc5b0b"
+     }
+    }
+   }
+  },
+  "about_looks": "The look check (fw-68, scripts/clean_round_pictures.py): every finished run's first look (the trip's first capture, every camera once at the start, before the model's first call) is compared by numbers with the reference look of its trip and world: (a) the mean over its pictures of their mean absolute difference (of 255), (b) the largest single picture's, (c) the largest single picture's share of pixels off by more than 24. A run with one of them above its limit, or with no usable reference, is void (look) and stops its lane; one whose first look cannot be compared is a note (look_not_comparable); every run's numbers go into its end row. The references: one free stand-in per trip and world on the pinned commit, added by 'pin RUN... --plan' (each picture by its sha256; the pictures in the folder, outside every checkout: a sealed area's are private). The limits: per area, or per trip (AREA-SLOT, before its area's), set at the plan freeze from the noise measured between free stand-ins of different sites ('compare RUNS_FOLDER'); none has a default. The gates refuse the plan until every planned trip and world has its reference and its limits Recorded exception (21 Dec 2026, proposed by Claude, run by the release leader): two references hold one picture that the pin's rule calls black, a true view of the scene at the start, the same on the other machines: BUDAPEST1-0003|W0 front_b180: mean 3.8, spread 4.2 on lab_cr; desktop2_cr 3.7, 4.1; local 3.8, 4.2 | N02-0052|fc9434550c7d front_b180: mean 7.7, spread 15.4 on lab_cr; local 7.6, 15.5. They were pinned by tmp/claude_prep/pin_refs.py, which uses the tool's own pin and answers its black test for these two files alone; a run of these trips is noted black_pictures by the watcher, as designed."
+ },
+ "gates": {
+  "commit": "3e95bf12d1e077151f81dbe636f5b969fc8dd0f7",
+  "approval_files": [
+   "APPROVED"
+  ],
+  "programs": {
+   "claude": {
+    "path": "~/.local/share/claude/versions/2.1.339",
+    "version": "2.1.339",
+    "sha256": "d75a18d2410ad9e4975803acf90135def745fa25a676baf84387265e82254bfe"
+   },
+   "codex": {
+    "path": "~/.codex/packages/standalone/releases/0.172.0-x86_64-unknown-linux-musl/bin/codex",
+    "version": "0.172.0",
+    "sha256": "ad83b94c093f0cdd8176a6bc8005a461bdf23a759863e157d40f562b8a9d664d"
+   }
+  },
+  "disk_free_gb": {
+   "/": 2.5,
+   "/data": 20
+  },
+  "tmpdir_must_not_name": [
+   "map",
+   "nav",
+   "robot",
+   "clean",
+   "round",
+   "stage",
+   "study",
+   "bench",
+   "claude",
+   "codex",
+   "gpt",
+   "opus",
+   "anthropic",
+   "openai",
+   "owner-given",
+   "owner-surname"
+  ],
+  "map_texts": {
+   "N02": {
+    "L0": "6b382fc602176a250af4dd011f89188a1513307ff84974ac7d3bbc9a1dd05114",
+    "L0s7": "0eedf12a6f7dbb211229a074e4231dca142fd356c963e29b7eab68e6c1c88779",
+    "L0s8": "ebb2001cb8e109b390d366baf6e578fbe905730ba668f977e0c7b8300df3ad06",
+    "L0s9": "59be9f92aa2eeec854472b9718de6c5dec2215fcf8be10b3c9ca76f05e878db5",
+    "L0s10": "fe1d89de931552ea5dfcf1021c35527b465fcefc66c559a8b9b4af981e537aa3"
+   },
+   "about": "the map texts the blocked-way rows read, as their owner (W9) names them: {area: {level: the drawn text's topology_sha256}}; the full map (M0, L0) and each closure's silent map (M0-, L0sN). Every drawn cell of a named area must read exactly that text (the gate, and the watcher on the run's planned reading); null: not given yet, the gate refuses; a drawn text that is one of the area's model-made readings (parses) is refused. the final record (the lead of the repair, 18 Dec 2026; rule v5.1, 8 trips on 4 detours): the full map L0 and the silent levels L0s7 (closure e21), L0s8 (g203), L0s9 (g54_3), L0s10 (g146); their drawn texts are the entries ./mapnav area drawn-text wrote from N02's marks of record and the manifest pins (drawn_parses), byte for byte the texts the join gate was decided on"
+  },
+  "walks_marker_sha256": "43e3c0a79cf7c74385871820ab4071565513932786431af932dffab1b99455fe",
+  "about_walks_marker_sha256": "the official walks the checkout's judgment read (the lead of the repair, 19 Dec 2026; plan.md 7.3, decisions 43 and 45): the sha256 of the marker the first walks command wrote beside the tables (walks_marker.json). The gate reads the checkout's judgment (data/clean_round/judgment.json), holds the import record beside it to the sha256 the judgment names, and holds the marker that record names (walks.records.marker_sha256) to this value; null, another value, a missing or changed import record, or a judgment of the rules alone refuse the start. Set at the freeze, from the pass the lead pinned",
+  "static_leak_scan": {
+   "kind": "rendered",
+   "file": "static_scan.json",
+   "sha256": "a2d3ab1a661f44203051044ee14e335da08cb87bf0f1f5d35b9579f61812e639"
+  },
+  "about_static_leak_scan": "the free check before the round (the coordinator, 18 Dec 2026; W8 scans): {kind, file, sha256} of the scan's result {kind, coordinate_rule, commit, hits, and the list its kind makes whole}; exactly one of two kinds, named here, so that no partial scan passes: rendered, the decided input (every cell's rendered start texts, made without a run by W4's renderer, ready 19 December midday; cells: the static_key of every cell), or sources, the named fallback (the pinned sources: every level text by its pinned reading, every request sentence and request form, every K start text; sources: every static_sources key of every cell; the rendered prompts are then scanned run by run by the watcher's leak scan); the gate wants the plan's coordinate rule, the pinned commit, the whole list and 0 hits; null: not done yet (the gate refuses)"
+ },
+ "analysis": {
+  "trip_rule": "The trips draft's 36 are the candidates (slots 1 to 6 on BUDAPEST1 and I13, 7 to 12 on T1, D, I24 and I36; the other 24 slots are the framework's own draw). A trip is in when it is sound: the three rules of docs/CLEAN_ROUND_TRIP_SET.md hold for it on the exact maps (L0 and L1; on the sketches, L2 to L4, a rule that fails is a property of the row and puts no trip out), and a free walk of its true route in the simulator with the repaired body arrives. At most two trips per goal, lowest slots first. A sound goal that no draft trip reaches, or whose draft trips are all unsound, gets one trip of the framework's own draw, its lowest sound slot. T1-0001's goal (a hub goal, DECISIONS O110) stays out. The blocks' order: one trip of every goal first, then the second trips, the areas taking turns (cr_goals.py order, seed 20261218).",
+  "main_tests": {
+   "procedure": "main family, fixed order, 5 %: each step at 5 % with the t test and the sign flip (two-sided, over goals, both models together), stopping at the first that does not read difference; every later step is not tested (gated). Secondary family, Holm over nine, 5 %, secondary claims only: S1 to S7, B1, B2, not gated by the main family.",
+   "order": [
+    "M1 the ladder: position not told, detailed (L0,L1) - sketch (L3,L4)",
+    "F the finding: position told always (oracle-pose) - not told (U), on sketches (L3,L4)",
+    "C the cause probe: the skill arm (may ask once where it is, oracle-ask-where; or told once at the start, K, by the swap rule) - not told (U), on sketches (L3,L4)",
+    "I the interaction: (detailed - sketch) not told - (detailed - sketch) told"
+   ]
+  },
+  "closure_runs_per_cell": 2,
+  "about": "written by the analysis (W8; Gemini's note 25), copied word for word from reports/W8/plan_analysis_fields.json (sha256 4a98183a...; on cr/score b339496b cr_goals.TRIP_RULE and cr_plan.PLAN_MAIN_TESTS): trip_rule, the trip set's rule, and main_tests, the order of the main tests (a fixed sequence), so that the approval of the plan's sha256 covers both; null: not written yet (the gate refuses). No list of cells: every cell of the set's trips runs and is in every number (the trip rule of 18 Dec 2026, docs/CLEAN_ROUND_TRIP_SET.md; the key rule1_l2_told_not_used of the rule before is gone, and the gate refuses a plan that carries it). closure_runs_per_cell (W8, 18 Dec 2026, cr/score 771bb036): the runs of each blocked-way cell as the tables read them (run index 0 and 1, the cell ids' r0 and r1; without the key they read one run and refuse every r1 line), a count of 1 or more that the gate checks against the closure arms' repeats"
+ },
+ "lanes": {
+  "desktop1": {
+   "machine": "${CLEAN_ROUND}/ops/machine_desktop1_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any",
+    "desktop1"
+   ],
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "local_gpu": true,
+   "needs": "Isaac Sim on desktop1's GPU (one simulator at a time: the runner's GPU lock); the profile names the pinned programs (cli, cli_pins), the sealed area store, the Isaac interpreter and method_python = <checkout>/.venv-method; both logins on desktop1; /var/tmp/cw made (mkdir -p). The lane reads desktop1's GPU (nvidia-smi) before each start and starts nothing while other work has more than watch.gpu_used_mib_max in use on it (local_gpu; decision 44)."
+  },
+  "lab": {
+   "machine": "${CLEAN_ROUND}/ops/machine_lab_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "nodes": "lab",
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lane runs on desktop1; its simulator runs on the lab cluster through the profile's sim_site (transport ssh+srun; one lane: one job at a time, one node, 12 CPUs, one GPU: srun --nodes=1 --cpus-per-task=12 --gres=gpu:...:1, gpu_cap max_gpus 1). On the login node nothing runs but srun, squeue, scancel and file transfers: the site's file tests run inside the job's step (remote/shim.py job_checks), the launch's folders are made by rsync (make_folders), the preflight is rsync alone (transfer_preflight). The lab's stage files must have the stage hashes the runs pin (on 10 Dec the lab loaded another T1 stage). A node whose GPU other work uses (the site's start wrapper refused it, or a run's job saw more than watch.gpu_used_mib_max in use) goes on the list lanes/busy_nodes_lab.txt in the state folder, and the lane's later jobs leave it out (nodes; decision 44). Two lanes run at the lab, lab and lab2 (decision 55, 19 Dec 2026): each one job at a time; two jobs at once is what the lab's QOS gives one user, so no other job of ours runs there during the round; both read and write the one list of busy nodes."
+  },
+  "lab2": {
+   "machine": "${CLEAN_ROUND}/ops/machine_lab_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "nodes": "lab",
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lab's second lane (decision 55, 19 Dec 2026): as lane lab in everything (its machine profile, its site, its list of busy nodes); see lane lab's needs."
+  },
+  "desktop2": {
+   "machine": "${CLEAN_ROUND}/ops/machine_desktop2_cr.json",
+   "runs_dir": "${CLEAN_ROUND}/experiments/runs/mip_nav",
+   "serves": [
+    "any"
+   ],
+   "not_areas": [
+    "I24"
+   ],
+   "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "TMPDIR": "/var/tmp/cw"
+   },
+   "needs": "the lane runs on desktop1; its simulator runs on desktop2 through the profile's sim_site, with the same stage files as desktop1. It runs no cell of area I24 (not_areas; decision 42, 19 Dec 2026: desktop2's simulator needs 916 s to be ready on I24, the runner's limit is 750 s): desktop1 and lab run them, and desktop2 starts no later block before one of them has started an I24 block, so the blocks start in order. A spare (decision 55, 19 Dec 2026): it is in the plan and is not started, unless a lab lane is down for hours or Astra's pass would not end by 27 Dec."
+  }
+ },
+ "quiet_time": {
+  "before_midnight_min": 100,
+  "backends": [
+   "claude"
+  ],
+  "about": "no Claude run starts in the last 100 minutes of the lane's local day (its TZ, else the driver's): the Claude program writes a line of its own into a run that crosses local midnight, which makes the run unpinned (7 of round 1's 710); 100 minutes is a run's wall limit, the cap's 90 and the runner's margin of 10 (70 until fw-70 raised the cap, 19 Dec 2026). The lane takes the block's next GPT run instead, or waits"
+ }
+}

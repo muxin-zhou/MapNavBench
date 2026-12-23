@@ -1,0 +1,20 @@
+{
+ "provenance": "laddermap_select/tools/label_rules/grscenes.json (sha256 07161a56, 2026-10-23); kit copy of 2026-10-24: roles.door = opening and roles.window = wall, the G.1 roles of the revised PROMPT.md that exporter 1.3.1+ writes (the source file declares the earlier role occluder for both, which the kit's usd_scene.g1_role refuses)",
+ "convention": "GRScenes-100 scene stages (scenes/<id>_usd/start_result_navigation.usd; the same models inside NavVerse innout stages): metersPerUnit 0.01, Z up; class labels only as legacy SemanticsAPI instances semantic:<inst>:params:semanticType = \"class\" with semanticData = \"<category>/model_<hash>_<n>\" on every model root and its descendants, the schema applied (Isaac Sim's Semantics schema plugin is a Kit extension: the bundled OpenUSD does not list it among the applied schemas, Kit does), plus a bare pair with the category alone on each model's Instance prim; label_stage.py labels the model root and removes every other class label below it (one word per chain); models under /Root/Meshes/<Base|BaseAnimation|Furnitures|Animation>/<category>/; an HDR sky sphere under /Root/__default_setting",
+ "keep_existing": true,
+ "path_rules": [],
+ "attribute_rules": [
+  {"type": "class",
+   "map": {"ground": "ground", "threshold": "ground", "wall": "wall", "column": "wall", "ceiling": null},
+   "prefix_map": {"door_": "door"},
+   "default": "category",
+   "why": "the category word of semanticData; ground and threshold (the floor strip of a doorway) -> ground (open_ground: walkable floor); wall and column -> wall (barrier); door_<uuid> categories -> door; every other category keeps its own word (G.1: an occluder, plant a vegetation); a floor stored as 'other' stays an occluder here (geometry must find it: navverse_indoor REPORT); ceilings are hidden below, not labelled"}
+ ],
+ "hide": ["/__default_setting/HDR_Sphere$", "/Meshes/[^/]+/ceiling$"],
+ "skip": ["/lights$", "^/Root/Looks$", "^/Root/Materials$", "^/Root/PhysicsMaterial$"],
+ "bounds_root": "/Root/Meshes",
+ "roles": {"ground": "open_ground", "wall": "wall", "door": "opening", "window": "wall", "other": "occluder",
+           "person": "occluder", "plant": "vegetation"},
+ "meta": {"hide_why": "the HDR sphere (hundreds of metres across) would bound the stage and cover a top-down camera; ceilings cover every floor seen from above",
+          "units": "metersPerUnit 0.01: the overlay copies it, the tools convert with it"}
+}

@@ -1,0 +1,25 @@
+# map2world_free_depth: a tool that reads depth, attached the same way as any other (map2world_free_tool.yaml). Its row passes
+# $look.views_depth (each view of the last look with its camera's depth file and calibration), so it runs only with the run's type of
+# input rgbd (--option tool_input=rgbd), and mip_nav refuses it with rgb before the run. The model's own pictures stay RGB. On the
+# scripted endpoint, so the example runs with no model; its words are for this example only (a cell for a model needs the owner's yes
+# on its words, rule 9.3).
+
+defaults:
+  - map2world_minimal
+  - override api: fake
+  - _self_
+
+agent:
+  tools:
+    word: free_depth
+    inside:
+      servers:
+        example: {command: [python, mip/tools/map2world/example_outside_tool.py]}
+      observe:
+        - {target: nearest, server: example, tool: nearest, pass: {views: $look.views_depth}}
+prompts:
+  fragments:
+    tool_observe:
+      more_targets: ' target "nearest": how far the nearest thing is at the centre of each view of the last look.'
+api:
+  gateway_script: '[["observe",{"target":"world"}],["observe",{"target":"nearest"}],["step",{"actions":[{"walk":1}]}],["observe",{"target":"nearest"}],["step",{"actions":[{"declare_arrival":"scripted: no model read this"}]}]]'

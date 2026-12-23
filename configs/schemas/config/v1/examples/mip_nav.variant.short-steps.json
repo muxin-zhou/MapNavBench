@@ -1,0 +1,13 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "mip_nav",
+  "variant": "short-steps",
+  "roles": {
+    "navigator": {
+      "effort": "medium"
+    }
+  },
+  "budgets": {
+    "max_step_actions": 6
+  }
+}

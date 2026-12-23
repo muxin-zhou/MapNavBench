@@ -1,0 +1,16 @@
+episode records under <RUNS>: 11
+hm4  area_C-L2-dev-0029  repeat -  h4-old  2026-10-20  declared_arrival False  d_footprint 55.26 m  false_arrival False (derived)  mapnav-episode-2  not pairable: made before the seed and repeat were recorded (schema mapnav-episode-2): diagnostics only
+hm4  area_C-L2-dev-0029  repeat 0  h4-0  2026-10-22  declared_arrival True  d_footprint 0.50 m  false_arrival False (recorded)  mapnav-episode-6  pairable
+hm4  area_C-L2-dev-0029  repeat 0  h4-hit  2026-10-22  declared_arrival True  d_footprint 9.00 m  false_arrival True (recorded)  mapnav-episode-6  not pairable: its leak scan found 1 hit(s) of truth in what the method sent its models (calls/0001/prompt.txt): no comparison takes it
+hm_lg  area_C-L2-dev-0029  repeat -  lg-old  2026-10-20  declared_arrival True  d_footprint 11.56 m  false_arrival True (derived)  mapnav-episode-2  not pairable: made before the seed and repeat were recorded (schema mapnav-episode-2): diagnostics only
+hm_lg  area_C-L2-dev-0029  repeat 0  lg-0  2026-10-22  declared_arrival False  d_footprint 1.00 m  false_arrival False (recorded)  mapnav-episode-6  not pairable: its seed is not recorded (null): diagnostics only
+hm_rd  area_C-L2-dev-0029  repeat -  rd-old  2026-10-20  declared_arrival True  d_footprint 15.97 m  false_arrival True (derived)  mapnav-episode-2  not pairable: made before the seed and repeat were recorded (schema mapnav-episode-2): diagnostics only
+hm_rd  area_C-L2-dev-0029  repeat 0  rd-0  2026-10-22  declared_arrival True  d_footprint 2.00 m  false_arrival False (recorded)  mapnav-episode-6  pairable
+hm_rd  area_C-L2-dev-0029  repeat 1  rd-1  2026-10-22  declared_arrival True  d_footprint 7.50 m  false_arrival True (recorded)  mapnav-episode-6  pairable
+hm_rd  area_C-L2-dev-0029  repeat 2  rd-2  2026-10-22  declared_arrival True  d_footprint -  false_arrival - (recorded)  mapnav-episode-6  pairable
+hm_rd  area_mlI13-L2-test-0001  repeat 0  t-0  2026-10-22  declared_arrival True  d_footprint 0.50 m  false_arrival False (recorded)  mapnav-episode-6  pairable
+hm_rd  area_mlI13-L2-test-0002  repeat 0  t-1  2026-10-22  declared_arrival True  d_footprint 8.00 m  false_arrival True (recorded)  mapnav-episode-6  pairable
+hm4: 3 record(s), 2 declared arrival(s), 1 false arrival(s); false arrivals per declared arrival 1/2 = 0.50 (n = 2 declared arrival(s) of known distance; ./mapnav compare's false arrival is a share of all runs)
+hm_lg: 2 record(s), 1 declared arrival(s), 1 false arrival(s); false arrivals per declared arrival 1/1 = 1.00 (n = 1 declared arrival(s) of known distance; ./mapnav compare's false arrival is a share of all runs)
+hm_rd: 4 record(s), 4 declared arrival(s), 2 false arrival(s); false arrivals per declared arrival 2/3 = 0.67 (n = 3 declared arrival(s) of known distance; ./mapnav compare's false arrival is a share of all runs)
+hm_rd (test areas): 2 record(s), 2 declared arrival(s), 1 false arrival(s); false arrivals per declared arrival 1/2 = 0.50 (n = 2 declared arrival(s) of known distance; ./mapnav compare's false arrival is a share of all runs)

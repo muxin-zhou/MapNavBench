@@ -1,0 +1,52 @@
+{
+ "schema_version": "wg-class-bounds-2",
+ "area": "area_C",
+ "basis": "reference route length (m): shortest legal path from the start to the success region (legal ground within the success radius) of the goal member nearest along the legal path; success radius 3.0 m",
+ "method": "tertiles of 1000 draws: start uniform over the legal walkable area, goal uniform over 14 goals (gt_graph destination) (eval/episodes.py)",
+ "goals": [
+  "D00",
+  "D01",
+  "D02",
+  "D03",
+  "D05",
+  "D06",
+  "D07",
+  "D08",
+  "D09",
+  "D10",
+  "D11",
+  "D12",
+  "D13",
+  "D14"
+ ],
+ "success_radius_m": 3.0,
+ "n_sample": 1000,
+ "n_reachable": 1000,
+ "seed": 20261013,
+ "seed_stream": "SeedSequence(seed).spawn(2)[1]",
+ "bounds_m": [
+  76.7,
+  176.4
+ ],
+ "classes": [
+  "short",
+  "medium",
+  "long"
+ ],
+ "rule": "short: L < b1; medium: b1 <= L < b2; long: L >= b2",
+ "sample_distribution_m": {
+  "min": 0.0,
+  "p10": 15.0,
+  "p25": 48.6,
+  "median": 132.0,
+  "p75": 198.4,
+  "p90": 241.6,
+  "max": 371.4
+ },
+ "inputs": {
+  "gt_graph.json": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2",
+  "walkable_classes.png": "2d9b44f64153f8f3eac09b7324c0c5964806c4574b116f7e4b272dade0825ef7"
+ },
+ "sha256": "d053cef2a0e206f280d007ee15f8a5489a30aae02fa4530c35ba21d249ad7f84",
+ "created": "2026-10-13T22:20:10+04:00"
+}

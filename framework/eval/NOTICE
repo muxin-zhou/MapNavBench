@@ -1,0 +1,45 @@
+mapnav-eval
+Copyright 2026 the MapNavBench authors
+
+This package includes software derived from NavVerse (NavVerse-Benchmark), licensed under the Apache License,
+Version 2.0 (licenses/NavVerse-Apache-2.0.txt):
+
+  src/mapnav_eval/sim/followers/navverse.py
+    derived from navverse/path_following.py of NavVerse at commit 8b89bfe
+    (file sha256 0330c8b0d5619ad5...): WaypointFollower and KinematicPIDPoseFollower.
+    Modified 2026-10-18: no torch, no scipy; no prints (an event field instead); two-column waypoints get NavVerse's
+    "no yaw" sentinel; device and verbose arguments dropped. Modified 2026-10-20: the unused helper set_yaw_to_forward
+    dropped. The control law is unchanged (golden replay against the original in
+    tests/test_followers_navverse_port.py).
+
+Constants of the navverse_waypoint follower profile are taken from NavVerse's navverse/sim.py (the default robot
+profile) and its WaypointFollower defaults, as listed with their sources by
+`mapnav_eval.sim.followers.list_followers()` (`./mapnav followers`).
+
+src/mapnav_eval/scenes/navverse_export.py contains no NavVerse code: it imports NavVerse's scene loading
+(navverse/vln_env_wrapper.py, navverse/robots/base_env_cfg.py, navverse/config.py) from a NavVerse checkout at run
+time and calls it unchanged. NavVerse's scene data is not part of this package.
+
+This package includes software derived from Nav2 (https://github.com/ros-navigation/navigation2, branch jazzy at
+commit 58e4019e):
+
+  src/mapnav_eval/sim/followers/nav2_rpp.py
+    derived, under the Apache License, Version 2.0 (licenses/Nav2-Apache-2.0.txt), from
+      nav2_regulated_pure_pursuit_controller/src/regulated_pure_pursuit_controller.cpp
+        (Copyright (c) 2020 Shrijit Singh; Copyright (c) 2020 Samsung Research America),
+      nav2_regulated_pure_pursuit_controller/src/path_handler.cpp, src/parameter_handler.cpp and
+        include/nav2_regulated_pure_pursuit_controller/regulation_functions.hpp
+        (Copyright (c) 2022 Samsung Research America),
+      nav2_util/include/nav2_util/geometry_utils.hpp (Copyright (c) 2019 Intel Corporation);
+    and, under the BSD 3-Clause License (licenses/Nav2-simple_goal_checker-BSD-3-Clause.txt), from
+      nav2_controller/plugins/simple_goal_checker.cpp (Copyright (c) 2017, Locus Robotics).
+    Modified 2026-10-18: Python, no ROS (planar poses in one frame); cost regulation, collision detection, reversing
+    and cancel deceleration not ported; the controller server's loop reduced to one control period. The ported
+    functions are unchanged (golden replay against the original C++ in tests/test_followers_nav2_rpp_port.py).
+
+Constants of the nav2_rpp follower profile are Nav2's defaults except where
+`mapnav_eval.sim.followers.list_followers()` (`./mapnav followers`) lists another source for them.
+
+tests/data/followers/nav2_rpp_reference/stub/tf2/utils.h (a test stand-in, not part of the package) repeats the yaw
+arithmetic of geometry2's tf2/impl/utils.hpp (Copyright 2014 Open Source Robotics Foundation, Inc., Apache License
+2.0).

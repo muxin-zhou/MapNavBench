@@ -1,0 +1,25 @@
+{
+    "Plugins": [
+        {
+            "Info": {
+                "SdfMetadata": {
+                    "hide_in_stage_window": {
+                        "type": "bool",
+                        "appliesTo": "prims",
+                        "default": 0
+                    },
+                    "no_delete": {
+                        "type": "bool",
+                        "appliesTo": "prims",
+                        "default": 0
+                    }
+                }
+            },
+            "Name": "mapnav_test_kit_editor_flags",
+            "Type": "resource",
+            "Root": ".",
+            "ResourcePath": ".",
+            "LibraryPath": ""
+        }
+    ]
+}

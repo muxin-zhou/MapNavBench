@@ -1,0 +1,24 @@
+# Briefing: map2world, setting K: the map marks the start, and the briefing says it in words. The ??? are the run's: the trip gives them.
+start_fx: ???  # percent of the map's width
+start_fy: ???  # percent of the map's height
+start_h: ???   # whole degrees clockwise from the map's up direction
+first_message: ${prompts.fragments.first_message}
+system: |
+  ${prompts.fragments.head}
+  ${prompts.fragments.observe_line}${prompts.fragments.observe_map}
+  ${prompts.fragments.step_line}
+
+  ${prompts.fragments.task}
+
+  "{instruction}"
+
+  Your map marks your start: the blue arrow is where you stand and points the way you face (you start ${prompts.start_fx}% of the way across the map from its left edge and ${prompts.start_fy}% of the way down from its top edge, facing ${prompts.start_h} degrees clockwise from the map's up direction).
+
+  Rules:
+  ${prompts.fragments.rule_alternate}
+  ${prompts.fragments.rule_arrival}
+  ${prompts.fragments.rule_turn_in_place}
+  ${prompts.fragments.rule_autonomous}
+tools:
+  observe: ${prompts.fragments.tool_observe}
+  step: ${prompts.fragments.tool_step}

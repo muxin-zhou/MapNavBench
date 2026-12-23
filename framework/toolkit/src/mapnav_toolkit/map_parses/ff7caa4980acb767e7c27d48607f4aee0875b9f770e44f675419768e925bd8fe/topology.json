@@ -1,0 +1,1303 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Computer-drawn plan (top-down) map of a roundabout area. The subtitle says it is drawn to scale with north at the top. Grey-blue areas are roads, with white lane lines, arrows and markings. Grey-blue hatched strips are car parking bays. Pale green is grass/lawn, including the planted roundabout island. Dark green circles are tree canopies, drawn over everything else. Dark grey shapes are buildings, beige is open paved ground, tan/orange fill is sidewalk/kerb, and thin orange lines are fences/walls. White stripes mark zebra crossings, and small white signs on posts mark advertising panels. Walkable ways are drawn in red: a solid line is a walkway along a sidewalk, a dashed line is a way over a crossing, and a dotted line is a path across open ground or lawn.",
+  "scale_bar": {
+   "present": true,
+   "text": "Scale 0 10 20 30 40 m",
+   "units": "m",
+   "meters_per_image_width": 285
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "solid red line: Walkway along a sidewalk",
+   "dashed red line: Way over a crossing",
+   "red dotted line: Path across open ground or lawn (dotted)",
+   "tan/orange fill: Sidewalk / kerb",
+   "beige fill: Open paved ground",
+   "grey-blue fill: Road",
+   "white striped block: Zebra crossing",
+   "pale green fill: Grass / lawn",
+   "grey-blue hatched fill: Car parking bays",
+   "green circle: Tree canopy",
+   "dark grey fill: Building",
+   "thin orange line: Fence / wall",
+   "white sign on a post: Advertising panel",
+   "pale green fill in the roundabout centre: Roundabout island (planted)",
+   "grey arrowhead: Road continues beyond the map edge",
+   "red arrowhead: Walkway continues beyond the map edge"
+  ],
+  "frame_semantics": "The map sits inside a black frame. Red arrowheads just outside the frame mark walkways that continue beyond the map. Two are on the left edge near the top: the upper one is the solid sidewalk walkway between the main road and the Long car park, and the lower one is the dotted path on the south-west side of the main road. One is on the right edge near the bottom: the solid walkway on the north-east side of the main road. One is on the bottom edge near the right corner: the dotted path on the south-west side of the main road. Grey arrowheads mark roads that continue: one on the left edge near the top-left corner and three on the right edge. Other features (the Large lawn, the paved Square, the buildings) are simply cut by the frame with no mark, so the map does not show whether they continue.",
+  "floors": [],
+  "distortion_warnings": [
+   "Advertising-panel icons, zebra stripes and the arrowheads at the frame are symbols; their drawn size is not their real size.",
+   "Tree canopies are drawn on top of paths, kerbs and road edges and hide short parts of the red lines. This happens mostly on the two islands next to the Roundabout and along the dotted path south-east of it.",
+   "The red lines are thin centre lines. Dotted paths are drawn as straight lines across open paved or kerb areas, so they do not show the walkable width.",
+   "Labels ('Long car park', 'Roundabout', 'Advertising panels', 'Compact car park', 'Large lawn', 'Small lawn', 'Square', 'Large building') are printed over the drawing and cover parts of it.",
+   "The Square, the Large lawn, the main road and the roads on the right are cut by the frame; only the part inside the frame is shown."
+  ],
+  "other": "Lengths: measured along the red lines using the scale bar. The 40 m bar spans about 14% of the image width, so the full image width is about 285 m and the framed area is about 250 m square. There are no written distances or walking times.\nDoors: none are drawn on any building, so building place nodes stand on the path facing the building.\nTwo parts: the graph has a separate part. The 'Square' is the beige paved ground south-west of the Large building and of the row of buildings along the main road. No drawn walkway reaches it inside the frame: the buildings, and two short orange fence/wall lines across the gaps between them, close it off from the main-road side. Its node therefore stands alone; its paving runs to the left and bottom frame with no arrow.\nLawns: no paths are drawn onto the Large lawn or the Small lawn. Each is joined to the network only by an uncertain, undrawn link across the neighbouring car park (bays and aisle).\nAdvertising panels: the 'Advertising panels' label stands near two panel icons. One is on the beige triangular island north-west of the Roundabout, the other on the beige island east of it.\nRoad crossings: the only drawn ways over roads are four. (1) A dashed crossing over the main road at the Roundabout's west side. (2) A dashed crossing over the main road at its south-east side. (3) A zebra crossing over the Roundabout's north-east arm, between the two islands. (4) A zebra crossing over the main road south-east of the Compact car park. No crossing of the main road is drawn between the left edge and the Roundabout.\nHard to read: on the island east of the Roundabout and on the paved strip south-east of it, the red lines run close together and partly under tree canopies, so their exact course is hard to read. The short link from the island's inner junction to its south-west corner is marked uncertain."
+ },
+ "nodes": [
+  {
+   "id": "x_w_walk",
+   "label": "Walkway continues west (left edge, upper red arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0608,
+   "fy": 0.147,
+   "names": [],
+   "description": "Red arrowhead at the left frame. The solid red walkway on the sidewalk between the main road and the Long car park leaves the map here.",
+   "visible_landmarks": [
+    "Long car park (north-west end with its turning loop)",
+    "small planted circle in the car-park turning loop",
+    "main road",
+    "grey road arrow just above on the left edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_nw_bend",
+   "label": "Walkway bend below the car-park turning loop",
+   "kind": "waypoint",
+   "fx": 0.1048,
+   "fy": 0.178,
+   "names": [],
+   "description": "The solid walkway curves around the south side of the Long car park's turning loop, then straightens to run south-east along the car park.",
+   "visible_landmarks": [
+    "small planted circle in the turning loop",
+    "Long car park parking bays",
+    "main road",
+    "trees at the top-left corner"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_nw",
+   "label": "Long car park (north-west part)",
+   "kind": "place",
+   "fx": 0.1859,
+   "fy": 0.2435,
+   "names": [
+    "Long car park"
+   ],
+   "description": "On the solid sidewalk walkway along the south-west edge of the Long car park's parking bays; the main road is on the other side.",
+   "visible_landmarks": [
+    "Long car park parking bays and aisle",
+    "main road",
+    "trees of the Large lawn beyond the car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_jog1",
+   "label": "Small step in the walkway at a kerb triangle",
+   "kind": "waypoint",
+   "fx": 0.2744,
+   "fy": 0.32,
+   "names": [],
+   "description": "The solid walkway makes a small step around a small tan kerb triangle beside the car-park bays. A second small kerb triangle lies across the main road; no crossing is drawn between them.",
+   "visible_landmarks": [
+    "small tan kerb triangles",
+    "Long car park parking bays",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_se",
+   "label": "Long car park (south-east part)",
+   "kind": "place",
+   "fx": 0.307,
+   "fy": 0.341,
+   "names": [
+    "Long car park"
+   ],
+   "description": "On the solid walkway beside the south-east part of the Long car park's bays.",
+   "visible_landmarks": [
+    "Long car park parking bays",
+    "main road",
+    "trees at the edge of the Large lawn",
+    "Large building across the main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_jog2",
+   "label": "Walkway step at the south-east end of the car-park bays",
+   "kind": "waypoint",
+   "fx": 0.338,
+   "fy": 0.3605,
+   "names": [],
+   "description": "Small step in the solid walkway where the Long car park's south-west row of bays ends.",
+   "visible_landmarks": [
+    "end of the Long car park bays",
+    "main road",
+    "road from the car park towards the Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j1",
+   "label": "North-west tip of the triangular island",
+   "kind": "junction",
+   "fx": 0.3746,
+   "fy": 0.3825,
+   "names": [],
+   "description": "The solid sidewalk walkway ends at the north-west tip of the beige triangular island between the main road and the road from the Long car park. Two dotted paths start here: one runs east along the island's north side, the other south-east along its south-west side.",
+   "visible_landmarks": [
+    "triangular island with trees and an advertising panel",
+    "main road",
+    "road along the Large lawn",
+    "Large lawn trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "panel_nw",
+   "label": "Advertising panel, north-west island",
+   "kind": "place",
+   "fx": 0.4806,
+   "fy": 0.415,
+   "names": [
+    "Advertising panels"
+   ],
+   "description": "On the dotted path along the north side of the triangular island north-west of the Roundabout, at the foot of an advertising-panel icon.",
+   "visible_landmarks": [
+    "advertising panel",
+    "trees on the island",
+    "zebra crossing to the east",
+    "Roundabout",
+    "Large lawn trees across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j3",
+   "label": "West end of the zebra crossing north-east of the Roundabout",
+   "kind": "junction",
+   "fx": 0.5324,
+   "fy": 0.431,
+   "names": [],
+   "description": "East tip of the triangular island. Two dotted paths from the island meet the zebra crossing, which leads south-east over the Roundabout's north-east arm.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "advertising panel on the island",
+    "trees",
+    "Large lawn trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j2",
+   "label": "South tip of the triangular island",
+   "kind": "junction",
+   "fx": 0.4552,
+   "fy": 0.4525,
+   "names": [],
+   "description": "South tip of the triangular island north-west of the Roundabout. Dotted paths from the island's other two tips meet here, and a dashed crossing leads south-west over the main road where it enters the Roundabout.",
+   "visible_landmarks": [
+    "Roundabout and its planted island",
+    "dashed crossing",
+    "trees on the island",
+    "buildings across the main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e1",
+   "label": "East end of the zebra crossing north-east of the Roundabout",
+   "kind": "junction",
+   "fx": 0.5566,
+   "fy": 0.4515,
+   "names": [],
+   "description": "North tip of the beige island east of the Roundabout, where the zebra crossing lands. A dotted path runs south across the island.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "Advertising panels label",
+    "trees on the island",
+    "Large lawn trees across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "panel_e",
+   "label": "Advertising panel, east island",
+   "kind": "place",
+   "fx": 0.5707,
+   "fy": 0.481,
+   "names": [
+    "Advertising panels"
+   ],
+   "description": "On the dotted path across the island east of the Roundabout, beside an advertising-panel icon. The 'Advertising panels' label is printed just to the north-east.",
+   "visible_landmarks": [
+    "advertising panel",
+    "trees on the island",
+    "Roundabout",
+    "Advertising panels label"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e2",
+   "label": "Path junction on the east island",
+   "kind": "junction",
+   "fx": 0.5752,
+   "fy": 0.4925,
+   "names": [],
+   "description": "Red paths meet on the island east of the Roundabout, just west of the advertising panel. One continues south-south-east to the island's tip; one leads south-west to the island's corner at the crossing over the main road.",
+   "visible_landmarks": [
+    "advertising panel",
+    "large tree on the island",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e3",
+   "label": "South-west corner of the east island",
+   "kind": "junction",
+   "fx": 0.5493,
+   "fy": 0.519,
+   "names": [],
+   "description": "South-west corner of the island east of the Roundabout, beside the roundabout ring. A dashed crossing leads south-west over the main road where it leaves the Roundabout, and a dotted path runs south-east along the island's edge.",
+   "visible_landmarks": [
+    "Roundabout and its planted island",
+    "dashed crossing",
+    "large tree on the island",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e_tip",
+   "label": "South tip of the east island",
+   "kind": "junction",
+   "fx": 0.6293,
+   "fy": 0.5855,
+   "names": [],
+   "description": "Narrow south tip of the island east of the Roundabout. Two dotted paths from the island meet here, and the solid sidewalk walkway along the north-east side of the main road starts.",
+   "visible_landmarks": [
+    "Compact car park",
+    "main road",
+    "Small lawn",
+    "trees on the island"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp",
+   "label": "Compact car park",
+   "kind": "place",
+   "fx": 0.6648,
+   "fy": 0.613,
+   "names": [
+    "Compact car park"
+   ],
+   "description": "On the solid walkway along the south-west edge of the Compact car park's bays; the main road is on the other side.",
+   "visible_landmarks": [
+    "Compact car park parking bays",
+    "Small lawn with trees",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_ccp_end",
+   "label": "Walkway step at the end of the Compact car park bays",
+   "kind": "waypoint",
+   "fx": 0.6997,
+   "fy": 0.639,
+   "names": [],
+   "description": "Small step in the solid walkway where the Compact car park's bays end, just before the zebra crossing.",
+   "visible_landmarks": [
+    "end of the Compact car park bays",
+    "zebra crossing",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "z_ne",
+   "label": "North-east end of the zebra crossing over the main road",
+   "kind": "junction",
+   "fx": 0.7256,
+   "fy": 0.65,
+   "names": [],
+   "description": "On the solid walkway along the north-east side of the main road, where the zebra crossing leaves south-west across the main road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Compact car park",
+    "main road",
+    "planted islands with trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_e_mid",
+   "label": "Walkway beside the main road, middle of the long stretch",
+   "kind": "waypoint",
+   "fx": 0.8214,
+   "fy": 0.7225,
+   "names": [],
+   "description": "Middle of the long straight solid walkway on the kerb strip between the main road (south-west) and the road area with planted islands (north-east).",
+   "visible_landmarks": [
+    "main road",
+    "planted islands with trees",
+    "buildings across the main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_se1",
+   "label": "Walkway bend near the right edge",
+   "kind": "waypoint",
+   "fx": 0.9183,
+   "fy": 0.796,
+   "names": [],
+   "description": "The solid walkway turns more steeply south near the right edge.",
+   "visible_landmarks": [
+    "main road",
+    "roads continuing beyond the right edge",
+    "planted island with trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_se2",
+   "label": "Second walkway bend near the right edge",
+   "kind": "waypoint",
+   "fx": 0.9228,
+   "fy": 0.81,
+   "names": [],
+   "description": "The solid walkway bends again and heads east-south-east to the frame.",
+   "visible_landmarks": [
+    "main road",
+    "red walkway arrow at the right edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "x_e_walk",
+   "label": "Walkway continues east (right edge, red arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.9392,
+   "fy": 0.8205,
+   "names": [],
+   "description": "Red arrowhead at the right frame. The solid walkway along the north-east side of the main road continues beyond the map edge.",
+   "visible_landmarks": [
+    "main road",
+    "grey road arrows on the right edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "z_sw",
+   "label": "South-west end of the zebra crossing over the main road",
+   "kind": "junction",
+   "fx": 0.7014,
+   "fy": 0.6785,
+   "names": [],
+   "description": "On the paved strip south-west of the main road, where the zebra crossing lands. Two dotted paths from the Roundabout arrive from the north-west, and one dotted path continues south-east.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "small tree",
+    "main road",
+    "row of buildings to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_tree_se",
+   "label": "Dotted path at a tree on the sidewalk strip",
+   "kind": "waypoint",
+   "fx": 0.7803,
+   "fy": 0.7465,
+   "names": [],
+   "description": "The dotted path along the south-west side of the main road passes a tree drawn on the tan sidewalk strip.",
+   "visible_landmarks": [
+    "tree",
+    "main road",
+    "row of buildings to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "x_s_dotted",
+   "label": "Path continues south (bottom edge, red arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.9031,
+   "fy": 0.853,
+   "names": [],
+   "description": "Red arrowhead at the bottom frame near the right corner. The dotted path along the south-west side of the main road continues beyond the map edge.",
+   "visible_landmarks": [
+    "main road",
+    "buildings at the bottom right",
+    "tan sidewalk strip"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s3",
+   "label": "Corner of the building south of the Roundabout",
+   "kind": "waypoint",
+   "fx": 0.538,
+   "fy": 0.576,
+   "names": [],
+   "description": "The dotted path from the Roundabout bends at the north-east corner of the building south of the Roundabout and heads south-east along the main road.",
+   "visible_landmarks": [
+    "building corner",
+    "main road",
+    "Roundabout",
+    "tan sidewalk strip"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s2",
+   "label": "South end of the crossing at the Roundabout's south-east",
+   "kind": "junction",
+   "fx": 0.5239,
+   "fy": 0.55,
+   "names": [],
+   "description": "On paved ground south of the Roundabout, where the dashed crossing from the east island lands. Dotted paths lead west to the sidewalk walkway and south-east along the main road.",
+   "visible_landmarks": [
+    "Roundabout",
+    "dashed crossing",
+    "main road",
+    "building to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s1",
+   "label": "End of the walkway south of the Roundabout",
+   "kind": "junction",
+   "fx": 0.4845,
+   "fy": 0.5605,
+   "names": [],
+   "description": "The solid sidewalk walkway around the south-west side of the Roundabout ends here, just north of a building. Dotted paths lead east to the crossing and south-east along the main road.",
+   "visible_landmarks": [
+    "Roundabout",
+    "building just to the south",
+    "dashed crossing"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_sw2",
+   "label": "Walkway bend south of the Roundabout",
+   "kind": "waypoint",
+   "fx": 0.462,
+   "fy": 0.5525,
+   "names": [],
+   "description": "Small bend in the solid sidewalk walkway around the south-west side of the Roundabout.",
+   "visible_landmarks": [
+    "Roundabout and its planted island",
+    "buildings to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_sw1",
+   "label": "Walkway on the south-west side of the Roundabout",
+   "kind": "waypoint",
+   "fx": 0.4293,
+   "fy": 0.52,
+   "names": [],
+   "description": "The solid sidewalk walkway curves along the outside of the roundabout ring, next to a building.",
+   "visible_landmarks": [
+    "Roundabout and its planted island",
+    "building to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w",
+   "label": "West side of the Roundabout",
+   "kind": "junction",
+   "fx": 0.431,
+   "fy": 0.4865,
+   "names": [],
+   "description": "Junction on the pavement at the west side of the Roundabout. Three ways meet here: the dashed crossing from the triangular island lands, the dotted path from the north-west along the main road ends, and the solid sidewalk walkway starts south around the Roundabout.",
+   "visible_landmarks": [
+    "Roundabout",
+    "dashed crossing",
+    "building just to the south-west",
+    "trees near the Large building's east corner"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lb_se",
+   "label": "Large building (south-east part of its north-east side)",
+   "kind": "place",
+   "fx": 0.338,
+   "fy": 0.4135,
+   "names": [
+    "Large building"
+   ],
+   "description": "On the dotted path between the main road and the Large building, near the building's east corner. No door is drawn.",
+   "visible_landmarks": [
+    "Large building",
+    "two trees",
+    "short fence/wall between the Large building and the next building",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lb_nw",
+   "label": "Large building (north-west part of its north-east side)",
+   "kind": "place",
+   "fx": 0.2254,
+   "fy": 0.325,
+   "names": [
+    "Large building"
+   ],
+   "description": "On the dotted path along the north-east side of the Large building, near its north corner. No door is drawn.",
+   "visible_landmarks": [
+    "Large building",
+    "main road",
+    "Long car park across the road",
+    "fence/wall in the gap to the next building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_b",
+   "label": "End of the short solid stretch",
+   "kind": "waypoint",
+   "fx": 0.1651,
+   "fy": 0.2775,
+   "names": [],
+   "description": "The red line changes from a short solid stretch back to the dotted path. This is beside the gap between the top-left building and the Large building, which is closed by a short fence/wall.",
+   "visible_landmarks": [
+    "gap between buildings closed by a fence/wall",
+    "tree in the gap",
+    "main road",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "n_a",
+   "label": "Start of the short solid stretch",
+   "kind": "waypoint",
+   "fx": 0.1324,
+   "fy": 0.2525,
+   "names": [],
+   "description": "The dotted path from the left edge becomes a short solid walkway stretch here, beside the top-left building.",
+   "visible_landmarks": [
+    "top-left building",
+    "main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "x_w_dotted",
+   "label": "Path continues west (left edge, lower red arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0608,
+   "fy": 0.2045,
+   "names": [],
+   "description": "Red arrowhead at the left frame. The dotted path along the south-west side of the main road continues beyond the map edge.",
+   "visible_landmarks": [
+    "main road",
+    "top-left building",
+    "red walkway arrow just above"
+   ],
+   "floor": null
+  },
+  {
+   "id": "square",
+   "label": "Square",
+   "kind": "place",
+   "fx": 0.2214,
+   "fy": 0.57,
+   "names": [
+    "Square"
+   ],
+   "description": "Beige open paved ground labelled 'Square', south-west of the Large building. No red walkway reaches it inside the frame: the buildings along the main road, and two short fence/wall lines across the gaps between them, separate it from the paths. This node is therefore not connected to the rest of the graph. Its paving runs on to the left and bottom edges of the frame, with no arrow.",
+   "visible_landmarks": [
+    "Large building",
+    "row of buildings to the east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_large",
+   "label": "Large lawn (edge beside the Long car park)",
+   "kind": "place",
+   "fx": 0.3504,
+   "fy": 0.2945,
+   "names": [
+    "Large lawn"
+   ],
+   "description": "Edge of the Large lawn just north-east of the Long car park's bays. No path onto the lawn is drawn.",
+   "visible_landmarks": [
+    "Large lawn trees",
+    "Long car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_small",
+   "label": "Small lawn (edge beside the Compact car park)",
+   "kind": "place",
+   "fx": 0.7082,
+   "fy": 0.5675,
+   "names": [
+    "Small lawn"
+   ],
+   "description": "South-west edge of the Small lawn, a planted island with trees, just beyond the Compact car park's bays. No path onto it is drawn.",
+   "visible_landmarks": [
+    "Small lawn trees",
+    "Compact car park"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "x_w_walk",
+   "v": "wp_nw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 16.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway on the kerb, curving around the south side of the Long car park's turning loop."
+  },
+  {
+   "id": "e02",
+   "u": "wp_nw_bend",
+   "v": "lcp_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 31.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway on the sidewalk between the main road and the Long car park's bays."
+  },
+  {
+   "id": "e03",
+   "u": "lcp_nw",
+   "v": "wp_jog1",
+   "kind": "walkway",
+   "length": {
+    "value": 35.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway continuing south-east beside the car-park bays."
+  },
+  {
+   "id": "e04",
+   "u": "wp_jog1",
+   "v": "lcp_se",
+   "kind": "walkway",
+   "length": {
+    "value": 11.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway stepping around the small kerb triangle beside the bays."
+  },
+  {
+   "id": "e05",
+   "u": "lcp_se",
+   "v": "wp_jog2",
+   "kind": "walkway",
+   "length": {
+    "value": 11.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway to the south-east end of the car-park bays."
+  },
+  {
+   "id": "e06",
+   "u": "wp_jog2",
+   "v": "j1",
+   "kind": "walkway",
+   "length": {
+    "value": 12.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway to the north-west tip of the triangular island."
+  },
+  {
+   "id": "e07",
+   "u": "j1",
+   "v": "panel_nw",
+   "kind": "open_area",
+   "length": {
+    "value": 32.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path east along the north side of the triangular island to the advertising panel."
+  },
+  {
+   "id": "e08",
+   "u": "panel_nw",
+   "v": "j3",
+   "kind": "open_area",
+   "length": {
+    "value": 15.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path from the advertising panel to the zebra crossing at the island's east tip."
+  },
+  {
+   "id": "e09",
+   "u": "j1",
+   "v": "j2",
+   "kind": "open_area",
+   "length": {
+    "value": 32.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-east along the island's south-west side, beside the main road, to its south tip."
+  },
+  {
+   "id": "e10",
+   "u": "j2",
+   "v": "j3",
+   "kind": "open_area",
+   "length": {
+    "value": 23.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path east-north-east across the island, under trees, to the zebra crossing."
+  },
+  {
+   "id": "e11",
+   "u": "j3",
+   "v": "e1",
+   "kind": "crossing",
+   "length": {
+    "value": 9.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the road arm that joins the Roundabout on its north-east side, between the two traffic islands."
+  },
+  {
+   "id": "e12",
+   "u": "j2",
+   "v": "w",
+   "kind": "crossing",
+   "length": {
+    "value": 12.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dashed red crossing (no zebra stripes) over the main road where it enters the Roundabout from the north-west."
+  },
+  {
+   "id": "e13",
+   "u": "x_w_dotted",
+   "v": "n_a",
+   "kind": "open_area",
+   "length": {
+    "value": 25.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path along the south-west side of the main road, from the left edge, beside the top-left building."
+  },
+  {
+   "id": "e14",
+   "u": "n_a",
+   "v": "n_b",
+   "kind": "walkway",
+   "length": {
+    "value": 12.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short solid walkway stretch along the south-west side of the main road."
+  },
+  {
+   "id": "e15",
+   "u": "n_b",
+   "v": "lb_nw",
+   "kind": "open_area",
+   "length": {
+    "value": 23.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-east along the main road to the north corner of the Large building."
+  },
+  {
+   "id": "e16",
+   "u": "lb_nw",
+   "v": "lb_se",
+   "kind": "open_area",
+   "length": {
+    "value": 42.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path between the main road and the north-east side of the Large building."
+  },
+  {
+   "id": "e17",
+   "u": "lb_se",
+   "v": "w",
+   "kind": "open_area",
+   "length": {
+    "value": 35.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path past two trees and the short fence/wall to the west side of the Roundabout."
+  },
+  {
+   "id": "e18",
+   "u": "w",
+   "v": "wp_sw1",
+   "kind": "walkway",
+   "length": {
+    "value": 10.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid sidewalk walkway running south along the outside of the roundabout ring."
+  },
+  {
+   "id": "e19",
+   "u": "wp_sw1",
+   "v": "wp_sw2",
+   "kind": "walkway",
+   "length": {
+    "value": 14.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway curving around the south-west of the Roundabout, beside buildings."
+  },
+  {
+   "id": "e20",
+   "u": "wp_sw2",
+   "v": "s1",
+   "kind": "walkway",
+   "length": {
+    "value": 7.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway with a small step to its end south of the Roundabout."
+  },
+  {
+   "id": "e21",
+   "u": "s1",
+   "v": "s2",
+   "kind": "open_area",
+   "length": {
+    "value": 11.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short dotted link east to the south end of the dashed crossing."
+  },
+  {
+   "id": "e22",
+   "u": "s1",
+   "v": "s3",
+   "kind": "open_area",
+   "length": {
+    "value": 16.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path east-south-east along the north side of the building south of the Roundabout, to its corner."
+  },
+  {
+   "id": "e23",
+   "u": "s3",
+   "v": "z_sw",
+   "kind": "open_area",
+   "length": {
+    "value": 57.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-east along the paved strip between the buildings and the main road, to the zebra crossing."
+  },
+  {
+   "id": "e24",
+   "u": "s2",
+   "v": "z_sw",
+   "kind": "open_area",
+   "length": {
+    "value": 65.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Second dotted path, close to and roughly parallel with the first. It runs from the crossing end south-east along the main road's south-west sidewalk to the zebra crossing."
+  },
+  {
+   "id": "e25",
+   "u": "s2",
+   "v": "e3",
+   "kind": "crossing",
+   "length": {
+    "value": 12.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dashed red crossing (no zebra stripes) over the main road where it leaves the Roundabout to the south-east."
+  },
+  {
+   "id": "e26",
+   "u": "e1",
+   "v": "panel_e",
+   "kind": "open_area",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south across the east island, between trees, to the advertising panel."
+  },
+  {
+   "id": "e27",
+   "u": "panel_e",
+   "v": "e2",
+   "kind": "open_area",
+   "length": {
+    "value": 3.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short continuation of the dotted path to the junction on the island."
+  },
+  {
+   "id": "e28",
+   "u": "e2",
+   "v": "e3",
+   "kind": "open_area",
+   "length": {
+    "value": 11.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Short red link south-west across the island to its corner at the dashed crossing. It looks like a continuation of the crossing line; its line style and exact course are hard to read."
+  },
+  {
+   "id": "e29",
+   "u": "e2",
+   "v": "e_tip",
+   "kind": "open_area",
+   "length": {
+    "value": 33.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-south-east across the island, partly under a large tree, to its south tip."
+  },
+  {
+   "id": "e30",
+   "u": "e3",
+   "v": "e_tip",
+   "kind": "open_area",
+   "length": {
+    "value": 31.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-east along the island's south-west edge, beside the main road, to its tip."
+  },
+  {
+   "id": "e31",
+   "u": "e_tip",
+   "v": "ccp",
+   "kind": "walkway",
+   "length": {
+    "value": 13.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway on the sidewalk between the main road and the Compact car park."
+  },
+  {
+   "id": "e32",
+   "u": "ccp",
+   "v": "wp_ccp_end",
+   "kind": "walkway",
+   "length": {
+    "value": 13.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway beside the Compact car park bays."
+  },
+  {
+   "id": "e33",
+   "u": "wp_ccp_end",
+   "v": "z_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 8.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway with a small step to the zebra crossing."
+  },
+  {
+   "id": "e34",
+   "u": "z_ne",
+   "v": "z_sw",
+   "kind": "crossing",
+   "length": {
+    "value": 11.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing over the main road south-east of the Compact car park."
+  },
+  {
+   "id": "e35",
+   "u": "z_ne",
+   "v": "wp_e_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 35.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long straight solid walkway on the kerb strip between the main road and the road area with planted islands."
+  },
+  {
+   "id": "e36",
+   "u": "wp_e_mid",
+   "v": "wp_se1",
+   "kind": "walkway",
+   "length": {
+    "value": 36.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway continuing straight south-east beside the main road."
+  },
+  {
+   "id": "e37",
+   "u": "wp_se1",
+   "v": "wp_se2",
+   "kind": "walkway",
+   "length": {
+    "value": 4.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short bend of the solid walkway near the right edge."
+  },
+  {
+   "id": "e38",
+   "u": "wp_se2",
+   "v": "x_e_walk",
+   "kind": "walkway",
+   "length": {
+    "value": 5.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid walkway to the right frame, where a red arrow shows it continues."
+  },
+  {
+   "id": "e39",
+   "u": "z_sw",
+   "v": "wp_tree_se",
+   "kind": "open_area",
+   "length": {
+    "value": 31.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path south-east along the tan sidewalk strip south-west of the main road."
+  },
+  {
+   "id": "e40",
+   "u": "wp_tree_se",
+   "v": "x_s_dotted",
+   "kind": "open_area",
+   "length": {
+    "value": 49.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Dotted path continuing south-east to the bottom frame, where a red arrow shows it continues."
+  },
+  {
+   "id": "e41",
+   "u": "lcp_se",
+   "v": "lawn_large",
+   "kind": "crossing",
+   "length": {
+    "value": 19.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Not drawn: across the Long car park's two rows of bays and its aisle (used by vehicles) to the edge of the Large lawn."
+  },
+  {
+   "id": "e42",
+   "u": "ccp",
+   "v": "lawn_small",
+   "kind": "crossing",
+   "length": {
+    "value": 19.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Not drawn: across the Compact car park's bays and aisle (used by vehicles) to the edge of the Small lawn."
+  }
+ ],
+ "places": [
+  {
+   "name": "Long car park",
+   "nodes": [
+    "lcp_nw",
+    "lcp_se"
+   ],
+   "description": "Long strip of parking bays with an aisle north-east of the main road. It is reached from the solid walkway along its south-west edge."
+  },
+  {
+   "name": "Large building",
+   "nodes": [
+    "lb_nw",
+    "lb_se"
+   ],
+   "description": "Large dark-grey building south-west of the main road, with no door drawn. It is reached along the dotted path on its north-east side."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "w",
+    "j2",
+    "j3",
+    "e1",
+    "e3",
+    "s2",
+    "s1",
+    "wp_sw1"
+   ],
+   "description": "Roundabout with a planted island in the centre (not walkable). Walkers go round it on the nodes at its rim and cross its arms at the drawn crossings."
+  },
+  {
+   "name": "Advertising panels",
+   "nodes": [
+    "panel_nw"
+   ],
+   "description": "Advertising panel icon on the beige triangular island north-west of the Roundabout, one of the panels named by the 'Advertising panels' label."
+  },
+  {
+   "name": "Advertising panels",
+   "nodes": [
+    "panel_e"
+   ],
+   "description": "Advertising panel icon on the beige island east of the Roundabout, next to the 'Advertising panels' label."
+  },
+  {
+   "name": "Compact car park",
+   "nodes": [
+    "ccp"
+   ],
+   "description": "Small car park with two rows of bays south-west of the Small lawn, beside the main road."
+  },
+  {
+   "name": "Large lawn",
+   "nodes": [
+    "lawn_large"
+   ],
+   "description": "Large grassed area with many trees covering the north and east of the map. No path onto it is drawn."
+  },
+  {
+   "name": "Small lawn",
+   "nodes": [
+    "lawn_small"
+   ],
+   "description": "Planted lawn island with trees north-east of the Compact car park, surrounded by roads and parking bays."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "square"
+   ],
+   "description": "Open paved ground south-west of the buildings. No drawn walkway inside the frame connects it to the rest of the network."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "j3",
+    "e1"
+   ],
+   "description": "Zebra crossing over the road arm on the north-east side of the Roundabout, between the two traffic islands."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "z_ne",
+    "z_sw"
+   ],
+   "description": "Zebra crossing over the main road south-east of the Roundabout, beside the end of the Compact car park."
+  }
+ ]
+}

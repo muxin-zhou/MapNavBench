@@ -1,0 +1,30 @@
+# Only for full runs whose semantics configuration names the yolo_world family, a method plug-in
+# (framework/plugins/mapnav_yolo_world.py): the method's Python needs these on top of configs/requirements/requirements-perception.txt. Install in
+# two steps, so that one distribution provides cv2:
+#     pip install -r configs/requirements/requirements-perception-yolo-world.txt
+#     pip install --no-deps -r configs/requirements/requirements-perception-yolo-world-no-deps.txt
+# ultralytics (the second file) requires opencv-python, the build with a GUI, which pip would install next to
+# opencv-python-headless: both write the same cv2/ folder, so `import cv2` would load whichever was written last. It
+# is installed without its dependencies; they are listed here, from its metadata, except opencv-python. The plug-in
+# refuses to load when any distribution other than opencv-python-headless provides cv2; never reinstall ultralytics
+# with its dependencies. Its runtime requires exactly the pinned versions (torchvision 0.22.0 is the release for
+# torch 2.7.0); opencv 5.x requires numpy 2.
+# License: ultralytics, its CLIP fork and the YOLO-World weights are AGPL-3.0 (data/assets/README.md).
+-r requirements-perception.txt
+torchvision==0.22.0
+opencv-python-headless==5.0.0.93
+clip @ git+https://github.com/ultralytics/CLIP.git@a13192f8cb767260d7dfd98c843b0716593169e7
+# ultralytics 8.4.170's own dependencies (its metadata), without opencv-python:
+cloudpickle>=3.1.1
+filelock>=3.16.1
+numpy>=1.23.0
+matplotlib>=3.3.0
+pillow>=7.1.2
+pyyaml>=5.3.1
+requests>=2.23.0
+torch>=1.8.0
+psutil>=5.8.0
+polars>=0.20.0
+nvidia-ml-py>=12.0.0
+ultralytics-thop>=2.2.0
+ultralytics-platform>=0.1.45; python_version >= "3.11"

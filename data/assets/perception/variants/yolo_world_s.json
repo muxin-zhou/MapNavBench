@@ -1,0 +1,83 @@
+{
+  "device": "cuda:0",
+  "segmentation": {
+    "name": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024@21b3847fae21ddee674abd31129307b6a1235bd9",
+    "architecture": "segformer",
+    "files_sha256": {
+      "config.json": "649ba4afbaa11ee730b14ad5e31bd50f2e2d5be661a291e31a91512510dba8d9",
+      "preprocessor_config.json": "d96ab2cb112985c19d5ea32f1d1f2369104fc78b1379f5ce26e33ca8646202a7",
+      "pytorch_model.bin": "027ed78d8ff9c535df5a66361c92b9673cca3cb923cbeb8c5802385b6b93194c"
+    },
+    "label_map": {
+      "road": "vehicle_roadway",
+      "sidewalk": "pedestrian_surface",
+      "building": "not_ground",
+      "wall": "not_ground",
+      "fence": "not_ground",
+      "pole": "not_ground",
+      "traffic light": "not_ground",
+      "traffic sign": "not_ground",
+      "vegetation": "vegetation_or_soil",
+      "terrain": "vegetation_or_soil",
+      "sky": "not_ground",
+      "person": "not_ground",
+      "rider": "not_ground",
+      "car": "not_ground",
+      "truck": "not_ground",
+      "bus": "not_ground",
+      "train": "not_ground",
+      "motorcycle": "not_ground",
+      "bicycle": "not_ground"
+    },
+    "minimum_probability": 0.5
+  },
+  "detection": {
+    "name": "ultralytics/yolov8s-worldv2@v8.4.0",
+    "architecture": "yolo_world",
+    "files_sha256": {
+      "ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792"
+    },
+    "sources": {
+      "ViT-B-32.pt": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+      "yolov8s-worldv2.pt": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-worldv2.pt"
+    },
+    "queries": [
+      {
+        "text": "a person",
+        "category": "person"
+      },
+      {
+        "text": "a bicycle",
+        "category": "cyclist"
+      },
+      {
+        "text": "a car",
+        "category": "vehicle"
+      },
+      {
+        "text": "a pole",
+        "category": "pole_or_post"
+      },
+      {
+        "text": "a barrier",
+        "category": "barrier"
+      },
+      {
+        "text": "a bench",
+        "category": "furniture"
+      },
+      {
+        "text": "a dog",
+        "category": "animal"
+      },
+      {
+        "text": "a plant",
+        "category": "plant"
+      }
+    ],
+    "minimum_score": 0.3,
+    "nms_iou": 0.5,
+    "maximum_objects": 8
+  }
+}

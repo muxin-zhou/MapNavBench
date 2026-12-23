@@ -1,0 +1,987 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Hand-drawn ink sketch in plan view on off-white paper, titled 'Roundabout area (sketch)'. It is drawn only roughly to scale. Dark navy single lines are the ways. They are probably roads; their widths, pavements and crossings are not drawn. A navy double circle labelled 'Roundabout' is the roundabout where six ways meet. A slanted navy-outlined rectangle filled with grey diagonal hatching is the White-roofed building, which is not walkable. A small navy box with window bars and two wheels (a bus) marks the Shelter. Four navy zigzag marks are the Sculptures. Red is used for three things: a square marked 'P', six arrows at the ends of ways (the way continues off the map), and the scale bar. All labels are handwritten. There is no legend.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 100 m",
+   "units": "m",
+   "meters_per_image_width": 250
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [],
+  "frame_semantics": "Ways that continue beyond the mapped area end in red arrows pointing outward. (1) North: near the top, about 24% across and left of the title, from the end of the double-lined way beside 'Yard'. (2) West: at the left edge about 26% down, drawn just left of the road beside the White-roofed building. (3) West: at the left edge about 53% down, at the end of the road past the Shelter. (4) South: at the bottom left, about 7% across, at the end of the west-south-west road. (5) South: below the roundabout, about 43% across, at the end of the short south road. (6) East: at the right edge about 40% down, at the end of the north-east road. The arrow tips stop short of the image edge; the north arrow and both south arrows end well inside it. They still mean that the way leaves the map there. The east path from the roundabout ends inside the map at the Sculptures. No other way reaches the frame.",
+  "floors": [],
+  "distortion_warnings": [
+   "This is a rough hand-drawn sketch, not a surveyed plan. Lines wobble, and positions, angles, curves and lengths are only approximate. The scale bar itself is labelled 'approx. 100 m'.",
+   "The point symbols (red 'P' square, bus-shaped Shelter symbol, zigzag Sculptures) are drawn at symbol size, not true size. They sit beside the ways they belong to rather than exactly on them.",
+   "Each way is a single line, so road widths, pavements, kerbs and pedestrian crossings are not shown. The graph assumes walking along the lines and around the outer circle of the roundabout.",
+   "The red continuation arrows have arbitrary drawn lengths. An edge that follows an arrow measures only the drawn arrow, not the way beyond it.",
+   "The named open areas 'Square' and 'Lawn' have no drawn boundaries, so their extent is unknown. The large blank parts of the sheet are simply undrawn; they are not confirmed open ground.",
+   "Between the 'P' square and the Yard, the way is drawn as two close lines that diverge toward the top. It is read here as one wider way, but it could be a fork."
+  ],
+  "other": "There is no legend, so meanings come from the labels. The single lines meet at a roundabout and end in continuation arrows, so most of them are probably roads. Pavements and pedestrian crossings are not drawn, including crossings of the arm roads at the roundabout. The east path ends at the Sculptures and is probably a footpath beside or across the Lawn. All lengths come from the scale bar: 'approx. 100 m' spans about 40% of the image width, giving about 250 m per image width. The lengths are rough. The red arrow at the left edge about a quarter of the way down starts a little left of the road beside the White-roofed building and does not touch it. It is read as a way branching west from that road, and its edge is marked uncertain. Between the red 'P' square and the Yard, the road becomes two close lines that diverge toward the top. This is read as one wider way ending beside 'Yard', where the north arrow starts between the two line ends. It could also be a fork, with the left line going to the north arrow and the right line to the Yard. 'P' in a red square is the usual parking sign. The Shelter symbol is drawn as a small bus, so it is probably a bus shelter or stop. 'Square' and 'Lawn' name open areas without drawn edges. The four zigzag marks right of the east path's end are the Sculptures; no paths are drawn among them. No walking times are written. The graph is connected through the roundabout."
+ },
+ "nodes": [
+  {
+   "id": "rb_nw",
+   "label": "Roundabout - north-west arm",
+   "kind": "junction",
+   "fx": 0.4,
+   "fy": 0.67,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the north-west of the roundabout's outer circle. Here the long road joins that comes from the White-roofed building, the 'P' square and the Yard, curving down the left side of the map.",
+   "visible_landmarks": [
+    "Roundabout (double circle with central island)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_w",
+   "label": "Roundabout - west arm (Shelter road)",
+   "kind": "junction",
+   "fx": 0.3763,
+   "fy": 0.693,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the west-north-west of the roundabout's outer circle where the road past the Shelter joins. That road leads to the west-edge arrow at mid-height. The Square lies to the south-west.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Square (open area to the west)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_sw",
+   "label": "Roundabout - west-south-west arm",
+   "kind": "junction",
+   "fx": 0.3707,
+   "fy": 0.753,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the west-south-west of the roundabout's outer circle where the straight road to the bottom-left arrow joins. The Square lies to the north-west.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Square (open area to the west)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_s",
+   "label": "Roundabout - south arm",
+   "kind": "junction",
+   "fx": 0.4254,
+   "fy": 0.8005,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Bottom of the roundabout's outer circle, slightly left of its centre. The short straight road south, ending in a red arrow, leaves here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_se",
+   "label": "Roundabout - south-east side",
+   "kind": "waypoint",
+   "fx": 0.5082,
+   "fy": 0.7825,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the south-east of the roundabout's outer circle, on the long arc between the east path and the south road. No way joins here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_e",
+   "label": "Roundabout - east arm (path to Lawn and Sculptures)",
+   "kind": "junction",
+   "fx": 0.529,
+   "fy": 0.709,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "East side of the roundabout's outer circle. The path east past the 'Lawn' label to the Sculptures leaves here.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Lawn (to the east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ne",
+   "label": "Roundabout - north-east arm",
+   "kind": "junction",
+   "fx": 0.5127,
+   "fy": 0.682,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "North-east of the roundabout's outer circle. The long straight road to the right-edge arrow leaves here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_n",
+   "label": "Roundabout - north side",
+   "kind": "waypoint",
+   "fx": 0.449,
+   "fy": 0.656,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Top of the roundabout's outer circle, between the north-west and north-east roads. No way joins here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_wp1",
+   "label": "Curve on north-west road",
+   "kind": "waypoint",
+   "fx": 0.2648,
+   "fy": 0.5725,
+   "names": [],
+   "description": "On the road from the roundabout towards the White-roofed building, north-east of the 'Shelter' label. The road runs west-north-west here.",
+   "visible_landmarks": [
+    "Shelter (bus symbol, to the south-west)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_wp2",
+   "label": "Curve north of Shelter",
+   "kind": "waypoint",
+   "fx": 0.1352,
+   "fy": 0.49,
+   "names": [],
+   "description": "On the same road north of the Shelter symbol, where the road starts to bend more steeply towards the north.",
+   "visible_landmarks": [
+    "Shelter (bus symbol, to the south)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_wp3",
+   "label": "Bend where road turns north",
+   "kind": "waypoint",
+   "fx": 0.0789,
+   "fy": 0.4225,
+   "names": [],
+   "description": "On the bend near the left edge where the road turns to run almost due north. The south corner of the White-roofed building is to the north-east.",
+   "visible_landmarks": [
+    "White-roofed building (south corner, to the north-east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bldg_s",
+   "label": "White-roofed building (south-west end)",
+   "kind": "place",
+   "fx": 0.0608,
+   "fy": 0.3575,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "Westernmost point of the road, just west of the south-west corner of the grey-hatched White-roofed building. The road passes closest to the building here. No door is drawn.",
+   "visible_landmarks": [
+    "White-roofed building (hatched, immediately east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_west_arrow",
+   "label": "Junction with westward arrow",
+   "kind": "junction",
+   "fx": 0.0789,
+   "fy": 0.264,
+   "names": [],
+   "description": "On the road along the west side of the White-roofed building. A red arrow pointing west, marking a way that leaves the map, starts just left of the road here.",
+   "visible_landmarks": [
+    "White-roofed building (to the east)",
+    "P (red square, to the north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_bend",
+   "label": "Bend west of building",
+   "kind": "waypoint",
+   "fx": 0.0873,
+   "fy": 0.235,
+   "names": [],
+   "description": "Slight bend where the road stops running north along the building's west side and turns north-east towards the 'P' square.",
+   "visible_landmarks": [
+    "White-roofed building (to the east)",
+    "P (red square, to the north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "p_square",
+   "label": "P",
+   "kind": "place",
+   "fx": 0.1211,
+   "fy": 0.1935,
+   "names": [
+    "P"
+   ],
+   "description": "On the road right beside the red square marked 'P'. The square lies on the west side of the road, and its lower-right corner touches the road.",
+   "visible_landmarks": [
+    "P (red square, immediately west)",
+    "White-roofed building (to the east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_double",
+   "label": "Start of double-lined way",
+   "kind": "waypoint",
+   "fx": 0.138,
+   "fy": 0.1725,
+   "names": [],
+   "description": "Point north-east of the 'P' square where the single road line becomes two close lines that widen towards the Yard.",
+   "visible_landmarks": [
+    "P (red square, to the south-west)",
+    "White-roofed building (to the east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bldg_n",
+   "label": "White-roofed building (north end)",
+   "kind": "place",
+   "fx": 0.1859,
+   "fy": 0.134,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "On the double-lined way opposite the north (top) corner of the White-roofed building, which lies to the east.",
+   "visible_landmarks": [
+    "White-roofed building (north corner, to the east)",
+    "Yard (to the north-east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard",
+   "label": "Yard",
+   "kind": "place",
+   "fx": 0.2462,
+   "fy": 0.087,
+   "names": [
+    "Yard"
+   ],
+   "description": "Upper (north-east) end of the double-lined way, with the label 'Yard' just to its right (east). The red arrow pointing north starts here, between the two line ends.",
+   "visible_landmarks": [
+    "Yard"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_n",
+   "label": "North map exit (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.2411,
+   "fy": 0.0475,
+   "names": [],
+   "description": "Tip of the red arrow pointing north near the top of the map, left of the title. The way continues north beyond the drawn area.",
+   "visible_landmarks": [
+    "Yard (to the south-east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_w_upper",
+   "label": "West map exit, upper (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.018,
+   "fy": 0.264,
+   "names": [],
+   "description": "Tip of the red arrow pointing west at the left edge, about a quarter of the way down. A way continues west beyond the drawn area.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "sq_n",
+   "label": "Square (north edge)",
+   "kind": "place",
+   "fx": 0.2028,
+   "fy": 0.6155,
+   "names": [
+    "Square"
+   ],
+   "description": "On the road between the roundabout and the Shelter, at the north edge of the open area labelled 'Square'. The Square lies to the south; no boundary is drawn.",
+   "visible_landmarks": [
+    "Square (open area to the south)",
+    "Shelter (bus symbol, to the west-north-west)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "shelter",
+   "label": "Shelter",
+   "kind": "place",
+   "fx": 0.1493,
+   "fy": 0.592,
+   "names": [
+    "Shelter"
+   ],
+   "description": "On the road directly south of the Shelter symbol, a small bus drawn with window bars and two wheels. The label 'Shelter' is to the symbol's right, and the symbol's lower-left corner touches the road.",
+   "visible_landmarks": [
+    "Shelter (bus symbol, immediately north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_end",
+   "label": "West end of Shelter road",
+   "kind": "waypoint",
+   "fx": 0.0462,
+   "fy": 0.529,
+   "names": [],
+   "description": "End of the drawn road west-north-west of the Shelter, near the left edge, where it turns into a red arrow pointing west.",
+   "visible_landmarks": [
+    "Shelter (bus symbol, to the east-south-east)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_w_mid",
+   "label": "West map exit, middle (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0085,
+   "fy": 0.5275,
+   "names": [],
+   "description": "Tip of the red arrow pointing west at the left edge, about half way down. The road past the Shelter continues west beyond the drawn area.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "sq_s",
+   "label": "Square (south edge)",
+   "kind": "place",
+   "fx": 0.1927,
+   "fy": 0.828,
+   "names": [
+    "Square"
+   ],
+   "description": "On the straight road from the roundabout to the bottom left, at the south edge of the open area labelled 'Square'. The Square lies to the north; no boundary is drawn.",
+   "visible_landmarks": [
+    "Square (open area to the north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_end",
+   "label": "End of west-south-west road",
+   "kind": "waypoint",
+   "fx": 0.0749,
+   "fy": 0.881,
+   "names": [],
+   "description": "Bottom-left end of the drawn road from the roundabout, where it turns into a red arrow pointing south.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_sw",
+   "label": "South map exit, left (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.0749,
+   "fy": 0.913,
+   "names": [],
+   "description": "Tip of the red arrow pointing south at the bottom left. The way continues south beyond the drawn area.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_s",
+   "label": "South map exit, centre (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.4254,
+   "fy": 0.923,
+   "names": [],
+   "description": "Tip of the red arrow pointing south below the roundabout, at the end of the short south road. The way continues south beyond the drawn area.",
+   "visible_landmarks": [
+    "Roundabout (to the north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn",
+   "label": "Lawn",
+   "kind": "place",
+   "fx": 0.6873,
+   "fy": 0.719,
+   "names": [
+    "Lawn"
+   ],
+   "description": "On the path east of the roundabout, directly above the label 'Lawn'. The label names the open ground beside the path; no boundary is drawn.",
+   "visible_landmarks": [
+    "Lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculptures",
+   "label": "Sculptures",
+   "kind": "place",
+   "fx": 0.8383,
+   "fy": 0.7285,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "East end of the path from the roundabout, where the path ends. It is just above the end of the label 'Sculptures' and next to the zigzag symbols.",
+   "visible_landmarks": [
+    "Sculptures (four zigzag symbols to the east, north-east and south-east)",
+    "Lawn (to the west)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_mid",
+   "label": "Midpoint of north-east road",
+   "kind": "waypoint",
+   "fx": 0.7352,
+   "fy": 0.54,
+   "names": [],
+   "description": "Midpoint of the long straight road from the roundabout to the right edge. Nothing is drawn beside it.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "ne_end",
+   "label": "End of north-east road",
+   "kind": "waypoint",
+   "fx": 0.9577,
+   "fy": 0.3975,
+   "names": [],
+   "description": "End of the drawn north-east road close to the right edge, where it turns into a red arrow pointing east.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_e",
+   "label": "East map exit (arrow)",
+   "kind": "boundary_exit",
+   "fx": 0.9927,
+   "fy": 0.3975,
+   "names": [],
+   "description": "Tip of the red arrow pointing east at the right edge. The road continues east beyond the drawn area.",
+   "visible_landmarks": [],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "rb_ne",
+   "v": "rb_e",
+   "kind": "walkway",
+   "length": {
+    "value": 9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc along the outer edge of the roundabout's double circle, from the north-east road to the east path. No separate footway is drawn."
+  },
+  {
+   "id": "e02",
+   "u": "rb_e",
+   "v": "rb_se",
+   "kind": "walkway",
+   "length": {
+    "value": 22,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the outer edge of the roundabout from the east path round to its south-east side."
+  },
+  {
+   "id": "e03",
+   "u": "rb_se",
+   "v": "rb_s",
+   "kind": "walkway",
+   "length": {
+    "value": 23,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the outer edge of the roundabout from its south-east side to the south road."
+  },
+  {
+   "id": "e04",
+   "u": "rb_s",
+   "v": "rb_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 20,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the outer edge of the roundabout from the south road to the west-south-west road."
+  },
+  {
+   "id": "e05",
+   "u": "rb_sw",
+   "v": "rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 18,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the west side of the roundabout's outer edge, facing the Square, from the west-south-west road to the Shelter road."
+  },
+  {
+   "id": "e06",
+   "u": "rb_w",
+   "v": "rb_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc of the roundabout's outer edge between the Shelter road and the north-west road."
+  },
+  {
+   "id": "e07",
+   "u": "rb_nw",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 13,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the outer edge of the roundabout from the north-west road to the top of the circle."
+  },
+  {
+   "id": "e08",
+   "u": "rb_n",
+   "v": "rb_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 18,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the outer edge of the roundabout from the top of the circle to the north-east road."
+  },
+  {
+   "id": "e09",
+   "u": "rb_nw",
+   "v": "nw_wp1",
+   "kind": "walkway",
+   "length": {
+    "value": 44,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road leaving the roundabout north-westward on a gentle curve, passing north-east of the 'Shelter' label."
+  },
+  {
+   "id": "e10",
+   "u": "nw_wp1",
+   "v": "nw_wp2",
+   "kind": "walkway",
+   "length": {
+    "value": 40,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road continues west-north-west, passing north of the Shelter symbol, and begins to curve north."
+  },
+  {
+   "id": "e11",
+   "u": "nw_wp2",
+   "v": "nw_wp3",
+   "kind": "walkway",
+   "length": {
+    "value": 24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road curves from north-west to nearly due north near the left edge."
+  },
+  {
+   "id": "e12",
+   "u": "nw_wp3",
+   "v": "bldg_s",
+   "kind": "walkway",
+   "length": {
+    "value": 19,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road runs north to its westernmost point, beside the south-west corner of the White-roofed building."
+  },
+  {
+   "id": "e13",
+   "u": "bldg_s",
+   "v": "j_west_arrow",
+   "kind": "walkway",
+   "length": {
+    "value": 27,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road runs north, drifting slightly east, along the west side of the White-roofed building."
+  },
+  {
+   "id": "e14",
+   "u": "j_west_arrow",
+   "v": "nw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch north along the building's west side to a slight bend."
+  },
+  {
+   "id": "e15",
+   "u": "nw_bend",
+   "v": "p_square",
+   "kind": "walkway",
+   "length": {
+    "value": 14,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road heads north-east and passes the lower-right corner of the red 'P' square."
+  },
+  {
+   "id": "e16",
+   "u": "p_square",
+   "v": "nw_double",
+   "kind": "walkway",
+   "length": {
+    "value": 7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch north-east beside the 'P' square, up to where the line becomes double."
+  },
+  {
+   "id": "e17",
+   "u": "nw_double",
+   "v": "bldg_n",
+   "kind": "walkway",
+   "length": {
+    "value": 16,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Double-lined way heading north-east west of the White-roofed building. It is drawn as two close lines that slowly diverge, possibly a wider way."
+  },
+  {
+   "id": "e18",
+   "u": "bldg_n",
+   "v": "yard",
+   "kind": "walkway",
+   "length": {
+    "value": 20,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Double-lined way continues north-east to its end beside the 'Yard' label."
+  },
+  {
+   "id": "e19",
+   "u": "yard",
+   "v": "exit_n",
+   "kind": "walkway",
+   "length": {
+    "value": 11,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red arrow pointing north from the end of the double-lined way. The way continues off the map."
+  },
+  {
+   "id": "e20",
+   "u": "j_west_arrow",
+   "v": "exit_w_upper",
+   "kind": "walkway",
+   "length": {
+    "value": 15,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Red arrow pointing west, drawn just left of the road without touching it. No line joins the arrow to the road; a way branching west and leaving the map is assumed."
+  },
+  {
+   "id": "e21",
+   "u": "rb_w",
+   "v": "sq_n",
+   "kind": "walkway",
+   "length": {
+    "value": 49,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Nearly straight road from the roundabout west-north-westward, along the north edge of the Square."
+  },
+  {
+   "id": "e22",
+   "u": "sq_n",
+   "v": "shelter",
+   "kind": "walkway",
+   "length": {
+    "value": 15,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road continues west-north-west to the front of the Shelter symbol."
+  },
+  {
+   "id": "e23",
+   "u": "shelter",
+   "v": "w_end",
+   "kind": "walkway",
+   "length": {
+    "value": 31,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road continues past the Shelter, bending slightly at the symbol's corner, to its drawn end near the left edge."
+  },
+  {
+   "id": "e24",
+   "u": "w_end",
+   "v": "exit_w_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red arrow pointing west from the road end. The road continues off the map."
+  },
+  {
+   "id": "e25",
+   "u": "rb_sw",
+   "v": "sq_s",
+   "kind": "walkway",
+   "length": {
+    "value": 49,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight road from the roundabout west-south-westward, along the south edge of the Square."
+  },
+  {
+   "id": "e26",
+   "u": "sq_s",
+   "v": "sw_end",
+   "kind": "walkway",
+   "length": {
+    "value": 33,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road continues west-south-west to its drawn end at the bottom left."
+  },
+  {
+   "id": "e27",
+   "u": "sw_end",
+   "v": "exit_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red arrow pointing south from the road end. The way continues off the map."
+  },
+  {
+   "id": "e28",
+   "u": "rb_s",
+   "v": "exit_s",
+   "kind": "walkway",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short straight road due south from the roundabout, continuing as a red arrow pointing south off the map."
+  },
+  {
+   "id": "e29",
+   "u": "rb_e",
+   "v": "lawn",
+   "kind": "walkway",
+   "length": {
+    "value": 40,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path from the roundabout east, nearly straight and slightly descending, to the spot beside the 'Lawn' label."
+  },
+  {
+   "id": "e30",
+   "u": "lawn",
+   "v": "sculptures",
+   "kind": "walkway",
+   "length": {
+    "value": 38,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues east past the Lawn to its end at the Sculptures."
+  },
+  {
+   "id": "e31",
+   "u": "rb_ne",
+   "v": "ne_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 69,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long straight road from the roundabout north-eastward across blank ground."
+  },
+  {
+   "id": "e32",
+   "u": "ne_mid",
+   "v": "ne_end",
+   "kind": "walkway",
+   "length": {
+    "value": 69,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Road continues straight north-east to its drawn end near the right edge."
+  },
+  {
+   "id": "e33",
+   "u": "ne_end",
+   "v": "exit_e",
+   "kind": "walkway",
+   "length": {
+    "value": 9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red arrow pointing east from the road end. The road continues off the map."
+  }
+ ],
+ "places": [
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_nw",
+    "rb_w",
+    "rb_sw",
+    "rb_s",
+    "rb_e",
+    "rb_ne",
+    "rb_n",
+    "rb_se"
+   ],
+   "description": "Large double circle labelled 'Roundabout' in the lower middle of the map, where six ways meet: the north-west road (to the White-roofed building, P and Yard), the road past the Shelter, the west-south-west road, the short south road, the east path to the Lawn and Sculptures, and the north-east road. Its nodes are on the outer circle, arm junctions first."
+  },
+  {
+   "name": "White-roofed building",
+   "nodes": [
+    "bldg_s",
+    "bldg_n"
+   ],
+   "description": "Long, slanted, grey-hatched rectangle in the upper left, with its label to the east. The road runs along its west side. No door is drawn; the nodes are on the road at its south-west end (closest point) and opposite its north corner."
+  },
+  {
+   "name": "P",
+   "nodes": [
+    "p_square"
+   ],
+   "description": "Red square marked 'P' (the usual parking sign) on the west side of the road, west of the northern half of the White-roofed building."
+  },
+  {
+   "name": "Yard",
+   "nodes": [
+    "yard"
+   ],
+   "description": "Label at the top left, just east of the end of the double-lined way where the red arrow north begins. The yard's extent is not drawn."
+  },
+  {
+   "name": "Shelter",
+   "nodes": [
+    "shelter"
+   ],
+   "description": "Small bus-shaped symbol labelled 'Shelter', left of centre, on the north side of the road that runs from the roundabout to the west edge at mid-height."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "sq_n",
+    "sq_s"
+   ],
+   "description": "Open area labelled 'Square' west of the roundabout, between the road past the Shelter (north) and the west-south-west road (south). No boundary is drawn; the nodes are on the two roads along its edges."
+  },
+  {
+   "name": "Lawn",
+   "nodes": [
+    "lawn"
+   ],
+   "description": "Open ground labelled 'Lawn' just south of the path from the roundabout's east side to the Sculptures. No boundary is drawn."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "sculptures"
+   ],
+   "description": "Four zigzag symbols at the right of the map, labelled 'Sculptures', just east of where the east path ends."
+  }
+ ]
+}

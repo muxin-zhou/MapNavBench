@@ -1,0 +1,454 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/harness_config/1/harness_config.schema.json",
+  "title": "mapnav.harness_config/1, resolved (the common part)",
+  "description": "A harness run's configuration after the harness's defaults, a full config file (--config: a resolved config, or a run's config.resolved.json, replayed), one variant file (--variant) and the run's flags are applied (precedence in that order). The common part is CLOSED (owner decision H4: an unknown key is refused): exactly these nine keys. A null is refused wherever a value is expected (leave the key out for the default). budgets and options are constrained further by the harness's own schema (harnesses/<harness>.schema.json, generated from its contract by mapnav_agent.harness_config.harness_schema); an integer budget takes any integral number (500 or 500.0) and is resolved to the integer. A variant file is the same object with nothing required but schema and harness (#/definitions/variant). config_sha256 = the lowercase hex sha256 of the UTF-8 bytes of the canonical JSON of the resolved config without 'variant': Python's json.dumps(config, sort_keys=True, separators=(',', ':'), ensure_ascii=True, allow_nan=False), with -0.0 written as 0.0; a number keeps the type the harness's schema gives it, so a float is written with its point (a timeout of 1500 seconds as 1500.0) and an integer budget without one (60). It is the result row's identity, not part of the pairing like-key. Benchmark caps are an evaluation-side run rule (the runner's run config), never a key here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "harness",
+    "variant",
+    "setting",
+    "roles",
+    "tools",
+    "prompts",
+    "budgets",
+    "options"
+  ],
+  "properties": {
+    "schema": {
+      "const": "mapnav.harness_config/1"
+    },
+    "harness": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "variant": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9][a-z0-9_.-]*$",
+      "description": "the variant file's name; a label, left out of config_sha256"
+    },
+    "setting": {
+      "anyOf": [
+        {
+          "enum": [
+            "U",
+            "K"
+          ]
+        },
+        {
+          "type": "string",
+          "pattern": "^oracle-[a-z0-9_-]+$"
+        }
+      ],
+      "description": "U, K, or a labelled oracle row oracle-<what>"
+    },
+    "roles": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z]+(_[a-z]+)*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/definitions/role"
+      },
+      "description": "every role of the harness's contract (none for a reference bound)"
+    },
+    "tools": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z]+(_[a-z]+)*$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "uniqueItems": true
+      },
+      "description": "role -> the tool registry names it is offered (frontier roles only)"
+    },
+    "prompts": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "sha256"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*/[a-z0-9_.-]+$"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "the prompt set: its name (<harness>/<folder>) and its tree hash (mapnav_agent.events.tree_sha256: sha256 of the sorted lines '<relative path> <file sha256>' joined by newlines), so editing a prompt file changes config_sha256; null for a harness that ships none; trip_start records the same"
+    },
+    "budgets": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "options": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "definitions": {
+    "cli_role": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "backend",
+        "effort",
+        "timeout_s"
+      ],
+      "description": "a frontier-model role on a CLI backend (design_command.Role with effort)",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "a model id: not empty, not only spaces"
+        },
+        "backend": {
+          "enum": [
+            "claude",
+            "codex",
+            "jev"
+          ]
+        },
+        "effort": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "none"
+          ]
+        },
+        "timeout_s": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "one model call's time limit (today's --model-timeout-s, shared by every CLI role)"
+        }
+      }
+    },
+    "api_role": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "backend"
+      ],
+      "description": "a decision-model role over System One's API; backend is its provider",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "a model id: not empty, not only spaces"
+        },
+        "backend": {
+          "enum": [
+            "typesafe",
+            "liquid"
+          ]
+        }
+      }
+    },
+    "role": {
+      "oneOf": [
+        {
+          "$ref": "#/definitions/cli_role"
+        },
+        {
+          "$ref": "#/definitions/api_role"
+        }
+      ]
+    },
+    "role_overlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "a model id: not empty, not only spaces"
+        },
+        "backend": {
+          "enum": [
+            "claude",
+            "codex",
+            "jev",
+            "typesafe",
+            "liquid"
+          ]
+        },
+        "effort": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "none"
+          ]
+        },
+        "timeout_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "variant": {
+      "description": "a variant file (or the run's flags, as config): any part of a resolved config",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "harness"
+      ],
+      "properties": {
+        "schema": {
+          "const": "mapnav.harness_config/1"
+        },
+        "harness": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "variant": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_.-]*$"
+        },
+        "setting": {
+          "anyOf": [
+            {
+              "enum": [
+                "U",
+                "K"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^oracle-[a-z0-9_-]+$"
+            }
+          ],
+          "description": "U, K, or a labelled oracle row oracle-<what>"
+        },
+        "roles": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z]+)*$"
+          },
+          "additionalProperties": {
+            "$ref": "#/definitions/role_overlay"
+          }
+        },
+        "tools": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z]+)*$"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*$"
+            },
+            "uniqueItems": true
+          }
+        },
+        "prompts": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "sha256"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_]*/[a-z0-9_.-]+$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "the prompt set: its name (<harness>/<folder>) and its tree hash (mapnav_agent.events.tree_sha256: sha256 of the sorted lines '<relative path> <file sha256>' joined by newlines), so editing a prompt file changes config_sha256; null for a harness that ships none; trip_start records the same"
+        },
+        "budgets": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "options": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "resolved_file": {
+      "description": "config.resolved.json in the run folder (the runner writes it): what was passed, what it resolved to, and the resolved config's sha256",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema",
+        "passed",
+        "resolved",
+        "config_sha256"
+      ],
+      "properties": {
+        "schema": {
+          "const": "mapnav.harness_config/1"
+        },
+        "passed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "config_file",
+            "variant_file",
+            "flags"
+          ],
+          "properties": {
+            "config_file": {
+              "anyOf": [
+                {
+                  "$ref": "#"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "variant_file": {
+              "anyOf": [
+                {
+                  "$ref": "#/definitions/variant"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "flags": {
+              "$ref": "#/definitions/variant"
+            }
+          }
+        },
+        "resolved": {
+          "$ref": "#"
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "cli_role_overlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "a model id: not empty, not only spaces"
+        },
+        "backend": {
+          "enum": [
+            "claude",
+            "codex",
+            "jev"
+          ]
+        },
+        "effort": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max",
+            "none"
+          ]
+        },
+        "timeout_s": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "one model call's time limit (today's --model-timeout-s, shared by every CLI role)"
+        }
+      }
+    },
+    "api_role_overlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S",
+          "description": "a model id: not empty, not only spaces"
+        },
+        "backend": {
+          "enum": [
+            "typesafe",
+            "liquid"
+          ]
+        }
+      }
+    }
+  }
+}

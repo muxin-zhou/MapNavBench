@@ -1,0 +1,25 @@
+# Briefing: map2world with no map: the run withholds it, and observe has no "map" to offer.
+first_message: ${prompts.fragments.first_message}
+system: |
+  ${prompts.fragments.head}
+  ${prompts.fragments.observe_line}
+  ${prompts.fragments.step_line}
+
+  ${prompts.fragments.task}
+
+  "{instruction}"
+
+  You have no map of this place.
+
+  Rules:
+  ${prompts.fragments.rule_alternate}
+  ${prompts.fragments.rule_arrival}
+  ${prompts.fragments.rule_turn_in_place}
+  ${prompts.fragments.rule_autonomous}
+tools:
+  observe:
+    before: ${prompts.fragments.observe_before}
+    with_map: ""
+    more_targets: ${prompts.fragments.tool_observe.more_targets}
+    after: ${prompts.fragments.observe_after}
+  step: ${prompts.fragments.tool_step}

@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/arrival_declared.schema.json",
+  "title": "mapnav.events/1 arrival_declared",
+  "description": "The one row of a trip that ends with a declared arrival, and only of such a trip (mapnav_agent.loop.write_result writes it; mapnav_agent.protocol.ARRIVAL_DECLARED). The runner checks declared_arrival in result.json <=> exactly one such row (mapnav_runner.scoring.arrival_check). A claim the trip did not end on (a walker's claim the navigator rejected, an arrival check's verdict) is not this kind: it is a check row (question 'arrival') or a decision row.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "arrival_declared"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "termination",
+        "node",
+        "evidence",
+        "details"
+      ],
+      "properties": {
+        "termination": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "node": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "description": "the harness's evidence for the arrival (text or a structure)"
+        },
+        "details": {
+          "type": "object",
+          "description": "the rest of the trip's end details (closing errors left out)"
+        }
+      }
+    }
+  }
+}

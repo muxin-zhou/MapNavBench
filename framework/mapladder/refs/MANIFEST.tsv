@@ -1,0 +1,7 @@
+dest	sha256	source
+refs/exemplar/L1_visitor_map.png	49956cc208eb90d162f813b8666c79f3655e0edb856b55eba1467992ecca4cda	exemplar L1: an accepted L1 of an earlier area; every place word removed, the legend rows of its special kinds blanked
+refs/exemplar/L0_labelled_topdown.png	dfcebc6880255f0ac737c24ff17eeeefdd16ee7df1df79c7baa13ffa3b8965e8	exemplar L0: an accepted L0 of an earlier area; every label replaced by the word "Name" in its own type, size, angle and place
+refs/exemplar/L2_park_map.png	6daa5b208c0eaa7989691b1921961821b7c63c7e6cca2ae7408ea16a99e39979	exemplar L2: an accepted L2 of an earlier area; every place word removed
+refs/exemplar/L2_park_ruler.png	d1726e11ccc18fbadb13c58602828661f84a5483b4e1c04a101c9318a106206a	exemplar L2 (ruler variant): the same with the park-style ruler; every place word removed
+refs/exemplar/L3_pen_sketch.png	602aa7ea0a0d7ff81317eddaf3ecc3b901bbf11bdddff552ef5b8394c2620062	exemplar L3: an accepted L3 of an earlier area; every place word removed
+refs/exemplar/L4_napkin.png	47ae0619136b0f1635281633394adb1026cc61ae4c3d976cac12b623b2f8c20c	exemplar L4: an accepted L4 of an earlier area; every place word removed

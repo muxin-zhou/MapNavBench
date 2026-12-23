@@ -1,0 +1,455 @@
+{
+ "attempt": 1,
+ "reason": "first attempt",
+ "created_utc": "2026-10-13T14:04:46.182563+00:00",
+ "call_id": "20261013T132932817Z_P-gen_c9a7bc",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T132932817Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 111782,
+ "tokens_out": 227649,
+ "thinking_tokens": 214588,
+ "latency_s": 2113.348,
+ "cost_usd_reported": 4.9679254,
+ "prompt_template_sha256": "9864eac345255b8c75f0d7138638944a687d696fdf6dd494cad3e0c4e6743e2f",
+ "rendered_prompt_sha256": "88ea3eb1524c7d937c8e24cd1a2acdc3b98587747a57d8311784d2dd23eb99c9",
+ "status": "superseded",
+ "svg_stats": {
+  "bytes": 20102,
+  "elements": 251,
+  "by_tag": {
+   "circle": 72,
+   "clipPath": 1,
+   "defs": 1,
+   "g": 16,
+   "line": 1,
+   "path": 66,
+   "pattern": 1,
+   "rect": 27,
+   "svg": 1,
+   "text": 65
+  }
+ },
+ "svg_texts": [
+  {
+   "text": "Crag",
+   "x": 286.0,
+   "y": 466.0,
+   "transforms": [
+    "rotate(-55.5 286 474)"
+   ]
+  },
+  {
+   "text": "(long white building)",
+   "x": 286.0,
+   "y": 494.0,
+   "transforms": [
+    "rotate(-55.5 286 474)"
+   ]
+  },
+  {
+   "text": "North-west car park",
+   "x": 140.0,
+   "y": 337.0,
+   "transforms": [
+    "rotate(-61.3 140 330)"
+   ]
+  },
+  {
+   "text": "Bus station",
+   "x": 112.0,
+   "y": 1058.0,
+   "transforms": []
+  },
+  {
+   "text": "Paper",
+   "x": 342.0,
+   "y": 1160.0,
+   "transforms": []
+  },
+  {
+   "text": "recycling bins",
+   "x": 342.0,
+   "y": 1182.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 800.0,
+   "y": 1550.0,
+   "transforms": []
+  },
+  {
+   "text": "Tallest sculpture",
+   "x": 1438.0,
+   "y": 1418.0,
+   "transforms": []
+  },
+  {
+   "text": "(dark grey)",
+   "x": 1438.0,
+   "y": 1440.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture, north",
+   "x": 1464.0,
+   "y": 1284.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture, south",
+   "x": 1443.0,
+   "y": 1570.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed",
+   "x": 1318.0,
+   "y": 864.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 1318.0,
+   "y": 886.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling bins",
+   "x": 1470.0,
+   "y": 774.0,
+   "transforms": []
+  },
+  {
+   "text": "(glass, plastic)",
+   "x": 1470.0,
+   "y": 796.0,
+   "transforms": []
+  },
+  {
+   "text": "Electric box",
+   "x": 1300.0,
+   "y": 990.0,
+   "transforms": []
+  },
+  {
+   "text": "Large paved plaza",
+   "x": 960.0,
+   "y": 470.0,
+   "transforms": []
+  },
+  {
+   "text": "Roundabout island",
+   "x": 788.0,
+   "y": 1452.0,
+   "transforms": []
+  },
+  {
+   "text": "Park lawn with trees",
+   "x": 1265.0,
+   "y": 1655.0,
+   "transforms": []
+  },
+  {
+   "text": "Crag",
+   "x": 286.0,
+   "y": 466.0,
+   "transforms": [
+    "rotate(-55.5 286 474)"
+   ]
+  },
+  {
+   "text": "(long white building)",
+   "x": 286.0,
+   "y": 494.0,
+   "transforms": [
+    "rotate(-55.5 286 474)"
+   ]
+  },
+  {
+   "text": "North-west car park",
+   "x": 140.0,
+   "y": 337.0,
+   "transforms": [
+    "rotate(-61.3 140 330)"
+   ]
+  },
+  {
+   "text": "Bus station",
+   "x": 112.0,
+   "y": 1058.0,
+   "transforms": []
+  },
+  {
+   "text": "Paper",
+   "x": 342.0,
+   "y": 1160.0,
+   "transforms": []
+  },
+  {
+   "text": "recycling bins",
+   "x": 342.0,
+   "y": 1182.0,
+   "transforms": []
+  },
+  {
+   "text": "UAB panel",
+   "x": 800.0,
+   "y": 1550.0,
+   "transforms": []
+  },
+  {
+   "text": "Tallest sculpture",
+   "x": 1438.0,
+   "y": 1418.0,
+   "transforms": []
+  },
+  {
+   "text": "(dark grey)",
+   "x": 1438.0,
+   "y": 1440.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture, north",
+   "x": 1464.0,
+   "y": 1284.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculpture, south",
+   "x": 1443.0,
+   "y": 1570.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed",
+   "x": 1318.0,
+   "y": 864.0,
+   "transforms": []
+  },
+  {
+   "text": "building",
+   "x": 1318.0,
+   "y": 886.0,
+   "transforms": []
+  },
+  {
+   "text": "Recycling bins",
+   "x": 1470.0,
+   "y": 774.0,
+   "transforms": []
+  },
+  {
+   "text": "(glass, plastic)",
+   "x": 1470.0,
+   "y": 796.0,
+   "transforms": []
+  },
+  {
+   "text": "Electric box",
+   "x": 1300.0,
+   "y": 990.0,
+   "transforms": []
+  },
+  {
+   "text": "Large paved plaza",
+   "x": 960.0,
+   "y": 470.0,
+   "transforms": []
+  },
+  {
+   "text": "Roundabout island",
+   "x": 788.0,
+   "y": 1452.0,
+   "transforms": []
+  },
+  {
+   "text": "Park lawn with trees",
+   "x": 1265.0,
+   "y": 1655.0,
+   "transforms": []
+  },
+  {
+   "text": "Walking map: paved plaza, houses, roundabout and park",
+   "x": 40.0,
+   "y": 58.0,
+   "transforms": []
+  },
+  {
+   "text": "250 m x 250 m, north is up. Walk on paved ground, sidewalks, the terrace and lawns; cross roads at zebra crossings.",
+   "x": 40.0,
+   "y": 88.0,
+   "transforms": []
+  },
+  {
+   "text": "Legend",
+   "x": 1672.0,
+   "y": 142.0,
+   "transforms": []
+  },
+  {
+   "text": "Open paved ground (walkable)",
+   "x": 1716.0,
+   "y": 173.0,
+   "transforms": []
+  },
+  {
+   "text": "Sidewalk (walkable)",
+   "x": 1716.0,
+   "y": 207.0,
+   "transforms": []
+  },
+  {
+   "text": "Grass / lawn (walkable)",
+   "x": 1716.0,
+   "y": 241.0,
+   "transforms": []
+  },
+  {
+   "text": "Low terrace/ramp (walkable)",
+   "x": 1716.0,
+   "y": 275.0,
+   "transforms": []
+  },
+  {
+   "text": "Road: cross at zebras",
+   "x": 1716.0,
+   "y": 309.0,
+   "transforms": []
+  },
+  {
+   "text": "Car parking bays (on road)",
+   "x": 1716.0,
+   "y": 343.0,
+   "transforms": []
+  },
+  {
+   "text": "Median / splitter island",
+   "x": 1716.0,
+   "y": 377.0,
+   "transforms": []
+  },
+  {
+   "text": "Zebra crossing",
+   "x": 1716.0,
+   "y": 411.0,
+   "transforms": []
+  },
+  {
+   "text": "Building",
+   "x": 1716.0,
+   "y": 445.0,
+   "transforms": []
+  },
+  {
+   "text": "Fence / garden wall",
+   "x": 1716.0,
+   "y": 479.0,
+   "transforms": []
+  },
+  {
+   "text": "Tree canopy",
+   "x": 1716.0,
+   "y": 513.0,
+   "transforms": []
+  },
+  {
+   "text": "Sculpture: white, dark grey",
+   "x": 1716.0,
+   "y": 547.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus station shelter",
+   "x": 1716.0,
+   "y": 581.0,
+   "transforms": []
+  },
+  {
+   "text": "Small named object",
+   "x": 1716.0,
+   "y": 615.0,
+   "transforms": []
+  },
+  {
+   "text": "Road continues off map",
+   "x": 1716.0,
+   "y": 655.0,
+   "transforms": []
+  },
+  {
+   "text": "Sidewalk continues off map",
+   "x": 1716.0,
+   "y": 689.0,
+   "transforms": []
+  },
+  {
+   "text": "Bold label = place",
+   "x": 1672.0,
+   "y": 726.0,
+   "transforms": []
+  },
+  {
+   "text": "Italic label = area",
+   "x": 1672.0,
+   "y": 748.0,
+   "transforms": []
+  },
+  {
+   "text": "Scale",
+   "x": 1672.0,
+   "y": 786.0,
+   "transforms": []
+  },
+  {
+   "text": "0",
+   "x": 1672.0,
+   "y": 826.0,
+   "transforms": []
+  },
+  {
+   "text": "20",
+   "x": 1800.0,
+   "y": 826.0,
+   "transforms": []
+  },
+  {
+   "text": "40 m",
+   "x": 1928.0,
+   "y": 826.0,
+   "transforms": []
+  },
+  {
+   "text": "N",
+   "x": 1830.0,
+   "y": 872.0,
+   "transforms": []
+  },
+  {
+   "text": "Roundabout: one-way traffic",
+   "x": 1672.0,
+   "y": 984.0,
+   "transforms": []
+  }
+ ],
+ "problems": [],
+ "reprocessed": [
+  {
+   "utc": "2026-10-13T14:05:25.823335+00:00",
+   "reason": "P-gen.md front-matter was being edited by WP1 (unknown key 'role') when the reply arrived, so parse_response failed and the old regex fallback took the escaped SVG; re-parsed the saved reply with parse_response, no model call",
+   "previous_problems": [
+    "parse_response(P-gen) failed: TemplateError: /home/user/Documents/work/map/prompts/P-gen.md: front-matter keys missing [], unknown ['role']",
+    "svg taken from unfenced text",
+    "no json block found"
+   ],
+   "model_calls": 0
+  }
+ ],
+ "review": "Visual check (Read of map.png, plus an overlay of the package outlines at full resolution, gen/overlay.py -> attempt_01/overlay_check.png): the circular road and island, the four road arms with medians, the parking strips, both rows of houses, the tall building with its low terrace, all 8 zebra crossings, the lawn with trees and the 4 sculptures are drawn at the package coordinates; building (red), road-edge (blue) and crossing (magenta) outlines coincide with the drawn features. Objective check (gen/fidelity.py -> attempt_01/fidelity_check.json): class colour share inside true footprints roads 0.951, sidewalks 0.960, buildings 0.898 (only B02 low: the ramp is drawn as a walkable terrace, as the notes say), grass 0.592 (trees drawn on top, beds under 35 m2 omitted), parking 0.590 (hatched fill); all 14 label anchors within 0-29 px (<= 4.5 m) of the features they name; scale bar 0-20-40 m = 256 px for 40 m (correct at 6.4 px/m); north arrow points up. Accepted: no re-generation needed.",
+ "reviewed_utc": "2026-10-13T15:50:37.353764+00:00",
+ "superseded_by": 2
+}

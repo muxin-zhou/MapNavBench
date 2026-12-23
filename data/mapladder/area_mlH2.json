@@ -1,0 +1,266 @@
+{
+ "schema_version": "mapnav.mapladder_area/1",
+ "area": "mlH2",
+ "split": "dev",
+ "dataset": {
+  "name": "MapLadder",
+  "version": "2.6.1",
+  "hub_tag": "v2.6.1",
+  "area": "area_H2",
+  "config": "indoor_grscenes",
+  "engine": "1.7.3",
+  "valid": {
+   "L0": true,
+   "L1": true,
+   "L2": true,
+   "L3": true,
+   "L4": true
+  },
+  "source_scene": "GRScenes-100 home MV7J6NIKTKJZ2AABAAAAAEI8 (InternRobotics/GRScenes, home_scenes/scenes/MV7J6NIKTKJZ2AABAAAAAEI8_usd/start_result_navigation.usd), label overlay, exported with export_isaac 1.3.1",
+  "license": "cc-by-nc-sa-4.0"
+ },
+ "scene": "grscenes:home_MV7J6NIKTKJZ2AABAAAAAEI8",
+ "files": {
+  "truth/area.json": {
+   "from": "data/indoor_grscenes/area_H2/area.json",
+   "sha256": "fb44b9b9affc29941e940efd8ccee3af5ef801dd7e488a05304440a17c45cd23",
+   "bytes": 128628
+  },
+  "truth/gt_graph/gt_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/gt_graph/gt_graph.json",
+   "sha256": "27c87cafddab8a845783a52079f2be347a9f8eae106f3f5efa6451f15fa15261",
+   "bytes": 15521
+  },
+  "truth/r_star/r_star.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/r_star/r_star.json",
+   "sha256": "6ba27916aaf42b7e7a038a87bf988548cadfc00f6972d90c28b863b283e48b34",
+   "bytes": 55
+  },
+  "maps/L0/map.png": {
+   "from": "data/indoor_grscenes/area_H2/L0/map_2000.png",
+   "sha256": "cd6e4161fc1d7fe5e05866f684f32e8713d35792880da701b408093941a696ec",
+   "bytes": 2978590
+  },
+  "maps/L1/map.png": {
+   "from": "data/indoor_grscenes/area_H2/L1/map_2000.png",
+   "sha256": "5f8a59b1b8f9d11739bb163af25ec130d68aa057303688e76a44e466d6b4879b",
+   "bytes": 365745
+  },
+  "maps/L2/map.png": {
+   "from": "data/indoor_grscenes/area_H2/L2/map_2000.png",
+   "sha256": "57887c31fda7cfdb31140a035673189802ace63c3a9fb38d0a59188d731cbd51",
+   "bytes": 940971
+  },
+  "maps/L3/map.png": {
+   "from": "data/indoor_grscenes/area_H2/L3/map_2000.png",
+   "sha256": "975c855763d1ea21fdf04084fcafce803aabfb953d44db6b22f8cf70df912730",
+   "bytes": 3197705
+  },
+  "maps/L4/map.png": {
+   "from": "data/indoor_grscenes/area_H2/L4/map_2000.png",
+   "sha256": "168e14b0f3d8fb0e7d7f607cf06ed3592f27976f30d5596ed425f35516c53f66",
+   "bytes": 3345306
+  },
+  "truth/L0/warp.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L0/warp.json",
+   "sha256": "16db354f05b99a2f58c3097dcef724ff3bc81be9712875fffe42e3603556a916",
+   "bytes": 752
+  },
+  "truth/L1/warp.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L1/warp.json",
+   "sha256": "5be9412ad95a8fff983fc470ed21c0351d587ec7d93718b46d1aabf6bdeef6e2",
+   "bytes": 762
+  },
+  "truth/L2/warp.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L2/warp.json",
+   "sha256": "685b01edabf08770d4666c01e5ecab3a7bc658537a8cb42c47483d4ffd16ccd5",
+   "bytes": 704921
+  },
+  "truth/L3/warp.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L3/warp.json",
+   "sha256": "e724bd95f3feb07104d7a501722ef3a92547f7b5f85bf5385efea1dc4bd91fba",
+   "bytes": 798884
+  },
+  "truth/L4/warp.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L4/warp.json",
+   "sha256": "e17e3d7bad2de020f5f787ed77840ab4fb0b15a09973561770eb960c4e47e45d",
+   "bytes": 766575
+  },
+  "truth/L0/labels.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L0/labels_PRIVATE.json",
+   "sha256": "55d1c61134caa73045aa1d9c558ce159ed27e136e377f29644dd960c7616b3ad",
+   "bytes": 4748
+  },
+  "truth/L1/labels.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L1/labels_PRIVATE.json",
+   "sha256": "5b0454a6bd6cbeb0e8273c00b1741109a097fb516ca5b621361f6dd041d6dc55",
+   "bytes": 4760
+  },
+  "truth/L2/labels.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L2/labels_PRIVATE.json",
+   "sha256": "a68bd61b67232b27551491bbaf985ac7378a7973ace80914e045f30bd52d2abb",
+   "bytes": 4754
+  },
+  "truth/L3/labels.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L3/labels_PRIVATE.json",
+   "sha256": "2db9fa063219b0edf7fe6869705f42412dfbc912db286f9ecf6d2ba500e7efc0",
+   "bytes": 4754
+  },
+  "truth/L4/labels.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L4/labels_PRIVATE.json",
+   "sha256": "62194f7b4ae36f800cadb8717f24cca145da008a15ff3418c9c590f8b0a08ecc",
+   "bytes": 3573
+  },
+  "truth/L0/drawn_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L0/drawn_graph_PRIVATE.json",
+   "sha256": "150ad9b583acbce2efc68cfb820e5e8c8bd3eb50c3fa425045b1891044299231",
+   "bytes": 20786
+  },
+  "truth/L1/drawn_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L1/drawn_graph_PRIVATE.json",
+   "sha256": "0d56b789cacd7ef4df07ffceca97178926e48696a3a149ffa302f34218a0d1dd",
+   "bytes": 21828
+  },
+  "truth/L2/drawn_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L2/drawn_graph_PRIVATE.json",
+   "sha256": "2058edeaf2f11f4147361198d30ac6f49fc65c56a8c1d7b039d9a60b2f79c548",
+   "bytes": 229334
+  },
+  "truth/L3/drawn_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L3/drawn_graph_PRIVATE.json",
+   "sha256": "af13b03ec4494ce37b6b75f556948a4abc25ed6d4e963ab77db113fe0cfdb001",
+   "bytes": 5352
+  },
+  "truth/L4/drawn_graph.json": {
+   "from": "data/indoor_grscenes/area_H2/truth/L4/drawn_graph_PRIVATE.json",
+   "sha256": "292105be5a9104b080895996f8e6fd1592ab3eb2ce5e865489fc2c63a7600349",
+   "bytes": 5626
+  }
+ },
+ "derived": {
+  "truth/area_frame.json": {
+   "sha256": "ef54ede607b30bad6458372ad4982baf50fad6811ce36515cd259bfc6f95888e",
+   "bytes": 675,
+   "rule": "the frame of truth/area.json (x0, y0, extent_m; its world frame is the Isaac frame, so the transform is the identity) with the out-of-area rule's margin (mapnav_eval.provenance.DEFAULT_AREA_MARGIN_M)"
+  }
+ },
+ "episodes": {
+  "file": "truth/episodes/dev/episodes.jsonl",
+  "sha256": "5b7d91aab908e467fbb1287f351f835b67a298cd6fd51be6b18ea4f4b91c1976",
+  "rows": 30,
+  "generator": "mapnav_runner.episode_draw/1",
+  "seed": 20261026,
+  "summary": [
+   {
+    "ladder_episode": "area_mlH2-dev-0001",
+    "cell": "short/landmark",
+    "goal": "Large couch",
+    "goal_kind": "landmark",
+    "length_m": 4.457,
+    "ref_length_m": 2.552,
+    "walk_cap_m": 102.552,
+    "bits": 0.0,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 3.374,
+    "start_moved_m": 0.085
+   },
+   {
+    "ladder_episode": "area_mlH2-dev-0002",
+    "cell": "short/general",
+    "goal": "Long desk",
+    "goal_kind": "landmark",
+    "length_m": 4.259,
+    "ref_length_m": 3.42,
+    "walk_cap_m": 103.42,
+    "bits": 1.585,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 3.923,
+    "start_moved_m": 0.0
+   },
+   {
+    "ladder_episode": "area_mlH2-dev-0003",
+    "cell": "mid/landmark",
+    "goal": "Table",
+    "goal_kind": "landmark",
+    "length_m": 5.391,
+    "ref_length_m": 4.33,
+    "walk_cap_m": 104.33,
+    "bits": 0.0,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 5.206,
+    "start_moved_m": 0.105
+   },
+   {
+    "ladder_episode": "area_mlH2-dev-0004",
+    "cell": "mid/general",
+    "goal": "Refrigerator",
+    "goal_kind": "landmark",
+    "length_m": 9.351,
+    "ref_length_m": 5.014,
+    "walk_cap_m": 105.014,
+    "bits": 0.0,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 5.172,
+    "start_moved_m": 0.607
+   },
+   {
+    "ladder_episode": "area_mlH2-dev-0005",
+    "cell": "long/landmark",
+    "goal": "Piano",
+    "goal_kind": "landmark",
+    "length_m": 10.337,
+    "ref_length_m": 11.104,
+    "walk_cap_m": 111.104,
+    "bits": 3.17,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 8.662,
+    "start_moved_m": 0.0
+   },
+   {
+    "ladder_episode": "area_mlH2-dev-0006",
+    "cell": "long/general",
+    "goal": "Piano",
+    "goal_kind": "landmark",
+    "length_m": 10.51,
+    "ref_length_m": 9.303,
+    "walk_cap_m": 109.303,
+    "bits": 1.585,
+    "start_more_than_m": 3.0,
+    "d_start_goal_footprint_m": 8.239,
+    "start_moved_m": 1.965
+   }
+  ]
+ },
+ "requests": {
+  "sha256": "9f7e6da88c158a91db894ca80dc34a0d6417d634ec2c49184f728746da1472eb",
+  "approved": "O54"
+ },
+ "parses": {
+  "L0": {
+   "key": "5bcbb6d9cedad0ea9a53ecd5f1891eca13c02ed0f6f6581d792a8ed35a41ab21",
+   "topology_sha256": "f081ea4559b93e1d6a8caa902e9295a0ad9095db41704fe289a395513b8a8418"
+  },
+  "L1": {
+   "key": "7c46ada8a09e21b86ea2b64d8ecc596d869001cefef9b8001a0f7ec166350f48",
+   "topology_sha256": "cde661d829517b9fabd13c05366c05bda8a6c583925f1ad96d2c766daed30bad"
+  },
+  "L2": {
+   "key": "58451cbf0f3374eb9f8c23be72544e0b06461b3877e79162fa835fda1ba7bb80",
+   "topology_sha256": "9c98951defc809ddcea5d7a9ad148a71e5739d0b3ac6128fa164adc3216d9903"
+  },
+  "L3": {
+   "key": "a47f17aefa613496a8d81a99fd45b5026be7b1ee4f79c6484f8014432df26a7b",
+   "topology_sha256": "4b09acf8482ea2f683d87c6061aad519c692705efea57ad70b661a4fb46fccfd"
+  },
+  "L4": {
+   "key": "ca52c0e720d1cb1c1c6cdafd955307c9ca0773e291337479771da2d5122cde04",
+   "topology_sha256": "cd610e92e20d327bac57d610404891b1e4abd2dcfee1149cd6f794c4174ee514"
+  }
+ },
+ "free_floor": {
+  "file": "truth/free_floor/free_floor.json",
+  "sha256": "877722dfdfd4d4449ff1ef2094aee508fa9c8eb489297007d0d9f37b3f1d4b5d",
+  "bytes": 6416,
+  "rule": "O91: the point's free floor of the scene's colliders (mapnav_runner.free_floor)"
+ }
+}

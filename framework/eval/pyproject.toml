@@ -1,0 +1,41 @@
+[project]
+name = "map2world-eval"
+dynamic = ["version"]
+description = "The evaluation side of map-guided navigation: simulator server and client, Isaac Sim and kinematic backends, robot bodies (the Go2, the point carrier), executor primitives, odometry, the run config, the scorer."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+# third-party code (sim/followers: NavVerse and Nav2 ports): its licences and notices ship with the package
+license-files = ["NOTICE", "licenses/*"]
+
+[project.optional-dependencies]
+# THE scorer (mapnav_eval.score): goal geometry, topology graphs, the episode record's schema, rasters (a comparison
+# raster's occluder rule: scipy)
+score = ["shapely>=2.0", "networkx>=3.0", "jsonschema>=4.18", "pillow>=10", "scipy>=1.10"]
+# map2world's own stage truth (mapnav_eval.stage_truth.extract, P26): reading a USD stage's colliders with USD's own
+# library; the walkable field and the truth after it need numpy only
+stage = ["usd-core>=25.5"]
+test = ["pytest>=7", "pillow>=10", "shapely>=2.0", "networkx>=3.0", "jsonschema>=4.18", "scipy>=1.10"]
+
+[build-system]
+requires = ["setuptools>=77"]          # project.license-files (PEP 639)
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "mapnav_eval.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# the scorer's schema and config, the carrier bodies' configs and records (capsules, point, isolation), the shipped
+# camera rigs, the remote site's loopback template, the GRScenes and VC+ scenes' pins and the Isaac Sim environments'
+# pins and openings lists ship with a non-editable install
+mapnav_eval = ["score/*.json", "sim/carrier/*.json", "sim/carrier/bodies/*.json", "sim/carrier/bodies/*/*.json",
+               "sim/rigs/*.json", "remote/*.json",
+               "scenes/grscenes_pins/*.json", "scenes/grscenes_reached/*.json", "scenes/vcplus_pins/*.json",
+               "scenes/isaac_envs_pins/*.json", "scenes/isaac_envs_openings/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: needs Isaac Sim and the GPU (never run by default)"]
+addopts = "-m 'not gpu'"

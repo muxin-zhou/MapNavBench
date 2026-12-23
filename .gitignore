@@ -1,0 +1,22 @@
+.venv/
+# the local machine profile of the README's quickstart (step 3): ignored, so a comparison run's check for
+# untracked files does not count it
+/machine.local.json
+# the method environment scripts/setup.sh builds (no workspace package: mapnav_runner.machine.METHOD_VENV)
+.venv-method/
+__pycache__/
+*.pyc
+# local build files stay out of git
+.pytest_cache/
+*.egg-info/
+# the runner's inputs, configs and runs (python -m mapnav_runner; machine profile key "experiments")
+/experiments/*
+# ... but the experiment files and their approvals (mapnav_runner.experiment); their manifests and results tables
+# stay out
+!/experiments/*.yaml
+!/experiments/APPROVED
+# ... and an experiment's written spec beside its file (Stage 2 Phase 0.5's diagnosis)
+!/experiments/*_spec.md
+!/experiments/examples/
+/experiments/examples/*
+!/experiments/examples/*.yaml

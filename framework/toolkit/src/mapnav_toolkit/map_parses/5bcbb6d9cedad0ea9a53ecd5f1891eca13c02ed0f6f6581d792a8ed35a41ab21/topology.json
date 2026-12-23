@@ -1,0 +1,1227 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Photorealistic top-down 3D render of one apartment floor on a black background. It is a plan view and appears to be drawn to scale. Mid-grey bands are walls. Floors are light grey marble (hall, dining area, living room, kitchen, top-right front-door room, lower-right room), wood planks (bedrooms and the small closet), white (bathrooms) and speckled grey (utility balcony along the top). Furniture, kitchen and bathroom fixtures and plants are rendered objects and are obstacles. Doors are not drawn. Furniture labels are white text with a black outline, and each normally has a small white marker dot on its object. A white arrow on the right outer wall marks the front door.",
+  "scale_bar": {
+   "present": true,
+   "text": "0 0.5 1 1.5 2 m",
+   "units": "m",
+   "meters_per_image_width": 17.2
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "The whole apartment is drawn inside the frame on a plain black background, and no way runs to the image edge. A white arrow (→) drawn just inside the right outer wall of the top-right room points out of the apartment and marks the front door. It is the only way in or out, and nothing beyond it is drawn.",
+  "floors": [],
+  "distortion_warnings": [
+   "Top-down render with slight perspective: tall items (wardrobes, cabinets, sofas, plants) and wall tops lean outward and look larger than their footprint, and walls show as thick grey bands.",
+   "Large label texts cover parts of the plan. 'Refrigerator' covers the bottom of the dining area and parts of the kitchen/dining and dining/top-right-room walls. 'Table' covers part of the dining/top-right-room partition. 'Large couch' covers most of the lower-middle room. 'Long desk' covers the bed of the lower-left bedroom. 'Tea table', 'Tv' and 'Piano' cover parts of the living room.",
+   "Some labels are far from their marker dots (see other), and one label has no visible dot.",
+   "Doors are not drawn and wall gaps cannot be read reliably, so every doorway position except the front door is an assumption.",
+   "The upper-left bathroom is over-exposed (bright white), which hides its floor and fixtures.",
+   "Black triangular notches at some outer-wall corners are render artifacts, not openings. The black rectangle where the dining area, top-right room, hall and lower-right room meet is solid."
+  ],
+  "other": "Directions in this file (left, right, up, down, top, bottom) are image directions, because there is no north arrow. Rooms are not named on the map. Room uses mentioned in descriptions (bedroom, bathroom, kitchen, study, balcony) are read from the drawn furniture. Only furniture is labelled. For Table, Refrigerator, Tea table, Tv and Piano the marker dot sits just left of the text. 'Long desk' is written vertically over the bed of the lower-left bedroom, and its dot is on the long dark desk against that room's left wall. 'Chest of drawers' is printed above the apartment, outside the walls. The only unclaimed dot is on the pink cabinet against the right wall of the top-right room, so that cabinet is used as its location; this is an interpretation. No dot is visible for 'Large couch', whose text lies over the lower-middle room. All doorways except the front door are assumed and marked uncertain. No walking times or written distances appear on the map. Scale: the 2 m bar is about 11.6 % of the image width, about 17.2 m per image width. The apartment is roughly 15.5 m wide and 11.5 m high, which fits the furniture (beds about 2 m long). The grey ledges outside the lower-left bedroom, the lower-middle room, the upper bedroom and the upper-left bathroom look like bay-window sills, not floor."
+ },
+ "nodes": [
+  {
+   "id": "main_entrance",
+   "label": "Front door (white arrow)",
+   "kind": "entrance",
+   "fx": 0.934,
+   "fy": 0.453,
+   "names": [],
+   "description": "Gap in the right outer wall of the top-right room at the white arrow (→) that points out of the apartment. It is the only marked way in or out, and nothing beyond the wall is drawn.",
+   "visible_landmarks": [
+    "white arrow pointing out through the right wall",
+    "red cabinet with a plant against the right wall just above",
+    "large grey cloud-shaped sofa"
+   ],
+   "floor": null
+  },
+  {
+   "id": "foyer_e",
+   "label": "Top-right room, inside the front door",
+   "kind": "junction",
+   "fx": 0.888,
+   "fy": 0.45,
+   "names": [],
+   "description": "Open light-marble floor in the lower part of the top-right room, just left of the front door.",
+   "visible_landmarks": [
+    "front door with white arrow",
+    "pink cabinet with marker dot (Chest of drawers)",
+    "red cabinet with plant",
+    "large grey cloud-shaped sofa"
+   ],
+   "floor": null
+  },
+  {
+   "id": "chest_of_drawers",
+   "label": "Chest of drawers",
+   "kind": "place",
+   "fx": 0.886,
+   "fy": 0.348,
+   "names": [
+    "Chest of drawers"
+   ],
+   "description": "Floor in front of the pink cabinet with a marker dot on the right wall of the top-right room. The 'Chest of drawers' text is printed above the apartment, and this is the only unclaimed dot, so the match is an interpretation.",
+   "visible_landmarks": [
+    "pink cabinet with marker dot",
+    "potted plant in the room's top-right corner",
+    "large grey cloud-shaped sofa",
+    "red cabinet with plant just below"
+   ],
+   "floor": null
+  },
+  {
+   "id": "foyer_w",
+   "label": "Top-right room, lower-left part",
+   "kind": "junction",
+   "fx": 0.797,
+   "fy": 0.448,
+   "names": [],
+   "description": "Open floor below the large grey cloud-shaped sofa. The assumed opening to the dining area (left) and the assumed door to the lower-right room (below) meet here.",
+   "visible_landmarks": [
+    "large grey cloud-shaped sofa",
+    "black column at the room's lower-left corner",
+    "pink cabinet on the right wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "study_door",
+   "label": "Assumed door to the lower-right room",
+   "kind": "entrance",
+   "fx": 0.776,
+   "fy": 0.491,
+   "names": [],
+   "description": "On the thin wall between the top-right room and the lower-right room with two desks, just right of the black column. No door is drawn, so the position is assumed.",
+   "visible_landmarks": [
+    "black column to the left",
+    "large grey cloud-shaped sofa above"
+   ],
+   "floor": null
+  },
+  {
+   "id": "study",
+   "label": "Lower-right room with two desks",
+   "kind": "waypoint",
+   "fx": 0.792,
+   "fy": 0.541,
+   "names": [],
+   "description": "Open marble floor in the unlabelled lower-right room, a study by its furniture. Two desks with keyboards stand along the bottom wall with two brown chairs. A round pink object sits between the desks, and there is a white square object.",
+   "visible_landmarks": [
+    "two desks with keyboards along the bottom wall",
+    "two brown chairs",
+    "round pink object between the desks",
+    "white square object"
+   ],
+   "floor": null
+  },
+  {
+   "id": "foyer_opening",
+   "label": "Assumed opening between dining area and top-right room",
+   "kind": "entrance",
+   "fx": 0.743,
+   "fy": 0.44,
+   "names": [],
+   "description": "On the partition between the dining area and the top-right room, just above the black column. This part of the wall is under the 'Refrigerator' label, and no gap is clearly visible.",
+   "visible_landmarks": [
+    "Table (dining table with grey chairs)",
+    "black column just below",
+    "large grey cloud-shaped sofa",
+    "pink tall cabinet in the dining area's top-right corner"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table",
+   "label": "Table",
+   "kind": "place",
+   "fx": 0.665,
+   "fy": 0.445,
+   "names": [
+    "Table"
+   ],
+   "description": "Floor just below the long white marble dining table with grey chairs. The table's marker dot is on the tabletop beside the 'Table' text.",
+   "visible_landmarks": [
+    "Table (long white marble dining table with grey chairs)",
+    "pink tall cabinet at the dining area's top-right",
+    "kitchen wall to the left"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_e",
+   "label": "Hall meets dining area and living room",
+   "kind": "junction",
+   "fx": 0.647,
+   "fy": 0.498,
+   "names": [],
+   "description": "Right part of the long light-marble hall, where it opens upward into the dining area and downward into the living room.",
+   "visible_landmarks": [
+    "Table",
+    "L-shaped grey sofa",
+    "patterned rug",
+    "light strip along the hall floor",
+    "white block at the hall's right end"
+   ],
+   "floor": null
+  },
+  {
+   "id": "living_n",
+   "label": "Living room, upper part",
+   "kind": "junction",
+   "fx": 0.657,
+   "fy": 0.569,
+   "names": [],
+   "description": "Open floor at the top of the living room, right of the sofa's chaise end and the patterned rug.",
+   "visible_landmarks": [
+    "L-shaped grey sofa",
+    "patterned rug",
+    "Tea table",
+    "TV cabinet on the right wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tea_table",
+   "label": "Tea table",
+   "kind": "place",
+   "fx": 0.624,
+   "fy": 0.663,
+   "names": [
+    "Tea table"
+   ],
+   "description": "On the patterned rug just right of the pink tea table, which carries the marker dot, in front of the L-shaped grey sofa.",
+   "visible_landmarks": [
+    "Tea table (pink)",
+    "patterned rug",
+    "L-shaped grey sofa",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.696,
+   "fy": 0.663,
+   "names": [
+    "Tv"
+   ],
+   "description": "Floor in front of the TV, which carries the marker dot, on the pink cabinet along the right wall of the living room.",
+   "visible_landmarks": [
+    "Tv on the pink cabinet against the right wall",
+    "wooden cabinet sections above and below the TV",
+    "Tea table",
+    "patterned rug"
+   ],
+   "floor": null
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "kind": "place",
+   "fx": 0.626,
+   "fy": 0.739,
+   "names": [
+    "Piano"
+   ],
+   "description": "On the lower edge of the patterned rug, just above the keyboard of the piano. The piano stands against the bottom wall of the living room and carries the marker dot.",
+   "visible_landmarks": [
+    "Piano (keyboard against the bottom wall)",
+    "Tea table",
+    "patterned rug"
+   ],
+   "floor": null
+  },
+  {
+   "id": "living_sw",
+   "label": "Living room, lower-left part",
+   "kind": "waypoint",
+   "fx": 0.567,
+   "fy": 0.745,
+   "names": [],
+   "description": "Open floor with the lower end of the L-shaped sofa to the left, the tea table above and the piano to the right.",
+   "visible_landmarks": [
+    "lower end of the L-shaped sofa with black-and-white cushion",
+    "Piano",
+    "Tea table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "balcony_s_door",
+   "label": "Assumed opening to the lower balcony",
+   "kind": "entrance",
+   "fx": 0.567,
+   "fy": 0.797,
+   "names": [],
+   "description": "Bottom edge of the living room between the sofa's lower end and the piano, where the floor meets the narrow L-shaped balcony. No door or glass line is clearly drawn.",
+   "visible_landmarks": [
+    "balcony strip with dark pebbles/plants along its edge",
+    "lower end of the L-shaped sofa",
+    "Piano"
+   ],
+   "floor": null
+  },
+  {
+   "id": "balcony_s_corner",
+   "label": "Lower balcony, corner",
+   "kind": "waypoint",
+   "fx": 0.455,
+   "fy": 0.812,
+   "names": [],
+   "description": "Corner of the narrow L-shaped balcony below and left of the sofa, with dark plants and pebbles along its edges.",
+   "visible_landmarks": [
+    "dark plant decorations along the balcony's left arm",
+    "dark pebbles along the bottom edge"
+   ],
+   "floor": null
+  },
+  {
+   "id": "balcony_s_n",
+   "label": "Lower balcony, upper end of left arm",
+   "kind": "waypoint",
+   "fx": 0.455,
+   "fy": 0.756,
+   "names": [],
+   "description": "Upper end of the balcony's left arm, behind the back of the sofa, with dark plant decorations along the left wall.",
+   "visible_landmarks": [
+    "dark plant decorations along the left wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_kitchen",
+   "label": "Hall in front of the kitchen",
+   "kind": "junction",
+   "fx": 0.533,
+   "fy": 0.499,
+   "names": [],
+   "description": "Hall floor below the kitchen and above the back of the sofa's chaise, with a light strip along the floor.",
+   "visible_landmarks": [
+    "light strip along the hall floor",
+    "back of the sofa chaise below"
+   ],
+   "floor": null
+  },
+  {
+   "id": "kitchen_door",
+   "label": "Assumed kitchen door",
+   "kind": "entrance",
+   "fx": 0.533,
+   "fy": 0.466,
+   "names": [],
+   "description": "On the kitchen's bottom wall between the rounded counter end and the refrigerator block. No door is clearly drawn.",
+   "visible_landmarks": [
+    "refrigerator block to the right",
+    "rounded counter end to the left"
+   ],
+   "floor": null
+  },
+  {
+   "id": "kitchen_in",
+   "label": "Kitchen, lower part",
+   "kind": "junction",
+   "fx": 0.533,
+   "fy": 0.417,
+   "names": [],
+   "description": "Grey marble kitchen floor just inside the assumed door, left of the refrigerator block.",
+   "visible_landmarks": [
+    "refrigerator block",
+    "long counter with oven along the left wall",
+    "white rectangle in the kitchen centre"
+   ],
+   "floor": null
+  },
+  {
+   "id": "refrigerator",
+   "label": "Refrigerator",
+   "kind": "place",
+   "fx": 0.567,
+   "fy": 0.417,
+   "names": [
+    "Refrigerator"
+   ],
+   "description": "Kitchen floor in front of the block in the kitchen's lower-right corner. The block carries the marker dot left of the 'Refrigerator' text.",
+   "visible_landmarks": [
+    "Refrigerator (block with marker dot)",
+    "long counter with oven",
+    "white rectangle in the kitchen centre"
+   ],
+   "floor": null
+  },
+  {
+   "id": "kitchen_n",
+   "label": "Kitchen, upper part",
+   "kind": "waypoint",
+   "fx": 0.533,
+   "fy": 0.311,
+   "names": [],
+   "description": "Upper kitchen floor beside the long counter with the oven on the left wall.",
+   "visible_landmarks": [
+    "long counter with oven along the left wall",
+    "pink items on the counter",
+    "white rectangle in the kitchen centre"
+   ],
+   "floor": null
+  },
+  {
+   "id": "utility_door",
+   "label": "Assumed door to the utility balcony",
+   "kind": "entrance",
+   "fx": 0.533,
+   "fy": 0.267,
+   "names": [],
+   "description": "On the kitchen's top wall, leading to the speckled-floor balcony above. No door is drawn.",
+   "visible_landmarks": [
+    "drying rods on the balcony",
+    "potted plants at the balcony's right end"
+   ],
+   "floor": null
+  },
+  {
+   "id": "utility_c",
+   "label": "Utility balcony, right part",
+   "kind": "junction",
+   "fx": 0.533,
+   "fy": 0.23,
+   "names": [],
+   "description": "Speckled grey balcony floor along the top of the apartment, near the potted plants at its right end.",
+   "visible_landmarks": [
+    "potted plants at the balcony's right end",
+    "drying rods"
+   ],
+   "floor": null
+  },
+  {
+   "id": "utility_w",
+   "label": "Utility balcony, left end",
+   "kind": "waypoint",
+   "fx": 0.352,
+   "fy": 0.23,
+   "names": [],
+   "description": "Balcony floor in front of the washing machine and sink at the balcony's left end, under the drying rods.",
+   "visible_landmarks": [
+    "washing machine and sink at the left end",
+    "drying rods",
+    "small teal objects on the floor"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_bath",
+   "label": "Hall in front of the upper-middle bathroom",
+   "kind": "junction",
+   "fx": 0.392,
+   "fy": 0.499,
+   "names": [],
+   "description": "Hall floor below the bathroom with the red toilet and black marble vanity.",
+   "visible_landmarks": [
+    "light strip along the hall floor"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bath_door",
+   "label": "Assumed bathroom door",
+   "kind": "entrance",
+   "fx": 0.392,
+   "fy": 0.462,
+   "names": [],
+   "description": "On the bathroom's bottom wall, left of the black marble vanity. No door is drawn.",
+   "visible_landmarks": [
+    "black marble vanity",
+    "red toilet"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bath_in",
+   "label": "Upper-middle bathroom",
+   "kind": "waypoint",
+   "fx": 0.392,
+   "fy": 0.393,
+   "names": [],
+   "description": "White floor of the unlabelled bathroom. The red toilet and black marble vanity are on the right, and a patterned shower area is at the top.",
+   "visible_landmarks": [
+    "red toilet",
+    "black marble vanity with basin",
+    "patterned shower area at the top"
+   ],
+   "floor": null
+  },
+  {
+   "id": "hall_w",
+   "label": "Hall, left end",
+   "kind": "junction",
+   "fx": 0.311,
+   "fy": 0.499,
+   "names": [],
+   "description": "Left end of the hall. The assumed doors of the upper bedroom (above), the lower-middle room (below) and the lower-left bedroom (left) meet here.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "bed3_door",
+   "label": "Assumed door to the upper bedroom",
+   "kind": "entrance",
+   "fx": 0.329,
+   "fy": 0.462,
+   "names": [],
+   "description": "On the upper bedroom's bottom wall, right of the bed. No door is drawn.",
+   "visible_landmarks": [
+    "bed with colourful blanket",
+    "grey wardrobe in the room's top-right corner"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bed3_in",
+   "label": "Upper bedroom, beside the bed",
+   "kind": "waypoint",
+   "fx": 0.329,
+   "fy": 0.409,
+   "names": [],
+   "description": "Wood floor right of the bed with the colourful blanket and below the grey wardrobe.",
+   "visible_landmarks": [
+    "bed with colourful blanket and grey pillows",
+    "grey wardrobe",
+    "desk with white chair in the top-left corner",
+    "white object on the floor beside the bed"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bed2_door",
+   "label": "Assumed door to the lower-middle room",
+   "kind": "entrance",
+   "fx": 0.315,
+   "fy": 0.535,
+   "names": [],
+   "description": "On the room's top wall, left of the dark wooden wardrobe. No door is drawn.",
+   "visible_landmarks": [
+    "dark wooden wardrobe along the room's top wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "large_couch",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.365,
+   "fy": 0.642,
+   "names": [
+    "Large couch"
+   ],
+   "description": "Wood floor in the lower-middle room under the 'Large couch' text, in front of the long white couch/bed against the room's right wall. No marker dot is visible for this label.",
+   "visible_landmarks": [
+    "long white couch/bed against the right wall",
+    "green chair",
+    "pinkish-white desk on the left wall",
+    "dark wooden wardrobe along the top wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "master_door",
+   "label": "Assumed door to the lower-left bedroom",
+   "kind": "entrance",
+   "fx": 0.276,
+   "fy": 0.499,
+   "names": [],
+   "description": "On the wall at the hall's left end. No door is drawn.",
+   "visible_landmarks": [
+    "bedside table with white top",
+    "large bed with green blanket"
+   ],
+   "floor": null
+  },
+  {
+   "id": "master_n",
+   "label": "Lower-left bedroom, upper part",
+   "kind": "junction",
+   "fx": 0.124,
+   "fy": 0.501,
+   "names": [],
+   "description": "Wood floor across the top of the lower-left bedroom, above the rug and the large bed with the green blanket.",
+   "visible_landmarks": [
+    "shelf with yellow items in the top-left corner",
+    "large bed with green blanket",
+    "grey patterned rug"
+   ],
+   "floor": null
+  },
+  {
+   "id": "long_desk",
+   "label": "Long desk",
+   "kind": "place",
+   "fx": 0.104,
+   "fy": 0.655,
+   "names": [
+    "Long desk"
+   ],
+   "description": "On the grey rug between the foot of the large bed and the long dark-wood desk on the left wall, which carries the marker dot. The 'Long desk' text is written vertically over the bed.",
+   "visible_landmarks": [
+    "Long desk (long dark-wood desk with marker dot)",
+    "foot of the large bed with green blanket",
+    "grey patterned rug"
+   ],
+   "floor": null
+  },
+  {
+   "id": "closet_door",
+   "label": "Assumed opening to the closet",
+   "kind": "entrance",
+   "fx": 0.124,
+   "fy": 0.466,
+   "names": [],
+   "description": "On the wall between the lower-left bedroom and the small wood-floored room above it. No opening is clearly drawn.",
+   "visible_landmarks": [
+    "wardrobes on both sides of the closet",
+    "shelf with yellow items"
+   ],
+   "floor": null
+  },
+  {
+   "id": "closet",
+   "label": "Closet between wardrobes",
+   "kind": "waypoint",
+   "fx": 0.124,
+   "fy": 0.419,
+   "names": [],
+   "description": "Wood floor of the small room above the lower-left bedroom, between cabinets/wardrobes on both sides.",
+   "visible_landmarks": [
+    "wardrobes on both sides"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ensuite_door",
+   "label": "Assumed opening to the upper-left bathroom",
+   "kind": "entrance",
+   "fx": 0.124,
+   "fy": 0.376,
+   "names": [],
+   "description": "On the wall between the closet and the upper-left bathroom. No opening is clearly drawn.",
+   "visible_landmarks": [
+    "red toilet",
+    "bright white bathroom area"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ensuite",
+   "label": "Upper-left bathroom",
+   "kind": "waypoint",
+   "fx": 0.124,
+   "fy": 0.331,
+   "names": [],
+   "description": "Bright, over-exposed area of the upper-left bathroom, with a red toilet and sink at the left and a curved glass partition. Floor and fixtures here are hard to read.",
+   "visible_landmarks": [
+    "red toilet",
+    "sink",
+    "curved glass partition"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "foyer_e",
+   "v": "main_entrance",
+   "kind": "door",
+   "length": {
+    "value": 0.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Last step from the open floor of the top-right room to the front door in its right wall, where the white arrow points out."
+  },
+  {
+   "id": "e02",
+   "u": "foyer_e",
+   "v": "chest_of_drawers",
+   "kind": "open_area",
+   "length": {
+    "value": 1.76,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight up across open floor, with the cloud-shaped sofa to the left and the right-wall cabinets to the right, to the pink cabinet."
+  },
+  {
+   "id": "e03",
+   "u": "foyer_e",
+   "v": "foyer_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the open lower part of the top-right room, below the cloud-shaped sofa."
+  },
+  {
+   "id": "e04",
+   "u": "foyer_w",
+   "v": "study_door",
+   "kind": "door",
+   "length": {
+    "value": 0.82,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway down through the thin wall into the lower-right room. No door is drawn."
+  },
+  {
+   "id": "e05",
+   "u": "study_door",
+   "v": "study",
+   "kind": "open_area",
+   "length": {
+    "value": 0.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Into the open upper part of the room with two desks."
+  },
+  {
+   "id": "e06",
+   "u": "foyer_w",
+   "v": "foyer_opening",
+   "kind": "door",
+   "length": {
+    "value": 0.93,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed opening left through the partition into the dining area. The wall here is partly hidden by the 'Refrigerator' label."
+  },
+  {
+   "id": "e07",
+   "u": "foyer_opening",
+   "v": "table",
+   "kind": "open_area",
+   "length": {
+    "value": 1.34,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the lower dining floor, below the right-hand dining chairs, to the spot below the table."
+  },
+  {
+   "id": "e08",
+   "u": "foyer_opening",
+   "v": "hall_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.93,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Diagonally across the lower dining floor to the right part of the hall, passing above the black column and the white block at the hall's right end."
+  },
+  {
+   "id": "e09",
+   "u": "table",
+   "v": "hall_e",
+   "kind": "open_area",
+   "length": {
+    "value": 0.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "From below the dining table down onto the hall. The dining area and hall are drawn as one continuous marble floor."
+  },
+  {
+   "id": "e10",
+   "u": "hall_e",
+   "v": "living_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down from the hall into the living room, right of the sofa's chaise end."
+  },
+  {
+   "id": "e11",
+   "u": "living_n",
+   "v": "tea_table",
+   "kind": "open_area",
+   "length": {
+    "value": 1.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the patterned rug to the right side of the pink tea table."
+  },
+  {
+   "id": "e12",
+   "u": "living_n",
+   "v": "tv",
+   "kind": "open_area",
+   "length": {
+    "value": 1.73,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the living-room floor to the TV cabinet on the right wall."
+  },
+  {
+   "id": "e13",
+   "u": "tea_table",
+   "v": "tv",
+   "kind": "open_area",
+   "length": {
+    "value": 1.24,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight across the rug and floor between the tea table and the TV wall."
+  },
+  {
+   "id": "e14",
+   "u": "tea_table",
+   "v": "piano",
+   "kind": "open_area",
+   "length": {
+    "value": 1.32,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down the right side of the tea table over the rug to the piano."
+  },
+  {
+   "id": "e15",
+   "u": "piano",
+   "v": "living_sw",
+   "kind": "open_area",
+   "length": {
+    "value": 1.03,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left along the bottom of the rug, between the tea table and the piano."
+  },
+  {
+   "id": "e16",
+   "u": "living_sw",
+   "v": "balcony_s_door",
+   "kind": "door",
+   "length": {
+    "value": 0.89,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Down between the sofa's lower end and the piano to the balcony. No door is drawn on this boundary."
+  },
+  {
+   "id": "e17",
+   "u": "balcony_s_door",
+   "v": "balcony_s_corner",
+   "kind": "walkway",
+   "length": {
+    "value": 1.93,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Left along the narrow balcony strip below the sofa, with dark pebbles or plants along its lower edge. Whether the strip is walkable floor is not certain."
+  },
+  {
+   "id": "e18",
+   "u": "balcony_s_corner",
+   "v": "balcony_s_n",
+   "kind": "walkway",
+   "length": {
+    "value": 0.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Up the narrow left arm of the balcony beside dark plant decorations."
+  },
+  {
+   "id": "e19",
+   "u": "hall_e",
+   "v": "hall_kitchen",
+   "kind": "corridor",
+   "length": {
+    "value": 1.96,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left along the hall, which has a light strip on its floor, above the sofa chaise."
+  },
+  {
+   "id": "e20",
+   "u": "hall_kitchen",
+   "v": "kitchen_door",
+   "kind": "door",
+   "length": {
+    "value": 0.58,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway up into the kitchen between the rounded counter end and the refrigerator block. No door is clearly drawn."
+  },
+  {
+   "id": "e21",
+   "u": "kitchen_door",
+   "v": "kitchen_in",
+   "kind": "open_area",
+   "length": {
+    "value": 0.84,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Into the lower kitchen floor. The counter layout near the door is unclear."
+  },
+  {
+   "id": "e22",
+   "u": "kitchen_in",
+   "v": "refrigerator",
+   "kind": "open_area",
+   "length": {
+    "value": 0.58,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Right to the floor in front of the refrigerator block."
+  },
+  {
+   "id": "e23",
+   "u": "kitchen_in",
+   "v": "kitchen_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.82,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up the kitchen floor beside the long counter with the oven on the left wall."
+  },
+  {
+   "id": "e24",
+   "u": "kitchen_n",
+   "v": "utility_door",
+   "kind": "door",
+   "length": {
+    "value": 0.76,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed door up through the kitchen's top wall to the utility balcony. No door is drawn."
+  },
+  {
+   "id": "e25",
+   "u": "utility_door",
+   "v": "utility_c",
+   "kind": "open_area",
+   "length": {
+    "value": 0.62,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Onto the speckled balcony floor."
+  },
+  {
+   "id": "e26",
+   "u": "utility_c",
+   "v": "utility_w",
+   "kind": "open_area",
+   "length": {
+    "value": 3.11,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left along the balcony, under the drying rods, to the washing machine and sink."
+  },
+  {
+   "id": "e27",
+   "u": "hall_kitchen",
+   "v": "hall_bath",
+   "kind": "corridor",
+   "length": {
+    "value": 2.43,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left along the hall."
+  },
+  {
+   "id": "e28",
+   "u": "hall_bath",
+   "v": "bath_door",
+   "kind": "door",
+   "length": {
+    "value": 0.64,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway up into the upper-middle bathroom. No door is drawn."
+  },
+  {
+   "id": "e29",
+   "u": "bath_door",
+   "v": "bath_in",
+   "kind": "open_area",
+   "length": {
+    "value": 1.18,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up the white bathroom floor, left of the vanity and toilet."
+  },
+  {
+   "id": "e30",
+   "u": "hall_bath",
+   "v": "hall_w",
+   "kind": "corridor",
+   "length": {
+    "value": 1.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left along the hall to its left end."
+  },
+  {
+   "id": "e31",
+   "u": "hall_w",
+   "v": "bed3_door",
+   "kind": "door",
+   "length": {
+    "value": 0.71,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway up into the upper bedroom. No door is drawn."
+  },
+  {
+   "id": "e32",
+   "u": "bed3_door",
+   "v": "bed3_in",
+   "kind": "open_area",
+   "length": {
+    "value": 0.92,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up the wood floor right of the bed."
+  },
+  {
+   "id": "e33",
+   "u": "hall_w",
+   "v": "bed2_door",
+   "kind": "door",
+   "length": {
+    "value": 0.61,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway down into the lower-middle room. No door is drawn."
+  },
+  {
+   "id": "e34",
+   "u": "bed2_door",
+   "v": "large_couch",
+   "kind": "open_area",
+   "length": {
+    "value": 2.03,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Across the wood floor, below the wardrobe and right of the green chair, to the front of the long white couch/bed."
+  },
+  {
+   "id": "e35",
+   "u": "hall_w",
+   "v": "master_door",
+   "kind": "door",
+   "length": {
+    "value": 0.59,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed doorway left into the lower-left bedroom at the hall's end. No door is drawn."
+  },
+  {
+   "id": "e36",
+   "u": "master_door",
+   "v": "master_n",
+   "kind": "open_area",
+   "length": {
+    "value": 2.61,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Left across the wood floor along the top of the bedroom, above the bedside table and bed."
+  },
+  {
+   "id": "e37",
+   "u": "master_n",
+   "v": "long_desk",
+   "kind": "open_area",
+   "length": {
+    "value": 2.66,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Down over the grey rug between the foot of the bed and the long desk on the left wall."
+  },
+  {
+   "id": "e38",
+   "u": "master_n",
+   "v": "closet_door",
+   "kind": "door",
+   "length": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed opening up into the small closet room. No opening is clearly drawn."
+  },
+  {
+   "id": "e39",
+   "u": "closet_door",
+   "v": "closet",
+   "kind": "open_area",
+   "length": {
+    "value": 0.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Up the wood floor between the wardrobes."
+  },
+  {
+   "id": "e40",
+   "u": "closet",
+   "v": "ensuite_door",
+   "kind": "door",
+   "length": {
+    "value": 0.74,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed opening up into the upper-left bathroom. No opening is clearly drawn."
+  },
+  {
+   "id": "e41",
+   "u": "ensuite_door",
+   "v": "ensuite",
+   "kind": "open_area",
+   "length": {
+    "value": 0.77,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Into the over-exposed bathroom area, where the floor and fixtures are hard to read."
+  }
+ ],
+ "places": [
+  {
+   "name": "Chest of drawers",
+   "nodes": [
+    "chest_of_drawers"
+   ],
+   "description": "Label printed above the apartment. Its marker is taken to be the dot on the pink cabinet against the right wall of the top-right (front-door) room; this is an interpretation."
+  },
+  {
+   "name": "Table",
+   "nodes": [
+    "table"
+   ],
+   "description": "Long white marble dining table with grey chairs in the dining area, right of the kitchen."
+  },
+  {
+   "name": "Refrigerator",
+   "nodes": [
+    "refrigerator"
+   ],
+   "description": "Block in the lower-right corner of the kitchen, marked by a dot left of the 'Refrigerator' text."
+  },
+  {
+   "name": "Long desk",
+   "nodes": [
+    "long_desk"
+   ],
+   "description": "Long dark-wood desk along the left wall of the lower-left bedroom, marked by a dot. Its text is written vertically over the bed."
+  },
+  {
+   "name": "Large couch",
+   "nodes": [
+    "large_couch"
+   ],
+   "description": "Label over the wood-floored lower-middle room, with no marker dot visible. The long white couch/bed along that room's right wall is the likely object."
+  },
+  {
+   "name": "Tea table",
+   "nodes": [
+    "tea_table"
+   ],
+   "description": "Pink tea table on the patterned rug in front of the L-shaped grey sofa in the living room."
+  },
+  {
+   "name": "Tv",
+   "nodes": [
+    "tv"
+   ],
+   "description": "TV on the long cabinet against the right wall of the living room."
+  },
+  {
+   "name": "Piano",
+   "nodes": [
+    "piano"
+   ],
+   "description": "Piano/keyboard against the bottom wall of the living room, right of centre."
+  }
+ ]
+}

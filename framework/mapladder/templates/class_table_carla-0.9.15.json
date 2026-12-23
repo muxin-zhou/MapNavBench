@@ -1,0 +1,39 @@
+{
+  "source": "CARLA 0.9.15 semantic segmentation tags (carla.CityObjectLabel): the class ids of topdown_tags.png and the type_id of env_objects.json of every capture taken in CARLA 0.9.15, including every CARLA-transplanted Isaac Sim area. Used when inputs/<area>/class_table.json is absent and every (type_id, type) pair of env_objects.json agrees with it (PROMPT.md 1.3).",
+  "classes": {
+    "0": {
+      "name": "Unlabeled",
+      "aliases": [
+        "NONE"
+      ]
+    },
+    "1": "Roads",
+    "2": "SideWalks",
+    "3": "Building",
+    "4": "Wall",
+    "5": "Fence",
+    "6": "Pole",
+    "7": "TrafficLight",
+    "8": "TrafficSign",
+    "9": "Vegetation",
+    "10": "Terrain",
+    "11": "Sky",
+    "12": "Pedestrian",
+    "13": "Rider",
+    "14": "Car",
+    "15": "Truck",
+    "16": "Bus",
+    "17": "Train",
+    "18": "Motorcycle",
+    "19": "Bicycle",
+    "20": "Static",
+    "21": "Dynamic",
+    "22": "Other",
+    "23": "Water",
+    "24": "RoadLine",
+    "25": "Ground",
+    "26": "Bridge",
+    "27": "RailTrack",
+    "28": "GuardRail"
+  }
+}

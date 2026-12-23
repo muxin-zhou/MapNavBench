@@ -1,0 +1,11 @@
+# Prompt fragments, second version: map2world's (./map2world.yaml, kept as it is: a prompt set is never edited in place, rule 9.3) with the
+# robot told from the run's robot card (owner, 2026-11-03: "then we should fix this"). The head names the card's kind instead of "a small
+# robot", and the card's text (mapnav_toolkit.robot_card.RobotCard.text: its body and walking policy, its declared limits only under the
+# show_limits ablation) follows the head's first two sentences. The trip gives both on the command line (mip_nav.trip.prompt_overrides).
+defaults:
+  - map2world
+  - _self_
+
+robot_kind: ???       # the card's kind in words (mapnav_toolkit.robot_card.KIND_WORDS): "a four-legged robot"
+robot_card: ???       # the card as the model reads it (RobotCard.text)
+head: "You are controlling ${prompts.fragments.robot_kind} in a photorealistic 3D simulation of a real place. Its cameras are about ${prompts.fragments.camera_height} m above the ground.\n\nThe robot:\n${prompts.fragments.robot_card}\n\nYou interact only through these tools:"

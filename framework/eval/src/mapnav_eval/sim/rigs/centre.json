@@ -1,0 +1,83 @@
+{
+ "schema": "mapnav.rig/1",
+ "name": "centre",
+ "description": "The point's cameras: the default rig's four 1280x720, HFOV 90 deg, level, RGB-D cameras at clockwise bearings 0/90/180/270 and 0.325 m above the surface, with their optical centres on the point's axis instead of the 0.345 m ring the Go2's head sweeps. The point's capsule is 0.15 m in radius and a refused move stops it within 0.16 m of a wall, so a camera on the ring would stand inside the wall.",
+ "cameras": [
+  {
+   "id": "front_b000",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b090",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -90.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b180",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -180.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  },
+  {
+   "id": "front_b270",
+   "width": 1280,
+   "height": 720,
+   "hfov_deg": 90.0,
+   "mount": {
+    "forward_m": 0.0,
+    "left_m": 0.0,
+    "up_m": 0.0,
+    "yaw_deg": -270.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0
+   },
+   "height_m": 0.325,
+   "rgb": true,
+   "depth": true,
+   "near_clip_m": 0.02,
+   "far_clip_m": 2000.0
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# Briefing: map2world, the oracle level: the map as it is, and the robot told where it is on it (mip/tools/map2world: POSITION).
+first_message: ${prompts.fragments.first_message}
+system: |
+  ${prompts.fragments.head}
+  ${prompts.fragments.observe_line}${prompts.fragments.observe_map}
+  ${prompts.fragments.step_line}
+
+  ${prompts.fragments.task}
+
+  "{instruction}"
+
+  The map does not show where you are; you are told where you are on it each time you observe the map and after each step.
+
+  Rules:
+  ${prompts.fragments.rule_alternate}
+  ${prompts.fragments.rule_arrival}
+  ${prompts.fragments.rule_turn_in_place}
+  ${prompts.fragments.rule_autonomous}
+tools:
+  observe: ${prompts.fragments.tool_observe}
+  step: ${prompts.fragments.tool_step}

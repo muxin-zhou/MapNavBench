@@ -1,0 +1,9 @@
+# map2world_free_no_arrival: the scripted endpoint, a session that ends without declaring arrival.
+
+defaults:
+  - map2world_minimal
+  - override api: fake
+  - _self_
+
+api:
+  gateway_script: '[["observe",{"target":"world"}],["step",{"actions":[{"turn":90}]}]]'

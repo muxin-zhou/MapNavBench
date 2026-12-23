@@ -1,0 +1,1561 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Printed visitor map in plan view, drawn to scale with north at the top (the subtitle says so). Fills: grey-blue = roads with white lane lines and arrows; orange/peach bands = sidewalks and kerbs; beige = open paved ground; light green = grass or lawn; pale green circle with an orange rim and trees = the planted roundabout island; dark grey = buildings; brown diagonal hatching with a brown outline = the closed Yard; green circles = tree canopies; blue-grey hatched strips = car parking bays; white striped bands = zebra crossings; thin orange lines = fences or walls. Walking routes are drawn over this in red: a solid line is a walkway along a sidewalk, a dashed line on a pale band is a way over a crossing, and a dotted line is a path across open ground or lawn. Red arrowheads outside the frame mean a walkway continues; a grey arrowhead means a road continues. A title band is above the map frame, and a legend panel with the north arrow and scale bar is below it.",
+  "scale_bar": {
+   "present": true,
+   "text": "Scale 0 10 20 30 40 m",
+   "units": "m",
+   "meters_per_image_width": 285
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "Solid red line: Walkway along a sidewalk",
+   "Red dashed line on a pale band: Way over a crossing",
+   "Red dotted line: Path across open ground or lawn (dotted)",
+   "Orange/peach fill: Sidewalk / kerb",
+   "Beige fill: Open paved ground",
+   "Grey-blue fill: Road",
+   "White striped band: Zebra crossing",
+   "Light green fill: Grass / lawn",
+   "Blue-grey hatched fill: Car parking bays",
+   "Green circle: Tree canopy",
+   "Dark grey fill: Building",
+   "Thin orange line: Fence / wall",
+   "Brown diagonal hatching with brown outline: Closed area (hatched)",
+   "Purple dot: Sculpture",
+   "Blue rectangle outline: Bus shelter",
+   "Pale green fill with orange rim: Roundabout island (planted)",
+   "Grey arrowhead: Road continues beyond the map edge",
+   "Red arrowhead: Walkway continues beyond the map edge",
+   "Legend note 'Yard': closed to the public",
+   "Legend note 'White-roofed building': a step or drop separates it from the ways"
+  ],
+  "frame_semantics": "The map is clipped by a square frame covering about x 0.06-0.94 and y 0.073-0.853 of the image. Roads, sidewalks, the Yard and the lawn continue beyond it. Red arrowheads just outside the frame mark walkways that continue: on the top edge at x about 0.24; on the left edge at y about 0.33 and y about 0.46; on the right edge at y about 0.37; on the bottom edge at x about 0.10, 0.45 and 0.53. A grey arrowhead on the left edge at y about 0.23 marks the car park road continuing. The main road, the north-east road and the south-west and south arms of the roundabout also run off the frame, without arrowheads. Two spots reach the left edge without an arrowhead: a short dotted line in the bottom-left corner (y about 0.84), and the paved ground of the Square (y about 0.55-0.78).",
+  "floors": [],
+  "distortion_warnings": [
+   "The plan is drawn to scale, but point symbols (purple sculpture dots, the blue bus-shelter rectangle) and the red route lines are drawn on top of it, so their size and exact position are only approximate.",
+   "Tree canopy circles cover the ground and the ways beneath them, for example the solid walkway south-west of the roundabout and much of the lawn. What lies under them is hidden.",
+   "Text labels ('Large car park', 'White-roofed building', 'Yard', 'Roundabout', 'Lawn', 'Sculptures', 'Bus shelter', 'Square') are drawn over the plan and hide what lies under them.",
+   "The frame crops the site, and ways and areas continue beyond it. The image also has a title band above the frame and a legend panel below it, so image fractions include these margins."
+  ],
+  "other": "All lengths are measured with the scale bar: 10 m is about 0.035 of the image width, about 285 m per image width, and the square map frame is about 250 m across. The Square (open paved ground labelled 'Square' in the south-west) is not linked to the drawn walking network inside the frame. Buildings and short fence/wall lines enclose it on the network side, and it opens only to the left frame edge. The graph therefore has a separate part made of the nodes square and square_exit. The Yard is closed to the public and no gate is drawn. The White-roofed building is separated from the ways by a step or drop. Neither can be entered. Some spots are hard to read: just below the top exit the dotted lines form a narrow triangle. Near x 0.78-0.81, y 0.46-0.49 a short, twisting solid walkway joins the dotted path along the north-east road, and the dotted line(s) from there to the east exit are hard to separate; there may be two roughly parallel lines. A short dotted line in the bottom-left corner runs to the left edge with no arrowhead. The zebra crossing at the left end of the main road has no red crossing line, and its far end lies at the frame. Grass and lawn have no drawn paths except the dotted lawn path, so the links across the lawn to the individual sculptures are assumed. The map gives no walking times."
+ },
+ "nodes": [
+  {
+   "id": "n_exit",
+   "label": "Top exit (path continues north)",
+   "kind": "boundary_exit",
+   "fx": 0.2406,
+   "fy": 0.074,
+   "names": [],
+   "description": "Red arrowhead at the top frame edge where the red dotted path leaves the map northwards. The ground here lies between the car park's east sidewalk and the trees at the Yard's west corner.",
+   "visible_landmarks": [
+    "Large car park",
+    "trees at the Yard's west corner",
+    "White-roofed building (north corner)",
+    "Yard (hatched, closed)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard_corner",
+   "label": "Yard (west corner)",
+   "kind": "place",
+   "fx": 0.2479,
+   "fy": 0.0945,
+   "names": [
+    "Yard"
+   ],
+   "description": "Bend of the red dotted path beside the trees at the west corner of the brown-hatched Yard. The legend says the Yard is closed to the public, and no gate or opening is drawn.",
+   "visible_landmarks": [
+    "Yard (hatched, closed to the public)",
+    "trees",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wrb_n",
+   "label": "North corner of White-roofed building",
+   "kind": "junction",
+   "fx": 0.2259,
+   "fy": 0.1015,
+   "names": [],
+   "description": "The dotted lines from the top exit meet at the north corner of the White-roofed building. A dotted path continues south-west along the building's north-west side.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "large tree",
+    "Yard (hatched)",
+    "Large car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wrb_nw",
+   "label": "White-roofed building",
+   "kind": "place",
+   "fx": 0.1904,
+   "fy": 0.1435,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "On the red dotted path along the north-west face of the White-roofed building, between the building and the car park's east sidewalk. The legend says a step or drop separates the building from the ways, and no entrance is drawn.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "Large car park",
+    "car parking bays",
+    "large tree"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cp_n",
+   "label": "Car park sidewalk, north end of solid walkway",
+   "kind": "waypoint",
+   "fx": 0.151,
+   "fy": 0.184,
+   "names": [],
+   "description": "The red dotted path reaches the orange sidewalk on the east side of the car park road. From here a solid red walkway runs south-west along that sidewalk.",
+   "visible_landmarks": [
+    "Large car park",
+    "car parking bays",
+    "White-roofed building",
+    "tree"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cp_e",
+   "label": "Large car park",
+   "kind": "place",
+   "fx": 0.1194,
+   "fy": 0.232,
+   "names": [
+    "Large car park"
+   ],
+   "description": "On the solid red walkway along the east sidewalk of the car park road, beside the car parking bays and the 'Large car park' label. The White-roofed building is just to the south-east.",
+   "visible_landmarks": [
+    "Large car park",
+    "car parking bays",
+    "White-roofed building",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cp_s",
+   "label": "South-west end of car park walkway",
+   "kind": "waypoint",
+   "fx": 0.0873,
+   "fy": 0.2805,
+   "names": [],
+   "description": "The solid red walkway ends at the south-west end of the car park sidewalk. A red dotted path continues south-south-west over open paved ground past trees.",
+   "visible_landmarks": [
+    "Large car park",
+    "car parking bays",
+    "trees",
+    "White-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_exit_a",
+   "label": "West exit (upper)",
+   "kind": "boundary_exit",
+   "fx": 0.062,
+   "fy": 0.3265,
+   "names": [],
+   "description": "Red arrowhead at the left frame edge: a walkway continues west beyond the map. Here the dotted path from the car park meets the dotted path that runs south past the White-roofed building to the main road.",
+   "visible_landmarks": [
+    "White-roofed building",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wrb_w",
+   "label": "White-roofed building (west corner)",
+   "kind": "place",
+   "fx": 0.0699,
+   "fy": 0.346,
+   "names": [
+    "White-roofed building"
+   ],
+   "description": "On the red dotted path passing the west corner of the White-roofed building. No entrance is drawn (step or drop).",
+   "visible_landmarks": [
+    "White-roofed building",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tl_x_ne",
+   "label": "Main road corner (north-east end of left zebra crossing)",
+   "kind": "junction",
+   "fx": 0.0935,
+   "fy": 0.404,
+   "names": [],
+   "description": "The red dotted path bends from south to south-east here to follow the north-east side of the main road. Zebra crossing stripes start here and run south-west across both carriageways of the main road to the left frame edge.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "main road",
+    "trees",
+    "buildings north-east of the main road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bays_mr1",
+   "label": "Car parking bays along main road (north-west strip)",
+   "kind": "place",
+   "fx": 0.2366,
+   "fy": 0.502,
+   "names": [],
+   "description": "On the red dotted path along the north-east side of the main road, beside a strip of car parking bays. A row of buildings stands to the north-east.",
+   "visible_landmarks": [
+    "car parking bays",
+    "main road",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bays_mr2",
+   "label": "Car parking bays along main road (south-east strip)",
+   "kind": "place",
+   "fx": 0.3296,
+   "fy": 0.566,
+   "names": [],
+   "description": "On the red dotted path along the north-east side of the main road, beside the second strip of car parking bays, north-west of the roundabout.",
+   "visible_landmarks": [
+    "car parking bays",
+    "main road",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_bend",
+   "label": "Bend north-west of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.3763,
+   "fy": 0.598,
+   "names": [],
+   "description": "At the south-east end of the main road's north-east sidewalk, the red dotted path turns south toward the zebra crossing at the roundabout.",
+   "visible_landmarks": [
+    "car parking bays",
+    "buildings",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_x_ne",
+   "label": "North-west zebra crossing (north-east end)",
+   "kind": "junction",
+   "fx": 0.378,
+   "fy": 0.62,
+   "names": [],
+   "description": "Junction at the north-west corner of the roundabout. The zebra crossing over the north-west road arm leads south-west, a red dotted path runs east along the north side of the roundabout, and another dotted path runs north along the main road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "grass splitter island",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_x_sw",
+   "label": "North-west zebra crossing (south-west end)",
+   "kind": "junction",
+   "fx": 0.3369,
+   "fy": 0.663,
+   "names": [],
+   "description": "Junction at the south-west end of the north-west zebra crossing. Red dotted paths lead north-west along the main road toward the Bus shelter and south along the west side of the roundabout.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_n",
+   "label": "Roundabout (north side)",
+   "kind": "place",
+   "fx": 0.5099,
+   "fy": 0.639,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "On the red dotted path along the north side of the roundabout, just south of the corner of a large building. The planted roundabout island lies across the circulating road.",
+   "visible_landmarks": [
+    "Roundabout (planted island with trees)",
+    "large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_x_n",
+   "label": "North-east crossing (north-west end)",
+   "kind": "junction",
+   "fx": 0.5904,
+   "fy": 0.6335,
+   "names": [],
+   "description": "Junction at the north-east corner of the roundabout. The dotted path from the north side meets the dotted path running north-east along the north-east road, and the red dashed crossing leads south-east over the road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "grass splitter island",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_x_s",
+   "label": "North-east crossing (south-east end), corner of the Lawn",
+   "kind": "junction",
+   "fx": 0.6265,
+   "fy": 0.675,
+   "names": [],
+   "description": "South-east end of the red dashed crossing, at the north-west corner of the Lawn. A solid red walkway runs south-west around the east side of the roundabout, and a red dotted path runs east across the Lawn to the Sculptures.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Lawn",
+    "trees",
+    "car parking bays",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ne_wp",
+   "label": "Path along the north-east road",
+   "kind": "waypoint",
+   "fx": 0.6845,
+   "fy": 0.5565,
+   "names": [],
+   "description": "On the red dotted path along the north-west side of the north-east road, in front of a row of buildings.",
+   "visible_landmarks": [
+    "buildings",
+    "north-east road",
+    "Lawn (across the road)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_w",
+   "label": "Short solid walkway (south-west end)",
+   "kind": "waypoint",
+   "fx": 0.7775,
+   "fy": 0.48,
+   "names": [],
+   "description": "The red dotted path meets a short, twisting solid red walkway beside the long building.",
+   "visible_landmarks": [
+    "buildings",
+    "large tree",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_e",
+   "label": "Short solid walkway (north-east end)",
+   "kind": "waypoint",
+   "fx": 0.809,
+   "fy": 0.4635,
+   "names": [],
+   "description": "North-east end of the short, twisting solid red walkway. A red dotted path continues north-east to the right frame edge.",
+   "visible_landmarks": [
+    "large tree",
+    "buildings",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "e_exit",
+   "label": "East exit",
+   "kind": "boundary_exit",
+   "fx": 0.9386,
+   "fy": 0.37,
+   "names": [],
+   "description": "Red arrowhead at the right frame edge, where the dotted path along the north-west side of the north-east road continues east beyond the map.",
+   "visible_landmarks": [
+    "buildings",
+    "north-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_e1",
+   "label": "Walkway east of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.5876,
+   "fy": 0.711,
+   "names": [],
+   "description": "On the solid red walkway along the sidewalk that curves around the east side of the roundabout, between the road and the Lawn.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Lawn",
+    "trees",
+    "grass splitter island"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_e2",
+   "label": "Roundabout (east side)",
+   "kind": "place",
+   "fx": 0.5758,
+   "fy": 0.7575,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "On the solid red walkway along the east side of the roundabout, at the western edge of the Lawn and its trees.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Lawn",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s_x_e",
+   "label": "South crossing (east end)",
+   "kind": "junction",
+   "fx": 0.5279,
+   "fy": 0.8275,
+   "names": [],
+   "description": "The solid red walkway down the east side meets the red dashed crossing over the south road arm. The walkway continues south to the bottom frame edge.",
+   "visible_landmarks": [
+    "south road arm",
+    "trees",
+    "Lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s_exit_e",
+   "label": "South exit (east of south road)",
+   "kind": "boundary_exit",
+   "fx": 0.5268,
+   "fy": 0.852,
+   "names": [],
+   "description": "Red arrowhead at the bottom frame edge: the solid walkway on the east side of the south road arm continues south.",
+   "visible_landmarks": [
+    "south road arm",
+    "trees",
+    "Lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s_x_w",
+   "label": "South crossing (west end)",
+   "kind": "junction",
+   "fx": 0.4428,
+   "fy": 0.8305,
+   "names": [],
+   "description": "The solid red walkway from the south-west of the roundabout meets the red dashed crossing over the south road arm. The walkway continues south to the bottom frame edge.",
+   "visible_landmarks": [
+    "south road arm",
+    "grass",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "s_exit_w",
+   "label": "South exit (west of south road)",
+   "kind": "boundary_exit",
+   "fx": 0.4468,
+   "fy": 0.852,
+   "names": [],
+   "description": "Red arrowhead at the bottom frame edge: the solid walkway on the west side of the south road arm continues south.",
+   "visible_landmarks": [
+    "south road arm",
+    "grass",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_sw2",
+   "label": "Walkway bend south of the roundabout",
+   "kind": "waypoint",
+   "fx": 0.4293,
+   "fy": 0.8125,
+   "names": [],
+   "description": "The solid red walkway curves along the sidewalk south-west of the roundabout, heading down toward the south crossing.",
+   "visible_landmarks": [
+    "Roundabout",
+    "trees",
+    "grass"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_sw1",
+   "label": "Roundabout (south-west side)",
+   "kind": "place",
+   "fx": 0.3887,
+   "fy": 0.7975,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "On the solid red walkway along the sidewalk south-west of the roundabout, under tree canopies on the grass.",
+   "visible_landmarks": [
+    "Roundabout",
+    "trees",
+    "grass"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_x_s",
+   "label": "South-west zebra crossing (south end)",
+   "kind": "junction",
+   "fx": 0.3448,
+   "fy": 0.806,
+   "names": [],
+   "description": "South end of the zebra crossing over the south-west road arm. The solid red walkway starts here and runs east around the south of the roundabout. Car parking bays line the road just to the west.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "car parking bays",
+    "trees",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_x_n",
+   "label": "South-west zebra crossing (north end)",
+   "kind": "junction",
+   "fx": 0.3296,
+   "fy": 0.7725,
+   "names": [],
+   "description": "Junction at the north end of the south-west zebra crossing. Red dotted paths lead north along the west side of the roundabout and west-south-west along the south-west road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_w",
+   "label": "Roundabout (west side)",
+   "kind": "place",
+   "fx": 0.3363,
+   "fy": 0.72,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "On the red dotted path along the west side of the roundabout, between the buildings and the roundabout's sidewalk.",
+   "visible_landmarks": [
+    "Roundabout",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_wp",
+   "label": "Path along the south-west road",
+   "kind": "waypoint",
+   "fx": 0.2141,
+   "fy": 0.8135,
+   "names": [],
+   "description": "On the red dotted path along the north-west side of the south-west road, at a small tree in front of buildings.",
+   "visible_landmarks": [
+    "small tree",
+    "buildings",
+    "south-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bl_exit",
+   "label": "South-west exit (bottom edge)",
+   "kind": "boundary_exit",
+   "fx": 0.102,
+   "fy": 0.8515,
+   "names": [],
+   "description": "The red dotted path along the south-west road reaches the bottom frame edge, and a red arrowhead shows it continues south. A short dotted line also runs west to the left frame edge.",
+   "visible_landmarks": [
+    "buildings",
+    "small tree",
+    "south-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bl_left",
+   "label": "Bottom-left corner, left frame edge",
+   "kind": "boundary_exit",
+   "fx": 0.0608,
+   "fy": 0.842,
+   "names": [],
+   "description": "A short dotted line reaches the left frame edge near the bottom-left corner. No arrowhead is drawn here.",
+   "visible_landmarks": [
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_exit_b",
+   "label": "West exit (lower)",
+   "kind": "boundary_exit",
+   "fx": 0.0608,
+   "fy": 0.463,
+   "names": [],
+   "description": "Red arrowhead at the left frame edge: the solid red walkway on the south-west sidewalk of the main road continues west. The left zebra crossing over the main road ends at the frame just north of here.",
+   "visible_landmarks": [
+    "main road",
+    "zebra crossing",
+    "tree",
+    "building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_bend",
+   "label": "End of solid walkway (main road, south-west side)",
+   "kind": "waypoint",
+   "fx": 0.1025,
+   "fy": 0.4875,
+   "names": [],
+   "description": "The solid red walkway along the south-west sidewalk of the main road becomes a red dotted path heading south-east.",
+   "visible_landmarks": [
+    "main road",
+    "building",
+    "Bus shelter"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bus_shelter",
+   "label": "Bus shelter",
+   "kind": "place",
+   "fx": 0.142,
+   "fy": 0.517,
+   "names": [
+    "Bus shelter"
+   ],
+   "description": "Bus shelter symbol (blue rectangle) on the south-west side of the main road, on the red dotted path.",
+   "visible_landmarks": [
+    "Bus shelter",
+    "main road",
+    "car parking bays across the road",
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_wp",
+   "label": "Path along main road (south-west side)",
+   "kind": "waypoint",
+   "fx": 0.2423,
+   "fy": 0.592,
+   "names": [],
+   "description": "On the red dotted path along the south-west side of the main road, in front of buildings.",
+   "visible_landmarks": [
+    "main road",
+    "buildings",
+    "car parking bays across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculptures",
+   "label": "Sculptures",
+   "kind": "place",
+   "fx": 0.7944,
+   "fy": 0.6975,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "End of the red dotted path across the Lawn, just above the right end of the 'Sculptures' label. Sculpture dots stand on the lawn around it.",
+   "visible_landmarks": [
+    "Sculpture",
+    "Lawn",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculpt_c",
+   "label": "Sculpture (beside 'Sculptures' label)",
+   "kind": "place",
+   "fx": 0.809,
+   "fy": 0.704,
+   "names": [],
+   "description": "On the lawn next to the purple sculpture dot just east of the 'Sculptures' label.",
+   "visible_landmarks": [
+    "Sculpture",
+    "Sculptures",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculpt_ne",
+   "label": "Sculpture (north-east of label)",
+   "kind": "place",
+   "fx": 0.8383,
+   "fy": 0.664,
+   "names": [],
+   "description": "On the open lawn beside the purple sculpture dot north-east of the 'Sculptures' label, south of the 'Lawn' label.",
+   "visible_landmarks": [
+    "Sculpture",
+    "Lawn",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculpt_e",
+   "label": "Sculpture (east, at frame edge)",
+   "kind": "place",
+   "fx": 0.9307,
+   "fy": 0.6715,
+   "names": [],
+   "description": "On the lawn beside the purple sculpture dot at the right frame edge, just north of a large tree.",
+   "visible_landmarks": [
+    "Sculpture",
+    "large tree"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculpt_s",
+   "label": "Sculpture (south)",
+   "kind": "place",
+   "fx": 0.827,
+   "fy": 0.773,
+   "names": [],
+   "description": "On the open lawn beside the purple sculpture dot south-east of the 'Sculptures' label.",
+   "visible_landmarks": [
+    "Sculpture",
+    "trees"
+   ],
+   "floor": null
+  },
+  {
+   "id": "square",
+   "label": "Square",
+   "kind": "place",
+   "fx": 0.1425,
+   "fy": 0.69,
+   "names": [
+    "Square"
+   ],
+   "description": "Open paved ground labelled 'Square' among buildings south-west of the main road. No drawn path leads into it, and the gaps between the surrounding buildings appear closed by fence/wall lines.",
+   "visible_landmarks": [
+    "buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "square_exit",
+   "label": "Square at the left frame edge",
+   "kind": "boundary_exit",
+   "fx": 0.0608,
+   "fy": 0.69,
+   "names": [],
+   "description": "Where the open paved ground of the Square meets the left frame edge. No arrowhead is drawn here.",
+   "visible_landmarks": [
+    "buildings",
+    "Square"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "n_exit",
+   "v": "yard_corner",
+   "kind": "walkway",
+   "length": {
+    "value": 6.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path from the top exit south-south-east to the bend beside the trees at the Yard's west corner."
+  },
+  {
+   "id": "e02",
+   "u": "yard_corner",
+   "v": "wrb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 6.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short red dotted segment west from the Yard corner to the north corner of the White-roofed building."
+  },
+  {
+   "id": "e03",
+   "u": "n_exit",
+   "v": "wrb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 9.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Red dotted line that appears to run directly south-south-west from the top exit to the building's north corner. The dotted lines just below the top exit form a narrow triangle that is hard to read."
+  },
+  {
+   "id": "e04",
+   "u": "wrb_n",
+   "v": "wrb_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 16.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path south-west along the north-west side of the White-roofed building, through the canopy of a large tree."
+  },
+  {
+   "id": "e05",
+   "u": "wrb_nw",
+   "v": "cp_n",
+   "kind": "walkway",
+   "length": {
+    "value": 17.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing south-west to the east sidewalk of the car park road."
+  },
+  {
+   "id": "e06",
+   "u": "cp_n",
+   "v": "cp_e",
+   "kind": "walkway",
+   "length": {
+    "value": 17.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway along the orange sidewalk on the east side of the car park road, beside the parking bays."
+  },
+  {
+   "id": "e07",
+   "u": "cp_e",
+   "v": "cp_s",
+   "kind": "walkway",
+   "length": {
+    "value": 18.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway continuing south-west along the car park sidewalk, past trees."
+  },
+  {
+   "id": "e08",
+   "u": "cp_s",
+   "v": "w_exit_a",
+   "kind": "walkway",
+   "length": {
+    "value": 16.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path south-south-west over open paved ground, past small trees, to the left frame edge."
+  },
+  {
+   "id": "e09",
+   "u": "w_exit_a",
+   "v": "wrb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 6.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path heading south-south-east from the left edge to the west corner of the White-roofed building."
+  },
+  {
+   "id": "e10",
+   "u": "wrb_w",
+   "v": "tl_x_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 19.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing south-south-east, past trees, to the corner of the main road's north-east sidewalk."
+  },
+  {
+   "id": "e11",
+   "u": "tl_x_ne",
+   "v": "w_exit_b",
+   "kind": "crossing",
+   "length": {
+    "value": 24.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Zebra crossing stripes are drawn across both carriageways of the main road, from this corner south-west to the left frame edge. No red crossing line is drawn and the south-west end lies at or just beyond the frame, so the link to the solid walkway at the lower west exit is assumed."
+  },
+  {
+   "id": "e12",
+   "u": "tl_x_ne",
+   "v": "bays_mr1",
+   "kind": "walkway",
+   "length": {
+    "value": 51.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path south-east along the north-east side of the main road, in front of buildings that back onto the Yard. It passes a small tree."
+  },
+  {
+   "id": "e13",
+   "u": "bays_mr1",
+   "v": "bays_mr2",
+   "kind": "walkway",
+   "length": {
+    "value": 33.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing south-east along the north-east side of the main road, beside the car parking bays."
+  },
+  {
+   "id": "e14",
+   "u": "bays_mr2",
+   "v": "nw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 16.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path south-east beside the second strip of parking bays to the corner north-west of the roundabout."
+  },
+  {
+   "id": "e15",
+   "u": "nw_bend",
+   "v": "nw_x_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 7.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short red dotted segment south to the north-east end of the zebra crossing."
+  },
+  {
+   "id": "e16",
+   "u": "nw_x_ne",
+   "v": "nw_x_sw",
+   "kind": "crossing",
+   "length": {
+    "value": 18.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing running south-west across the north-west road arm where it enters the roundabout, beside the grass splitter island. It joins the dotted paths on both sides."
+  },
+  {
+   "id": "e17",
+   "u": "nw_x_ne",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 38.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path east along the north side of the roundabout, between the large building and the roundabout road."
+  },
+  {
+   "id": "e18",
+   "u": "rb_n",
+   "v": "ne_x_n",
+   "kind": "walkway",
+   "length": {
+    "value": 23.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing east along the north side of the roundabout to the north-east crossing."
+  },
+  {
+   "id": "e19",
+   "u": "ne_x_n",
+   "v": "ne_x_s",
+   "kind": "crossing",
+   "length": {
+    "value": 16.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dashed way over the zebra crossing, running south-east across both carriageways of the north-east road arm, one on each side of its grass splitter island."
+  },
+  {
+   "id": "e20",
+   "u": "ne_x_n",
+   "v": "ne_wp",
+   "kind": "walkway",
+   "length": {
+    "value": 36.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path north-east along the north-west side of the north-east road, in front of buildings."
+  },
+  {
+   "id": "e21",
+   "u": "ne_wp",
+   "v": "sq_w",
+   "kind": "walkway",
+   "length": {
+    "value": 36.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing north-east in front of the long building."
+  },
+  {
+   "id": "e22",
+   "u": "sq_w",
+   "v": "sq_e",
+   "kind": "walkway",
+   "length": {
+    "value": 15.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short solid red walkway with several tight bends beside the long building. Its drawn length is longer than the straight distance, and its exact shape is hard to read."
+  },
+  {
+   "id": "e23",
+   "u": "sq_e",
+   "v": "e_exit",
+   "kind": "walkway",
+   "length": {
+    "value": 47.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path north-east, past a large tree, to the right frame edge."
+  },
+  {
+   "id": "e24",
+   "u": "ne_x_s",
+   "v": "rb_e1",
+   "kind": "walkway",
+   "length": {
+    "value": 16.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway along the sidewalk, running south-west from the crossing and curving around the east side of the roundabout."
+  },
+  {
+   "id": "e25",
+   "u": "rb_e1",
+   "v": "rb_e2",
+   "kind": "walkway",
+   "length": {
+    "value": 15.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway south along the sidewalk between the roundabout and the Lawn."
+  },
+  {
+   "id": "e26",
+   "u": "rb_e2",
+   "v": "s_x_e",
+   "kind": "walkway",
+   "length": {
+    "value": 26.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway curving south-south-west along the sidewalk, past trees at the lawn edge, to the south crossing."
+  },
+  {
+   "id": "e27",
+   "u": "s_x_e",
+   "v": "s_exit_e",
+   "kind": "walkway",
+   "length": {
+    "value": 7.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway south along the east side of the south road arm to the bottom frame edge."
+  },
+  {
+   "id": "e28",
+   "u": "s_x_e",
+   "v": "s_x_w",
+   "kind": "crossing",
+   "length": {
+    "value": 24.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dashed way over a crossing, running straight west across the south road arm just south of the roundabout."
+  },
+  {
+   "id": "e29",
+   "u": "s_x_w",
+   "v": "s_exit_w",
+   "kind": "walkway",
+   "length": {
+    "value": 7.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway south along the west side of the south road arm to the bottom frame edge."
+  },
+  {
+   "id": "e30",
+   "u": "s_x_w",
+   "v": "rb_sw2",
+   "kind": "walkway",
+   "length": {
+    "value": 7.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway north-west along the curving sidewalk."
+  },
+  {
+   "id": "e31",
+   "u": "rb_sw2",
+   "v": "rb_sw1",
+   "kind": "walkway",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway along the curved sidewalk south-west of the roundabout, under tree canopies."
+  },
+  {
+   "id": "e32",
+   "u": "rb_sw1",
+   "v": "sw_x_s",
+   "kind": "walkway",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway west, under tree canopies, to the south end of the south-west zebra crossing."
+  },
+  {
+   "id": "e33",
+   "u": "sw_x_s",
+   "v": "sw_x_n",
+   "kind": "crossing",
+   "length": {
+    "value": 11.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Zebra crossing running north across the south-west road arm next to the roundabout, joining the solid walkway to the dotted paths."
+  },
+  {
+   "id": "e34",
+   "u": "sw_x_n",
+   "v": "rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 17.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path north along the west side of the roundabout, beside buildings."
+  },
+  {
+   "id": "e35",
+   "u": "rb_w",
+   "v": "nw_x_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 18.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing north to the south-west end of the north-west zebra crossing."
+  },
+  {
+   "id": "e36",
+   "u": "sw_x_n",
+   "v": "sw_wp",
+   "kind": "walkway",
+   "length": {
+    "value": 35.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path west-south-west along the north-west side of the south-west road, in front of buildings."
+  },
+  {
+   "id": "e37",
+   "u": "sw_wp",
+   "v": "bl_exit",
+   "kind": "walkway",
+   "length": {
+    "value": 34.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing west-south-west, past a small tree, to the bottom frame edge."
+  },
+  {
+   "id": "e38",
+   "u": "bl_exit",
+   "v": "bl_left",
+   "kind": "walkway",
+   "length": {
+    "value": 12.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Short dotted line running west along the bottom-left corner to the left frame edge. It is hard to read and has no arrowhead."
+  },
+  {
+   "id": "e39",
+   "u": "nw_x_sw",
+   "v": "w_wp",
+   "kind": "walkway",
+   "length": {
+    "value": 35.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path north-west along the south-west side of the main road, in front of buildings."
+  },
+  {
+   "id": "e40",
+   "u": "w_wp",
+   "v": "bus_shelter",
+   "kind": "walkway",
+   "length": {
+    "value": 37.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path continuing north-west, past a small tree, to the Bus shelter."
+  },
+  {
+   "id": "e41",
+   "u": "bus_shelter",
+   "v": "w_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 14.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path north-west from the Bus shelter along the south-west side of the main road."
+  },
+  {
+   "id": "e42",
+   "u": "w_bend",
+   "v": "w_exit_b",
+   "kind": "walkway",
+   "length": {
+    "value": 14.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Solid red walkway along the south-west sidewalk of the main road to the left frame edge."
+  },
+  {
+   "id": "e43",
+   "u": "ne_x_s",
+   "v": "sculptures",
+   "kind": "walkway",
+   "length": {
+    "value": 48.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Red dotted path east across the Lawn between trees, ending at the Sculptures."
+  },
+  {
+   "id": "e44",
+   "u": "sculptures",
+   "v": "sculpt_c",
+   "kind": "open_area",
+   "length": {
+    "value": 4.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the lawn to the sculpture just east of the 'Sculptures' label. No path is drawn."
+  },
+  {
+   "id": "e45",
+   "u": "sculpt_c",
+   "v": "sculpt_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 15.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the open lawn north-east to a sculpture. No path is drawn."
+  },
+  {
+   "id": "e46",
+   "u": "sculpt_ne",
+   "v": "sculpt_e",
+   "kind": "open_area",
+   "length": {
+    "value": 26.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the open lawn east to the sculpture at the right frame edge. No path is drawn."
+  },
+  {
+   "id": "e47",
+   "u": "sculpt_c",
+   "v": "sculpt_s",
+   "kind": "open_area",
+   "length": {
+    "value": 22.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the open lawn south, between trees, to a sculpture. No path is drawn."
+  },
+  {
+   "id": "e48",
+   "u": "square",
+   "v": "square_exit",
+   "kind": "open_area",
+   "length": {
+    "value": 23.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Across the open paved ground of the Square, west to the left frame edge. No path is drawn and no arrowhead marks a continuation."
+  }
+ ],
+ "places": [
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_n",
+    "rb_w",
+    "rb_sw1",
+    "rb_e2"
+   ],
+   "description": "The roundabout in the lower middle of the map, with a planted island of trees. The island has no drawn access, so its nodes are on the walkways around it: north, west, south-west and east."
+  },
+  {
+   "name": "Lawn",
+   "nodes": [
+    "ne_x_s",
+    "sculptures",
+    "rb_e1",
+    "rb_e2"
+   ],
+   "description": "Large grass area with many trees in the south-east. It is entered by the dotted path from the south-east end of the north-east crossing, and its west edge runs along the solid walkway around the roundabout."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "sculptures"
+   ],
+   "description": "Label on the lawn in the south-east. The dotted lawn path ends here, among the sculpture dots."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "sculpt_c"
+   ],
+   "description": "Purple sculpture dot just east of the 'Sculptures' label."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "sculpt_ne"
+   ],
+   "description": "Purple sculpture dot north-east of the 'Sculptures' label, below the 'Lawn' label."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "sculpt_e"
+   ],
+   "description": "Purple sculpture dot at the right frame edge of the lawn, north of a large tree."
+  },
+  {
+   "name": "Sculpture",
+   "nodes": [
+    "sculpt_s"
+   ],
+   "description": "Purple sculpture dot on the lawn south-east of the 'Sculptures' label."
+  },
+  {
+   "name": "Yard",
+   "nodes": [
+    "yard_corner"
+   ],
+   "description": "Large brown-hatched area across the upper middle and right of the map. The legend marks it closed to the public and no gate is drawn. Its node is where the dotted path passes the Yard's west corner near the top exit."
+  },
+  {
+   "name": "White-roofed building",
+   "nodes": [
+    "wrb_nw",
+    "wrb_n",
+    "wrb_w"
+   ],
+   "description": "Long building in the north-west. The legend says a step or drop separates it from the ways, so it has no entrance. Its nodes are on the dotted path along its north-west side and at its north and west corners."
+  },
+  {
+   "name": "Large car park",
+   "nodes": [
+    "cp_e",
+    "cp_n",
+    "cp_s"
+   ],
+   "description": "Car park road with parking bays in the north-west corner; the road continues off the left edge. It is reached along the solid walkway on its east sidewalk."
+  },
+  {
+   "name": "Bus shelter",
+   "nodes": [
+    "bus_shelter"
+   ],
+   "description": "Bus shelter on the south-west side of the main road, on the dotted path north-west of the roundabout."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "square"
+   ],
+   "description": "Open paved ground labelled 'Square' among buildings in the south-west. It is not linked to the drawn paths and opens only to the left frame edge."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "nw_x_ne",
+    "nw_x_sw"
+   ],
+   "description": "Zebra crossing over the north-west road arm at the roundabout."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "ne_x_n",
+    "ne_x_s"
+   ],
+   "description": "Zebra crossing, with a red dashed way over it, across the north-east road arm at the roundabout."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "sw_x_n",
+    "sw_x_s"
+   ],
+   "description": "Zebra crossing over the south-west road arm at the roundabout."
+  },
+  {
+   "name": "Zebra crossing",
+   "nodes": [
+    "tl_x_ne",
+    "w_exit_b"
+   ],
+   "description": "Zebra crossing over the main road at the left frame edge, north-west of the Bus shelter. Its south-west end lies at or just beyond the frame."
+  },
+  {
+   "name": "Car parking bays",
+   "nodes": [
+    "bays_mr1"
+   ],
+   "description": "Strip of parking bays along the north-east side of the main road, the one farther north-west from the roundabout."
+  },
+  {
+   "name": "Car parking bays",
+   "nodes": [
+    "bays_mr2"
+   ],
+   "description": "Strip of parking bays along the north-east side of the main road, next to the roundabout."
+  },
+  {
+   "name": "Car parking bays",
+   "nodes": [
+    "ne_x_s"
+   ],
+   "description": "Strip of parking bays along the south-east side of the north-east road, at the north-west edge of the Lawn."
+  },
+  {
+   "name": "Car parking bays",
+   "nodes": [
+    "sw_x_s"
+   ],
+   "description": "Strip of parking bays along the south side of the south-west road, just west of the south-west zebra crossing."
+  }
+ ]
+}

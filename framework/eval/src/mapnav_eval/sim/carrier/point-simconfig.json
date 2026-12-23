@@ -1,0 +1,8 @@
+{
+  "executor": {
+    "safety_enabled": false
+  },
+  "odom_noise": {
+    "enabled": false
+  }
+}

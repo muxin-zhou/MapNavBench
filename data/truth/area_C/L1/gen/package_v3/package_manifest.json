@@ -1,0 +1,132 @@
+{
+ "area": "area_C",
+ "level": "L1",
+ "package_dir": "truth/area_C/L1/gen/package_v3",
+ "created_utc": "2026-10-13T18:23:03.183269+00:00",
+ "inputs": {
+  "README.txt": "f5fabf8ada353ddcbd106b50d3213b454e7001344ee811f222ef12140a541266",
+  "env_objects.json": "204d34379b29db2a896f9745595b27ba3c006e414033528f9b553983f0307b37",
+  "topdown_meta.json": "e7910756576a8f486cc7f40ecac0d193cb25b9edac396b19ddac18ffc6619da4",
+  "topdown_rgb.png": "e8157721d38c24b51c3a1671a34ddf63b1e357a377729cd4097031a145e0ba0e",
+  "topdown_tags.png": "e8a9b2b69e0fc55368a2cdf8a3c28c3f9265354b470f320d707f9b36b58f2237",
+  "transplant_manifest.json": "fa16d0b50cae1ca59f8314c2895012b8eafe898bfb8c67e25a5ef7209918382c"
+ },
+ "derived_inputs": {},
+ "access_evidence": {
+  "about": "Access evidence measured in Isaac Sim by WP7's probe (read-only source: /home/user/Documents/work/isaac_runs/probe_plaza/probe_plaza.json, sha256 5ac8b0eb6ee7eda35e43f1a524e487a2907fabdb608b2341677142cac8aedd46, and probe_plaza_topdown.png), as summarised by the lead on 2026-10-13 (GO message). Used by gen.run_map build --access-evidence for every package built after it (L1 package_v2, L2-L4).",
+  "objects": {
+   "Crag_Ramp_Crag_Ramp_2_SM_0": {
+    "description": "its top is flat; where it meets the sidewalk on its north-west side it rises as a 0.77 m vertical step, and its north-east end drops 4.2 m; it is not a ramp, and no step-free way leads onto it from the public ways (measured in the simulator)"
+   }
+  },
+  "areas": [
+   {
+    "world_xy_isaac": [
+     459.8,
+     -445.987
+    ],
+    "access": "no public access: a wall 2.2-6.7 m high closes it off from every public approach that was probed, and the large building with a 4.1 m wall separates it from the raised platform; its surface lies lower than the platform and slopes down towards the south-east (measured in the simulator)",
+    "source": "WP7 probe_plaza"
+   }
+  ]
+ },
+ "access_evidence_file": {
+  "path": "truth/area_C/L1/gen/access_evidence.json",
+  "sha256": "6f809114f12914a1c0624b2b27cfb6f4d6cdd692b7f4135c699abf4815913fd3"
+ },
+ "access_evidence_source": null,
+ "files": {
+  "attachments.txt": "c4c6b204a083f8690405200e7cad953b73281b5be74f82611ee69c1af0032230",
+  "attachments_order.json": "2530e088dfbd86e49c39eaa2ff6963275266b1c233c7f2e52118f75a94485ed4",
+  "canvas_spec.txt": "805a325bcf9f19077bfe66e8b63039b6c7f04642ee308922a7ab111013376eb2",
+  "drawn_graph.json": "f8d3da748c7ad2e5a8483fb2dc1f441d5f80502b60dc7ea2188bb86eb754fee1",
+  "extra_features.json": "23cd81e859671ea5aa01eec08f38db1c27c2a85a242ff53ec9b29757618edb3f",
+  "layout.json": "9f3418f7f985bcada4fd04021cb8f5d94459c7727f02688dd4c8e9dee81abd3f",
+  "layout_description.txt": "e4ab17cef86507bd9cdf641c1d3c9de6ad88e5618da02c7dfa4d7fa906e34b23",
+  "layout_key.png": "e6158dcd6782924426d079a9257ce1074019d132c237da3014c55390f80397e1",
+  "layout_key.svg": "351302971377525c35c6ed33a593064766546f7b3c77151e8997f42c93350d04",
+  "level_definition.txt": "54e6b181e8709888ee756067dc94fb3be04c67096f6f677a1e94957ec198140c",
+  "object_list.txt": "0cfe61e8b665989100ffee7ba3ab1c5f653a88933c925c121b6931b3d614db90",
+  "output_contract.txt": "1fbeece32b256ee4febaee9a23bc6c217c7aa87388e2f40c9e39b72a928240c0",
+  "rgb_frame.jpg": "29e361215521992602c1c1ab201ba2166fbeab0ed2bac97b2ac8edb06a3dbd78",
+  "semantic_frame.png": "c034b7ca0851672c5d5ccd8c711f97b0b265f58909a217676fe72e59bc31ccba"
+ },
+ "sizes_chars": {
+  "layout_description": 21280,
+  "object_list": 26165,
+  "level_definition": 1127,
+  "canvas_spec": 1055,
+  "output_contract": 1379,
+  "attachments": 220
+ },
+ "rules": {
+  "ground_split": "terrain pixels with smoothed RGB saturation > 55 and hue 18..50 (OpenCV HSV) = grass; other terrain = open paved/bare ground",
+  "parking": "clusters of parked-car objects (single linkage 9 m), convex hull grown 1.2 m, intersected with the road surface",
+  "crossings": "thick road-line stripes (opening 4 px) merged by closing (r = 7 px); blocks > 6 m2",
+  "buildings": "object boxes partitioned over the building raster; heights = box top minus the local street level (median base of the 12 nearest street objects within 40 m: cars, signs, bins, poles)",
+  "landmarks": "static objects >= 2 m wide or >= 2.5 m tall, and panels/boards >= 4 m tall; stacked pieces merged",
+  "names": "metadata_name = asset id with prefixes, numbers and LOD/size tags removed (general rule)",
+  "raised_structures": "building-like objects under 2.5 m above the street are 'raised platform ... top about X m above the adjacent street; access <evidence or unknown>'"
+ },
+ "canvas": {
+  "size": [
+   2000,
+   1760
+  ],
+  "frame_origin": [
+   40.0,
+   110.0
+  ],
+  "frame_px": 1600.0,
+  "px_per_m_L1": 6.4
+ },
+ "ladder": "paper (docs/levels_def_v6_632798b.tex PART 1)",
+ "checks": {
+  "lambda_in_H": true,
+  "H_relation": {
+   "relation": "H = G*",
+   "ok": true
+  },
+  "H_connected": {
+   "ok": false,
+   "components": 2,
+   "landmarks_in_one_component": true,
+   "other_components": [
+    [
+     "E00",
+     "E01"
+    ]
+   ]
+  }
+ },
+ "checks_ok": false,
+ "warp_info": null,
+ "drawn_counts": {
+  "nodes": 40,
+  "edges": 38
+ },
+ "construction_params_sha256": "07c1f53c8927c899bff48c89699258b26e4c0babbb44f059a41b2d653c5f994c",
+ "landmarks": {
+  "path": "truth/area_C/landmarks_v1_approved.json",
+  "sha256": "bc7c9bddc914ee6a30d8c013e9fb8bd502f24aa140d73d1810657be71dc29046"
+ },
+ "gstar": {
+  "path": "truth/area_C/gt_graph/gt_graph.json",
+  "sha256": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2"
+ },
+ "level_definitions": {
+  "path": "prompts/level_definitions.md",
+  "sha256": "ad1de642e5333ed4121183ef0e31e0224328f712da7c53edffd790bc5ccd1ab6"
+ },
+ "restored": {
+  "utc": "2026-10-13T18:22:58.466661+00:00",
+  "original_created_utc": "2026-10-13T17:45:36.129250+00:00",
+  "why": "rebuilt in place from Lambda v1 (truth/area_C/landmarks_v1_approved.json, sha256 bc7c9bdd...) after the Lambda-v3 build of 18:21 UTC overwrote it: the guard did not yet see the call in flight (fixed: attempts are now recorded before the call)",
+  "verified": {
+   "rendered_prompt_identical_to_attempt": true,
+   "attachments_identical_to_call_scratch_copies": true,
+   "method": "texts rebuilt by the same code from Lambda v1 (identical except where noted); attachments copied back from the call's own scratch copies (byte-exact inputs of the call)",
+   "other_files": "rebuilt identically (no warp at L1)"
+  }
+ }
+}

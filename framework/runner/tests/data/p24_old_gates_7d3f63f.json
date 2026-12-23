@@ -1,0 +1,427 @@
+{
+ "start": [
+  18.0,
+  0.0
+ ],
+ "nodes_world": {
+  "edges": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "b",
+    "c"
+   ],
+   [
+    "c",
+    "d"
+   ],
+   [
+    "x",
+    "y"
+   ]
+  ],
+  "nodes": {
+   "a": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "b": {
+    "x": 10.0,
+    "y": 0.0
+   },
+   "c": {
+    "x": 20.0,
+    "y": 0.0
+   },
+   "d": {
+    "x": 30.0,
+    "y": 0.0
+   },
+   "x": {
+    "x": 100.0,
+    "y": 0.0
+   },
+   "y": {
+    "x": 110.0,
+    "y": 0.0
+   },
+   "far0": {
+    "x": 1000.0,
+    "y": 0.0
+   },
+   "far1": {
+    "x": 1010.0,
+    "y": 0.0
+   },
+   "far2": {
+    "x": 1020.0,
+    "y": 0.0
+   },
+   "far3": {
+    "x": 1030.0,
+    "y": 0.0
+   }
+  }
+ },
+ "events": {
+  "decision_c": {
+   "kind": "stop_decision",
+   "seq": 7,
+   "stop_id": 3,
+   "data": {
+    "loc_index": 0,
+    "trigger": "start",
+    "decision": {
+     "localize": [
+      {
+       "region": "c",
+       "rank": 1
+      }
+     ]
+    }
+   }
+  },
+  "decision_b": {
+   "kind": "stop_decision",
+   "seq": 7,
+   "stop_id": 3,
+   "data": {
+    "loc_index": 0,
+    "trigger": "start",
+    "decision": {
+     "localize": [
+      {
+       "region": "b",
+       "rank": 1
+      }
+     ]
+    }
+   }
+  },
+  "decision_d": {
+   "kind": "stop_decision",
+   "seq": 7,
+   "stop_id": 3,
+   "data": {
+    "loc_index": 0,
+    "trigger": "start",
+    "decision": {
+     "localize": [
+      {
+       "region": "d",
+       "rank": 1
+      }
+     ]
+    }
+   }
+  },
+  "decision_x": {
+   "kind": "stop_decision",
+   "seq": 7,
+   "stop_id": 3,
+   "data": {
+    "loc_index": 0,
+    "trigger": "start",
+    "decision": {
+     "localize": [
+      {
+       "region": "x",
+       "rank": 1
+      }
+     ]
+    }
+   }
+  },
+  "decision_nowhere": {
+   "kind": "stop_decision",
+   "seq": 7,
+   "stop_id": 3,
+   "data": {
+    "loc_index": 0,
+    "trigger": "start",
+    "decision": {
+     "localize": [
+      {
+       "region": "nowhere",
+       "rank": 1
+      }
+     ]
+    }
+   }
+  },
+  "row_c": {
+   "schema_version": "mapnav.events/1",
+   "seq": 4,
+   "kind": "localization",
+   "data": {
+    "source": "stop",
+    "counted": true,
+    "node": "c",
+    "facing": null,
+    "hypotheses": null,
+    "trigger": "start",
+    "loc_index": 0,
+    "t_s": 3.0,
+    "fallback": null
+   }
+  },
+  "row_far0": {
+   "schema_version": "mapnav.events/1",
+   "seq": 4,
+   "kind": "localization",
+   "data": {
+    "source": "stop",
+    "counted": true,
+    "node": "far0",
+    "facing": null,
+    "hypotheses": null,
+    "trigger": "start",
+    "loc_index": 0,
+    "t_s": 3.0,
+    "fallback": null
+   }
+  }
+ },
+ "gate_verdict": {
+  "decision_c": {
+   "setting": "U",
+   "event_kind": "stop_decision",
+   "event_seq": 7,
+   "gate_stop_id": 3,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "c",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 2.0,
+   "hops": 0,
+   "pass": true
+  },
+  "decision_b": {
+   "setting": "U",
+   "event_kind": "stop_decision",
+   "event_seq": 7,
+   "gate_stop_id": 3,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "b",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 8.0,
+   "hops": 1,
+   "pass": true
+  },
+  "decision_d": {
+   "setting": "U",
+   "event_kind": "stop_decision",
+   "event_seq": 7,
+   "gate_stop_id": 3,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "d",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 12.0,
+   "hops": 1,
+   "pass": false
+  },
+  "decision_x": {
+   "setting": "U",
+   "event_kind": "stop_decision",
+   "event_seq": 7,
+   "gate_stop_id": 3,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "x",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 82.0,
+   "hops": null,
+   "pass": false
+  },
+  "decision_nowhere": {
+   "setting": "U",
+   "event_kind": "stop_decision",
+   "event_seq": 7,
+   "gate_stop_id": 3,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "nowhere",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": null,
+   "hops": null,
+   "pass": false
+  },
+  "row_c": {
+   "setting": "U",
+   "event_kind": "localization",
+   "event_seq": 4,
+   "gate_stop_id": null,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "c",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 2.0,
+   "hops": 0,
+   "pass": true
+  },
+  "row_far0": {
+   "setting": "U",
+   "event_kind": "localization",
+   "event_seq": 4,
+   "gate_stop_id": null,
+   "loc_index": 0,
+   "trigger": "start",
+   "predicted_node": "far0",
+   "true_start_node": "c",
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 982.0,
+   "hops": null,
+   "pass": false
+  }
+ },
+ "scoring_gate": {
+  "decision_c": {
+   "pass": true,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 2.0,
+   "hops": 0,
+   "setting": "U",
+   "given": false
+  },
+  "decision_b": {
+   "pass": true,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 8.0,
+   "hops": 1,
+   "setting": "U",
+   "given": false
+  },
+  "decision_d": {
+   "pass": false,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 12.0,
+   "hops": 1,
+   "setting": "U",
+   "given": false
+  },
+  "decision_x": {
+   "pass": false,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 82.0,
+   "hops": null,
+   "setting": "U",
+   "given": false
+  },
+  "decision_nowhere": {
+   "pass": false,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": null,
+   "hops": null,
+   "setting": "U",
+   "given": false
+  },
+  "row_c": {
+   "pass": true,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 2.0,
+   "hops": 0,
+   "setting": "U",
+   "given": false
+  },
+  "row_far0": {
+   "pass": false,
+   "rule": "nearest_nodes",
+   "share": 0.2,
+   "nodes": 10,
+   "allowed_nodes": 2,
+   "radius_m": 8.0,
+   "predicted_m": 982.0,
+   "hops": null,
+   "setting": "U",
+   "given": false
+  },
+  "K": {
+   "pass": true,
+   "rule": null,
+   "share": null,
+   "nodes": null,
+   "allowed_nodes": null,
+   "radius_m": null,
+   "predicted_m": null,
+   "hops": null,
+   "setting": "K",
+   "given": true
+  },
+  "not_applicable": {
+   "pass": null,
+   "rule": null,
+   "share": null,
+   "nodes": null,
+   "allowed_nodes": null,
+   "radius_m": null,
+   "predicted_m": null,
+   "hops": null,
+   "setting": "U",
+   "given": false,
+   "status": "not_applicable",
+   "reason": "map-free: no localization on a map"
+  }
+ }
+}

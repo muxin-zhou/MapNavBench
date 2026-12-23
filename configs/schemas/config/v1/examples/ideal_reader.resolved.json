@@ -1,0 +1,15 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "ideal_reader",
+  "variant": null,
+  "setting": "oracle-pose",
+  "roles": {},
+  "tools": {},
+  "prompts": null,
+  "budgets": {
+    "max_steps": 600
+  },
+  "options": {
+    "map_reader": "model"
+  }
+}

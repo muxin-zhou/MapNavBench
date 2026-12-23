@@ -1,0 +1,16 @@
+{
+  "schema": "mapnav.sim_site/1",
+  "name": "loopback",
+  "note": "TEMPLATE: this machine as its own site, with no ssh and no Slurm (the shim and the host on one machine). Copy it into the machine profile's sim_site and name this machine's Isaac Sim python. Every path maps to itself, so every input is checked against itself; the host holds this machine's shared GPU lock, as every Isaac job here does.",
+  "transport": "local",
+  "python": "<the Isaac Sim python of this machine>",
+  "mirror": [
+    {
+      "local": "/",
+      "remote": "/",
+      "mode": "verify"
+    }
+  ],
+  "launch_root": "/tmp/mapnav_remote_launch",
+  "gpu_lock": "/tmp/mapnav_gpu.lock"
+}

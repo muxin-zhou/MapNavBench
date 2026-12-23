@@ -1,0 +1,29 @@
+{
+ "attempt": 3,
+ "reason": "paper ladder, Lambda v3 (lambda-rule-2, user decisions 2026-10-13): L2 guide drawing (redo after the Lambda change; spec change, not a retry)",
+ "created_utc": "2026-10-13T19:05:16.154799+00:00",
+ "package_dir": "truth/area_C/L2/gen/package_v3",
+ "check_waiver": "H_connected fails in G* itself: WP4 gt_graph.json (sha 6adfd61d) holds an isolated 18.8 m walkway e008 between the dead ends E00 and E01 that no other way joins; H = G* keeps it as it is. All 6 landmarks lie in one component and every other package check (fold-free, cyclic order, landmark sides, exit sides, no crossing added) passes.",
+ "call_id": "20261013T182422332Z_P-gen_f5ccc3",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T182422332Z_P-gen.json",
+ "call_ok": false,
+ "call_error": "CLI reported an error: subtype='success' is_error=True returncode=1",
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 136304,
+ "tokens_out": 256240,
+ "thinking_tokens": 252233,
+ "latency_s": 2453.812,
+ "cost_usd_reported": 5.6083758,
+ "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+ "rendered_prompt_sha256": "d59337cba4d972404d55a8912ef89b62b6f5f5530d39219d4be147766d99ff27",
+ "status": "superseded",
+ "problems": [
+  "parse_response(P-gen) failed: ResponseError: P-gen: no JSON object found in the reply",
+  "no svg found",
+  "no json block found"
+ ],
+ "superseded_reason": "redo: usage limit: infrastructure failure, not a retry and not a failed map check; the subscription's session usage limit (HTTP 429, 'You've hit your session limit') ended the call before any answer; never accepted",
+ "counts_as_retry": false,
+ "reviewed_utc": "2026-10-13T20:22:00.811801+00:00"
+}

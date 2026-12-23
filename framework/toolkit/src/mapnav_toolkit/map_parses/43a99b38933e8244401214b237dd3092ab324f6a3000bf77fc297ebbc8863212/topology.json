@@ -1,0 +1,965 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Hand-drawn sketch in blue pen on plain off-white paper, in plan (top-down) view. It is roughly to scale, going by a hand-drawn approximate scale bar at the upper right. Every way is a single wobbly pen line, except the lane running up from the square marked 'P', which is drawn as two close parallel lines. An arrowhead at the end of a line means that way continues beyond the drawing. Closed outlines with handwritten text inside are features: a large tilted rectangle 'Building' (upper left), a small square 'P' to its left, a small rectangle 'Shelter' (left), and a circle 'Roundabout' (lower centre) where six ways meet. Three columns of zigzag marks labelled 'Sculptures' sit at the end of the path to the right of the Roundabout. 'Lawn' and 'Yard' are labels with no outline. There is no colour coding: everything is the same blue line, so roads cannot be told apart from footpaths.",
+  "scale_bar": {
+   "present": true,
+   "text": "~100 m",
+   "units": "m",
+   "meters_per_image_width": 208
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "No frame is drawn; the sketch sits on blank paper and every arrow stops short of the paper edge. Six arrowheads show ways that continue beyond the drawing: (1) up, in the upper left, continuing the double lane above 'P'; (2) left, at the far left about a third of the way down, a short arrow that touches no other line; (3) left, at the far left a little over halfway down, ending the path that passes 'Shelter'; (4) right, at the far right about 40% of the way down, ending the long path that rises up-right from the Roundabout; (5) down, at the bottom left, ending the path that runs lower-left from the Roundabout; (6) down, at the bottom straight below the Roundabout. The path running right from the Roundabout has no arrow and ends at 'Sculptures' (a dead end). The blank paper between the lines shows nothing: no paths and no obstacles are drawn there.",
+  "floors": [],
+  "distortion_warnings": [
+   "Hand-drawn sketch: lines wobble, and positions, angles and lengths are only approximate.",
+   "The scale bar is hand-drawn and itself marked approximate ('~100 m'), so every metre length in this graph is a rough estimate.",
+   "Symbols are not to scale: the 'P' square, the 'Shelter' box and the zigzag 'Sculptures' marks are symbolic sizes.",
+   "From the Building's lower-left corner up to where the path turns toward 'P', the path is drawn tight against, almost on top of, the Building's left wall, so the gap between path and wall cannot be read.",
+   "The extents of 'Lawn' and 'Yard' are not drawn. Their nodes are placed on the path where each label is written.",
+   "Parts are left out: what lies beyond the arrows is not drawn, and no doors, pavements or road crossings are drawn anywhere. The Roundabout is only a circle, with no footway layout around it."
+  ],
+  "other": "There is no north arrow, so all directions in this graph are image directions (up, down, left, right). There is no legend. 'P' in a square is conventionally a parking sign, but the map does not say so. The ~100 m bar spans about 0.48 of the image width, which gives about 208 m per image width. There are no written distances or walking times. The word 'Roundabout' suggests that some ways carry vehicles, but roads and paths look identical and no crossings are drawn. The graph therefore lets a walker go round the rim of the circle between its six arms, not across its middle. The short left-pointing arrow at the far left, about a third of the way down, touches no line. It lies level with the bend where the path leaves the Building's left wall, and it is joined to that bend by an uncertain, undrawn link of about 24 m. That link is an assumption; the arrow might instead belong to the 'P' area. The two parallel lines rising from 'P' are read as the two edges of one lane: the right-hand line stops beside 'Yard', and the left-hand line continues as the up arrow. Apart from that detached arrow, the drawn network is one connected piece. Neither the Building nor the Shelter shows a door; their nodes are on the path beside them. The long path from the Roundabout to the Building passes about 8 m from the Shelter's upper-right corner, but no link between that path and the Shelter is drawn."
+ },
+ "nodes": [
+  {
+   "id": "rb_nw",
+   "label": "Roundabout, upper-left arm (path to Building)",
+   "kind": "junction",
+   "fx": 0.4017,
+   "fy": 0.722,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the upper-left rim of the circle labelled 'Roundabout' where the long straight path coming down from the Building joins it.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_w",
+   "label": "Roundabout, left arm (path past Shelter)",
+   "kind": "junction",
+   "fx": 0.3797,
+   "fy": 0.747,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the left rim of the Roundabout circle where the path that passes the Shelter and leaves at the far-left arrow joins it.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_sw",
+   "label": "Roundabout, lower-left arm (path to bottom-left arrow)",
+   "kind": "junction",
+   "fx": 0.3741,
+   "fy": 0.8055,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the lower-left rim of the Roundabout circle where the long path heading down-left to the bottom-left arrow begins.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_s",
+   "label": "Roundabout, bottom arm (path to bottom arrow)",
+   "kind": "junction",
+   "fx": 0.4276,
+   "fy": 0.849,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Bottom of the Roundabout circle, where the short path straight down to the bottom arrow begins.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_se",
+   "label": "Roundabout rim, lower right",
+   "kind": "waypoint",
+   "fx": 0.5059,
+   "fy": 0.8295,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the lower-right rim of the Roundabout circle. No way joins here; the node only splits the long arc between the right arm and the bottom arm.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_e",
+   "label": "Roundabout, right arm (path to Lawn and Sculptures)",
+   "kind": "junction",
+   "fx": 0.5268,
+   "fy": 0.76,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Right side of the Roundabout circle where the nearly level path to the Lawn and the Sculptures begins.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ne",
+   "label": "Roundabout, upper-right arm (path to far-right arrow)",
+   "kind": "junction",
+   "fx": 0.5121,
+   "fy": 0.7355,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Upper-right rim of the Roundabout circle where the long path rising up-right to the far-right arrow begins.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_n",
+   "label": "Roundabout rim, top",
+   "kind": "waypoint",
+   "fx": 0.4603,
+   "fy": 0.7085,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Top of the Roundabout circle, between the upper-left and upper-right arms. No way joins here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_mid",
+   "label": "Path to Building, beside Shelter",
+   "kind": "waypoint",
+   "fx": 0.2637,
+   "fy": 0.5845,
+   "names": [],
+   "description": "On the long path from the Roundabout up-left to the Building, at the point nearest the Shelter. The Shelter box lies about 8 m to the left; no link from this path to the Shelter is drawn.",
+   "visible_landmarks": [
+    "Shelter (small box about 8 m to the left)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "nw_bend",
+   "label": "Bend below the Building",
+   "kind": "waypoint",
+   "fx": 0.1307,
+   "fy": 0.476,
+   "names": [],
+   "description": "Sharp bend where the path from the Roundabout, after running up-left, turns to run up and slightly right toward the Building's lower-left corner.",
+   "visible_landmarks": [
+    "Building (lower-left corner about 13 m ahead, up and to the right)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bldg_sw",
+   "label": "Building, lower-left corner",
+   "kind": "waypoint",
+   "fx": 0.1532,
+   "fy": 0.423,
+   "names": [
+    "Building"
+   ],
+   "description": "The path reaches the lower-left corner of the tilted rectangle labelled 'Building'. From here it runs up tight along the Building's left wall.",
+   "visible_landmarks": [
+    "Building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bldg_w",
+   "label": "Building",
+   "kind": "place",
+   "fx": 0.1707,
+   "fy": 0.383,
+   "names": [
+    "Building"
+   ],
+   "description": "On the path that runs right alongside the lower part of the Building's left wall. This is the side of the Building that faces a way; no door is drawn.",
+   "visible_landmarks": [
+    "Building",
+    "P (square about 21 m away, up to the left)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "bldg_nw_bend",
+   "label": "Path turns from Building wall toward P",
+   "kind": "junction",
+   "fx": 0.1876,
+   "fy": 0.345,
+   "names": [],
+   "description": "Bend where the path stops following the Building's left wall and heads up-left to the 'P' square. The detached left-pointing arrow lies level with this point, further left; it is joined here only by an assumed, undrawn link.",
+   "visible_landmarks": [
+    "Building",
+    "P (square about 14 m up to the left)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "p_jct",
+   "label": "P",
+   "kind": "place",
+   "fx": 0.1572,
+   "fy": 0.2725,
+   "names": [
+    "P"
+   ],
+   "description": "Right side of the small square marked 'P'. The path from the Building and the double lane up toward the Yard meet here.",
+   "visible_landmarks": [
+    "P",
+    "Building (about 14 m to the right)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "yard",
+   "label": "Yard",
+   "kind": "place",
+   "fx": 0.2811,
+   "fy": 0.128,
+   "names": [
+    "Yard"
+   ],
+   "description": "Upper end of the double lane from 'P', where the lane's right-hand line stops next to the label 'Yard'. The yard has no outline; it appears to open off the right side of the lane here.",
+   "visible_landmarks": [
+    "Yard",
+    "Building (its upper-left corner about 16 m below)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_n",
+   "label": "Up arrow at top of lane",
+   "kind": "boundary_exit",
+   "fx": 0.2744,
+   "fy": 0.083,
+   "names": [],
+   "description": "Tip of the up-pointing arrow that continues the left-hand line of the double lane. The way goes on beyond the top of the drawing.",
+   "visible_landmarks": [
+    "Yard (just below to the right)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_arrow_e",
+   "label": "Tail of detached left arrow",
+   "kind": "waypoint",
+   "fx": 0.0715,
+   "fy": 0.35,
+   "names": [],
+   "description": "Right-hand (tail) end of a short left-pointing arrow drawn on its own at the far left, level with the bend beside the Building. It touches no other line.",
+   "visible_landmarks": [
+    "P (square about 15 m up to the right)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_w_upper",
+   "label": "Left arrow, upper",
+   "kind": "boundary_exit",
+   "fx": 0.0225,
+   "fy": 0.3495,
+   "names": [],
+   "description": "Tip of the detached left-pointing arrow at the far left, about a third of the way down. It is read as a way continuing left beyond the drawing.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "sh_mid",
+   "label": "Path to Shelter, midway",
+   "kind": "waypoint",
+   "fx": 0.2648,
+   "fy": 0.6855,
+   "names": [],
+   "description": "Midway along the straight path from the Roundabout's left side up-left to the Shelter.",
+   "visible_landmarks": [
+    "Shelter (ahead, up-left)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "shelter",
+   "label": "Shelter",
+   "kind": "place",
+   "fx": 0.169,
+   "fy": 0.6265,
+   "names": [
+    "Shelter"
+   ],
+   "description": "Where the path touches the lower-left corner of the small rectangle labelled 'Shelter', which lies on the upper-right side of the path. No opening is drawn.",
+   "visible_landmarks": [
+    "Shelter"
+   ],
+   "floor": null
+  },
+  {
+   "id": "w_bend",
+   "label": "Bend before middle-left arrow",
+   "kind": "waypoint",
+   "fx": 0.0563,
+   "fy": 0.5485,
+   "names": [],
+   "description": "Where the path from the Shelter, running up-left, turns to run straight left into an arrowhead.",
+   "visible_landmarks": [
+    "Shelter (back down to the right)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_w_lower",
+   "label": "Left arrow, middle",
+   "kind": "boundary_exit",
+   "fx": 0.019,
+   "fy": 0.5465,
+   "names": [],
+   "description": "Tip of the left-pointing arrow at the far left, a little over halfway down. The path past the Shelter continues beyond the drawing.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "ne_1",
+   "label": "Up-right path, first third",
+   "kind": "waypoint",
+   "fx": 0.6592,
+   "fy": 0.6275,
+   "names": [],
+   "description": "About a third of the way along the long, nearly straight path rising from the Roundabout's upper-right side toward the far-right arrow. Nothing else is drawn nearby.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "ne_2",
+   "label": "Up-right path, second third",
+   "kind": "waypoint",
+   "fx": 0.8085,
+   "fy": 0.51,
+   "names": [],
+   "description": "About two thirds of the way along the long path rising up-right from the Roundabout. Nothing else is drawn nearby.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "ne_bend",
+   "label": "Bend before far-right arrow",
+   "kind": "waypoint",
+   "fx": 0.9465,
+   "fy": 0.415,
+   "names": [],
+   "description": "Upper end of the long up-right path, where it turns to run straight right into an arrowhead.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_e",
+   "label": "Far-right arrow",
+   "kind": "boundary_exit",
+   "fx": 0.986,
+   "fy": 0.416,
+   "names": [],
+   "description": "Tip of the right-pointing arrow at the far right, about 40% of the way down. The way continues beyond the drawing.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "e_crest",
+   "label": "Path to Lawn, midway",
+   "kind": "waypoint",
+   "fx": 0.7324,
+   "fy": 0.75,
+   "names": [],
+   "description": "On the nearly level path running right from the Roundabout, at its slight high point before it dips toward the Lawn and the Sculptures.",
+   "visible_landmarks": [
+    "Lawn (ahead, below the path)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn",
+   "label": "Lawn",
+   "kind": "place",
+   "fx": 0.8056,
+   "fy": 0.7555,
+   "names": [
+    "Lawn"
+   ],
+   "description": "On the path directly above the label 'Lawn', which is written just below the path near its right end. No edge of the lawn is drawn.",
+   "visible_landmarks": [
+    "Lawn",
+    "Sculptures (zigzag marks about 15 m ahead)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sculptures",
+   "label": "Sculptures",
+   "kind": "place",
+   "fx": 0.902,
+   "fy": 0.7635,
+   "names": [
+    "Sculptures"
+   ],
+   "description": "Dead end of the path from the Roundabout, right above three columns of zigzag marks labelled 'Sculptures'. The label is written below and to the left of the marks.",
+   "visible_landmarks": [
+    "Sculptures",
+    "Lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sw_mid",
+   "label": "Lower-left path, midway",
+   "kind": "waypoint",
+   "fx": 0.2254,
+   "fy": 0.85,
+   "names": [],
+   "description": "Midway along the long path from the Roundabout's lower-left side, heading down-left toward the bottom-left arrow. Nothing else is drawn nearby.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "sw_bend",
+   "label": "Bend above bottom-left arrow",
+   "kind": "waypoint",
+   "fx": 0.0687,
+   "fy": 0.9005,
+   "names": [],
+   "description": "Where the down-left path turns to run straight down into an arrowhead.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_sw",
+   "label": "Bottom-left down arrow",
+   "kind": "boundary_exit",
+   "fx": 0.0687,
+   "fy": 0.9425,
+   "names": [],
+   "description": "Tip of the down-pointing arrow at the bottom left. The way continues downward beyond the drawing.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_s",
+   "label": "Down arrow below Roundabout",
+   "kind": "boundary_exit",
+   "fx": 0.4338,
+   "fy": 0.9525,
+   "names": [],
+   "description": "Tip of the down-pointing arrow straight below the Roundabout. The way continues downward beyond the drawing.",
+   "visible_landmarks": [
+    "Roundabout (about 24 m back up the path)"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "rim_s_sw",
+   "u": "rb_s",
+   "v": "rb_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 15.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the lower-left rim of the Roundabout circle, from the bottom arm to the lower-left arm. Only the circle outline is drawn; there is no footway or crossing."
+  },
+  {
+   "id": "rim_sw_w",
+   "u": "rb_sw",
+   "v": "rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 14.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Along the left rim of the Roundabout circle, from the lower-left arm up to the left arm."
+  },
+  {
+   "id": "rim_w_nw",
+   "u": "rb_w",
+   "v": "rb_nw",
+   "kind": "walkway",
+   "length": {
+    "value": 7.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch of the upper-left rim of the Roundabout, between the arm to the Shelter and the arm to the Building."
+  },
+  {
+   "id": "rim_nw_n",
+   "u": "rb_nw",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Upper-left rim of the Roundabout, from the arm to the Building up to the top of the circle."
+  },
+  {
+   "id": "rim_n_ne",
+   "u": "rb_n",
+   "v": "rb_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 12.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Upper rim of the Roundabout, from the top of the circle to the upper-right arm."
+  },
+  {
+   "id": "rim_ne_e",
+   "u": "rb_ne",
+   "v": "rb_e",
+   "kind": "walkway",
+   "length": {
+    "value": 6.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch of the right rim of the Roundabout, between the upper-right arm and the right arm."
+  },
+  {
+   "id": "rim_e_se",
+   "u": "rb_e",
+   "v": "rb_se",
+   "kind": "walkway",
+   "length": {
+    "value": 17.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Lower-right rim of the Roundabout, from the right arm round toward the bottom."
+  },
+  {
+   "id": "rim_se_s",
+   "u": "rb_se",
+   "v": "rb_s",
+   "kind": "walkway",
+   "length": {
+    "value": 17.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Lower-right rim of the Roundabout, continuing round to the bottom arm."
+  },
+  {
+   "id": "nw_path_1",
+   "u": "rb_nw",
+   "v": "nw_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 43.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long, nearly straight single-line path from the Roundabout's upper-left rim, running up-left to the point beside the Shelter."
+  },
+  {
+   "id": "nw_path_2",
+   "u": "nw_mid",
+   "v": "nw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 37.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The same path continues up-left over blank ground to the sharp bend below the Building."
+  },
+  {
+   "id": "nw_path_3",
+   "u": "nw_bend",
+   "v": "bldg_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 13.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short stretch running up and slightly right from the bend to the Building's lower-left corner."
+  },
+  {
+   "id": "bldg_wall_1",
+   "u": "bldg_sw",
+   "v": "bldg_w",
+   "kind": "walkway",
+   "length": {
+    "value": 10.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path drawn tight along the Building's left wall, almost on top of it."
+  },
+  {
+   "id": "bldg_wall_2",
+   "u": "bldg_w",
+   "v": "bldg_nw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 9.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues along the Building's left wall to where it turns away toward 'P'."
+  },
+  {
+   "id": "to_p",
+   "u": "bldg_nw_bend",
+   "v": "p_jct",
+   "kind": "walkway",
+   "length": {
+    "value": 18.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path heading up-left away from the Building wall to the right side of the 'P' square."
+  },
+  {
+   "id": "lane_1",
+   "u": "p_jct",
+   "v": "yard",
+   "kind": "walkway",
+   "length": {
+    "value": 43.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Lane drawn as two close parallel lines, running up and to the right from 'P'. It passes about 8 m left of the Building's upper-left corner and reaches the point where its right-hand line stops beside 'Yard'."
+  },
+  {
+   "id": "lane_2",
+   "u": "yard",
+   "v": "exit_n",
+   "kind": "walkway",
+   "length": {
+    "value": 10.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The left-hand line of the lane continues straight up as an arrow toward the top of the drawing."
+  },
+  {
+   "id": "w_gap",
+   "u": "bldg_nw_bend",
+   "v": "w_arrow_e",
+   "kind": "unknown",
+   "length": {
+    "value": 24.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Nothing is drawn here. This is a blank gap, passing below the 'P' square, between the path bend beside the Building and the tail of the detached left-pointing arrow. The link is assumed only because the arrow lies level with this bend."
+  },
+  {
+   "id": "w_arrow",
+   "u": "w_arrow_e",
+   "v": "exit_w_upper",
+   "kind": "walkway",
+   "length": {
+    "value": 10.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Shaft of the short detached arrow pointing left. It is read as a way leading off the drawing, which the map does not confirm."
+  },
+  {
+   "id": "sh_path_1",
+   "u": "rb_w",
+   "v": "sh_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 27.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight single-line path from the Roundabout's left rim, heading up-left."
+  },
+  {
+   "id": "sh_path_2",
+   "u": "sh_mid",
+   "v": "shelter",
+   "kind": "walkway",
+   "length": {
+    "value": 24.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues up-left to the lower-left corner of the Shelter box."
+  },
+  {
+   "id": "sh_path_3",
+   "u": "shelter",
+   "v": "w_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 29.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Slightly wavy path continuing up-left beyond the Shelter to a bend near the left edge."
+  },
+  {
+   "id": "w_exit_lower",
+   "u": "w_bend",
+   "v": "exit_w_lower",
+   "kind": "walkway",
+   "length": {
+    "value": 7.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short straight shaft running left into an arrowhead. The way continues beyond the drawing."
+  },
+  {
+   "id": "ne_path_1",
+   "u": "rb_ne",
+   "v": "ne_1",
+   "kind": "walkway",
+   "length": {
+    "value": 40.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long straight single-line path rising up-right from the Roundabout across blank ground."
+  },
+  {
+   "id": "ne_path_2",
+   "u": "ne_1",
+   "v": "ne_2",
+   "kind": "walkway",
+   "length": {
+    "value": 41.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The long path continues rising up-right across blank ground."
+  },
+  {
+   "id": "ne_path_3",
+   "u": "ne_2",
+   "v": "ne_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 36.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The long path continues up-right to a bend near the right edge."
+  },
+  {
+   "id": "e_exit",
+   "u": "ne_bend",
+   "v": "exit_e",
+   "kind": "walkway",
+   "length": {
+    "value": 8.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short straight shaft running right into an arrowhead. The way continues beyond the drawing."
+  },
+  {
+   "id": "e_path_1",
+   "u": "rb_e",
+   "v": "e_crest",
+   "kind": "walkway",
+   "length": {
+    "value": 43.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Nearly level single-line path running right from the Roundabout, rising very slightly."
+  },
+  {
+   "id": "e_path_2",
+   "u": "e_crest",
+   "v": "lawn",
+   "kind": "walkway",
+   "length": {
+    "value": 15.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues right to the point above the 'Lawn' label."
+  },
+  {
+   "id": "e_path_3",
+   "u": "lawn",
+   "v": "sculptures",
+   "kind": "walkway",
+   "length": {
+    "value": 20.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path dips slightly and ends just above the zigzag 'Sculptures' marks. This is a dead end."
+  },
+  {
+   "id": "sw_path_1",
+   "u": "rb_sw",
+   "v": "sw_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 33.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long single-line path from the Roundabout's lower-left rim, heading down-left over blank ground."
+  },
+  {
+   "id": "sw_path_2",
+   "u": "sw_mid",
+   "v": "sw_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 35.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The path continues down-left to a bend near the bottom-left corner of the drawing."
+  },
+  {
+   "id": "sw_exit",
+   "u": "sw_bend",
+   "v": "exit_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 9.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight shaft running down into an arrowhead. The way continues beyond the drawing."
+  },
+  {
+   "id": "s_exit",
+   "u": "rb_s",
+   "v": "exit_s",
+   "kind": "walkway",
+   "length": {
+    "value": 24.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short, almost straight line from the bottom of the Roundabout downward, ending in an arrowhead. The way continues beyond the drawing."
+  }
+ ],
+ "places": [
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_nw",
+    "rb_w",
+    "rb_sw",
+    "rb_s",
+    "rb_e",
+    "rb_ne"
+   ],
+   "description": "Circle labelled 'Roundabout' at the lower centre, where six ways meet: to the Building (upper left), past the Shelter (left), to the bottom-left arrow (lower left), to the bottom arrow (down), to the Lawn and Sculptures (right) and to the far-right arrow (upper right). No main entrance is marked."
+  },
+  {
+   "name": "Building",
+   "nodes": [
+    "bldg_w",
+    "bldg_sw"
+   ],
+   "description": "Large tilted rectangle labelled 'Building' at the upper left. The path from the Roundabout reaches its lower-left corner and runs along its left wall. No door is drawn."
+  },
+  {
+   "name": "P",
+   "nodes": [
+    "p_jct"
+   ],
+   "description": "Small square marked 'P' to the left of the Building (conventionally parking; there is no legend). Its right side is where the path from the Building meets the double lane to the Yard."
+  },
+  {
+   "name": "Yard",
+   "nodes": [
+    "yard"
+   ],
+   "description": "Label 'Yard' near the top left, just right of where the right-hand line of the double lane from 'P' ends. No outline is drawn."
+  },
+  {
+   "name": "Shelter",
+   "nodes": [
+    "shelter"
+   ],
+   "description": "Small rectangle labelled 'Shelter' on the left. Its lower-left corner touches the path that runs from the Roundabout's left side to the far-left arrow."
+  },
+  {
+   "name": "Lawn",
+   "nodes": [
+    "lawn"
+   ],
+   "description": "Label 'Lawn' written just below the path that runs right from the Roundabout, near the path's end. No outline is drawn."
+  },
+  {
+   "name": "Sculptures",
+   "nodes": [
+    "sculptures"
+   ],
+   "description": "Three columns of zigzag marks labelled 'Sculptures', at the dead end of the path running right from the Roundabout, beside the Lawn."
+  }
+ ]
+}

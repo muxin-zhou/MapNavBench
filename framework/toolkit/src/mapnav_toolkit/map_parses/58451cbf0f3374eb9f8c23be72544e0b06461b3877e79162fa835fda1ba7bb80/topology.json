@@ -1,0 +1,1128 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Plan-view indoor floor map of a home area titled 'Piano area', drawn roughly to scale in a decorative 'illustrated park map' style. North is up. Mottled beige fill is floor. Thin grey jagged lines are walls and obstacle outlines, traced from a scan. Furniture is shown as small cream outline icons with white rounded name tags. Red numbered circles mark the legend places, and a boxed arrow marks the way out. Light-tan outlined bands that look like footpaths run across some open floor; the legend does not explain them. Three green round shrub icons are decoration: one in the north alcove and two in the east room.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 5 m",
+   "units": "m",
+   "meters_per_image_width": 18.0
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "red circle with number 1: Piano",
+   "red circle with number 2: Table",
+   "red circle with number 3: Long desk",
+   "red circle with number 4: Large couch",
+   "red circle with number 5: Refrigerator",
+   "red circle with number 6: Tv",
+   "red circle with number 7: Chest of drawers",
+   "red circle with number 8: Tea table",
+   "boxed right-pointing arrow: Way out of the map"
+  ],
+  "frame_semantics": "The whole drawn floor lies inside the dark rectangular frame, with wide empty margins. The frame is only a border, and no way runs to it. The only way off the map is the boxed right-arrow symbol ('Way out of the map') at the gap in the east wall of the east room, at about x 0.886, y 0.443. In some places the beige floor simply ends with no wall drawn: the north and west edges of the north alcove, and thin slivers above the north-west rooms. These are the limits of the mapped area, not exits.",
+  "floors": [],
+  "distortion_warnings": [
+   "The scale bar is only labelled 'approx. 5 m', so all lengths are approximate.",
+   "Walls are rough, jagged grey lines traced from a scan. Wall positions can be off by tens of centimetres, narrow gaps may be closed or opened by accident, and no doors are drawn as doors.",
+   "Name tags and red markers are drawn on top of the plan and offset from what they name. The 'Large couch' tag lies over the wall west of the couch, and the 'Tv' tag overlaps the wall east of the Tv. Markers stand 1-2 m from their furniture, and marker 6 (Tv) is on the far side of a wall from the Tv icon.",
+   "The green shrub icons and the light-tan path bands are decorative symbols and are not drawn to scale.",
+   "The beige floor fill runs slightly past the outer walls in places; that fringe is not reachable floor."
+  ],
+  "other": "The footer 'Illustrated park map' names only the drawing style; the content is an indoor home area with north up. Scale: the 'approx. 5 m' bar spans about 0.278 of the image width, so 1 m is about 0.056 of the image width and the whole image is about 18 m across. No walking times are given. The map names no rooms; the room names used in these notes and in node descriptions are my own: north-west room = the enclosed room at upper left with no labels; west-central room = the room to its right with forked light-tan paths; long-desk room = the lower-left room with the Long desk; central passage = the east-west band with a light-tan path at mid-left that joins these rooms; south-central room = the room below the passage where the 'Large couch' tag is printed; small north room = the room between the west-central room and the Refrigerator; north alcove = the open area at top centre with the winding light-tan path; main living area = the area with the Refrigerator, Large couch, Tea table, Piano and Tv; table area = the area around the Table; east room = the right-hand room with the Chest of drawers and the way out. The red markers are the reference spots for the legend places. Marker 6 (Tv) is in the east room, behind the wall that the Tv icon stands against, so Tv has one node on each side of that wall. The light-tan bands lie on open floor; all beige floor between grey walls is walkable. The north-west room shows no gap in its walls. Its link to the west-central room, through a small jog with wall stubs in their shared wall, is assumed and marked uncertain. Not modelled: narrow strips and small enclosed nooks west and south-west of the Large couch, and clutter along the south wall."
+ },
+ "nodes": [
+  {
+   "id": "desk",
+   "label": "Long desk",
+   "kind": "place",
+   "fx": 0.1465,
+   "fy": 0.506,
+   "names": [
+    "Long desk"
+   ],
+   "description": "Red marker 3 (Long desk), on open floor in the long-desk room just east of the north end of the Long desk. The desk is a long narrow cream table along the room's west wall and is reached from this east side.",
+   "visible_landmarks": [
+    "Long desk (long cream table along the west wall)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ll_open",
+   "label": "Opening between long-desk room and central passage",
+   "kind": "entrance",
+   "fx": 0.2817,
+   "fy": 0.4425,
+   "names": [],
+   "description": "Gap about 1 m wide on the east side of the long-desk room. It lies between the south wall of the west-central room (north) and the top end of the wall that divides the long-desk room from the south-central room (south). The west end of the light-tan path is here.",
+   "visible_landmarks": [
+    "west end of the light-tan path",
+    "top end of the dividing wall to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_hub_c",
+   "label": "Central passage junction (west)",
+   "kind": "junction",
+   "fx": 0.3256,
+   "fy": 0.4465,
+   "names": [],
+   "description": "Junction on the light-tan path in the central passage. One branch goes north into the west-central room, a short branch goes south into the south-central room, and the path continues east and west.",
+   "visible_landmarks": [
+    "light-tan path junction",
+    "opening of the west-central room (north)",
+    "opening of the south-central room (south)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_hub_e",
+   "label": "Central passage junction (east)",
+   "kind": "junction",
+   "fx": 0.3915,
+   "fy": 0.449,
+   "names": [],
+   "description": "Junction where the light-tan path from the small north room meets the east-west light-tan path of the central passage.",
+   "visible_landmarks": [
+    "light-tan path",
+    "opening of the small north room (north)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "pass_e",
+   "label": "East end of central passage",
+   "kind": "junction",
+   "fx": 0.4338,
+   "fy": 0.456,
+   "names": [],
+   "description": "Rounded east end of the light-tan path, where the central passage opens into the main living area. The passage runs between the wall under the Refrigerator name tag (north) and the wall of the south-central room (south).",
+   "visible_landmarks": [
+    "wall under the Refrigerator name tag (north-east)",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ml_door",
+   "label": "Opening of west-central room",
+   "kind": "entrance",
+   "fx": 0.3324,
+   "fy": 0.4175,
+   "names": [],
+   "description": "Wide gap in the south side of the west-central room, between the end of its south wall and its east wall. The light-tan path runs through it.",
+   "visible_landmarks": [
+    "light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ml_j",
+   "label": "Path fork in west-central room",
+   "kind": "junction",
+   "fx": 0.3087,
+   "fy": 0.344,
+   "names": [],
+   "description": "Fork of the light-tan path inside the west-central room. Branches lead north, south-west, and south to the room's opening.",
+   "visible_landmarks": [
+    "light-tan path fork",
+    "short wall stub on the west wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ml_n",
+   "label": "North end of path in west-central room",
+   "kind": "waypoint",
+   "fx": 0.2901,
+   "fy": 0.2965,
+   "names": [],
+   "description": "Rounded north end of the light-tan path in the upper part of the west-central room.",
+   "visible_landmarks": [
+    "small six-sided outline in the north wall",
+    "light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ml_w",
+   "label": "South-west end of path in west-central room",
+   "kind": "waypoint",
+   "fx": 0.231,
+   "fy": 0.386,
+   "names": [],
+   "description": "Rounded end of the south-west branch of the light-tan path, near the room's west wall, which it shares with the north-west room.",
+   "visible_landmarks": [
+    "end of the light-tan path",
+    "dividing wall to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tl",
+   "label": "North-west room",
+   "kind": "waypoint",
+   "fx": 0.1606,
+   "fy": 0.32,
+   "names": [],
+   "description": "Open floor in the middle of the north-west room (upper left). No gap is drawn in this room's walls. Grey shelf-like stubs line its west wall.",
+   "visible_landmarks": [
+    "grey wall stubs along the west wall",
+    "short wall stub on the east wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lm_door",
+   "label": "Opening of south-central room",
+   "kind": "entrance",
+   "fx": 0.32,
+   "fy": 0.4775,
+   "names": [],
+   "description": "Gap between the top end of the wall that divides the long-desk room from the south-central room and the north wall of the south-central room. The short south branch of the light-tan path ends here.",
+   "visible_landmarks": [
+    "rounded end of the light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lm_c",
+   "label": "South-central room",
+   "kind": "waypoint",
+   "fx": 0.3746,
+   "fy": 0.56,
+   "names": [],
+   "description": "Open floor in the middle of the south-central room, which is walled on the west, south and east. The 'Large couch' tag is printed over its east wall, but the couch itself is on the other side of that wall.",
+   "visible_landmarks": [
+    "short wall stubs on the east wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cr_door",
+   "label": "Opening of small north room",
+   "kind": "entrance",
+   "fx": 0.3887,
+   "fy": 0.426,
+   "names": [],
+   "description": "Gap at the south-west of the small north room, between its west wall and a short south wall piece. The light-tan path passes through it.",
+   "visible_landmarks": [
+    "light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "cr_n",
+   "label": "North end of path in small north room",
+   "kind": "waypoint",
+   "fx": 0.4096,
+   "fy": 0.336,
+   "names": [],
+   "description": "Rounded north end of the light-tan path inside the small north room.",
+   "visible_landmarks": [
+    "end of the light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "couch",
+   "label": "Large couch",
+   "kind": "place",
+   "fx": 0.4918,
+   "fy": 0.4555,
+   "names": [
+    "Large couch"
+   ],
+   "description": "Red marker 4 (Large couch), on open floor at the west edge of the main living area. The Large couch icon, a big cream rectangle with cushion lines, is about 2 m to the south.",
+   "visible_landmarks": [
+    "Large couch",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fridge",
+   "label": "Refrigerator",
+   "kind": "place",
+   "fx": 0.5662,
+   "fy": 0.4345,
+   "names": [
+    "Refrigerator"
+   ],
+   "description": "Red marker 5 (Refrigerator), on open floor just south-east of the Refrigerator icon (a small cream box). The light-tan path from the north alcove ends here.",
+   "visible_landmarks": [
+    "Refrigerator",
+    "end of the light-tan path",
+    "Table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tea",
+   "label": "Tea table",
+   "kind": "place",
+   "fx": 0.5363,
+   "fy": 0.5345,
+   "names": [
+    "Tea table"
+   ],
+   "description": "Red marker 8 (Tea table), on open floor just north of the north-east corner of the Large couch. The Tea table icon, a small cream table with two chairs, is about 1.3 m to the south-east beside the couch.",
+   "visible_landmarks": [
+    "Large couch",
+    "Tea table",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "piano",
+   "label": "Piano",
+   "kind": "place",
+   "fx": 0.573,
+   "fy": 0.6595,
+   "names": [
+    "Piano"
+   ],
+   "description": "Red marker 1 (Piano), on open floor south-east of the Large couch and south of the Tea table. The Piano icon stands against the south wall about 1 m to the south-east.",
+   "visible_landmarks": [
+    "Piano",
+    "Large couch",
+    "Tea table",
+    "Tv"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_ne",
+   "label": "Living area north-east",
+   "kind": "junction",
+   "fx": 0.6479,
+   "fy": 0.44,
+   "names": [],
+   "description": "Open floor south of the Table and east of the Refrigerator. The table area, the living area and the way to the east room meet here.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator",
+    "small pillar-like outline to the east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_e",
+   "label": "Living area east of Tea table",
+   "kind": "junction",
+   "fx": 0.6254,
+   "fy": 0.575,
+   "names": [],
+   "description": "Open floor east of the Tea table and north-west of the Tv.",
+   "visible_landmarks": [
+    "Tea table",
+    "Tv",
+    "Large couch"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv_w",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.6704,
+   "fy": 0.62,
+   "names": [
+    "Tv"
+   ],
+   "description": "Open floor directly west of the Tv icon, in front of it. The icon is a thin cream box against the wall between the living area and the east room.",
+   "visible_landmarks": [
+    "Tv",
+    "Piano",
+    "Tea table"
+   ],
+   "floor": null
+  },
+  {
+   "id": "c_s",
+   "label": "Floor south of Large couch",
+   "kind": "waypoint",
+   "fx": 0.507,
+   "fy": 0.695,
+   "names": [],
+   "description": "Open floor south of the Large couch, with small outlined shapes along the south wall.",
+   "visible_landmarks": [
+    "Large couch",
+    "Piano",
+    "small outlined shapes on the south wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "a_w",
+   "label": "West end of north alcove path",
+   "kind": "waypoint",
+   "fx": 0.3296,
+   "fy": 0.199,
+   "names": [],
+   "description": "Rounded west end of the light-tan path in the north alcove. The alcove is an open area at the top of the map whose north and west sides are just the edge of the drawn floor.",
+   "visible_landmarks": [
+    "light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "a_ne",
+   "label": "Path bend in north alcove",
+   "kind": "waypoint",
+   "fx": 0.542,
+   "fy": 0.2125,
+   "names": [],
+   "description": "Corner of the light-tan path in the north-east of the north alcove, beside a green shrub icon and west of the long north-south wall.",
+   "visible_landmarks": [
+    "green shrub icon",
+    "long north-south wall to the east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "a_bend",
+   "label": "Path bend east of small north room",
+   "kind": "waypoint",
+   "fx": 0.5341,
+   "fy": 0.336,
+   "names": [],
+   "description": "Bend of the light-tan path in the open strip east of the small north room, where the path turns from southward to eastward.",
+   "visible_landmarks": [
+    "light-tan path",
+    "Refrigerator to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j_mid",
+   "label": "Junction below long wall end",
+   "kind": "junction",
+   "fx": 0.5859,
+   "fy": 0.336,
+   "names": [],
+   "description": "Open floor just south of where the long north-south wall ends. Here the light-tan path turns south toward the Refrigerator, and the table area opens to the east.",
+   "visible_landmarks": [
+    "end of the long north-south wall",
+    "Table",
+    "light-tan path"
+   ],
+   "floor": null
+  },
+  {
+   "id": "table",
+   "label": "Table",
+   "kind": "place",
+   "fx": 0.6434,
+   "fy": 0.3605,
+   "names": [
+    "Table"
+   ],
+   "description": "Red marker 2 (Table), on open floor at the south-west corner of the Table icon in the table area. The icon is a cream rectangle with chair marks at both ends.",
+   "visible_landmarks": [
+    "Table",
+    "Refrigerator"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fr_door",
+   "label": "Opening to east room",
+   "kind": "entrance",
+   "fx": 0.7239,
+   "fy": 0.4025,
+   "names": [],
+   "description": "Wide opening between the table area and the east room, between a short wall stub (north) and a small pillar-like outline (south). No door is drawn.",
+   "visible_landmarks": [
+    "short wall stub",
+    "small pillar-like outline",
+    "Table",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fr_w",
+   "label": "East room west side",
+   "kind": "waypoint",
+   "fx": 0.7352,
+   "fy": 0.4625,
+   "names": [],
+   "description": "Open floor in the east room just east of the small pillar-like outline, where the room's west wall begins.",
+   "visible_landmarks": [
+    "small pillar-like outline",
+    "east room's west wall"
+   ],
+   "floor": null
+  },
+  {
+   "id": "fr_c",
+   "label": "East room centre-west",
+   "kind": "junction",
+   "fx": 0.7887,
+   "fy": 0.45,
+   "names": [],
+   "description": "Open floor in the east room, between the opening from the table area, the Chest of drawers and the way out.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "boxed arrow (Way out of the map)",
+    "green shrub icon"
+   ],
+   "floor": null
+  },
+  {
+   "id": "chest",
+   "label": "Chest of drawers",
+   "kind": "place",
+   "fx": 0.8434,
+   "fy": 0.385,
+   "names": [
+    "Chest of drawers"
+   ],
+   "description": "Red marker 7 (Chest of drawers), on open floor in the east room about 1 m south-west of the Chest of drawers icon, a small cream box on the east wall. A green shrub icon is just to the east.",
+   "visible_landmarks": [
+    "Chest of drawers",
+    "green shrub icon",
+    "boxed arrow (Way out of the map)"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit",
+   "label": "Way out of the map",
+   "kind": "boundary_exit",
+   "fx": 0.8856,
+   "fy": 0.443,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "Gap in the east wall of the east room, marked by the boxed right-arrow symbol. The way leaves the map eastward here.",
+   "visible_landmarks": [
+    "boxed right-arrow symbol",
+    "Chest of drawers"
+   ],
+   "floor": null
+  },
+  {
+   "id": "tv6",
+   "label": "Tv",
+   "kind": "place",
+   "fx": 0.72,
+   "fy": 0.554,
+   "names": [
+    "Tv"
+   ],
+   "description": "Red marker 6 (Tv), on open floor at the west side of the east room. The Tv icon stands on the other (west) side of the wall here and cannot be seen from this spot.",
+   "visible_landmarks": [
+    "east room's west wall"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "desk",
+   "v": "ll_open",
+   "kind": "open_area",
+   "length": {
+    "value": 2.75,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east across the open floor of the long-desk room, from the desk marker to the room's east opening."
+  },
+  {
+   "id": "e02",
+   "u": "ll_open",
+   "v": "j_hub_c",
+   "kind": "corridor",
+   "length": {
+    "value": 0.79,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the light-tan path in the central passage."
+  },
+  {
+   "id": "e03",
+   "u": "j_hub_c",
+   "v": "ml_door",
+   "kind": "corridor",
+   "length": {
+    "value": 0.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North along the light-tan path into the opening of the west-central room."
+  },
+  {
+   "id": "e04",
+   "u": "ml_door",
+   "v": "ml_j",
+   "kind": "open_area",
+   "length": {
+    "value": 1.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North through the west-central room along the light-tan path to its fork."
+  },
+  {
+   "id": "e05",
+   "u": "ml_j",
+   "v": "ml_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.02,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North along the light-tan path to its north end."
+  },
+  {
+   "id": "e06",
+   "u": "ml_j",
+   "v": "ml_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.64,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west along the light-tan branch to its end near the west wall."
+  },
+  {
+   "id": "e07",
+   "u": "ml_j",
+   "v": "tl",
+   "kind": "door",
+   "length": {
+    "value": 2.71,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "Assumed door through the wall between the west-central and north-west rooms, at a small jog with wall stubs on both sides (about x 0.217, y 0.34). No gap is drawn, so this link may not exist."
+  },
+  {
+   "id": "e08",
+   "u": "j_hub_c",
+   "v": "lm_door",
+   "kind": "corridor",
+   "length": {
+    "value": 0.64,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South along the short light-tan branch to the opening of the south-central room."
+  },
+  {
+   "id": "e09",
+   "u": "lm_door",
+   "v": "lm_c",
+   "kind": "open_area",
+   "length": {
+    "value": 1.94,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-south-east into the middle of the south-central room."
+  },
+  {
+   "id": "e10",
+   "u": "j_hub_c",
+   "v": "j_hub_e",
+   "kind": "corridor",
+   "length": {
+    "value": 1.19,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the light-tan path in the central passage."
+  },
+  {
+   "id": "e11",
+   "u": "j_hub_e",
+   "v": "cr_door",
+   "kind": "corridor",
+   "length": {
+    "value": 0.47,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North along the light-tan path to the opening of the small north room."
+  },
+  {
+   "id": "e12",
+   "u": "cr_door",
+   "v": "cr_n",
+   "kind": "open_area",
+   "length": {
+    "value": 1.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North through the small north room along the light-tan path to its end."
+  },
+  {
+   "id": "e13",
+   "u": "j_hub_e",
+   "v": "pass_e",
+   "kind": "corridor",
+   "length": {
+    "value": 0.77,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East along the light-tan path to its east end."
+  },
+  {
+   "id": "e14",
+   "u": "pass_e",
+   "v": "couch",
+   "kind": "open_area",
+   "length": {
+    "value": 1.04,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East into the main living area to marker 4."
+  },
+  {
+   "id": "e15",
+   "u": "couch",
+   "v": "fridge",
+   "kind": "open_area",
+   "length": {
+    "value": 1.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-north-east across open floor, passing south of the wall under the Refrigerator tag."
+  },
+  {
+   "id": "e16",
+   "u": "couch",
+   "v": "tea",
+   "kind": "open_area",
+   "length": {
+    "value": 1.79,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east across open floor to just north of the Large couch."
+  },
+  {
+   "id": "e17",
+   "u": "fridge",
+   "v": "tea",
+   "kind": "open_area",
+   "length": {
+    "value": 2.09,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-south-west across open floor."
+  },
+  {
+   "id": "e18",
+   "u": "fridge",
+   "v": "j_mid",
+   "kind": "open_area",
+   "length": {
+    "value": 2.03,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-north-east along the light-tan path, passing just east of the Refrigerator icon."
+  },
+  {
+   "id": "e19",
+   "u": "fridge",
+   "v": "c_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 1.47,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across open floor."
+  },
+  {
+   "id": "e20",
+   "u": "j_mid",
+   "v": "table",
+   "kind": "open_area",
+   "length": {
+    "value": 1.15,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-south-east across the table area to the Table marker."
+  },
+  {
+   "id": "e21",
+   "u": "j_mid",
+   "v": "a_bend",
+   "kind": "open_area",
+   "length": {
+    "value": 0.93,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "West along the light-tan path."
+  },
+  {
+   "id": "e22",
+   "u": "a_bend",
+   "v": "a_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 2.53,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North along the light-tan path, through the open strip east of the small north room and into the north alcove."
+  },
+  {
+   "id": "e23",
+   "u": "a_ne",
+   "v": "a_w",
+   "kind": "open_area",
+   "length": {
+    "value": 4.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "West across the north alcove along the light-tan path."
+  },
+  {
+   "id": "e24",
+   "u": "table",
+   "v": "c_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 1.61,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South across open floor."
+  },
+  {
+   "id": "e25",
+   "u": "table",
+   "v": "fr_door",
+   "kind": "open_area",
+   "length": {
+    "value": 1.68,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-south-east across the table area to the opening into the east room, passing south of the short wall stub."
+  },
+  {
+   "id": "e26",
+   "u": "c_ne",
+   "v": "fr_door",
+   "kind": "open_area",
+   "length": {
+    "value": 1.56,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east across open floor to the opening, passing north of the pillar-like outline."
+  },
+  {
+   "id": "e27",
+   "u": "c_ne",
+   "v": "c_e",
+   "kind": "open_area",
+   "length": {
+    "value": 2.76,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South across the open floor of the living area."
+  },
+  {
+   "id": "e28",
+   "u": "tea",
+   "v": "c_e",
+   "kind": "open_area",
+   "length": {
+    "value": 1.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-south-east across open floor, north of the Tea table icon."
+  },
+  {
+   "id": "e29",
+   "u": "c_e",
+   "v": "piano",
+   "kind": "open_area",
+   "length": {
+    "value": 1.95,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-south-west across open floor, east of the Tea table icon."
+  },
+  {
+   "id": "e30",
+   "u": "c_e",
+   "v": "tv_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.22,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east to the front of the Tv."
+  },
+  {
+   "id": "e31",
+   "u": "piano",
+   "v": "tv_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.93,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-north-east across open floor between the Piano and the Tv."
+  },
+  {
+   "id": "e32",
+   "u": "piano",
+   "v": "c_s",
+   "kind": "open_area",
+   "length": {
+    "value": 1.39,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "West-south-west around the south-east corner of the Large couch to the floor south of it."
+  },
+  {
+   "id": "e33",
+   "u": "fr_door",
+   "v": "fr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 1.51,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east into the east room."
+  },
+  {
+   "id": "e34",
+   "u": "fr_door",
+   "v": "fr_w",
+   "kind": "open_area",
+   "length": {
+    "value": 1.23,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South along the west side of the east room, just east of the pillar-like outline."
+  },
+  {
+   "id": "e35",
+   "u": "fr_door",
+   "v": "chest",
+   "kind": "open_area",
+   "length": {
+    "value": 2.17,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across the east room, south of the 'Chest of drawers' tag."
+  },
+  {
+   "id": "e36",
+   "u": "fr_w",
+   "v": "fr_c",
+   "kind": "open_area",
+   "length": {
+    "value": 0.99,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East-north-east across open floor."
+  },
+  {
+   "id": "e37",
+   "u": "fr_w",
+   "v": "tv6",
+   "kind": "open_area",
+   "length": {
+    "value": 1.87,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South along the inside of the east room's west wall to marker 6."
+  },
+  {
+   "id": "e38",
+   "u": "fr_c",
+   "v": "chest",
+   "kind": "open_area",
+   "length": {
+    "value": 1.64,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "North-east across open floor."
+  },
+  {
+   "id": "e39",
+   "u": "fr_c",
+   "v": "exit",
+   "kind": "open_area",
+   "length": {
+    "value": 1.75,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "East across the east room to the marked gap in its east wall."
+  },
+  {
+   "id": "e40",
+   "u": "chest",
+   "v": "exit",
+   "kind": "open_area",
+   "length": {
+    "value": 1.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-east to the marked gap, passing south of the green shrub icon."
+  },
+  {
+   "id": "e41",
+   "u": "fr_c",
+   "v": "tv6",
+   "kind": "open_area",
+   "length": {
+    "value": 2.44,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "South-west across the east room to marker 6."
+  }
+ ],
+ "places": [
+  {
+   "name": "Piano",
+   "nodes": [
+    "piano"
+   ],
+   "description": "Piano icon against the south wall of the main living area; marker 1 is north-west of it."
+  },
+  {
+   "name": "Table",
+   "nodes": [
+    "table"
+   ],
+   "description": "Table icon with chair marks in the table area, north-east of the living area; marker 2 is at its south-west corner."
+  },
+  {
+   "name": "Long desk",
+   "nodes": [
+    "desk"
+   ],
+   "description": "Long narrow desk along the west wall of the long-desk room (lower left); marker 3 is east of its north end."
+  },
+  {
+   "name": "Large couch",
+   "nodes": [
+    "couch"
+   ],
+   "description": "Large couch in the main living area, west of the Tea table; marker 4 is about 2 m north of it."
+  },
+  {
+   "name": "Refrigerator",
+   "nodes": [
+    "fridge"
+   ],
+   "description": "Refrigerator icon at the north edge of the living area; marker 5 is just south-east of it."
+  },
+  {
+   "name": "Tv",
+   "nodes": [
+    "tv6",
+    "tv_w"
+   ],
+   "description": "Marker 6 is in the east room, behind the wall. The Tv icon stands against the west side of that wall and is faced from the living area (second node)."
+  },
+  {
+   "name": "Chest of drawers",
+   "nodes": [
+    "chest"
+   ],
+   "description": "Chest of drawers icon on the east wall of the east room; marker 7 is south-west of it."
+  },
+  {
+   "name": "Tea table",
+   "nodes": [
+    "tea"
+   ],
+   "description": "Tea table icon just east of the Large couch; marker 8 is north of the couch's north-east corner."
+  },
+  {
+   "name": "Way out of the map",
+   "nodes": [
+    "exit"
+   ],
+   "description": "Boxed right-arrow symbol at the gap in the east wall of the east room."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "mapnav_harness.isolation_point/1",
+  "label": "global-planning isolation: an ideal point robot that passes through obstacles, follows the ground over any step or drop and never falls, so it executes any route the method chooses; not a robot result",
+  "params": {
+    "radius_m": 0.15,
+    "height_m": 0.45,
+    "base_height_m": 0.325,
+    "max_step_up_m": 0.2394853483565405,
+    "max_step_down_m": 3.0,
+    "max_slope_deg": 50.0,
+    "clearance_m": 0.01,
+    "slide_limit_deg": 45.0,
+    "sample_spacing_m": 0.02,
+    "velocity_tau_s": 0.1,
+    "max_speed_m_s": 0.6,
+    "max_yaw_rate_rad_s": 1.0,
+    "source": "isolation point robot (owner decision 2026-10-19: keep the point robot to test the global planning in isolation; it ignores obstacles and the embodiment's limits): the point carrier's speeds and camera height (point-carrier.json beside this file, params_sha256 4eddad196adf7de6bc1d45852c053ceb1255e7cdb4ee8979c7035b899b4edeee); its one ground ray looks from max_step_up_m above its height to max_step_down_m below it, the window it has always had (params_sha256 cb3d1e75f930fb2cbe8c3c6b0ce7cf0d696c8bd112d87538122b6e90b8166d4a); obstacles are ignored by GhostCarrier (mapnav_eval.sim.carrier.isolation), not by a parameter"
+  },
+  "params_sha256": "ba97cab3fbd2c08f240446173b6d5d024da1d8dfbfb0594faaf251bc87cdfd10",
+  "provenance": {
+    "derived_from": "point-carrier.json",
+    "point_params_sha256": "4eddad196adf7de6bc1d45852c053ceb1255e7cdb4ee8979c7035b899b4edeee",
+    "changed": {
+      "max_step_up_m": 0.2394853483565405,
+      "max_step_down_m": 3.0
+    },
+    "ported_from": "hm_remove_distance configs/isolation-point.json (params_sha256 e54d99b2a837a7ef56e122f7b235e990993d4bd7452dda2f47992e9874258459): its numbers without the probes, tilt clip and ground smoothing the point carrier gave up (O64); the harness pin is gone"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "topology.json (SPEC \u00a72.2)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "map_notes",
+    "nodes",
+    "edges",
+    "places"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "wg-topology-1"
+    },
+    "map_notes": {
+      "type": "object",
+      "required": [
+        "style",
+        "scale_bar",
+        "north_arrow",
+        "legend_items",
+        "frame_semantics",
+        "floors",
+        "distortion_warnings"
+      ],
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "scale_bar": {
+          "type": "object",
+          "required": [
+            "present"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "units": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "meters_per_image_width": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "north_arrow": {
+          "type": "object",
+          "required": [
+            "present"
+          ],
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "direction_deg_cw_from_image_up": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        },
+        "legend_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "frame_semantics": {
+          "type": "string",
+          "description": "what arrows / open ends at the frame mean"
+        },
+        "floors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "distortion_warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "other": {
+          "type": "string"
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "kind",
+          "fx",
+          "fy",
+          "names",
+          "description",
+          "visible_landmarks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "junction",
+              "place",
+              "entrance",
+              "boundary_exit",
+              "vertical_connector",
+              "waypoint"
+            ]
+          },
+          "fx": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "fy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "string"
+          },
+          "visible_landmarks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "floor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "u",
+          "v",
+          "kind",
+          "length",
+          "status",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "u": {
+            "type": "string"
+          },
+          "v": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "walkway",
+              "corridor",
+              "crossing",
+              "door",
+              "stairs",
+              "ramp",
+              "open_area",
+              "lift",
+              "escalator",
+              "unknown"
+            ]
+          },
+          "length": {
+            "type": "object",
+            "required": [
+              "value",
+              "unit",
+              "source"
+            ],
+            "properties": {
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "enum": [
+                  "m",
+                  "relative"
+                ]
+              },
+              "source": {
+                "enum": [
+                  "scale_bar",
+                  "map_text",
+                  "estimated"
+                ]
+              }
+            }
+          },
+          "status": {
+            "enum": [
+              "supported",
+              "uncertain"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "nodes"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "nodes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

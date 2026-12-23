@@ -1,0 +1,13 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "random_walk",
+  "variant": null,
+  "setting": "U",
+  "roles": {},
+  "tools": {},
+  "prompts": null,
+  "budgets": {
+    "max_actions": 500
+  },
+  "options": {}
+}

@@ -1,0 +1,14 @@
+# Everything a run writes stays out of the repository; only PROMPT.md and engine/ change between versions.
+inputs/
+work/
+areas/
+maps/
+truth/
+review/
+logs/
+STATUS.md
+DEVIATIONS.md
+HANDBACK.md
+task.txt
+__pycache__/
+*.pyc

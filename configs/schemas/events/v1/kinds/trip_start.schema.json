@@ -1,0 +1,199 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/trip_start.schema.json",
+  "title": "mapnav.events/1 trip_start",
+  "description": "The first row of every trip: what ran, identified by hashes. The resolved configuration itself is the run folder's config.resolved.json (the runner's); config_sha256 is computed by the method from its own resolved values (MAPPING.md, 'config_sha256 under transport A').",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "trip_start"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "harness",
+        "harness_version",
+        "config_sha256",
+        "setting",
+        "roles",
+        "tools",
+        "prompt_set",
+        "git"
+      ],
+      "properties": {
+        "harness": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "harness_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "config_sha256": {
+          "anyOf": [
+            {
+              "$ref": "../envelope.schema.json#/definitions/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "null until known (the resolved configuration is C9's)"
+        },
+        "setting": {
+          "description": "U, K, or a labelled oracle row's oracle-<what> (a reference bound, harnesses/reference/, or a harness told part of the truth)",
+          "anyOf": [
+            {
+              "enum": [
+                "U",
+                "K"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^oracle-[a-z][a-z0-9_-]*$"
+            }
+          ]
+        },
+        "roles": {
+          "description": "empty for a design with no model role (a reference bound)",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "../envelope.schema.json#/definitions/role_name"
+          },
+          "additionalProperties": {
+            "description": "the model a role ran: an API role's effort is null and its backend is its provider",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "model",
+              "backend",
+              "effort"
+            ],
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "backend": {
+                "type": "string"
+              },
+              "effort": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "description": "a tool the role was offered; the two hashes are null until the tool registry (C10) defines a tool's spec and rendered text",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "role",
+              "name",
+              "spec_sha256",
+              "text_sha256"
+            ],
+            "properties": {
+              "role": {
+                "$ref": "../envelope.schema.json#/definitions/role_name"
+              },
+              "name": {
+                "$ref": "../envelope.schema.json#/definitions/word"
+              },
+              "spec_sha256": {
+                "anyOf": [
+                  {
+                    "$ref": "../envelope.schema.json#/definitions/sha256"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "text_sha256": {
+                "anyOf": [
+                  {
+                    "$ref": "../envelope.schema.json#/definitions/sha256"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "step_actions": {
+          "description": "minor 1.2: the optional actions inside a tool the navigator was offered (mapnav_agent.tools.OPTIONAL_STEP_ACTIONS, fw-19/fw-20: values of step, not tools); absent when none was offered, and in every row of minor 1.0 or 1.1",
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+            "$ref": "../envelope.schema.json#/definitions/word"
+          }
+        },
+        "prompt_set": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "sha256"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "sha256": {
+              "$ref": "../envelope.schema.json#/definitions/sha256"
+            }
+          }
+        },
+        "git": {
+          "anyOf": [
+            {
+              "description": "the checkout the method ran from; null when the method cannot see it",
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "commit",
+                "dirty"
+              ],
+              "properties": {
+                "commit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "dirty": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

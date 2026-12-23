@@ -1,0 +1,21 @@
+# map2world_routes: the routes ablation (fw-22; proposed P22, NOT approved: an ablation axis, never a main row). observe("routes",
+# {"to": ...}) returns up to three routes on the method's own parse of the map, from its node nearest the point the model last
+# localized (P24) to the one it
+# names, each as its node ids and the ways it needs (mapnav_toolkit.routes, hm_rd's alternative routes). The harness serves it (server:
+# harness, mip_nav.env.Map2WorldEnv.routes), from the parse it already sends; the run needs localize, a shown map and its parse (mip_nav.cli.check_options).
+# Its words are new text the model reads: pending the owner's yes (rule 9.3, docs/DECISIONS.md).
+
+defaults:
+  - map2world_minimal
+  - _self_
+
+agent:
+  tools:
+    word: routes
+    inside:
+      observe:
+        - {target: routes, server: harness, tool: routes, pass: {ask: $value}}
+prompts:
+  fragments:
+    tool_observe:
+      more_targets: ' target "routes": the routes your topological map offers from where you last localized to a destination, as value {"to": "<node id or place name>"}: up to three routes, cheapest first, each as its node ids and every way on it that needs more than a walkway or a corridor (stairs, a ramp, a lift, a door, ...).'

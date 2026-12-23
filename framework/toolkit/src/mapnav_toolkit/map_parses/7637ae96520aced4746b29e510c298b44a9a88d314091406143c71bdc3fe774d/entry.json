@@ -1,0 +1,53 @@
+{
+  "format": "mapnav.map_parse/1",
+  "key": {
+    "map_image_sha256": "9e1d139c6086dba44f4a8df9927edd470781387de26dd7b2d78ea3d363663d61",
+    "prompt_sha256": "d3dc0c53439cf6f3f0921dbd26cf428341b095133e7ba7e4319b2763e7665405",
+    "schema_sha256": "935ee35ec28ca1d34787f621b0d8c4fa3b4413a3d125258e0acc0f94a3070826",
+    "model": "claude-opus-5-5",
+    "effort": "max"
+  },
+  "key_id": "7637ae96520aced4746b29e510c298b44a9a88d314091406143c71bdc3fe774d",
+  "topology_sha256": "dc0142dc2c57592b016b15a40c382de660daead6a41c708f98105ffe0cbe96e7",
+  "provenance": {
+    "prompt_id": "P-parse",
+    "template_sha256": "16aaf668c4bc07ef0667a35ca929ca1136e142cdcb1d23c6c8c0590d45bc6ff5",
+    "model_reported": [
+      "claude-opus-5-5"
+    ],
+    "model_snapshot": "claude-opus-5-5",
+    "made_utc": {
+      "started": "2026-10-27T22:15:02.893670+00:00",
+      "ended": "2026-10-27T22:35:08.302623+00:00"
+    },
+    "calls": 1,
+    "repair_calls": 0,
+    "tokens_in": 147941,
+    "tokens_out": 140361,
+    "cost_usd_reported": 3.913231,
+    "made_by": {
+      "call": "mapnav_agent.map_parsing",
+      "backend": "claude",
+      "client_version": "2.1.312",
+      "delivery": "one user message to a fresh session: the rendered P-parse text, then the map image as an inline base64 image block; the backend's CLI with no tools, settings or MCP servers (mapnav_agent.gateways)",
+      "records": "L1",
+      "parse_record_sha256": "2b46f15121845dc07191f54fa518089cbe296fc7be58ed4c1862aaba28d8206e",
+      "reread": {
+        "what": "the reply re-read from the call's stored stream by the gateway's reader after its fix 9cdd409c (every text block of the final assistant turn); no model call",
+        "gateway_fix": "9cdd409c",
+        "stream": "calls/0001/stdout.txt",
+        "stream_sha256": "d4839729d548e1389ae1741abd1cb0c557cf75f917867b411906ad44645728dd",
+        "reader": "mapnav_agent.gateways.claude_cli.parse_stream_json",
+        "reply_chars": 40678,
+        "parse_record_outcome": {
+          "ok": false,
+          "errors": [
+            "no JSON object in the reply is a parse (102 found; the last one's problems follow); (top): 'schema_version' is a required property; (top): 'map_notes' is a required property; (top): 'edges' is a required property; (top): 'places' is a required property; nodes/0: 'sw_x_s' is not of type 'object'"
+          ]
+        },
+        "reread_utc": "2026-10-28T09:15:38.897285+00:00",
+        "model_calls": 0
+      }
+    }
+  }
+}

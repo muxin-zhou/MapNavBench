@@ -1,0 +1,8 @@
+{
+  "schema": "mapnav.body/1",
+  "body": "isolation_point",
+  "summary": "the isolation point robot: the point carrier's parameters and cameras with its swept move taken out (no obstacles; its height held where the ground ray finds nothing), so it executes any route the method chooses; it tests the global planning on its own and is not a robot result",
+  "kind": "same_as",
+  "same_as": "point",
+  "why": "the method is told it is the point carrier (the same capsule and cameras): the walk's depth stop and the blocked check stay as they are, only the executor's failures are removed"
+}

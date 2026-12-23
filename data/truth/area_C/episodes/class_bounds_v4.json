@@ -1,0 +1,135 @@
+{
+ "schema_version": "wg-class-bounds-3",
+ "version": 4,
+ "status": "PINNED",
+ "area": "area_C",
+ "basis": "reference route length (m): shortest legal path from the start to the success region (legal ground within the success radius) of the goal member nearest along the legal path; success radius 3.0 m; on the reference raster below (frame + 20 m band); rule #3: no route leaves the frame",
+ "reference_raster": {
+  "extent": "frame + 20 m band",
+  "file": "truth/area_C/gt_graph/band_20m/walkable_classes_band20.png",
+  "sha256": "b1a0edc6dae41f65b9ce84716ee3bccc41839d8d8a9f4c8e152a5a28744e2685",
+  "grid": "truth/area_C/gt_graph/band_20m/band_20m_classes.json",
+  "grid_sha256": "ac23753e0c0022a312379f5845287f92bd0e6a154cfd0c7cf3ee93e8b4e32ff9",
+  "frame_offset_px": [
+   256,
+   256
+  ],
+  "legal_classes": [
+   1,
+   2,
+   3
+  ]
+ },
+ "design": {
+  "goals": [
+   "LM1",
+   "LM2",
+   "LM3",
+   "LM6",
+   "LM7"
+  ],
+  "goal_mode": "balanced",
+  "min_ref_m": 20.0,
+  "starts": "uniform over the legal walkable area (classes 1-3, main component)",
+  "sampler": "eval/episodes.py draw_design (the episode generator's own design)",
+  "leaves_frame_rule": {
+   "rule": "rule #3 (user, 2026-10-14: 'Drop all, as decided'; PREREG v0.35): a draw whose shortest legal walk (frame + band: reference_route.leaves_frame) leaves the frame AT ALL (tolerance 0 m) is re-drawn from its own seed stream, like the min_ref_m rule; for every area, the test areas too",
+   "tolerance_m": 0.0
+  },
+  "draws": "draw_design under rule #3 (the same seed and procedure as v2 and v3)"
+ },
+ "n_sample": 2000,
+ "seed": 900000001,
+ "seed_rule": "episode seeds (dev 20261013; test seeds fixed in PREREG) are 8-digit dates YYYYMMDD; class-bound sample seeds are 9-digit numbers >= 900000000, so the two namespaces never meet; the bound sample also uses its own SeedSequence entropy ([seed, 1] goals, [seed, 2, i] draws) under that disjoint seed",
+ "bounds_m": [
+  128.7,
+  226.4
+ ],
+ "classes": [
+  "short",
+  "medium",
+  "long"
+ ],
+ "rule": "short: L < b1; medium: b1 <= L < b2; long: L >= b2 (b1, b2 = tertiles of the sample)",
+ "sample_columns": [
+  "goal",
+  "reference_m",
+  "x",
+  "y",
+  "start_draws",
+  "rule3_redraws"
+ ],
+ "sample_sha256": "c35c44db7c6bf8d300f51c5b518e90d67295f6e7eb1f79aff94f010f86ad91bc",
+ "sample_file": "class_bounds_v4_sample.json",
+ "sample_distribution_m": {
+  "min": 20.1,
+  "p10": 42.3,
+  "p25": 100.5,
+  "median": 184.8,
+  "p75": 242.6,
+  "p90": 276.0,
+  "max": 349.5
+ },
+ "rule3": {
+  "excluded_draws_by_goal": {
+   "LM1": [
+    31,
+    400,
+    7.8
+   ],
+   "LM2": [
+    71,
+    400,
+    17.8
+   ],
+   "LM3": [
+    76,
+    400,
+    19.0
+   ],
+   "LM6": [
+    113,
+    400,
+    28.2
+   ],
+   "LM7": [
+    55,
+    400,
+    13.8
+   ]
+  },
+  "excluded_draws": 346,
+  "excluded_share_pct": 17.3,
+  "rejected_candidate_starts": 417,
+  "note": "excluded = design draws whose start under v3 left the frame; each was re-drawn from its own stream; rejected candidates count every leaving start skipped on the way"
+ },
+ "vs_v3": {
+  "design_file": "class_bounds_v3.json",
+  "v3_content_sha256": "adec0c6dd22e03415d2598ed0aedf19c4b11a7466f201efe4d396203968b5c29",
+  "v3_sample_sha256": "d5e148cef99fa79f1802fbe48fea9654b4202fcec2d29b89fad1c485dd3b767e",
+  "same_start_and_reference": 1654,
+  "redrawn": 346
+ },
+ "generator": {
+  "file": "eval/episodes.py",
+  "sha256": "e752d16ef8b831c7671836c2b301de1beffd24a2cb6d6edd49435293fedf9406",
+  "commit": "8a087406f62c043d221bc790eb2b596c64d9012a",
+  "eval_episodes_py_modified_since_commit": true
+ },
+ "landmarks": {
+  "path": "truth/area_C/landmarks_proposal.json",
+  "sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45"
+ },
+ "requests": {
+  "path": "truth/area_C/requests/requests_v3.json",
+  "content_sha256": "39279341223a23a83366c3373ac4dda83fabfc84d4d4612aed9016e1e0fb7b9d"
+ },
+ "inputs": {
+  "gt_graph.json": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2",
+  "walkable_classes.png": "2d9b44f64153f8f3eac09b7324c0c5964806c4574b116f7e4b272dade0825ef7",
+  "walkable_classes_band20.png": "b1a0edc6dae41f65b9ce84716ee3bccc41839d8d8a9f4c8e152a5a28744e2685"
+ },
+ "supersedes": "class_bounds_v3.json (v3, 122.0 / 217.3 m: routes leaving the frame were kept)",
+ "sha256": "75d5597b704f1ebacacebc6634de0e9386ee406e300b57a8406c623a15cab388",
+ "created": "2026-10-14T14:22:20+04:00"
+}

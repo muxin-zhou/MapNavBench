@@ -1,0 +1,1817 @@
+{
+ "schema_version": "wg-parse-score-1",
+ "scored_graph": "G*",
+ "counts": {
+  "gt_nodes_matchable": 34,
+  "gt_nodes_total": 38,
+  "gt_edges": 37,
+  "parse_nodes": 58,
+  "parse_edges": 59,
+  "parse_edges_invalid": 0,
+  "parse_edges_metric_length": 0
+ },
+ "gstar": {
+  "rule": "G* is the connected component of the world's pedestrian graph that contains every landmark and every exit. Fragments outside it are not part of G*; a level may draw them as context, but they are never part of H, never routed on, and never scored. (PREREG v0.18)",
+  "landmark_set": {
+   "version": 3,
+   "status": "APPROVED v3",
+   "n_landmarks": 6
+  },
+  "anchors": {
+   "exits": [
+    "B00",
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07"
+   ],
+   "landmarks": {
+    "LM1": [
+     "P01"
+    ],
+    "LM2": [
+     "P00"
+    ],
+    "LM3": [
+     "P04"
+    ],
+    "LM5": [
+     "P05"
+    ],
+    "LM6": [
+     "P09"
+    ],
+    "LM7": [
+     "P07",
+     "P08",
+     "P11",
+     "P12"
+    ]
+   }
+  },
+  "n_nodes": 38,
+  "n_edges": 37,
+  "length_m": 943.94
+ },
+ "context_outside_gstar": {
+  "note": "fragments outside G*: reported here, never in a metric",
+  "n_components": 1,
+  "n_nodes": 2,
+  "n_edges": 1,
+  "length_m": 18.8,
+  "nodes": [
+   {
+    "id": "E00",
+    "kind": "dead_end",
+    "x": 334.32,
+    "y": -395.82
+   },
+   {
+    "id": "E01",
+    "kind": "dead_end",
+    "x": 326.352,
+    "y": -412.305
+   }
+  ],
+  "edges": [
+   {
+    "id": "e008",
+    "u": "E00",
+    "v": "E01",
+    "kind": "walkway",
+    "length_m": 18.795
+   }
+  ],
+  "destinations": [],
+  "parse_set_aside": {
+   "rule": "a parse node that matches no G* node at radius r and lies within r of the context (the GT fragments outside G*), nearer to it than to G*, is set aside: neither a hit nor a false positive; its edges are dropped from the parse graph",
+   "by_radius": {
+    "2.5": {
+     "nodes": [],
+     "edges_dropped": 0
+    },
+    "5.0": {
+     "nodes": [],
+     "edges_dropped": 0
+    },
+    "10.0": {
+     "nodes": [],
+     "edges_dropped": 0
+    },
+    "15.0": {
+     "nodes": [
+      "exit_n_carpark_nw",
+      "exit_w_carpark_n"
+     ],
+     "edges_dropped": 2
+    },
+    "20.0": {
+     "nodes": [
+      "exit_n_carpark_nw",
+      "exit_w_carpark_n"
+     ],
+     "edges_dropped": 2
+    }
+   },
+   "topology": {
+    "radius_m": 10.0,
+    "nodes": [],
+    "places": []
+   }
+  }
+ },
+ "gt_kinds": {
+  "boundary_exit": 8,
+  "junction": 11,
+  "place_front": 15
+ },
+ "parse_kinds": {
+  "boundary_exit": 10,
+  "junction": 14,
+  "place": 8,
+  "waypoint": 26
+ },
+ "radii": {
+  "2.5": {
+   "nodes": {
+    "precision": 0.43103448275862066,
+    "recall": 0.7352941176470589,
+    "f1": 0.5434782608695653,
+    "tp": 25,
+    "n_pred": 58,
+    "n_true": 34,
+    "position_error_m": {
+     "n": 25,
+     "mean": 0.7597974075772973,
+     "median": 0.4999499905233061,
+     "p90": 2.010720698409153,
+     "max": 2.2907003260106937
+    },
+    "recall_by_gt_kind": {
+     "boundary_exit": {
+      "n": 8,
+      "matched": 5,
+      "recall": 0.625
+     },
+     "junction": {
+      "n": 11,
+      "matched": 8,
+      "recall": 0.7272727272727273
+     },
+     "place_front": {
+      "n": 15,
+      "matched": 12,
+      "recall": 0.8
+     }
+    }
+   },
+   "adjacency_direct": {
+    "precision": 0.5555555555555556,
+    "recall": 0.29411764705882354,
+    "f1": 0.3846153846153846,
+    "tp": 5,
+    "n_pred": 9,
+    "n_true": 17
+   },
+   "adjacency_minor": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "f1": 0.8421052631578948,
+    "tp": 24,
+    "n_pred": 27,
+    "n_true": 30
+   },
+   "apls": {
+    "apls": 0.2486159094204692,
+    "gt_to_parse": 0.4994012989987102,
+    "parse_to_gt": 0.16550428047696852,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653
+   },
+   "apls_stated": {
+    "apls": 0.2486159094204692,
+    "gt_to_parse": 0.4994012989987102,
+    "parse_to_gt": 0.16550428047696852,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653,
+    "fraction_edges_metric": 0.0
+   },
+   "lengths": {
+    "n_comparable_edges": 9,
+    "chord_rel_error": {
+     "n": 9,
+     "mean": 0.06360787234408306,
+     "median": 0.043778123683334766,
+     "p90": 0.1482810946765381,
+     "max": 0.151759298390725
+    },
+    "metric": {
+     "abs_rel_error": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p90": null,
+      "max": null
+     },
+     "signed_rel_error_mean": null,
+     "by_source": {}
+    },
+    "relative": {
+     "n": 9,
+     "via_scale_bar": null,
+     "fitted_scale": {
+      "k_m_per_unit": 317.28125000000006,
+      "note": "k = exp(median(log(L_gt / L_rel))), fitted on the same edges (optimistic)",
+      "abs_rel_error": {
+       "n": 9,
+       "mean": 0.25385873383561247,
+       "median": 0.1663133756415593,
+       "p90": 0.4731329175089928,
+       "max": 1.0151238488409022
+      }
+     }
+    }
+   },
+   "matches": [
+    {
+     "gt": "B01",
+     "parse": "exit_e_road_n",
+     "d_m": 1.892
+    },
+    {
+     "gt": "B03",
+     "parse": "d_start",
+     "d_m": 0.589
+    },
+    {
+     "gt": "B04",
+     "parse": "exit_sw",
+     "d_m": 2.09
+    },
+    {
+     "gt": "B05",
+     "parse": "exit_s_west",
+     "d_m": 1.19
+    },
+    {
+     "gt": "B06",
+     "parse": "exit_s_mid",
+     "d_m": 1.157
+    },
+    {
+     "gt": "J00",
+     "parse": "b_xw_n",
+     "d_m": 2.142
+    },
+    {
+     "gt": "J01",
+     "parse": "c_red_jn",
+     "d_m": 0.465
+    },
+    {
+     "gt": "J02",
+     "parse": "b_yard_jn",
+     "d_m": 0.791
+    },
+    {
+     "gt": "J03",
+     "parse": "rb_nw_jn",
+     "d_m": 0.5
+    },
+    {
+     "gt": "J04",
+     "parse": "rb_ne_jn",
+     "d_m": 0.615
+    },
+    {
+     "gt": "J05",
+     "parse": "rb_w_jn",
+     "d_m": 0.771
+    },
+    {
+     "gt": "J09",
+     "parse": "rb_sw_jn",
+     "d_m": 0.985
+    },
+    {
+     "gt": "J10",
+     "parse": "island_jn",
+     "d_m": 0.248
+    },
+    {
+     "gt": "P00",
+     "parse": "carpark",
+     "d_m": 0.151
+    },
+    {
+     "gt": "P01",
+     "parse": "bldg1",
+     "d_m": 0.166
+    },
+    {
+     "gt": "P03",
+     "parse": "red_roofed",
+     "d_m": 0.131
+    },
+    {
+     "gt": "P04",
+     "parse": "bus_stop",
+     "d_m": 0.086
+    },
+    {
+     "gt": "P05",
+     "parse": "walled_yard",
+     "d_m": 0.022
+    },
+    {
+     "gt": "P07",
+     "parse": "sc_bend",
+     "d_m": 0.469
+    },
+    {
+     "gt": "P08",
+     "parse": "sc_east_end",
+     "d_m": 0.835
+    },
+    {
+     "gt": "P09",
+     "parse": "rb_e_jn",
+     "d_m": 0.48
+    },
+    {
+     "gt": "P10",
+     "parse": "lawn",
+     "d_m": 0.168
+    },
+    {
+     "gt": "P11",
+     "parse": "sculptures",
+     "d_m": 0.289
+    },
+    {
+     "gt": "P12",
+     "parse": "sc_south_end",
+     "d_m": 0.472
+    },
+    {
+     "gt": "P13",
+     "parse": "f_3",
+     "d_m": 2.291
+    }
+   ]
+  },
+  "5.0": {
+   "nodes": {
+    "precision": 0.4827586206896552,
+    "recall": 0.8235294117647058,
+    "f1": 0.608695652173913,
+    "tp": 28,
+    "n_pred": 58,
+    "n_true": 34,
+    "position_error_m": {
+     "n": 28,
+     "mean": 1.0922883731377235,
+     "median": 0.6019359314389766,
+     "p90": 2.5584543146547643,
+     "max": 4.744046261652232
+    },
+    "recall_by_gt_kind": {
+     "boundary_exit": {
+      "n": 8,
+      "matched": 8,
+      "recall": 1.0
+     },
+     "junction": {
+      "n": 11,
+      "matched": 8,
+      "recall": 0.7272727272727273
+     },
+     "place_front": {
+      "n": 15,
+      "matched": 12,
+      "recall": 0.8
+     }
+    }
+   },
+   "adjacency_direct": {
+    "precision": 0.5833333333333334,
+    "recall": 0.35,
+    "f1": 0.4375,
+    "tp": 7,
+    "n_pred": 12,
+    "n_true": 20
+   },
+   "adjacency_minor": {
+    "precision": 0.9,
+    "recall": 0.8181818181818182,
+    "f1": 0.8571428571428572,
+    "tp": 27,
+    "n_pred": 30,
+    "n_true": 33
+   },
+   "apls": {
+    "apls": 0.3067334211089625,
+    "gt_to_parse": 0.6185641210278745,
+    "parse_to_gt": 0.20392878888240293,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653
+   },
+   "apls_stated": {
+    "apls": 0.3067334211089625,
+    "gt_to_parse": 0.6185641210278745,
+    "parse_to_gt": 0.20392878888240293,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653,
+    "fraction_edges_metric": 0.0
+   },
+   "lengths": {
+    "n_comparable_edges": 11,
+    "chord_rel_error": {
+     "n": 11,
+     "mean": 0.07545349784830914,
+     "median": 0.06000063657858274,
+     "p90": 0.1474115437479914,
+     "max": 0.151759298390725
+    },
+    "metric": {
+     "abs_rel_error": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p90": null,
+      "max": null
+     },
+     "signed_rel_error_mean": null,
+     "by_source": {}
+    },
+    "relative": {
+     "n": 11,
+     "via_scale_bar": null,
+     "fitted_scale": {
+      "k_m_per_unit": 317.28125000000006,
+      "note": "k = exp(median(log(L_gt / L_rel))), fitted on the same edges (optimistic)",
+      "abs_rel_error": {
+       "n": 11,
+       "mean": 0.22814001836237655,
+       "median": 0.1663133756415593,
+       "p90": 0.3376351846760153,
+       "max": 1.0151238488409022
+      }
+     }
+    }
+   },
+   "matches": [
+    {
+     "gt": "B00",
+     "parse": "exit_n_carpark_walk",
+     "d_m": 4.744
+    },
+    {
+     "gt": "B01",
+     "parse": "exit_e_road_n",
+     "d_m": 1.892
+    },
+    {
+     "gt": "B02",
+     "parse": "xw_s",
+     "d_m": 3.662
+    },
+    {
+     "gt": "B03",
+     "parse": "d_start",
+     "d_m": 0.589
+    },
+    {
+     "gt": "B04",
+     "parse": "exit_sw",
+     "d_m": 2.09
+    },
+    {
+     "gt": "B05",
+     "parse": "exit_s_west",
+     "d_m": 1.19
+    },
+    {
+     "gt": "B06",
+     "parse": "exit_s_mid",
+     "d_m": 1.157
+    },
+    {
+     "gt": "B07",
+     "parse": "f_xs_e",
+     "d_m": 3.183
+    },
+    {
+     "gt": "J00",
+     "parse": "b_xw_n",
+     "d_m": 2.142
+    },
+    {
+     "gt": "J01",
+     "parse": "c_red_jn",
+     "d_m": 0.465
+    },
+    {
+     "gt": "J02",
+     "parse": "b_yard_jn",
+     "d_m": 0.791
+    },
+    {
+     "gt": "J03",
+     "parse": "rb_nw_jn",
+     "d_m": 0.5
+    },
+    {
+     "gt": "J04",
+     "parse": "rb_ne_jn",
+     "d_m": 0.615
+    },
+    {
+     "gt": "J05",
+     "parse": "rb_w_jn",
+     "d_m": 0.771
+    },
+    {
+     "gt": "J09",
+     "parse": "rb_sw_jn",
+     "d_m": 0.985
+    },
+    {
+     "gt": "J10",
+     "parse": "island_jn",
+     "d_m": 0.248
+    },
+    {
+     "gt": "P00",
+     "parse": "carpark",
+     "d_m": 0.151
+    },
+    {
+     "gt": "P01",
+     "parse": "bldg1",
+     "d_m": 0.166
+    },
+    {
+     "gt": "P03",
+     "parse": "red_roofed",
+     "d_m": 0.131
+    },
+    {
+     "gt": "P04",
+     "parse": "bus_stop",
+     "d_m": 0.086
+    },
+    {
+     "gt": "P05",
+     "parse": "walled_yard",
+     "d_m": 0.022
+    },
+    {
+     "gt": "P07",
+     "parse": "sc_bend",
+     "d_m": 0.469
+    },
+    {
+     "gt": "P08",
+     "parse": "sc_east_end",
+     "d_m": 0.835
+    },
+    {
+     "gt": "P09",
+     "parse": "rb_e_jn",
+     "d_m": 0.48
+    },
+    {
+     "gt": "P10",
+     "parse": "lawn",
+     "d_m": 0.168
+    },
+    {
+     "gt": "P11",
+     "parse": "sculptures",
+     "d_m": 0.289
+    },
+    {
+     "gt": "P12",
+     "parse": "sc_south_end",
+     "d_m": 0.472
+    },
+    {
+     "gt": "P13",
+     "parse": "f_3",
+     "d_m": 2.291
+    }
+   ]
+  },
+  "10.0": {
+   "nodes": {
+    "precision": 0.4827586206896552,
+    "recall": 0.8235294117647058,
+    "f1": 0.608695652173913,
+    "tp": 28,
+    "n_pred": 58,
+    "n_true": 34,
+    "position_error_m": {
+     "n": 28,
+     "mean": 1.0922883731377235,
+     "median": 0.6019359314389766,
+     "p90": 2.5584543146547643,
+     "max": 4.744046261652232
+    },
+    "recall_by_gt_kind": {
+     "boundary_exit": {
+      "n": 8,
+      "matched": 8,
+      "recall": 1.0
+     },
+     "junction": {
+      "n": 11,
+      "matched": 8,
+      "recall": 0.7272727272727273
+     },
+     "place_front": {
+      "n": 15,
+      "matched": 12,
+      "recall": 0.8
+     }
+    }
+   },
+   "adjacency_direct": {
+    "precision": 0.5833333333333334,
+    "recall": 0.35,
+    "f1": 0.4375,
+    "tp": 7,
+    "n_pred": 12,
+    "n_true": 20
+   },
+   "adjacency_minor": {
+    "precision": 0.9,
+    "recall": 0.8181818181818182,
+    "f1": 0.8571428571428572,
+    "tp": 27,
+    "n_pred": 30,
+    "n_true": 33
+   },
+   "apls": {
+    "apls": 0.3067334211089625,
+    "gt_to_parse": 0.6185641210278745,
+    "parse_to_gt": 0.20392878888240293,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653
+   },
+   "apls_stated": {
+    "apls": 0.3067334211089625,
+    "gt_to_parse": 0.6185641210278745,
+    "parse_to_gt": 0.20392878888240293,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1653,
+    "fraction_edges_metric": 0.0
+   },
+   "lengths": {
+    "n_comparable_edges": 11,
+    "chord_rel_error": {
+     "n": 11,
+     "mean": 0.07545349784830914,
+     "median": 0.06000063657858274,
+     "p90": 0.1474115437479914,
+     "max": 0.151759298390725
+    },
+    "metric": {
+     "abs_rel_error": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p90": null,
+      "max": null
+     },
+     "signed_rel_error_mean": null,
+     "by_source": {}
+    },
+    "relative": {
+     "n": 11,
+     "via_scale_bar": null,
+     "fitted_scale": {
+      "k_m_per_unit": 317.28125000000006,
+      "note": "k = exp(median(log(L_gt / L_rel))), fitted on the same edges (optimistic)",
+      "abs_rel_error": {
+       "n": 11,
+       "mean": 0.22814001836237655,
+       "median": 0.1663133756415593,
+       "p90": 0.3376351846760153,
+       "max": 1.0151238488409022
+      }
+     }
+    }
+   },
+   "matches": [
+    {
+     "gt": "B00",
+     "parse": "exit_n_carpark_walk",
+     "d_m": 4.744
+    },
+    {
+     "gt": "B01",
+     "parse": "exit_e_road_n",
+     "d_m": 1.892
+    },
+    {
+     "gt": "B02",
+     "parse": "xw_s",
+     "d_m": 3.662
+    },
+    {
+     "gt": "B03",
+     "parse": "d_start",
+     "d_m": 0.589
+    },
+    {
+     "gt": "B04",
+     "parse": "exit_sw",
+     "d_m": 2.09
+    },
+    {
+     "gt": "B05",
+     "parse": "exit_s_west",
+     "d_m": 1.19
+    },
+    {
+     "gt": "B06",
+     "parse": "exit_s_mid",
+     "d_m": 1.157
+    },
+    {
+     "gt": "B07",
+     "parse": "f_xs_e",
+     "d_m": 3.183
+    },
+    {
+     "gt": "J00",
+     "parse": "b_xw_n",
+     "d_m": 2.142
+    },
+    {
+     "gt": "J01",
+     "parse": "c_red_jn",
+     "d_m": 0.465
+    },
+    {
+     "gt": "J02",
+     "parse": "b_yard_jn",
+     "d_m": 0.791
+    },
+    {
+     "gt": "J03",
+     "parse": "rb_nw_jn",
+     "d_m": 0.5
+    },
+    {
+     "gt": "J04",
+     "parse": "rb_ne_jn",
+     "d_m": 0.615
+    },
+    {
+     "gt": "J05",
+     "parse": "rb_w_jn",
+     "d_m": 0.771
+    },
+    {
+     "gt": "J09",
+     "parse": "rb_sw_jn",
+     "d_m": 0.985
+    },
+    {
+     "gt": "J10",
+     "parse": "island_jn",
+     "d_m": 0.248
+    },
+    {
+     "gt": "P00",
+     "parse": "carpark",
+     "d_m": 0.151
+    },
+    {
+     "gt": "P01",
+     "parse": "bldg1",
+     "d_m": 0.166
+    },
+    {
+     "gt": "P03",
+     "parse": "red_roofed",
+     "d_m": 0.131
+    },
+    {
+     "gt": "P04",
+     "parse": "bus_stop",
+     "d_m": 0.086
+    },
+    {
+     "gt": "P05",
+     "parse": "walled_yard",
+     "d_m": 0.022
+    },
+    {
+     "gt": "P07",
+     "parse": "sc_bend",
+     "d_m": 0.469
+    },
+    {
+     "gt": "P08",
+     "parse": "sc_east_end",
+     "d_m": 0.835
+    },
+    {
+     "gt": "P09",
+     "parse": "rb_e_jn",
+     "d_m": 0.48
+    },
+    {
+     "gt": "P10",
+     "parse": "lawn",
+     "d_m": 0.168
+    },
+    {
+     "gt": "P11",
+     "parse": "sculptures",
+     "d_m": 0.289
+    },
+    {
+     "gt": "P12",
+     "parse": "sc_south_end",
+     "d_m": 0.472
+    },
+    {
+     "gt": "P13",
+     "parse": "f_3",
+     "d_m": 2.291
+    }
+   ]
+  },
+  "15.0": {
+   "nodes": {
+    "precision": 0.5357142857142857,
+    "recall": 0.8823529411764706,
+    "f1": 0.6666666666666667,
+    "tp": 30,
+    "n_pred": 56,
+    "n_true": 34,
+    "position_error_m": {
+     "n": 30,
+     "mean": 1.891337541716673,
+     "median": 0.6929377305599658,
+     "p90": 3.7700960639178254,
+     "max": 13.724229040498425
+    },
+    "recall_by_gt_kind": {
+     "boundary_exit": {
+      "n": 8,
+      "matched": 8,
+      "recall": 1.0
+     },
+     "junction": {
+      "n": 11,
+      "matched": 8,
+      "recall": 0.7272727272727273
+     },
+     "place_front": {
+      "n": 15,
+      "matched": 14,
+      "recall": 0.9333333333333333
+     }
+    }
+   },
+   "adjacency_direct": {
+    "precision": 0.6875,
+    "recall": 0.4583333333333333,
+    "f1": 0.5499999999999999,
+    "tp": 11,
+    "n_pred": 16,
+    "n_true": 24
+   },
+   "adjacency_minor": {
+    "precision": 0.90625,
+    "recall": 0.8285714285714286,
+    "f1": 0.8656716417910447,
+    "tp": 29,
+    "n_pred": 32,
+    "n_true": 35
+   },
+   "apls": {
+    "apls": 0.3662494404653885,
+    "gt_to_parse": 0.7017957090594584,
+    "parse_to_gt": 0.24777970168087216,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1540
+   },
+   "apls_stated": {
+    "apls": 0.3662494404653885,
+    "gt_to_parse": 0.7017957090594584,
+    "parse_to_gt": 0.24777970168087216,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1540,
+    "fraction_edges_metric": 0.0
+   },
+   "lengths": {
+    "n_comparable_edges": 15,
+    "chord_rel_error": {
+     "n": 15,
+     "mean": 0.4529325876363603,
+     "median": 0.12267635989264979,
+     "p90": 0.6964102732029326,
+     "max": 4.195738832036748
+    },
+    "metric": {
+     "abs_rel_error": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p90": null,
+      "max": null
+     },
+     "signed_rel_error_mean": null,
+     "by_source": {}
+    },
+    "relative": {
+     "n": 15,
+     "via_scale_bar": null,
+     "fitted_scale": {
+      "k_m_per_unit": 317.28125000000006,
+      "note": "k = exp(median(log(L_gt / L_rel))), fitted on the same edges (optimistic)",
+      "abs_rel_error": {
+       "n": 15,
+       "mean": 0.5778946757892355,
+       "median": 0.1986329481593735,
+       "p90": 0.9035073187650373,
+       "max": 4.900795779685265
+      }
+     }
+    }
+   },
+   "matches": [
+    {
+     "gt": "B00",
+     "parse": "exit_n_carpark_walk",
+     "d_m": 4.744
+    },
+    {
+     "gt": "B01",
+     "parse": "exit_e_road_n",
+     "d_m": 1.892
+    },
+    {
+     "gt": "B02",
+     "parse": "xw_s",
+     "d_m": 3.662
+    },
+    {
+     "gt": "B03",
+     "parse": "d_start",
+     "d_m": 0.589
+    },
+    {
+     "gt": "B04",
+     "parse": "exit_sw",
+     "d_m": 2.09
+    },
+    {
+     "gt": "B05",
+     "parse": "exit_s_west",
+     "d_m": 1.19
+    },
+    {
+     "gt": "B06",
+     "parse": "exit_s_mid",
+     "d_m": 1.157
+    },
+    {
+     "gt": "B07",
+     "parse": "f_xs_e",
+     "d_m": 3.183
+    },
+    {
+     "gt": "J00",
+     "parse": "b_xw_n",
+     "d_m": 2.142
+    },
+    {
+     "gt": "J01",
+     "parse": "c_red_jn",
+     "d_m": 0.465
+    },
+    {
+     "gt": "J02",
+     "parse": "b_yard_jn",
+     "d_m": 0.791
+    },
+    {
+     "gt": "J03",
+     "parse": "rb_nw_jn",
+     "d_m": 0.5
+    },
+    {
+     "gt": "J04",
+     "parse": "rb_ne_jn",
+     "d_m": 0.615
+    },
+    {
+     "gt": "J05",
+     "parse": "rb_w_jn",
+     "d_m": 0.771
+    },
+    {
+     "gt": "J09",
+     "parse": "rb_sw_jn",
+     "d_m": 0.985
+    },
+    {
+     "gt": "J10",
+     "parse": "island_jn",
+     "d_m": 0.248
+    },
+    {
+     "gt": "P00",
+     "parse": "carpark",
+     "d_m": 0.151
+    },
+    {
+     "gt": "P01",
+     "parse": "bldg1",
+     "d_m": 0.166
+    },
+    {
+     "gt": "P02",
+     "parse": "c_jog",
+     "d_m": 12.432
+    },
+    {
+     "gt": "P03",
+     "parse": "red_roofed",
+     "d_m": 0.131
+    },
+    {
+     "gt": "P04",
+     "parse": "bus_stop",
+     "d_m": 0.086
+    },
+    {
+     "gt": "P05",
+     "parse": "walled_yard",
+     "d_m": 0.022
+    },
+    {
+     "gt": "P07",
+     "parse": "sc_bend",
+     "d_m": 0.469
+    },
+    {
+     "gt": "P08",
+     "parse": "sc_east_end",
+     "d_m": 0.835
+    },
+    {
+     "gt": "P09",
+     "parse": "rb_e_jn",
+     "d_m": 0.48
+    },
+    {
+     "gt": "P10",
+     "parse": "lawn",
+     "d_m": 0.168
+    },
+    {
+     "gt": "P11",
+     "parse": "sculptures",
+     "d_m": 0.289
+    },
+    {
+     "gt": "P12",
+     "parse": "sc_south_end",
+     "d_m": 0.472
+    },
+    {
+     "gt": "P13",
+     "parse": "f_3",
+     "d_m": 2.291
+    },
+    {
+     "gt": "P14",
+     "parse": "e_corner",
+     "d_m": 13.724
+    }
+   ]
+  },
+  "20.0": {
+   "nodes": {
+    "precision": 0.5357142857142857,
+    "recall": 0.8823529411764706,
+    "f1": 0.6666666666666667,
+    "tp": 30,
+    "n_pred": 56,
+    "n_true": 34,
+    "position_error_m": {
+     "n": 30,
+     "mean": 1.891337541716673,
+     "median": 0.6929377305599658,
+     "p90": 3.7700960639178254,
+     "max": 13.724229040498425
+    },
+    "recall_by_gt_kind": {
+     "boundary_exit": {
+      "n": 8,
+      "matched": 8,
+      "recall": 1.0
+     },
+     "junction": {
+      "n": 11,
+      "matched": 8,
+      "recall": 0.7272727272727273
+     },
+     "place_front": {
+      "n": 15,
+      "matched": 14,
+      "recall": 0.9333333333333333
+     }
+    }
+   },
+   "adjacency_direct": {
+    "precision": 0.6875,
+    "recall": 0.4583333333333333,
+    "f1": 0.5499999999999999,
+    "tp": 11,
+    "n_pred": 16,
+    "n_true": 24
+   },
+   "adjacency_minor": {
+    "precision": 0.90625,
+    "recall": 0.8285714285714286,
+    "f1": 0.8656716417910447,
+    "tp": 29,
+    "n_pred": 32,
+    "n_true": 35
+   },
+   "apls": {
+    "apls": 0.3662494404653885,
+    "gt_to_parse": 0.7017957090594584,
+    "parse_to_gt": 0.24777970168087216,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1540
+   },
+   "apls_stated": {
+    "apls": 0.3662494404653885,
+    "gt_to_parse": 0.7017957090594584,
+    "parse_to_gt": 0.24777970168087216,
+    "n_gt_pairs": 561,
+    "n_parse_pairs": 1540,
+    "fraction_edges_metric": 0.0
+   },
+   "lengths": {
+    "n_comparable_edges": 15,
+    "chord_rel_error": {
+     "n": 15,
+     "mean": 0.4529325876363603,
+     "median": 0.12267635989264979,
+     "p90": 0.6964102732029326,
+     "max": 4.195738832036748
+    },
+    "metric": {
+     "abs_rel_error": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p90": null,
+      "max": null
+     },
+     "signed_rel_error_mean": null,
+     "by_source": {}
+    },
+    "relative": {
+     "n": 15,
+     "via_scale_bar": null,
+     "fitted_scale": {
+      "k_m_per_unit": 317.28125000000006,
+      "note": "k = exp(median(log(L_gt / L_rel))), fitted on the same edges (optimistic)",
+      "abs_rel_error": {
+       "n": 15,
+       "mean": 0.5778946757892355,
+       "median": 0.1986329481593735,
+       "p90": 0.9035073187650373,
+       "max": 4.900795779685265
+      }
+     }
+    }
+   },
+   "matches": [
+    {
+     "gt": "B00",
+     "parse": "exit_n_carpark_walk",
+     "d_m": 4.744
+    },
+    {
+     "gt": "B01",
+     "parse": "exit_e_road_n",
+     "d_m": 1.892
+    },
+    {
+     "gt": "B02",
+     "parse": "xw_s",
+     "d_m": 3.662
+    },
+    {
+     "gt": "B03",
+     "parse": "d_start",
+     "d_m": 0.589
+    },
+    {
+     "gt": "B04",
+     "parse": "exit_sw",
+     "d_m": 2.09
+    },
+    {
+     "gt": "B05",
+     "parse": "exit_s_west",
+     "d_m": 1.19
+    },
+    {
+     "gt": "B06",
+     "parse": "exit_s_mid",
+     "d_m": 1.157
+    },
+    {
+     "gt": "B07",
+     "parse": "f_xs_e",
+     "d_m": 3.183
+    },
+    {
+     "gt": "J00",
+     "parse": "b_xw_n",
+     "d_m": 2.142
+    },
+    {
+     "gt": "J01",
+     "parse": "c_red_jn",
+     "d_m": 0.465
+    },
+    {
+     "gt": "J02",
+     "parse": "b_yard_jn",
+     "d_m": 0.791
+    },
+    {
+     "gt": "J03",
+     "parse": "rb_nw_jn",
+     "d_m": 0.5
+    },
+    {
+     "gt": "J04",
+     "parse": "rb_ne_jn",
+     "d_m": 0.615
+    },
+    {
+     "gt": "J05",
+     "parse": "rb_w_jn",
+     "d_m": 0.771
+    },
+    {
+     "gt": "J09",
+     "parse": "rb_sw_jn",
+     "d_m": 0.985
+    },
+    {
+     "gt": "J10",
+     "parse": "island_jn",
+     "d_m": 0.248
+    },
+    {
+     "gt": "P00",
+     "parse": "carpark",
+     "d_m": 0.151
+    },
+    {
+     "gt": "P01",
+     "parse": "bldg1",
+     "d_m": 0.166
+    },
+    {
+     "gt": "P02",
+     "parse": "c_jog",
+     "d_m": 12.432
+    },
+    {
+     "gt": "P03",
+     "parse": "red_roofed",
+     "d_m": 0.131
+    },
+    {
+     "gt": "P04",
+     "parse": "bus_stop",
+     "d_m": 0.086
+    },
+    {
+     "gt": "P05",
+     "parse": "walled_yard",
+     "d_m": 0.022
+    },
+    {
+     "gt": "P07",
+     "parse": "sc_bend",
+     "d_m": 0.469
+    },
+    {
+     "gt": "P08",
+     "parse": "sc_east_end",
+     "d_m": 0.835
+    },
+    {
+     "gt": "P09",
+     "parse": "rb_e_jn",
+     "d_m": 0.48
+    },
+    {
+     "gt": "P10",
+     "parse": "lawn",
+     "d_m": 0.168
+    },
+    {
+     "gt": "P11",
+     "parse": "sculptures",
+     "d_m": 0.289
+    },
+    {
+     "gt": "P12",
+     "parse": "sc_south_end",
+     "d_m": 0.472
+    },
+    {
+     "gt": "P13",
+     "parse": "f_3",
+     "d_m": 2.291
+    },
+    {
+     "gt": "P14",
+     "parse": "e_corner",
+     "d_m": 13.724
+    }
+   ]
+  }
+ },
+ "destinations": {
+  "n_parse_places": 8,
+  "by_radius": {
+   "5.0": {
+    "n_destinations": 5,
+    "grounded": 5,
+    "grounded_rate": 1.0,
+    "name_only": 0,
+    "position_only": 0,
+    "rows": [
+     {
+      "id": "lab01",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 4.293906318709906,
+      "d_front_m": 0.165731293228166,
+      "parse_place": "Long white-roofed building",
+      "nearest_parse_place_m": 4.293906318709906
+     },
+     {
+      "id": "lab02",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 1.1708591435510651,
+      "d_front_m": 0.15145557546203595,
+      "parse_place": "Large car park",
+      "nearest_parse_place_m": 1.1708591435510651
+     },
+     {
+      "id": "lab03",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 0.0,
+      "d_front_m": 0.085900659729533,
+      "parse_place": "Bus stop shelter",
+      "nearest_parse_place_m": 0.0
+     },
+     {
+      "id": "lab07",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 0.0,
+      "d_front_m": 79.02883715929758,
+      "parse_place": "Large lawn",
+      "nearest_parse_place_m": 0.0
+     },
+     {
+      "id": "lab08",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 1.5624648197754185,
+      "d_front_m": 63.162806192184156,
+      "parse_place": "Tall sculptures",
+      "nearest_parse_place_m": 1.5624648197754185
+     }
+    ]
+   },
+   "10.0": {
+    "n_destinations": 5,
+    "grounded": 5,
+    "grounded_rate": 1.0,
+    "name_only": 0,
+    "position_only": 0,
+    "rows": [
+     {
+      "id": "lab01",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 4.293906318709906,
+      "d_front_m": 0.165731293228166,
+      "parse_place": "Long white-roofed building",
+      "nearest_parse_place_m": 4.293906318709906
+     },
+     {
+      "id": "lab02",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 1.1708591435510651,
+      "d_front_m": 0.15145557546203595,
+      "parse_place": "Large car park",
+      "nearest_parse_place_m": 1.1708591435510651
+     },
+     {
+      "id": "lab03",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 0.0,
+      "d_front_m": 0.085900659729533,
+      "parse_place": "Bus stop shelter",
+      "nearest_parse_place_m": 0.0
+     },
+     {
+      "id": "lab07",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 0.0,
+      "d_front_m": 79.02883715929758,
+      "parse_place": "Large lawn",
+      "nearest_parse_place_m": 0.0
+     },
+     {
+      "id": "lab08",
+      "name": true,
+      "pos": true,
+      "both": true,
+      "d_footprint_m": 1.5624648197754185,
+      "d_front_m": 63.162806192184156,
+      "parse_place": "Tall sculptures",
+      "nearest_parse_place_m": 1.5624648197754185
+     }
+    ]
+   }
+  },
+  "source": "labels.json"
+ },
+ "headline_radius_m": 10.0,
+ "supplement_radii_m": [
+  2.5,
+  5.0,
+  15.0,
+  20.0
+ ],
+ "headline": {
+  "radius_m": 10.0,
+  "node_recall": 0.8235294117647058,
+  "node_precision": 0.4827586206896552,
+  "node_f1": 0.608695652173913,
+  "position_error_median_m": 0.6019359314389766,
+  "adjacency_minor_f1": 0.8571428571428572,
+  "apls": 0.3067334211089625,
+  "metric_length_abs_rel_error_median": null,
+  "destinations_grounded": 5,
+  "destinations_total": 5
+ },
+ "topology": {
+  "reference_places": 5,
+  "reference_source": "labels.json",
+  "parse_places": 8,
+  "places": {
+   "present": 5,
+   "missing": 0,
+   "extra": 3,
+   "grounded": [
+    {
+     "ref_id": "lab01",
+     "name": "Long white-roofed building",
+     "parse_place": "Long white-roofed building",
+     "d_m": 0.17
+    },
+    {
+     "ref_id": "lab02",
+     "name": "Large car park",
+     "parse_place": "Large car park",
+     "d_m": 0.15
+    },
+    {
+     "ref_id": "lab03",
+     "name": "Bus stop shelter",
+     "parse_place": "Bus stop shelter",
+     "d_m": 0.0
+    },
+    {
+     "ref_id": "lab07",
+     "name": "Large lawn",
+     "parse_place": "Large lawn",
+     "d_m": 0.0
+    },
+    {
+     "ref_id": "lab08",
+     "name": "Tall sculptures",
+     "parse_place": "Tall sculptures",
+     "d_m": 0.47
+    }
+   ],
+   "missing_names": [],
+   "extra_names": [
+    "Red-roofed building",
+    "Roundabout",
+    "Walled yard"
+   ]
+  },
+  "params": {
+   "ground_radius_m": 10.0,
+   "junction_radius_m": 25.0,
+   "parse_lengths": {
+    "mode": "stated",
+    "unit": "stated length (relative)",
+    "edges_with_stated_length": 59,
+    "edges": 59
+   },
+   "junctions_matched": 8
+  },
+  "connectivity": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 10,
+   "fp": 0,
+   "fn": 0,
+   "n_pairs": 10
+  },
+  "route_order": {
+   "lcs_ratio_mean": 1.0,
+   "kendall_tau_mean": 1.0,
+   "landmark_jaccard_mean": 0.83125,
+   "n_pairs_with_shared_landmarks": 8,
+   "n_pairs_without_landmarks": 2
+  },
+  "length_ratio": {
+   "scale_k": 0.0026070087197660576,
+   "scale_unit": "stated length (relative) per metre",
+   "median_abs_log_ratio": 0.11735823308427529,
+   "iqr_abs_log_ratio": 0.6415693146569221,
+   "n_pairs": 10
+  },
+  "pairs": [
+   {
+    "a": "Long white-roofed building",
+    "b": "Large car park",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.055,
+    "gt_len_m": 52.32,
+    "landmarks_parse": [],
+    "landmarks_gt": []
+   },
+   {
+    "a": "Long white-roofed building",
+    "b": "Bus stop shelter",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.287,
+    "gt_len_m": 234.86,
+    "landmarks_parse": [
+     "junction:J00"
+    ],
+    "landmarks_gt": [
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J05"
+    ]
+   },
+   {
+    "a": "Long white-roofed building",
+    "b": "Large lawn",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.668,
+    "gt_len_m": 223.01,
+    "landmarks_parse": [
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04"
+    ],
+    "landmarks_gt": [
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04"
+    ]
+   },
+   {
+    "a": "Long white-roofed building",
+    "b": "Tall sculptures",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.821,
+    "gt_len_m": 286.14,
+    "landmarks_parse": [
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ],
+    "landmarks_gt": [
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ]
+   },
+   {
+    "a": "Large car park",
+    "b": "Bus stop shelter",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.342,
+    "gt_len_m": 287.18,
+    "landmarks_parse": [
+     "place:lab01",
+     "junction:J00"
+    ],
+    "landmarks_gt": [
+     "place:lab01",
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J05"
+    ]
+   },
+   {
+    "a": "Large car park",
+    "b": "Large lawn",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.723,
+    "gt_len_m": 275.33,
+    "landmarks_parse": [
+     "place:lab01",
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04"
+    ],
+    "landmarks_gt": [
+     "place:lab01",
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04"
+    ]
+   },
+   {
+    "a": "Large car park",
+    "b": "Tall sculptures",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.876,
+    "gt_len_m": 338.46,
+    "landmarks_parse": [
+     "place:lab01",
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ],
+    "landmarks_gt": [
+     "place:lab01",
+     "junction:J00",
+     "junction:J02",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ]
+   },
+   {
+    "a": "Bus stop shelter",
+    "b": "Large lawn",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.475,
+    "gt_len_m": 171.6,
+    "landmarks_parse": [
+     "junction:J05",
+     "junction:J03",
+     "junction:J04"
+    ],
+    "landmarks_gt": [
+     "junction:J05",
+     "junction:J03",
+     "junction:J04"
+    ]
+   },
+   {
+    "a": "Bus stop shelter",
+    "b": "Tall sculptures",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.628,
+    "gt_len_m": 234.74,
+    "landmarks_parse": [
+     "junction:J05",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ],
+    "landmarks_gt": [
+     "junction:J05",
+     "junction:J03",
+     "junction:J04",
+     "place:lab07"
+    ]
+   },
+   {
+    "a": "Large lawn",
+    "b": "Tall sculptures",
+    "connected_parse": true,
+    "connected_gt": true,
+    "parse_len": 0.107,
+    "gt_len_m": 63.13,
+    "landmarks_parse": [],
+    "landmarks_gt": []
+   }
+  ],
+  "headline": {
+   "basis": "topological",
+   "places_present": 5,
+   "places_missing": 0,
+   "places_extra": 3,
+   "place_recall": 1.0,
+   "connectivity_f1": 1.0,
+   "connectivity_precision": 1.0,
+   "connectivity_recall": 1.0,
+   "route_order_lcs": 1.0,
+   "route_order_kendall_tau": 1.0,
+   "length_median_abs_log_ratio": 0.11735823308427529,
+   "length_iqr_abs_log_ratio": 0.6415693146569221
+  }
+ },
+ "metric_headline": {
+  "radius_m": 10.0,
+  "node_recall": 0.8235294117647058,
+  "node_precision": 0.4827586206896552,
+  "node_f1": 0.608695652173913,
+  "position_error_median_m": 0.6019359314389766,
+  "adjacency_minor_f1": 0.8571428571428572,
+  "apls": 0.3067334211089625,
+  "metric_length_abs_rel_error_median": null,
+  "destinations_grounded": 5,
+  "destinations_total": 5
+ },
+ "headline_basis": "metric",
+ "inputs": {
+  "topology": {
+   "path": "areas/area_C/L2/prior/topology.json",
+   "sha256": "83f47e711dfdee3dab79ec3ffe7ed7ed1a52fd002601fb7d973b11929769e461"
+  },
+  "warp": {
+   "path": "truth/area_C/L2/warp.json",
+   "sha256": "ecff64547a5db636b1c964421c59e03b33a3f2345a839b77e0df1a965127d2f8"
+  },
+  "gt": {
+   "path": "truth/area_C/gt_graph/gt_graph.json",
+   "sha256": "6adfd61debd075ed5a2213006d777e90434a6eb21ddf5240159c6e9496c942d2"
+  },
+  "labels": {
+   "path": "truth/area_C/L2/labels.json",
+   "sha256": "34c5cb33bb73e7d54e65da276583c12322b8119b3078affa1c0de719a4fa684e"
+  },
+  "landmarks": {
+   "path": "truth/area_C/landmarks_proposal.json",
+   "sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45"
+  }
+ }
+}

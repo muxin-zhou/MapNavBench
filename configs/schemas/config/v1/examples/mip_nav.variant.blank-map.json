@@ -1,0 +1,8 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "mip_nav",
+  "variant": "blank-map",
+  "options": {
+    "map_condition": "blank"
+  }
+}

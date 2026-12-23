@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/fallback.schema.json",
+  "title": "mapnav.events/1 fallback",
+  "description": "The harness substituted something for what a model or a component gave (today's fallback rows).",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "fallback"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "what",
+        "reason"
+      ],
+      "properties": {
+        "what": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

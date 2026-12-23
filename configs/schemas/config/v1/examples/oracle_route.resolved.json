@@ -1,0 +1,14 @@
+{
+  "schema": "mapnav.harness_config/1",
+  "harness": "oracle_route",
+  "variant": null,
+  "setting": "oracle-route",
+  "roles": {},
+  "tools": {},
+  "prompts": null,
+  "budgets": {
+    "max_steps": 600,
+    "max_blocked_legs": 3
+  },
+  "options": {}
+}

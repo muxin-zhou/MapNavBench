@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/limit.schema.json",
+  "title": "mapnav.events/1 limit",
+  "description": "A budget reached: the request it refused, or the trip it ended (the trip_end termination names it too).",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "limit"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "value",
+        "limit",
+        "effect"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "value": {
+          "type": "number"
+        },
+        "limit": {
+          "type": "number"
+        },
+        "effect": {
+          "enum": [
+            "refused_request",
+            "ended_trip"
+          ]
+        }
+      }
+    }
+  }
+}

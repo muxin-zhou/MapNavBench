@@ -1,0 +1,319 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "One episode of one design (mapnav-episode-6): the runner fills the run fields, the harness scorer the evaluation fields",
+ "type": "object",
+ "required": ["schema_version", "ids", "outcome", "localization", "cost", "identity", "integrity", "failure_class",
+              "failure"],
+ "additionalProperties": false,
+ "$defs": {
+  "num": {"type": ["number", "null"]},
+  "int": {"type": ["integer", "null"]},
+  "str": {"type": ["string", "null"]},
+  "bool": {"type": ["boolean", "null"]},
+  "sha256": {"anyOf": [{"type": "string", "pattern": "^[0-9a-f]{64}$"}, {"type": "null"}]},
+  "d_failure_type": {
+   "enum": ["SpawnFailed", "SpawnDrift", "SimCrashed", "ProviderUnavailable"],
+   "description": "class D comes only from these mapnav_eval exception types (mapnav_eval.episode_end.failure_class_of; ProviderUnavailable as the runner observes it, failure_record)"
+  }
+ },
+ "properties": {
+  "schema_version": {"const": "mapnav-episode-6"},
+  "ids": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["method", "method_commit", "code_sha256", "harness_version", "harness_tag", "episode_set_key", "episode_id", "seed", "repeat", "setting", "area",
+                "body", "map_level", "trip_sequence_id", "trip_index", "memory_mode", "models", "run_id", "t_start",
+                "t_end", "oracle_channels", "row_label"],
+   "properties": {
+    "method": {"type": "string", "description": "the harness (hm4, hm_rd, hm_lg, ...)"},
+    "method_commit": {"$ref": "#/$defs/str", "description": "the harness's code: repository commit (+dirty:<diff sha>)"},
+    "code_sha256": {"$ref": "#/$defs/str", "description": "a content hash of the folders the method ran (mapnav_eval.hashing.code_sha256): part of the run's condition (owner decision O59)"},
+    "harness_version": {"$ref": "#/$defs/str", "description": "the version the harness reported in its trip_start row (null: none written); names the condition's code"},
+    "harness_tag": {"$ref": "#/$defs/str", "description": "mapnav_eval's code (the evaluation side): version, tag or commit (provenance.harness_identity)"},
+    "episode_set_key": {"type": ["string", "null"], "pattern": "^es-[0-9a-f]{16}$",
+                        "description": "the episode file's identity: es- + the first 16 hex of its sha256 (score.record.episode_set_key)"},
+    "episode_id": {"type": "string"},
+    "seed": {"$ref": "#/$defs/int", "description": "the seed the simulator was reset with (the episode row's seed)"},
+    "repeat": {"type": ["integer", "null"], "minimum": 0,
+               "description": "the repeat index (./mapnav run --repeat K): repeats reuse the row's seed, so they measure the method's own variation"},
+    "setting": {"type": "string", "pattern": "^(U|K|oracle-[a-z0-9_-]+)$",
+                "description": "U (unknown start), K (start pose given) or oracle-<what> (run_config.SETTING_RE)"},
+    "area": {"type": "string"},
+    "body": {"type": "string", "pattern": "^[a-z0-9_]+$",
+             "description": "the robot body that ran it (the evaluation-side body; what its method is told: robots/bodies/<body>/)"},
+    "map_level": {"$ref": "#/$defs/str"},
+    "trip_sequence_id": {"$ref": "#/$defs/str"},
+    "trip_index": {"$ref": "#/$defs/int"},
+    "memory_mode": {"type": "string"},
+    "models": {"type": "object", "description": "per model role: {model (requested), backend, effort, snapshot}",
+               "additionalProperties": {"type": "object", "additionalProperties": false,
+                                        "required": ["model", "backend", "effort", "snapshot"],
+                                        "properties": {"model": {"$ref": "#/$defs/str"}, "backend": {"$ref": "#/$defs/str"},
+                                                       "effort": {"$ref": "#/$defs/str"},
+                                                       "snapshot": {"$ref": "#/$defs/str", "description": "the model snapshot the role's command-line client reported, when every call of the role reported the same one (report.json models.<role>.snapshot: mapnav_agent.gateways.ledger.model_snapshot); null otherwise: a client that reports no model (the Codex CLI), several snapshots, a call without one, or a role with no CLI calls"}}}},
+    "run_id": {"type": "string"},
+    "t_start": {"$ref": "#/$defs/str"},
+    "t_end": {"$ref": "#/$defs/str"},
+    "oracle_channels": {"type": "array", "items": {"type": "string"}, "description": "oracle channels ON in this run (empty = none)"},
+    "row_label": {"$ref": "#/$defs/str", "description": "tells apart several rows of one harness and code and variant (a condition: row_identity.condition_of)"}
+   }
+  },
+  "outcome": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["declared_arrival", "end_reason", "rescues", "rerun", "supersedes", "success", "false_arrival", "success_middle_zone",
+                "success_outer_zone", "success_zones", "success_goal_node", "d_footprint_m", "d_goal_node_m", "spl",
+                "path_length_m", "ref_length_m", "success_oracle_autostop", "carriageway_off_crossing_m",
+                "unmarked_crossings"],
+   "properties": {
+    "declared_arrival": {"$ref": "#/$defs/bool", "description": "run: the method declared arrival"},
+    "end_reason": {"$ref": "#/$defs/str", "description": "run: why the episode ended (the simulator's reason, the runner's, else the method's termination)"},
+    "rescues": {"$ref": "#/$defs/int"},
+    "rerun": {"$ref": "#/$defs/bool"},
+    "supersedes": {"$ref": "#/$defs/str", "description": "the run_id of the class-D record this re-run replaces (rerun true; at most ONE D re-run per episode, harness and setting); null otherwise"},
+    "success": {"$ref": "#/$defs/bool", "description": "declared arrival AND d_footprint_m within the headline zone (success_zones.headline_m) AND the init gate did not fail"},
+    "false_arrival": {"$ref": "#/$defs/bool", "description": "declared arrival AND d_footprint_m beyond the headline zone (success_zones.headline_m); false without a declared arrival or within it; null when arrival was declared and d_footprint_m is unknown (score.episode.false_arrival)"},
+    "success_middle_zone": {"$ref": "#/$defs/bool", "description": "a secondary success column: success's rule within the middle zone (success_zones.middle_m)"},
+    "success_outer_zone": {"$ref": "#/$defs/bool", "description": "a secondary success column: success's rule within the outer zone, the largest (success_zones.outer_m)"},
+    "success_zones": {"type": ["object", "null"], "additionalProperties": false,
+                      "required": ["scale", "headline_m", "middle_m", "outer_m"],
+                      "description": "the success zones the outcome was scored at (mapnav_eval.score.success_zones, owner decision O25): the scale of the episode's area's setting (the scorer config's success_zones) and the radii in metres from the goal's footprint of its headline, middle and outer zones (score.episode.ZONE_SCALES); null before scoring",
+                      "properties": {"scale": {"enum": ["outdoor", "indoor"]},
+                                     "headline_m": {"type": "number", "exclusiveMinimum": 0},
+                                     "middle_m": {"type": "number", "exclusiveMinimum": 0},
+                                     "outer_m": {"type": "number", "exclusiveMinimum": 0}}},
+    "success_goal_node": {"$ref": "#/$defs/bool", "description": "declared arrival AND d_goal_node_m <= the goal-node radius (10 m, in both settings) AND the init gate did not fail"},
+    "d_footprint_m": {"$ref": "#/$defs/num", "description": "final true position to the goal (the minimum over its footprints; 0 inside)"},
+    "d_goal_node_m": {"$ref": "#/$defs/num", "description": "final true position to the front node of the frozen reference footprint"},
+    "spl": {"$ref": "#/$defs/num"},
+    "path_length_m": {"$ref": "#/$defs/num", "description": "the true path, rescue jumps excluded"},
+    "ref_length_m": {"$ref": "#/$defs/num", "description": "the episode's frozen reference length"},
+    "success_oracle_autostop": {"$ref": "#/$defs/bool", "description": "diagnostic: the true path ever came within the auto-stop radius of any footprint"},
+    "carriageway_off_crossing_m": {"$ref": "#/$defs/num", "description": "metres of the true path on carriageway outside marked crossings"},
+    "unmarked_crossings": {"$ref": "#/$defs/int", "description": "separate entries onto carriageway outside marked crossings"},
+    "goal_side": {"enum": ["own", "far", null], "description": "the walls rule (score.walls, clean round W2): within the headline zone, whether a wall stands between the end and the goal, read from the row's goal.walls: own, or far (the straight line to the zone's nearest point crosses a wall cell: not arrived); null beyond the headline zone or when the row stores no walls. Optional until the record's schema version is set"},
+    "goal_before": {"type": ["object", "null"], "additionalProperties": false, "required": ["rule", "success", "spl", "d_footprint_m", "ref_length_m"], "description": "the second score (clean round W2): success and SPL on the goal as it was before the goal zone rule (the row's goal.before: its pieces and their frozen length), at the headline zone by distance; side numbers no table uses by default; null when the row has no goal.before. Optional until the record's schema version is set", "properties": {"rule": {"type": ["string", "null"]}, "success": {"type": ["boolean", "null"]}, "spl": {"type": ["number", "null"], "minimum": 0, "maximum": 1}, "d_footprint_m": {"type": "number", "minimum": 0}, "ref_length_m": {"type": ["number", "null"]}}}
+   }
+  },
+  "localization": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["initial", "moving_steps"],
+   "properties": {
+    "initial": {
+     "type": ["object", "null"],
+     "additionalProperties": false,
+     "description": "the first localization: the committed node (U: the init gate's leading region), the true nearest node at the start, the hop error, and the gate",
+     "properties": {
+      "committed_node": {"$ref": "#/$defs/str"},
+      "true_nearest_node": {"$ref": "#/$defs/str"},
+      "hops": {"$ref": "#/$defs/int"},
+      "graph_error_m": {"$ref": "#/$defs/num"},
+      "gate": {"type": ["object", "null"], "description": "the init gate: {pass, rule, share, share_radius_m, warp_floor_m, r_m, predicted_m, map_point, hops, setting, given} under ground_share (P24, mapnav_eval.score.GroundShare), {pass, rule, share, nodes, allowed_nodes, radius_m, predicted_m, hops, setting, given} under the old records' nearest_nodes (mapnav_eval.score.start_check_verdict); its numbers null when the start is given or the check does not apply"}
+     }
+    },
+    "moving_steps": {
+     "type": ["object", "null"],
+     "description": "localizations after the first walk: the leading node vs the true nearest node at that moment",
+     "properties": {
+      "n": {"$ref": "#/$defs/int"},
+      "node_acc": {"$ref": "#/$defs/num"},
+      "nbr_acc": {"$ref": "#/$defs/num"},
+      "err_m_mean": {"$ref": "#/$defs/num"},
+      "per_metre": {"type": ["object", "null"]}
+     }
+    }
+   }
+  },
+  "cost": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["calls", "tokens_in", "tokens_out", "latency_s", "sim_time_s", "wall_time_s", "usd_list_equiv"],
+   "properties": {
+    "calls": {"$ref": "#/$defs/int", "description": "model calls the method reported"},
+    "tokens_in": {"$ref": "#/$defs/int", "description": "input tokens (cached input included), as the method reported them"},
+    "tokens_out": {"$ref": "#/$defs/int", "description": "output tokens (reasoning included), as the method reported them"},
+    "latency_s": {"$ref": "#/$defs/num", "description": "summed model-call time the method reported"},
+    "sim_time_s": {"$ref": "#/$defs/num"},
+    "wall_time_s": {"$ref": "#/$defs/num", "description": "the method process's wall time, measured by the runner"},
+    "usd_list_equiv": {"$ref": "#/$defs/num", "description": "list-price USD the method reported (null when unknown)"}
+   }
+  },
+  "identity": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["config_sha256", "perception_sha256", "skill_bundle_sha256", "rig_sha256"],
+   "description": "the run's row identity (mapnav_eval.score.row_identity, from report.json row_identity): every record of one result row shares it, or the row is refused (owner decision C4); each value a sha256, or null when unknown",
+   "properties": {
+    "config_sha256": {"$ref": "#/$defs/sha256", "description": "the harness config's (config.resolved.json)"},
+    "perception_sha256": {"$ref": "#/$defs/sha256", "description": "the semantics configuration's and the method plug-ins' files"},
+    "skill_bundle_sha256": {"$ref": "#/$defs/sha256", "description": "the skill library's bundle (null: the harness renders none)"},
+    "rig_sha256": {"$ref": "#/$defs/sha256", "description": "the camera rig's"},
+    "robot_told": {"$ref": "#/$defs/str", "description": "the robot the method is told about (absent in a record of 2026-11-03 or earlier: the executed robot)"},
+    "robot_executed": {"$ref": "#/$defs/str", "description": "the robot that executed the run (absent in a record of 2026-11-03 or earlier: ids.body)"},
+    "world_sha256": {"$ref": "#/$defs/sha256", "description": "the world rung's (mapnav_eval.sim.world; absent in a record of 2026-11-03 or earlier: W0, the area as mapped)"},
+    "isaac_image_sha256": {"$ref": "#/$defs/sha256", "description": "the Isaac image's digest (configs/images/; null: no pinned image, or a record made before it was recorded)"},
+    "sandbox_level": {"$ref": "#/$defs/str", "description": "the method's sandbox level (mapnav_runner.sandbox: L0, L1; absent in a record of 2026-11-03 or earlier: read as pre-L0)"},
+    "harness_version": {"$ref": "#/$defs/str", "description": "the version the harness's contract declares (describe); absent in a record of 2026-11-04 or earlier: ids.harness_version (row_identity.record_identity)"},
+    "robot_card_sha256": {"$ref": "#/$defs/sha256", "description": "the robot card the method was told (report.json robot_card, written only for a run whose options tell a card; absent: it was told none)"},
+    "seat": {"$ref": "#/$defs/str", "description": "each model role's seat, role=seat comma-joined (mapnav_agent.seats.identity; absent: a run with no model role, or one from before seats entered the identity)"},
+    "seat_client_sha256": {"$ref": "#/$defs/sha256", "description": "sha256 of {role: the client binary's sha256} (report.json seats_planned; absent as seat)"},
+    "map_reader": {"$ref": "#/$defs/str", "description": "the run's map reader (P24, fw-24: report.json map_reader, mapnav_runner.designs.Design.map_reader_in): '<seat>:<model>:<prompt version>' of the parse it read, or 'none'; absent for a harness that reads no parse and in every record made before P24"},
+    "door_policy": {"$ref": "#/$defs/str", "description": "the door policy the run's body opened doors with (fw-27 (1): report.json door_policy, mapnav_runner.episode.door_policy_record, mapnav_eval.sim.bodies BodySpec.door_policy); written only for a run whose area has door elements (its episode row lists doors_on_route); absent otherwise and in every record made before the door policy"},
+    "planned_parse": {
+     "type": ["object", "null"],
+     "additionalProperties": false,
+     "required": ["key_id", "topology_sha256"],
+     "description": "the reading the run's method was planned to read (round 3, R: report.json planned_parse, mapnav_runner.episode.planned_parse): its map's entry in the method's parse cache by the parse step, its key's id and its topology.json's sha256; absent for a run that reads no parse and in every record made before it. A row holds one topology per key_id (row_identity.check_readings)",
+     "properties": {
+      "key_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "topology_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+     }
+    }
+   }
+  },
+  "integrity": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["leak_scan", "leak_hits", "pictures"],
+   "description": "what the post-run checks found in what the method sent its models (report.json leak_scan, pictures_check and channel_reads); a comparison never pairs a record whose leak_scan is hits or incomplete, or null, or whose channel_reads is hits (mapnav_eval.score.pairing.integrity_refusal)",
+   "properties": {
+    "channel_reads": {"enum": [null, "clean", "hits"],
+                      "description": "the privilege audit of the simulator's channel reads (report.json channel_reads, fw-16): hits: a channel above the method's privilege was served outside a labelled oracle row (no comparison takes the record); clean: none; null or absent: not recorded (every record before fw-16)"},
+    "leak_scan": {"enum": [null, "clean", "hits", "incomplete", "no_records"],
+                  "description": "clean: every model-facing text was read and holds no truth; hits: at least one hit; incomplete: a model-facing file was unreadable or the scan failed, with no hit; no_records: the method wrote no records folder, so nothing was sent through the gateways; null: not recorded"},
+    "leak_hits": {
+     "type": ["object", "null"],
+     "additionalProperties": false,
+     "required": ["count", "files"],
+     "description": "the hits of the leak scan (null when it did not run)",
+     "properties": {
+      "count": {"type": "integer", "minimum": 0},
+      "files": {"type": "array", "items": {"type": "string"}, "description": "every file with a hit, relative to the method's records folder, sorted"}
+     }
+    },
+    "client_text": {"enum": ["pinned", "unpinned", "missing"],
+                    "description": "the verdict on what the seat's client added of its own to the model's requests (result.json client_text_pin, mapnav_agent.protocol): pinned, everything observed is on the seat's closed list, on the client it was read on; unpinned or missing: no comparison takes the record; absent for a harness with no client between it and the model, a trip with no model call, and every record before round 3"},
+    "parse_cache_changed": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": ["key_id", "planned_topology_sha256", "after_topology_sha256", "why"],
+     "description": "the method's parse cache entry the run's map reading was planned from (identity.planned_parse) was no longer the plan when the runner read it again after the run (round 3, R: report.json map_reading.cache_problem, mapnav_runner.post_checks.parse_cache_integrity): an evaluation-side fault; no comparison takes the record (pairing.integrity_refusal); absent when the entry was the plan, the run read no parse, or the record was made before round 3",
+     "properties": {
+      "key_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "planned_topology_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+      "after_topology_sha256": {"anyOf": [{"type": "string", "pattern": "^[0-9a-f]{64}$"}, {"type": "null"}], "description": "the entry's topology after the run; null when no entry could be read"},
+      "why": {"type": "string"}
+     }
+    },
+    "parse_cache_unchecked": {"type": "string", "minLength": 1,
+                              "description": "the type of the error the map-reading post check raised in a run that planned a reading (round 3, R): whether the run read its plan is unknown, so no comparison takes the record; absent otherwise"},
+    "client_text_reasons": {"type": "array", "items": {"type": "string"},
+                            "description": "why the client text is not pinned (present only when client_text is not pinned)"},
+    "usage_source": {"enum": ["missing"],
+                     "description": "missing: the harness found no record of what its model calls used (result.json usage_source, mapnav_agent.protocol), so its usage and cost are unknown and no comparison takes the record; absent when the harness reported none missing, and in every record before round 3"},
+    "pictures_error": {"type": "string",
+                       "description": "the type of the error the picture check raised (report.json pictures_check.error): the check ran and verified nothing, so no comparison takes the record; absent when it did not raise, and in every record before round 2"},
+    "pictures": {
+     "type": ["object", "null"],
+     "description": "the picture check (mapnav_runner.picture_check): of the distinct pictures the frontier calls were sent, how many are byte-identical to the method's input map, pixel-identical to a frame the simulator rendered, the JPEG the framework's encoding makes of such a frame (with the framework's mark drawn on it when the words beside it name one, owner decision O55), or none of these (unverified: crops, resized or drawn pictures); null when it did not run",
+     "additionalProperties": false,
+     "required": ["sent", "map", "frame", "frame_jpeg", "unverified", "missing", "frames_hashed", "unverified_files"],
+     "properties": {
+      "sent": {"type": "integer", "minimum": 0},
+      "map": {"type": "integer", "minimum": 0},
+      "frame": {"type": "integer", "minimum": 0},
+      "frame_jpeg": {"type": "integer", "minimum": 0},
+      "unverified": {"type": "integer", "minimum": 0},
+      "missing": {"type": "integer", "minimum": 0},
+      "frames_hashed": {"type": "integer", "minimum": 0, "description": "frames of the truth dump with a pixel hash"},
+      "unverified_files": {"type": "array", "items": {"type": "string"}}
+     }
+    }
+   }
+  },
+  "failure_class": {"enum": [null, "C", "D"],
+                    "description": "null: a scored outcome; C: the method's process failed (an error, a stall, its wall limit); D: infrastructure (the listed mapnav_eval exception types): the episode counts for no harness"},
+  "failure": {
+   "type": ["object", "null"],
+   "description": "failure evidence: the type, its problems, the message, and the trace file with its sha256; REQUIRED when failure_class is not null",
+   "required": ["type", "problems", "message", "trace_file", "trace_sha256"],
+   "additionalProperties": false,
+   "properties": {
+    "type": {"type": "string"},
+    "problems": {"type": "array", "items": {"type": "string"}},
+    "message": {"type": "string"},
+    "trace_file": {"$ref": "#/$defs/str"},
+    "trace_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+   }
+  },
+  "metrics": {
+   "type": "object",
+   "description": "evaluation, optional (records scored before it have none): the metric registry's stored values, each with its metric's version (score.metrics, mapnav.metrics/1), the run's failure reason and its navigation failure mode (score.failure) and its goal result (score.goals), its per-motion geodesic rows (motions), a scored \"can't\" ending (cant) and a closure world's telemetry inputs (closure), all optional; success, SPL and false arrival keep their one home in outcome; previous: the values a rescore replaced, \"<name>@<version>\" (metrics.with_previous). New in mapnav-episode-6; a mapnav-episode-5 record is read as one without it (record.upgrade)",
+   "required": ["schema", "values", "failure_reason", "goal"],
+   "additionalProperties": false,
+   "properties": {
+    "schema": {"const": "mapnav.metrics/1"},
+    "previous": {"type": "object", "additionalProperties": {"type": ["number", "boolean", "string", "null"]}},
+    "values": {"type": "object", "additionalProperties": {"type": "object", "required": ["version", "value"],
+               "additionalProperties": false,
+               "properties": {"version": {"type": "integer", "minimum": 1}, "value": {"type": ["number", "boolean", "null"]}}}},
+    "failure_reason": {"type": "object", "required": ["version", "reason"], "additionalProperties": false,
+                       "properties": {"version": {"type": "integer", "minimum": 1}, "reason": {"$ref": "#/$defs/str"}}},
+    "nav_failure_mode": {"type": "object", "description": "how the walk failed, read off the true trace beside the failure reason, whose rules it leaves unchanged (score.failure.nav_failure_mode, Stage 2 Phase 0): the mode (null: a success, class D, a method error, a spawn whose distance to the goal is unknown) and its evidence (U = near_m, the area's outer success zone; the distances to the goal at the spawn, closest and at the end; the metres walked and the passes over the ground; stuck, ended in a closed corridor, the start check failed). Optional: absent in every record scored before it",
+                         "required": ["version", "mode", "evidence"], "additionalProperties": false,
+                         "properties": {"version": {"type": "integer", "minimum": 1},
+                                        "mode": {"enum": [null, "goal_miss_near", "dead_end_trap", "start_localization_fail", "stalled_loop", "wrong_branch", "budget_exhausted", "stopped_en_route"]},
+                                        "evidence": {"oneOf": [{"type": "null"},
+                                                               {"type": "object", "additionalProperties": false,
+                                                                "required": ["near_m", "start_m", "best_m", "end_m", "walked_m", "passes", "stuck", "trapped", "start_check_failed"],
+                                                                "properties": {"near_m": {"type": "number", "minimum": 0}, "start_m": {"type": "number"},
+                                                                               "best_m": {"type": "number"}, "end_m": {"$ref": "#/$defs/num"},
+                                                                               "walked_m": {"type": "number", "minimum": 0}, "passes": {"$ref": "#/$defs/num"},
+                                                                               "stuck": {"$ref": "#/$defs/bool"}, "trapped": {"$ref": "#/$defs/bool"},
+                                                                               "start_check_failed": {"type": "boolean"}}}]}}},
+    "goal": {"type": "object",
+             "required": ["sha256", "declared", "success", "progress", "stages_done", "stages_total", "option", "avoid_entered", "in_order"],
+             "additionalProperties": false,
+             "properties": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "declared": {"type": "boolean"},
+                            "success": {"$ref": "#/$defs/bool"}, "progress": {"type": "number", "minimum": 0, "maximum": 1},
+                            "stages_done": {"type": "integer", "minimum": 0}, "stages_total": {"type": "integer", "minimum": 1},
+                            "option": {"type": "integer", "minimum": 0}, "avoid_entered": {"type": "boolean"},
+                            "in_order": {"type": "boolean"}}},
+    "motions": {"type": "array", "description": "the per-motion geodesic rows (score.geodesic.motion_rows): one per motion the truth dump recorded, when the area has a band raster",
+                "items": {"type": "object", "additionalProperties": false,
+                          "required": ["op", "t0", "t1", "d_before_m", "d_after_m", "walked_m", "progress_m", "excess_m"],
+                          "properties": {"op": {"type": "string"}, "t0": {"type": "number"}, "t1": {"type": "number"},
+                                         "d_before_m": {"type": ["number", "null"]}, "d_after_m": {"type": ["number", "null"]},
+                                         "walked_m": {"type": "number"}, "progress_m": {"type": ["number", "null"]},
+                                         "excess_m": {"type": ["number", "null"]}}}},
+    "cant": {"type": "object", "description": "a declared_unreachable ending scored against the truth (score.embodiment.cant_verdict)",
+             "required": ["verdict", "truth", "source"], "additionalProperties": false,
+             "properties": {"verdict": {"enum": ["correct_cant", "false_cant", "unknown_cant"]},
+                            "truth": {"enum": ["reachable", "unreachable", "unknown"]},
+                            "source": {"enum": ["world_rung", "route_needs", "default"]}}},
+    "closure": {"type": "object", "description": "a run in a world that names closure geometry (the truth dump's world_rung.closure): the closure telemetry's inputs (score.closure.detail): the closure, the world's own L* it used, the corridor the run went deepest into, the entry depth and the corridor rule; the values themselves are in values (spl_world, entered_closed_corridor, turnaround_depth_m, turnaround_excess_m, dc_over_l_minus). Optional: absent in W0, in a world without closure geometry and in every record scored before it",
+                "required": ["schema", "closure", "ref_length_world_m", "corridor", "entry_depth_m", "rule"],
+                "additionalProperties": false,
+                "properties": {"schema": {"const": "mapnav.closure_geometry/1"},
+                               "closure": {"type": ["string", "null"]},
+                               "ref_length_world_m": {"type": ["number", "null"]},
+                               "corridor": {"type": ["string", "null"]},
+                               "entry_depth_m": {"type": "number", "minimum": 0},
+                               "rule": {"type": "string"}}}
+   }
+  }
+ },
+ "allOf": [
+  {"if": {"required": ["failure_class"], "properties": {"failure_class": {"enum": ["C", "D"]}}},
+   "then": {"properties": {"failure": {"type": "object"}}}},
+  {"if": {"required": ["failure_class"], "properties": {"failure_class": {"const": "D"}}},
+   "then": {"properties": {"failure": {"type": "object", "properties": {"type": {"$ref": "#/$defs/d_failure_type"},
+                                                                       "trace_file": {"type": "string"},
+                                                                       "trace_sha256": {"type": "string"}}}}}},
+  {"if": {"required": ["outcome"], "properties": {"outcome": {"required": ["rerun"], "properties": {"rerun": {"const": true}}}}},
+   "then": {"properties": {"outcome": {"required": ["supersedes"], "properties": {"supersedes": {"type": "string", "minLength": 1}}}}}},
+  {"if": {"required": ["outcome"], "properties": {"outcome": {"required": ["supersedes"], "properties": {"supersedes": {"type": "string"}}}}},
+   "then": {"properties": {"outcome": {"properties": {"rerun": {"const": true}}}}}}
+ ]
+}

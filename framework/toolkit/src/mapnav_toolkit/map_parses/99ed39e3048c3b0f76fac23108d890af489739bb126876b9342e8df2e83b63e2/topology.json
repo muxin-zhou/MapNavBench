@@ -1,0 +1,610 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Hand-drawn sketch in plan (top-down) view titled 'Roundabout area (sketch)'. It is drawn freehand in dark navy and red ink on off-white paper. It is schematic and only roughly to scale. Dark navy single lines are the ways; the sketch does not say whether they are roads or footpaths. The navy double circle is the roundabout: a ring between an outer circle and a central island. The navy rectangle filled with grey diagonal hatching is the 'Large building', which is not walkable inside. Red squares with a 'P' are parking areas ('Long P', 'Compact P'). The small navy box marked 'AD' on a post is a sign labelled 'Panels'. 'Large lawn', 'Small lawn' and 'Square' are names written in open white space with no outline. Red arrows at the image edges point to what lies beyond the sketch. The wavy red bar at the bottom left is the scale bar, and the navy arrow with 'N' at the top right shows north.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 100 m",
+   "units": "m",
+   "meters_per_image_width": 229
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [],
+  "frame_semantics": "A red arrow at an edge means something continues beyond the sketch in the arrow's direction. Two arrows are attached to drawn lines, and those ways continue off the map. (1) At the top left (fy about 0.125), the line from Long P ends on a red arrow pointing left (west). (2) Near the bottom right (fx about 0.895, fy about 0.89-0.95), the long line from the roundabout ends on a red arrow pointing down (south). Four other red arrows touch no drawn line: one at the top left just above the first (fy about 0.09, pointing left) and three at the right edge (fy about 0.60, 0.76 and 0.82, pointing right). The map does not show what way, if any, leads to these four, so they have no nodes in this graph. All other drawn features lie inside the frame.",
+  "floors": [],
+  "distortion_warnings": [
+   "Freehand sketch: lines wobble, so positions, angles and lengths are only approximate.",
+   "The scale bar is hand-drawn, wavy and labelled only 'approx. 100 m'. It spans about 0.44 of the image width, which gives about 229 m per image width. All metre lengths derived from it are rough.",
+   "Symbols are not drawn at the size of what they stand for. The red 'P' squares, the 'AD' sign box and probably the roundabout circles do not show the true extent of the parking areas, sign or roundabout.",
+   "'Large lawn', 'Small lawn' and 'Square' have no outlines, so their size, shape and where they meet the ways are unknown. Their nodes are placed at the labels.",
+   "The sketch leaves much out: no other paths, buildings or boundaries are drawn. Four red arrows at the frame point to connections that are not drawn."
+  ],
+  "other": "There is no legend; meanings come from the labels and drawing conventions. All edge lengths are measured with the scale bar (about 0.129 m per pixel of a 1775-px-wide display, about 229 m per image width). There are no other written distances and no walking times. The navy lines may be roads rather than footpaths, since a roundabout and two car parks are shown. Pavements and crossings are not drawn, so the graph assumes walking along the lines and around the outer edge of the roundabout ring. Two separate lines link the bottom-left corner of Long P with the roundabout. The western line touches the north-east side of the Large building and reaches the ring's west side. The eastern line runs straight to the ring's north side. Two lines leave the ring on its east and south-east sides. The shorter one ends at Compact P; the longer one runs south-east to the bottom-right arrow. No paths are drawn to the 'Panels' sign, the two lawns or the 'Square'. The Panels node is on the nearest line. The edges to the lawn and square nodes are inferred straight crossings of open ground and are marked uncertain. Apart from those inferred edges, the drawn network is one connected piece."
+ },
+ "nodes": [
+  {
+   "id": "exit_nw",
+   "label": "West exit at the left edge",
+   "kind": "boundary_exit",
+   "fx": 0.059,
+   "fy": 0.125,
+   "names": [],
+   "description": "Upper (north-west) end of the western navy line at the left edge of the sketch. Here the line meets a red arrow pointing left (west), so the way continues off the map. A second red arrow just above (fy about 0.09) is not attached to any line.",
+   "visible_landmarks": [
+    "Long P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "long_p",
+   "label": "Long P",
+   "kind": "place",
+   "fx": 0.1285,
+   "fy": 0.2035,
+   "names": [
+    "Long P",
+    "P"
+   ],
+   "description": "Bottom-left corner of the red square marked 'P' and labelled 'Long P' (parking). The line from the left-edge arrow passes this corner and continues south-south-east toward the Large building. A second line starts here and runs south-east straight to the roundabout, so the two lines fork here.",
+   "visible_landmarks": [
+    "Long P",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "large_building",
+   "label": "Large building",
+   "kind": "place",
+   "fx": 0.2377,
+   "fy": 0.3595,
+   "names": [
+    "Large building"
+   ],
+   "description": "Spot where the western line from Long P touches the north-east side of the hatched rectangle labelled 'Large building' (the side facing the way). The line bends here and runs east-south-east to the roundabout.",
+   "visible_landmarks": [
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_b_mid",
+   "label": "Middle of the eastern line Long P - roundabout",
+   "kind": "waypoint",
+   "fx": 0.2806,
+   "fy": 0.3295,
+   "names": [],
+   "description": "Midpoint of the straight eastern line between Long P and the roundabout. Open white ground lies to the north-east; the western line and the Large building lie to the south-west.",
+   "visible_landmarks": [
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_w",
+   "label": "Roundabout, west side",
+   "kind": "junction",
+   "fx": 0.409,
+   "fy": 0.474,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "West side of the outer circle of the roundabout, where the line from the Large building joins the ring. The inferred crossing to 'Square' starts here.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_n",
+   "label": "Roundabout, north side",
+   "kind": "junction",
+   "fx": 0.4287,
+   "fy": 0.456,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "North (north-north-west) side of the outer circle of the roundabout, where the straight eastern line from Long P joins the ring.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ne",
+   "label": "Roundabout, north-east side",
+   "kind": "junction",
+   "fx": 0.4682,
+   "fy": 0.4595,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "North-east side of the outer circle of the roundabout, just below and left of the label 'Roundabout'. No drawn line joins here. The inferred crossing of open ground to 'Large lawn' starts here.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_e",
+   "label": "Roundabout, east side",
+   "kind": "junction",
+   "fx": 0.4783,
+   "fy": 0.494,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "East side of the outer circle of the roundabout, where the line to Compact P leaves the ring.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_se",
+   "label": "Roundabout, south-east side",
+   "kind": "junction",
+   "fx": 0.4625,
+   "fy": 0.511,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "South-east side of the outer circle of the roundabout, where the long line to the bottom-right edge leaves the ring.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_sw",
+   "label": "Roundabout, south-west side",
+   "kind": "waypoint",
+   "fx": 0.422,
+   "fy": 0.5095,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "South-west side of the outer circle of the roundabout. No line joins here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "panels",
+   "label": "Panels",
+   "kind": "place",
+   "fx": 0.5206,
+   "fy": 0.5225,
+   "names": [
+    "Panels",
+    "AD"
+   ],
+   "description": "Point on the line from the roundabout to Compact P that is nearest to the small sign box marked 'AD' on a post, labelled 'Panels'. The sign stands about 8 m to the north-east in open ground, and no path to it is drawn.",
+   "visible_landmarks": [
+    "Panels",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "compact_p",
+   "label": "Compact P",
+   "kind": "place",
+   "fx": 0.6332,
+   "fy": 0.609,
+   "names": [
+    "Compact P",
+    "P"
+   ],
+   "description": "End of the line from the roundabout's east side, at the bottom-left corner of the red square marked 'P' and labelled 'Compact P' (parking). The inferred crossing to 'Small lawn' starts here.",
+   "visible_landmarks": [
+    "Compact P",
+    "Small lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_d1",
+   "label": "Long south-east line, south-west of Compact P",
+   "kind": "waypoint",
+   "fx": 0.6265,
+   "fy": 0.6625,
+   "names": [],
+   "description": "Point on the long straight line from the roundabout to the bottom-right, about 15 m south-west of the Compact P square. Open white ground lies on both sides.",
+   "visible_landmarks": [
+    "Compact P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_d2",
+   "label": "Long south-east line, lower part",
+   "kind": "waypoint",
+   "fx": 0.7606,
+   "fy": 0.7815,
+   "names": [],
+   "description": "Point on the long straight line about two-thirds of the way from the roundabout to its end. Nothing else is drawn nearby.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_se",
+   "label": "South exit near the bottom-right corner",
+   "kind": "boundary_exit",
+   "fx": 0.8958,
+   "fy": 0.905,
+   "names": [],
+   "description": "Lower (south-east) end of the long line, where it meets a red arrow pointing down (south). The way continues off the map.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "large_lawn",
+   "label": "Large lawn",
+   "kind": "place",
+   "fx": 0.6355,
+   "fy": 0.338,
+   "names": [
+    "Large lawn"
+   ],
+   "description": "At the label 'Large lawn', in the open white area north-east of the roundabout and of the eastern line from Long P. No outline and no path are drawn.",
+   "visible_landmarks": [
+    "Large lawn"
+   ],
+   "floor": null
+  },
+  {
+   "id": "small_lawn",
+   "label": "Small lawn",
+   "kind": "place",
+   "fx": 0.7161,
+   "fy": 0.5375,
+   "names": [
+    "Small lawn"
+   ],
+   "description": "At the label 'Small lawn', in open white space just north-east of the Compact P square. No outline and no path are drawn.",
+   "visible_landmarks": [
+    "Small lawn",
+    "Compact P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "square",
+   "label": "Square",
+   "kind": "place",
+   "fx": 0.2034,
+   "fy": 0.546,
+   "names": [
+    "Square"
+   ],
+   "description": "At the label 'Square', in the open white area south of the Large building and west-south-west of the roundabout. No outline and no path are drawn.",
+   "visible_landmarks": [
+    "Square",
+    "Large building"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "exit_nw",
+   "v": "long_p",
+   "kind": "walkway",
+   "length": {
+    "value": 25.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Navy line running south-east from the red arrow at the left edge to the bottom-left corner of the Long P square."
+  },
+  {
+   "id": "e02",
+   "u": "long_p",
+   "v": "large_building",
+   "kind": "walkway",
+   "length": {
+    "value": 47.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Western navy line continuing south-south-east from the Long P corner. It closes in on the north-east side of the hatched Large building until it touches it."
+  },
+  {
+   "id": "e03",
+   "u": "large_building",
+   "v": "rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 49.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same line bending east-south-east from the Large building's north-east side. It passes north-east of the building's east corner and reaches the west side of the roundabout ring."
+  },
+  {
+   "id": "e04",
+   "u": "long_p",
+   "v": "wp_b_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 47.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "First half of the eastern navy line, which starts at the Long P corner and runs straight south-east, north-east of the western line."
+  },
+  {
+   "id": "e05",
+   "u": "wp_b_mid",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 47.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Second half of the same straight line, continuing south-east to the north side of the roundabout ring."
+  },
+  {
+   "id": "e06",
+   "u": "rb_w",
+   "v": "rb_n",
+   "kind": "walkway",
+   "length": {
+    "value": 6.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc along the outer circle of the roundabout on its north-west side, between the ends of the two lines from Long P."
+  },
+  {
+   "id": "e07",
+   "u": "rb_n",
+   "v": "rb_ne",
+   "kind": "walkway",
+   "length": {
+    "value": 9.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc along the outer circle of the roundabout over its north side."
+  },
+  {
+   "id": "e08",
+   "u": "rb_ne",
+   "v": "rb_e",
+   "kind": "walkway",
+   "length": {
+    "value": 9.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc along the outer circle of the roundabout down its north-east and east side."
+  },
+  {
+   "id": "e09",
+   "u": "rb_e",
+   "v": "rb_se",
+   "kind": "walkway",
+   "length": {
+    "value": 5.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc along the outer circle of the roundabout on its east-south-east side, between the line to Compact P and the long line to the bottom-right."
+  },
+  {
+   "id": "e10",
+   "u": "rb_se",
+   "v": "rb_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 9.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc along the outer circle of the roundabout across its south side."
+  },
+  {
+   "id": "e11",
+   "u": "rb_sw",
+   "v": "rb_w",
+   "kind": "walkway",
+   "length": {
+    "value": 10.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc along the outer circle of the roundabout up its south-west and west side."
+  },
+  {
+   "id": "e12",
+   "u": "rb_e",
+   "v": "panels",
+   "kind": "walkway",
+   "length": {
+    "value": 12.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Navy line leaving the east side of the roundabout toward the south-east, passing south-west of the 'AD' sign labelled 'Panels'."
+  },
+  {
+   "id": "e13",
+   "u": "panels",
+   "v": "compact_p",
+   "kind": "walkway",
+   "length": {
+    "value": 34.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same line continuing south-east, a little steeper, to its end at the bottom-left corner of the Compact P square."
+  },
+  {
+   "id": "e14",
+   "u": "rb_se",
+   "v": "wp_d1",
+   "kind": "walkway",
+   "length": {
+    "value": 54.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Long straight navy line leaving the south-east side of the roundabout toward the south-east, passing south-west of Compact P."
+  },
+  {
+   "id": "e15",
+   "u": "wp_d1",
+   "v": "wp_d2",
+   "kind": "walkway",
+   "length": {
+    "value": 43.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same long straight line continuing south-east through open white space."
+  },
+  {
+   "id": "e16",
+   "u": "wp_d2",
+   "v": "exit_se",
+   "kind": "walkway",
+   "length": {
+    "value": 44.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Same long line continuing south-east to its end near the bottom-right, where a red arrow points down; the way continues off the map."
+  },
+  {
+   "id": "e17",
+   "u": "rb_ne",
+   "v": "large_lawn",
+   "kind": "open_area",
+   "length": {
+    "value": 49.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No path is drawn. Inferred straight walk north-east across open white ground from the roundabout ring to the label 'Large lawn', passing over the label 'Roundabout'. The lawn's edge is not drawn."
+  },
+  {
+   "id": "e18",
+   "u": "compact_p",
+   "v": "small_lawn",
+   "kind": "open_area",
+   "length": {
+    "value": 26.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No path is drawn. Inferred walk north-east from the end of the line at Compact P, across or around the parking square, to the label 'Small lawn'."
+  },
+  {
+   "id": "e19",
+   "u": "rb_w",
+   "v": "square",
+   "kind": "open_area",
+   "length": {
+    "value": 50.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No path is drawn. Inferred walk west-south-west across open white ground, south of the Large building, from the roundabout's west side to the label 'Square'."
+  }
+ ],
+ "places": [
+  {
+   "name": "Long P",
+   "nodes": [
+    "long_p"
+   ],
+   "description": "Red square with 'P' (parking) at the upper left, beside the line from the left-edge arrow. It is reached at its bottom-left corner, where the two lines toward the roundabout fork."
+  },
+  {
+   "name": "Large building",
+   "nodes": [
+    "large_building"
+   ],
+   "description": "Large hatched rectangular building between Long P and the roundabout. The western line touches its north-east side; no other access is drawn."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_ne",
+    "rb_n",
+    "rb_e",
+    "rb_se",
+    "rb_sw",
+    "rb_w"
+   ],
+   "description": "Double-circle roundabout in the middle of the map. Four lines join its outer ring: two from Long P on the west and north sides, and two on the east and south-east sides leading to Compact P and to the bottom-right edge."
+  },
+  {
+   "name": "Panels",
+   "nodes": [
+    "panels"
+   ],
+   "description": "Small sign box marked 'AD' on a post, east of the roundabout. It is seen from the line toward Compact P; no path to it is drawn."
+  },
+  {
+   "name": "Compact P",
+   "nodes": [
+    "compact_p"
+   ],
+   "description": "Red square with 'P' (parking) south-east of the roundabout, at the end of the line from the roundabout's east side."
+  },
+  {
+   "name": "Large lawn",
+   "nodes": [
+    "large_lawn"
+   ],
+   "description": "Named area north-east of the roundabout with no outline. It is reached only by an inferred crossing of open ground from the roundabout."
+  },
+  {
+   "name": "Small lawn",
+   "nodes": [
+    "small_lawn"
+   ],
+   "description": "Named area just north-east of Compact P with no outline. It is reached only by an inferred crossing of open ground from Compact P."
+  },
+  {
+   "name": "Square",
+   "nodes": [
+    "square"
+   ],
+   "description": "Named area south of the Large building and west-south-west of the roundabout, with no outline. It is reached only by an inferred crossing of open ground from the roundabout's west side."
+  }
+ ]
+}

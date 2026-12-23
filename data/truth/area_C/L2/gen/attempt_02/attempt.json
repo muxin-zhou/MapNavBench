@@ -1,0 +1,514 @@
+{
+ "attempt": 2,
+ "reason": "paper-defined ladder (levels_def v6 PART 1) with the approved Lambda: L2 guide under the sketch warp (lead GO 2026-10-13)",
+ "created_utc": "2026-10-13T18:34:09.873195+00:00",
+ "package_dir": "truth/area_C/L2/gen/package_v2",
+ "check_waiver": "H_connected fails in G* itself: WP4 gt_graph.json (sha 6adfd61d) holds an isolated 18.8 m walkway e008 between the dead ends E00 and E01 that no other way joins; H = G* keeps it as it is. All 8 landmarks lie in one component and every other package check (fold-free, cyclic order, landmark sides, exit sides, no crossing added) passes.",
+ "call_id": "20261013T175721525Z_P-gen_9ec107",
+ "call_log": "/home/user/Documents/work/map/logs/model_calls/20261013T175721525Z_P-gen.json",
+ "call_ok": true,
+ "call_error": null,
+ "model_reported": "claude-opus-5-5",
+ "effort": "max",
+ "tokens_in": 137081,
+ "tokens_out": 238906,
+ "thinking_tokens": 212610,
+ "latency_s": 2208.336,
+ "cost_usd_reported": 5.2710396,
+ "prompt_template_sha256": "5b7bee2fe508f8f40ade3aeba0a88b0e0460971a21f8e46caee812d17fffd94f",
+ "rendered_prompt_sha256": "83f163b0c381245f816f7f5cb16ebd8059b1f24abb1681a2f8bf5aba4792370f",
+ "status": "superseded",
+ "svg_stats": {
+  "bytes": 43853,
+  "elements": 435,
+  "by_tag": {
+   "circle": 119,
+   "clipPath": 2,
+   "defs": 1,
+   "ellipse": 12,
+   "g": 31,
+   "path": 89,
+   "pattern": 2,
+   "rect": 29,
+   "svg": 1,
+   "text": 77,
+   "use": 72
+  }
+ },
+ "svg_texts": [
+  {
+   "text": "Visitor Guide Map - Around the Roundabout",
+   "x": 40.0,
+   "y": 58.0,
+   "transforms": []
+  },
+  {
+   "text": "Illustrated guide with numbered places and every walkway - not to scale",
+   "x": 40.0,
+   "y": 90.0,
+   "transforms": []
+  },
+  {
+   "text": "P",
+   "x": 245.0,
+   "y": 206.0,
+   "transforms": []
+  },
+  {
+   "text": "P",
+   "x": 500.0,
+   "y": 1081.0,
+   "transforms": []
+  },
+  {
+   "text": "P",
+   "x": 1213.0,
+   "y": 1196.0,
+   "transforms": []
+  },
+  {
+   "text": "P",
+   "x": 470.0,
+   "y": 1618.0,
+   "transforms": []
+  },
+  {
+   "text": "1",
+   "x": 225.0,
+   "y": 598.0,
+   "transforms": []
+  },
+  {
+   "text": "2",
+   "x": 100.0,
+   "y": 416.0,
+   "transforms": []
+  },
+  {
+   "text": "3",
+   "x": 86.0,
+   "y": 1091.0,
+   "transforms": []
+  },
+  {
+   "text": "4",
+   "x": 1030.0,
+   "y": 889.0,
+   "transforms": []
+  },
+  {
+   "text": "5",
+   "x": 818.0,
+   "y": 520.0,
+   "transforms": []
+  },
+  {
+   "text": "6",
+   "x": 1240.0,
+   "y": 1539.0,
+   "transforms": []
+  },
+  {
+   "text": "7",
+   "x": 1448.0,
+   "y": 1324.0,
+   "transforms": []
+  },
+  {
+   "text": "7",
+   "x": 1624.0,
+   "y": 1268.0,
+   "transforms": []
+  },
+  {
+   "text": "8",
+   "x": 1250.0,
+   "y": 1231.0,
+   "transforms": []
+  },
+  {
+   "text": "8",
+   "x": 1480.0,
+   "y": 1452.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed building",
+   "x": null,
+   "y": 8.0,
+   "transforms": [
+    "translate(385 458) rotate(-40)"
+   ]
+  },
+  {
+   "text": "Large car park",
+   "x": null,
+   "y": 7.0,
+   "transforms": [
+    "translate(165 300) rotate(-56)"
+   ]
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 104.0,
+   "y": 1092.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1163.0,
+   "y": 890.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 945.0,
+   "y": 524.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn",
+   "x": 1330.0,
+   "y": 1541.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculptures",
+   "x": 1466.0,
+   "y": 1325.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculptures",
+   "x": 1440.0,
+   "y": 1232.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed building",
+   "x": null,
+   "y": 8.0,
+   "transforms": [
+    "translate(385 458) rotate(-40)"
+   ]
+  },
+  {
+   "text": "Large car park",
+   "x": null,
+   "y": 7.0,
+   "transforms": [
+    "translate(165 300) rotate(-56)"
+   ]
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 104.0,
+   "y": 1092.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1163.0,
+   "y": 890.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 945.0,
+   "y": 524.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn",
+   "x": 1330.0,
+   "y": 1541.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculptures",
+   "x": 1466.0,
+   "y": 1325.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculptures",
+   "x": 1440.0,
+   "y": 1232.0,
+   "transforms": []
+  },
+  {
+   "text": "MAP KEY",
+   "x": 1676.0,
+   "y": 146.0,
+   "transforms": []
+  },
+  {
+   "text": "Numbered places",
+   "x": 1676.0,
+   "y": 180.0,
+   "transforms": []
+  },
+  {
+   "text": "1",
+   "x": 1690.0,
+   "y": 207.0,
+   "transforms": []
+  },
+  {
+   "text": "2",
+   "x": 1690.0,
+   "y": 235.0,
+   "transforms": []
+  },
+  {
+   "text": "3",
+   "x": 1690.0,
+   "y": 263.0,
+   "transforms": []
+  },
+  {
+   "text": "4",
+   "x": 1690.0,
+   "y": 291.0,
+   "transforms": []
+  },
+  {
+   "text": "5",
+   "x": 1690.0,
+   "y": 319.0,
+   "transforms": []
+  },
+  {
+   "text": "6",
+   "x": 1690.0,
+   "y": 347.0,
+   "transforms": []
+  },
+  {
+   "text": "7",
+   "x": 1690.0,
+   "y": 375.0,
+   "transforms": []
+  },
+  {
+   "text": "8",
+   "x": 1690.0,
+   "y": 403.0,
+   "transforms": []
+  },
+  {
+   "text": "n",
+   "x": 1697.0,
+   "y": 1042.0,
+   "transforms": []
+  },
+  {
+   "text": "Long white-roofed building",
+   "x": 1708.0,
+   "y": 208.0,
+   "transforms": []
+  },
+  {
+   "text": "Large car park",
+   "x": 1708.0,
+   "y": 236.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus stop shelter",
+   "x": 1708.0,
+   "y": 264.0,
+   "transforms": []
+  },
+  {
+   "text": "Red-roofed building",
+   "x": 1708.0,
+   "y": 292.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard",
+   "x": 1708.0,
+   "y": 320.0,
+   "transforms": []
+  },
+  {
+   "text": "Large lawn",
+   "x": 1708.0,
+   "y": 348.0,
+   "transforms": []
+  },
+  {
+   "text": "Grey sculptures",
+   "x": 1708.0,
+   "y": 376.0,
+   "transforms": []
+  },
+  {
+   "text": "White sculptures",
+   "x": 1708.0,
+   "y": 404.0,
+   "transforms": []
+  },
+  {
+   "text": "Symbols",
+   "x": 1676.0,
+   "y": 444.0,
+   "transforms": []
+  },
+  {
+   "text": "P",
+   "x": 1697.0,
+   "y": 504.0,
+   "transforms": []
+  },
+  {
+   "text": "Road",
+   "x": 1732.0,
+   "y": 470.0,
+   "transforms": []
+  },
+  {
+   "text": "Car parking bays (P)",
+   "x": 1732.0,
+   "y": 503.0,
+   "transforms": []
+  },
+  {
+   "text": "Zebra crossing",
+   "x": 1732.0,
+   "y": 536.0,
+   "transforms": []
+  },
+  {
+   "text": "Sidewalk / kerb",
+   "x": 1732.0,
+   "y": 569.0,
+   "transforms": []
+  },
+  {
+   "text": "Walkway",
+   "x": 1732.0,
+   "y": 602.0,
+   "transforms": []
+  },
+  {
+   "text": "Path over open ground or lawn",
+   "x": 1732.0,
+   "y": 635.0,
+   "transforms": []
+  },
+  {
+   "text": "Open paved ground",
+   "x": 1732.0,
+   "y": 668.0,
+   "transforms": []
+  },
+  {
+   "text": "Grass / lawn",
+   "x": 1732.0,
+   "y": 701.0,
+   "transforms": []
+  },
+  {
+   "text": "Tree",
+   "x": 1732.0,
+   "y": 734.0,
+   "transforms": []
+  },
+  {
+   "text": "Building (in perspective)",
+   "x": 1732.0,
+   "y": 767.0,
+   "transforms": []
+  },
+  {
+   "text": "Raised platform, stepped edge",
+   "x": 1732.0,
+   "y": 800.0,
+   "transforms": []
+  },
+  {
+   "text": "Walled yard: walls all round,",
+   "x": 1732.0,
+   "y": 830.0,
+   "transforms": []
+  },
+  {
+   "text": "no public entrance",
+   "x": 1732.0,
+   "y": 849.0,
+   "transforms": []
+  },
+  {
+   "text": "Low fence / garden wall",
+   "x": 1732.0,
+   "y": 878.0,
+   "transforms": []
+  },
+  {
+   "text": "Sculpture (grey or white)",
+   "x": 1732.0,
+   "y": 911.0,
+   "transforms": []
+  },
+  {
+   "text": "Bus shelter symbol",
+   "x": 1732.0,
+   "y": 944.0,
+   "transforms": []
+  },
+  {
+   "text": "Way continues off the map",
+   "x": 1732.0,
+   "y": 977.0,
+   "transforms": []
+  },
+  {
+   "text": "Ground beyond the survey",
+   "x": 1732.0,
+   "y": 1010.0,
+   "transforms": []
+  },
+  {
+   "text": "Numbered place (list above)",
+   "x": 1732.0,
+   "y": 1043.0,
+   "transforms": []
+  },
+  {
+   "text": "N",
+   "x": 1825.0,
+   "y": 1092.0,
+   "transforms": []
+  },
+  {
+   "text": "(approximate)",
+   "x": 1825.0,
+   "y": 1186.0,
+   "transforms": []
+  },
+  {
+   "text": "Not to scale: lengths and",
+   "x": 1676.0,
+   "y": 1232.0,
+   "transforms": []
+  },
+  {
+   "text": "bearings vary across the map.",
+   "x": 1676.0,
+   "y": 1254.0,
+   "transforms": []
+  },
+  {
+   "text": "Names 1-8 are drawn on the map.",
+   "x": 1676.0,
+   "y": 1276.0,
+   "transforms": []
+  }
+ ],
+ "problems": [],
+ "superseded_reason": "redo: Λ v2 (spec change, not a retry): drawn from the Λ-v1 package; Λ changed to v2/v3 by user decisions on 2026-10-13 while the call was in flight; never accepted",
+ "counts_as_retry": false,
+ "reviewed_utc": "2026-10-13T18:34:16.699320+00:00"
+}

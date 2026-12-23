@@ -1,0 +1,1270 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Printed digital illustration of the area around a road roundabout (title 'Roundabout area', footer 'Illustrated park map'). It is a plan view drawn roughly to scale, but buildings are drawn as oblique 3-D blocks showing the roof plus the south-west and south-east walls. Beige/cream bands are footpaths. Grey bands with white dashed centre lines are roads: the large Roundabout (green central island, dark-red 'Roundabout' label) in the middle, a small roundabout at the top-left, and roads running to the frame. Grey strips with small red and blue rectangles (parked cars) are car-park rows. White-and-grey striped bars across roads are zebra crossings. Light green with round dark-green trees is lawn (green banners LARGE LAWN and SMALL LAWN). Darker green strips are grass verges. The pale beige ground at the bottom-left is the SQUARE (green banner). Tan, brown and grey blocks are buildings. Red numbered circles 1-4, blue P and AD circles and white arrow boxes are legend symbols. White rounded boxes are name labels.",
+  "scale_bar": {
+   "present": true,
+   "text": "approx. 100 m",
+   "units": "m",
+   "meters_per_image_width": 265.7
+  },
+  "north_arrow": {
+   "present": true,
+   "direction_deg_cw_from_image_up": 0
+  },
+  "legend_items": [
+   "red circle 1: Large building",
+   "red circle 2: Long car park",
+   "red circle 3: Compact car park",
+   "red circle 4: Advertising panels",
+   "blue circle P: Car park",
+   "blue circle with AD sign: Advertising panel",
+   "white box with black arrow: Way out of the map"
+  ],
+  "frame_semantics": "The dark frame clips the scene, and roads and paths run on beyond it. White boxes with black arrows (legend: Way out of the map) sit just inside the frame where ways leave. There are three on the left edge pointing left, at about 8%, 10% and 18% of image height; the upper two are next to the small roundabout. There are four on the right edge pointing right, at about 52%, 65%, 71% and 78% of image height. There is one on the bottom edge pointing down, at about 90% of image width. Footpaths leave the map at four places: (1) the left edge just below the arrow at 10% (path along the Long car park); (2) the left edge just below the arrow at 18% (path along the Large building); (3) the right edge just above the arrow at 78% (path north-east of the south-east road); (4) the bottom edge at the down arrow (path south-west of that road). The other arrows (left at 8%; right at 52%, 65% and 71%) end roads that have no footpath. The SQUARE, the lawns and the buildings are also cut off by the frame, without arrows.",
+  "floors": [],
+  "distortion_warnings": [
+   "Buildings are drawn as oblique 3-D blocks. Their roofs are shifted up (north) from their footprints and their side walls are shown, so they cover more image area than their ground plan and hide the ground just north of them.",
+   "The scale bar is labelled 'approx. 100 m', so all lengths taken from it are approximate.",
+   "Numbered circles, P and AD symbols, arrow boxes, trees and text labels are drawn much larger than the things they stand for and cover parts of paths, roads and lawns. The AD panels and numbered markers stand beside the paths, not on exact spots.",
+   "Path and road outlines are stylised (smooth curves, wavy edges), so path widths and small bends are not exact.",
+   "The map is clipped by its frame; roads, paths, the SQUARE, the lawns and the buildings continue beyond it."
+  ],
+  "other": "Footpath network: path 2 (along the Long car park) and path 1 (along the Large building) come in from the left edge, one on each side of the wide road to the Roundabout. Around the Roundabout, pedestrians cross roads only at the drawn zebra crossings on its north-west, north-east and south-east arms. A fourth zebra crosses the south-east road beside marker 3. Paths then continue on both sides of the south-east road to the right and bottom edges. No drawn path enters the LARGE LAWN, the SMALL LAWN, the parking rows or the SQUARE. The graph reaches them only by edges marked uncertain: undrawn road crossings, walking across parking rows, and a gap between buildings. 'Advertising panels' means the two AD symbols: one on the path north of the green triangle beside the 'Advertising panels' label, and one east of the Roundabout beside marker 4. Marker 3 is beside one parking row; the 'Compact car park' label and a P symbol are on a second row that lies on the SMALL LAWN, across a road. The 'SQUARE' and 'Large building' labels both sit south-west of the large tan building, while marker 1 is on the path along its north-east side. Road names used in the descriptions are not map text: 'north-west road' = the road from the left edge to the Roundabout; 'south-east road' = the road from the Roundabout to the bottom-right; 'road north of the green triangle' = the road leaving the Long car park eastward and curving south-east past marker 4. Lengths are in metres from the scale bar (full image width about 266 m)."
+ },
+ "nodes": [
+  {
+   "id": "exit_w_upper",
+   "label": "Footpath exit, left edge (upper)",
+   "kind": "boundary_exit",
+   "fx": 0.0631,
+   "fy": 0.1185,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The beige footpath that runs along the south-west side of the Long car park reaches the left frame here, just below a left-pointing way-out arrow box, and continues off the map.",
+   "visible_landmarks": [
+    "left-pointing way-out arrow boxes",
+    "small roundabout with green island",
+    "road at the top-left"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_p2_a",
+   "label": "Path bend below small roundabout",
+   "kind": "waypoint",
+   "fx": 0.1003,
+   "fy": 0.127,
+   "names": [],
+   "description": "The footpath runs east from the left edge and bends toward the south-east just south of the small roundabout.",
+   "visible_landmarks": [
+    "small roundabout with green island",
+    "road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_p2_b",
+   "label": "Path bend at north-west end of Long car park",
+   "kind": "waypoint",
+   "fx": 0.1104,
+   "fy": 0.1475,
+   "names": [],
+   "description": "Second bend. From here the footpath runs straight south-east, with the north-west road on its south-west side and the Long car park parking rows on its north-east side.",
+   "visible_landmarks": [
+    "north-west end of the Long car park rows",
+    "north-west road with dashed centre line"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_2",
+   "label": "Long car park (marker 2)",
+   "kind": "place",
+   "fx": 0.2152,
+   "fy": 0.225,
+   "names": [
+    "2",
+    "Long car park"
+   ],
+   "description": "Red marker 2 (legend: Long car park) on the footpath along the south-west side of the Long car park. The parking rows with red and blue cars are immediately north-east; the north-west road is immediately south-west.",
+   "visible_landmarks": [
+    "marker 2",
+    "Long car park rows with parked cars",
+    "north-west road",
+    "P car park symbol to the east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_p2_c",
+   "label": "Path bend near south-east end of Long car park",
+   "kind": "waypoint",
+   "fx": 0.3504,
+   "fy": 0.331,
+   "names": [],
+   "description": "The footpath turns a little more eastward as it reaches the south-east end of the Long car park's lower parking row.",
+   "visible_landmarks": [
+    "south-east end of the lower parking row",
+    "north-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j1",
+   "label": "Fork at south-east end of Long car park",
+   "kind": "junction",
+   "fx": 0.3915,
+   "fy": 0.354,
+   "names": [],
+   "description": "The footpath from the Long car park forks around a green triangle. One branch runs east beside the road north of the triangle, past the north AD panel. The other runs south-east beside the north-west road to the Roundabout's north-west zebra crossing.",
+   "visible_landmarks": [
+    "south-east end of the Long car park",
+    "green triangle",
+    "road running east from the car park",
+    "Long car park label"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ad_n",
+   "label": "Advertising panels (north AD panel)",
+   "kind": "place",
+   "fx": 0.5014,
+   "fy": 0.376,
+   "names": [
+    "Advertising panels",
+    "AD",
+    "Advertising panel"
+   ],
+   "description": "On the path along the north side of the green triangle, at a blue AD advertising-panel symbol standing on the road side of the path. The 'Advertising panels' label is just north-east of it.",
+   "visible_landmarks": [
+    "AD advertising panel",
+    "Advertising panels label",
+    "road north of the path",
+    "LARGE LAWN trees beyond the road",
+    "Long car park label",
+    "green triangle"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j3",
+   "label": "Triangle north-east corner, NE crossing (north-west end)",
+   "kind": "junction",
+   "fx": 0.5544,
+   "fy": 0.385,
+   "names": [],
+   "description": "The north and south paths of the green triangle meet at the north-west end of the zebra crossing over the Roundabout's north-east arm.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "AD advertising panel to the west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j4",
+   "label": "Triangle south corner, NW crossing (north-east end)",
+   "kind": "junction",
+   "fx": 0.4535,
+   "fy": 0.413,
+   "names": [],
+   "description": "The west and south paths of the green triangle meet at the north-east end of the zebra crossing over the north-west road, where it enters the Roundabout.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "green triangle"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j2",
+   "label": "West of Roundabout, NW crossing (south-west end)",
+   "kind": "junction",
+   "fx": 0.4152,
+   "fy": 0.464,
+   "names": [],
+   "description": "South-west end of the north-west zebra crossing. The footpath along the Large building (marker 1) meets the wide path that curves south around the Roundabout. A gap between the Large building and the buildings to its south-east opens toward the SQUARE.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "east corner of the Large building",
+    "grey and brown buildings to the south"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j5",
+   "label": "NE crossing (south-east end)",
+   "kind": "junction",
+   "fx": 0.5859,
+   "fy": 0.414,
+   "names": [],
+   "description": "South-east end of the north-east zebra crossing. The path splits into a branch going south along the east side of the Roundabout and a branch going south-east to marker 4.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "marker 4 and AD advertising panel to the south-east",
+    "road curving east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j6",
+   "label": "SE crossing (north-east end)",
+   "kind": "junction",
+   "fx": 0.5887,
+   "fy": 0.495,
+   "names": [],
+   "description": "North-east end of the zebra crossing over the Roundabout's south-east arm. The path along the east side of the Roundabout, a short link from marker 4 and the path along the north-east side of the south-east road meet here.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "marker 4 and AD advertising panel",
+    "green triangles"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ad_e",
+   "label": "Advertising panels (marker 4)",
+   "kind": "place",
+   "fx": 0.6163,
+   "fy": 0.471,
+   "names": [
+    "4",
+    "Advertising panels",
+    "AD",
+    "Advertising panel"
+   ],
+   "description": "Red marker 4 (legend: Advertising panels) on the path running south-east from the north-east crossing, with a blue AD advertising-panel symbol on the verge just east. A short link path runs south-west from here to the roundabout path, between two green triangles.",
+   "visible_landmarks": [
+    "marker 4",
+    "AD advertising panel",
+    "green triangles",
+    "road curving south-east",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j12",
+   "label": "Path junction south-east of the green triangles",
+   "kind": "junction",
+   "fx": 0.6563,
+   "fy": 0.5425,
+   "names": [],
+   "description": "The path from marker 4 and the path along the south-east road join at the south-east tip of a green triangle and continue south-east toward marker 3.",
+   "visible_landmarks": [
+    "south-east road",
+    "parking row of the Compact car park",
+    "green triangle"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_3",
+   "label": "Compact car park (marker 3)",
+   "kind": "place",
+   "fx": 0.7087,
+   "fy": 0.5915,
+   "names": [
+    "3",
+    "Compact car park"
+   ],
+   "description": "Red marker 3 (legend: Compact car park) on the path between the south-east road (south-west side) and a parking row with red and blue cars (north-east side).",
+   "visible_landmarks": [
+    "marker 3",
+    "parking row with parked cars",
+    "south-east road",
+    "Compact car park label and P symbol to the north-east"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j10",
+   "label": "Crossing of south-east road (north-east end)",
+   "kind": "junction",
+   "fx": 0.7561,
+   "fy": 0.646,
+   "names": [],
+   "description": "North-east end of a zebra crossing over the south-east road, near the south-east end of the parking row. The path continues south-east toward the right edge.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "parking row of the Compact car park",
+    "south-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j11",
+   "label": "Crossing of south-east road (south-west end)",
+   "kind": "junction",
+   "fx": 0.7054,
+   "fy": 0.679,
+   "names": [],
+   "description": "South-west end of the same zebra crossing, on the long path along the south-west side of the south-east road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "south-east road",
+    "row of grey and brown buildings to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_ne_mid",
+   "label": "Path between two roads",
+   "kind": "waypoint",
+   "fx": 0.8394,
+   "fy": 0.696,
+   "names": [],
+   "description": "On the path running south-east between the south-east road (south-west) and another road (north-east), with grass verges.",
+   "visible_landmarks": [
+    "south-east road",
+    "road to the north-east",
+    "grass verges"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_ne_end",
+   "label": "Path bend near right edge",
+   "kind": "waypoint",
+   "fx": 0.9194,
+   "fy": 0.744,
+   "names": [],
+   "description": "The path bends just before the right frame.",
+   "visible_landmarks": [
+    "right-pointing way-out arrow boxes",
+    "south-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_e",
+   "label": "Footpath exit, right edge",
+   "kind": "boundary_exit",
+   "fx": 0.9375,
+   "fy": 0.759,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The path north-east of the south-east road reaches the right frame just above the lowest right-pointing way-out arrow box and continues off the map.",
+   "visible_landmarks": [
+    "right-pointing way-out arrow box",
+    "south-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "j7",
+   "label": "South of Roundabout, SE crossing (south-west end)",
+   "kind": "junction",
+   "fx": 0.5465,
+   "fy": 0.55,
+   "names": [],
+   "description": "South-west end of the zebra crossing over the Roundabout's south-east arm, on the path that curves around the south side of the Roundabout and continues south-east along the road.",
+   "visible_landmarks": [
+    "zebra crossing",
+    "Roundabout",
+    "brown-roofed and grey buildings to the south-west"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_rb_s",
+   "label": "Path south of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.4901,
+   "fy": 0.545,
+   "names": [],
+   "description": "The path curves along the south side of the Roundabout, with buildings to its south.",
+   "visible_landmarks": [
+    "Roundabout",
+    "brown-roofed building",
+    "grey buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_rb_sw",
+   "label": "Path south-west of Roundabout",
+   "kind": "waypoint",
+   "fx": 0.4338,
+   "fy": 0.52,
+   "names": [],
+   "description": "The wide path curves along the south-west side of the Roundabout, beside a grey building with a brown building behind it.",
+   "visible_landmarks": [
+    "Roundabout",
+    "grey building",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_s_a",
+   "label": "Path along south-east road",
+   "kind": "waypoint",
+   "fx": 0.6197,
+   "fy": 0.61,
+   "names": [],
+   "description": "On the long path along the south-west side of the south-east road. A grass verge and a row of grey buildings lie to the south-west.",
+   "visible_landmarks": [
+    "south-east road",
+    "grey buildings"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_s_mid",
+   "label": "Path by grey building corner",
+   "kind": "waypoint",
+   "fx": 0.8169,
+   "fy": 0.7475,
+   "names": [],
+   "description": "The path passes the north corner of the grey building at the bottom right, with the south-east road alongside.",
+   "visible_landmarks": [
+    "grey building",
+    "brown-roofed buildings",
+    "south-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_s_low",
+   "label": "Path turns toward bottom edge",
+   "kind": "waypoint",
+   "fx": 0.8761,
+   "fy": 0.7925,
+   "names": [],
+   "description": "The path bends south toward the bottom frame.",
+   "visible_landmarks": [
+    "down-pointing way-out arrow box",
+    "grey building",
+    "south-east road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_s",
+   "label": "Footpath exit, bottom edge",
+   "kind": "boundary_exit",
+   "fx": 0.8901,
+   "fy": 0.842,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The path south-west of the south-east road reaches the bottom frame at the down-pointing way-out arrow box and continues off the map.",
+   "visible_landmarks": [
+    "down-pointing way-out arrow box",
+    "south-east road",
+    "grey building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "exit_w_lower",
+   "label": "Footpath exit, left edge (lower)",
+   "kind": "boundary_exit",
+   "fx": 0.0631,
+   "fy": 0.1875,
+   "names": [
+    "Way out of the map"
+   ],
+   "description": "The footpath along the south-west side of the north-west road (the marker 1 path) reaches the left frame just below a left-pointing way-out arrow box and continues off the map.",
+   "visible_landmarks": [
+    "left-pointing way-out arrow box",
+    "north-west road",
+    "small brown-roofed building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_p1_a",
+   "label": "Path beside small buildings",
+   "kind": "waypoint",
+   "fx": 0.1324,
+   "fy": 0.22,
+   "names": [],
+   "description": "The footpath passes along the north-east side of a small brown-roofed building and a small tan building. The north-west road is to the north-east.",
+   "visible_landmarks": [
+    "small brown-roofed building",
+    "small tan building",
+    "north-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_p1_b",
+   "label": "Path along north part of Large building",
+   "kind": "waypoint",
+   "fx": 0.2163,
+   "fy": 0.298,
+   "names": [],
+   "description": "The footpath runs south-east between the Large building (south-west) and the north-west road (north-east).",
+   "visible_landmarks": [
+    "Large building",
+    "small tan building",
+    "north-west road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lb_1",
+   "label": "Large building (marker 1)",
+   "kind": "place",
+   "fx": 0.2997,
+   "fy": 0.376,
+   "names": [
+    "1",
+    "Large building"
+   ],
+   "description": "Red marker 1 (legend: Large building) on the footpath along the north-east face of the large tan building, with the north-west road on the other side. The 'Large building' label itself is on the building's far (south-west) side.",
+   "visible_landmarks": [
+    "marker 1",
+    "Large building",
+    "north-west road",
+    "Long car park across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "sq_ne",
+   "label": "Way toward SQUARE (gap east of Large building)",
+   "kind": "place",
+   "fx": 0.3972,
+   "fy": 0.4875,
+   "names": [
+    "SQUARE"
+   ],
+   "description": "Gap between the east corner of the Large building and the grey and brown buildings south-east of it, at the edge of the wide path west of the Roundabout. It leads south-west toward the pale SQUARE ground. No path is drawn into it.",
+   "visible_landmarks": [
+    "Large building",
+    "grey building with brown building behind",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_l",
+   "label": "Edge of LARGE LAWN",
+   "kind": "place",
+   "fx": 0.4873,
+   "fy": 0.326,
+   "names": [
+    "LARGE LAWN"
+   ],
+   "description": "Lawn edge on the north side of the road north of the green triangle, between the 'Long car park' and 'Advertising panels' labels. Open grass with trees stretches north and east. No path or crossing is drawn to it.",
+   "visible_landmarks": [
+    "trees",
+    "Long car park label",
+    "Advertising panels label",
+    "AD advertising panel across the road",
+    "south-east end of the Long car park"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lawn_s",
+   "label": "Edge of SMALL LAWN",
+   "kind": "place",
+   "fx": 0.7673,
+   "fy": 0.526,
+   "names": [
+    "SMALL LAWN"
+   ],
+   "description": "Grass margin on the south-west side of the parking row that lies on the SMALL LAWN. The lawn is ringed by roads and has no drawn path.",
+   "visible_landmarks": [
+    "parking row with P symbol",
+    "SMALL LAWN label",
+    "road around the lawn",
+    "marker 3 across the road"
+   ],
+   "floor": null
+  },
+  {
+   "id": "ccp_p",
+   "label": "Car park P on Compact car park row",
+   "kind": "place",
+   "fx": 0.7944,
+   "fy": 0.5175,
+   "names": [
+    "P",
+    "Car park",
+    "Compact car park"
+   ],
+   "description": "Blue P car park symbol on the parking row with red and blue cars that lies on the SMALL LAWN. The 'Compact car park' label is just north-west of the row.",
+   "visible_landmarks": [
+    "P car park symbol",
+    "Compact car park label",
+    "SMALL LAWN label",
+    "parked cars"
+   ],
+   "floor": null
+  },
+  {
+   "id": "lcp_p",
+   "label": "Car park P in Long car park",
+   "kind": "place",
+   "fx": 0.3042,
+   "fy": 0.228,
+   "names": [
+    "P",
+    "Car park"
+   ],
+   "description": "Between the two parking rows of the Long car park, beside the blue P car park symbol drawn on the upper row.",
+   "visible_landmarks": [
+    "P car park symbol",
+    "parked cars",
+    "trees of the LARGE LAWN to the north-east",
+    "marker 2"
+   ],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e_p2_1",
+   "u": "exit_w_upper",
+   "v": "wp_p2_a",
+   "kind": "walkway",
+   "length": {
+    "value": 10.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Beige footpath from the left frame eastward, just south of the small roundabout."
+  },
+  {
+   "id": "e_p2_2",
+   "u": "wp_p2_a",
+   "v": "wp_p2_b",
+   "kind": "walkway",
+   "length": {
+    "value": 6.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath bends south-east."
+  },
+  {
+   "id": "e_p2_3",
+   "u": "wp_p2_b",
+   "v": "lcp_2",
+   "kind": "walkway",
+   "length": {
+    "value": 36.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Straight footpath running south-east between the north-west road and the Long car park rows."
+  },
+  {
+   "id": "e_p2_4",
+   "u": "lcp_2",
+   "v": "wp_p2_c",
+   "kind": "walkway",
+   "length": {
+    "value": 47.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath continues south-east along the Long car park rows, with the north-west road on its south-west side."
+  },
+  {
+   "id": "e_p2_5",
+   "u": "wp_p2_c",
+   "v": "j1",
+   "kind": "walkway",
+   "length": {
+    "value": 12.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath reaches the fork at the south-east end of the Long car park."
+  },
+  {
+   "id": "e_tri_n1",
+   "u": "j1",
+   "v": "ad_n",
+   "kind": "walkway",
+   "length": {
+    "value": 29.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path along the north side of the green triangle, beside the road leaving the Long car park, to the north AD panel."
+  },
+  {
+   "id": "e_tri_n2",
+   "u": "ad_n",
+   "v": "j3",
+   "kind": "walkway",
+   "length": {
+    "value": 14.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues east to the triangle's north-east corner at the zebra crossing."
+  },
+  {
+   "id": "e_tri_w",
+   "u": "j1",
+   "v": "j4",
+   "kind": "walkway",
+   "length": {
+    "value": 24.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path along the west side of the green triangle, beside the north-west road, to the north-west zebra crossing."
+  },
+  {
+   "id": "e_tri_s",
+   "u": "j4",
+   "v": "j3",
+   "kind": "walkway",
+   "length": {
+    "value": 28.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path along the south side of the green triangle, following the north edge of the Roundabout."
+  },
+  {
+   "id": "e_x_nw",
+   "u": "j4",
+   "v": "j2",
+   "kind": "crossing",
+   "length": {
+    "value": 18.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Drawn zebra crossing over the north-west road where it enters the Roundabout."
+  },
+  {
+   "id": "e_x_ne",
+   "u": "j3",
+   "v": "j5",
+   "kind": "crossing",
+   "length": {
+    "value": 12.1,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Drawn zebra crossing over the Roundabout's north-east arm."
+  },
+  {
+   "id": "e_e_w",
+   "u": "j5",
+   "v": "j6",
+   "kind": "walkway",
+   "length": {
+    "value": 24.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path south along the east side of the Roundabout, beside a narrow green triangle."
+  },
+  {
+   "id": "e_e_ad",
+   "u": "j5",
+   "v": "ad_e",
+   "kind": "walkway",
+   "length": {
+    "value": 18.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path south-east from the crossing to marker 4 and the east AD panel."
+  },
+  {
+   "id": "e_e_link",
+   "u": "ad_e",
+   "v": "j6",
+   "kind": "walkway",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short link path between two green triangles, from marker 4 to the roundabout path."
+  },
+  {
+   "id": "e_e_se",
+   "u": "ad_e",
+   "v": "j12",
+   "kind": "walkway",
+   "length": {
+    "value": 23.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues south-east beside a green triangle. A verge and the road curving south-east lie to its east."
+  },
+  {
+   "id": "e_e_road",
+   "u": "j6",
+   "v": "j12",
+   "kind": "walkway",
+   "length": {
+    "value": 22.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path along the north-east side of the south-east road, below a green triangle."
+  },
+  {
+   "id": "e_x_s",
+   "u": "j6",
+   "v": "j7",
+   "kind": "crossing",
+   "length": {
+    "value": 19.9,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Drawn zebra crossing over the Roundabout's south-east arm."
+  },
+  {
+   "id": "e_ccp_a",
+   "u": "j12",
+   "v": "ccp_3",
+   "kind": "walkway",
+   "length": {
+    "value": 20.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path south-east between the south-east road and a parking row, to marker 3."
+  },
+  {
+   "id": "e_ccp_b",
+   "u": "ccp_3",
+   "v": "j10",
+   "kind": "walkway",
+   "length": {
+    "value": 20.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues south-east along the parking row to the zebra crossing."
+  },
+  {
+   "id": "e_x_se",
+   "u": "j10",
+   "v": "j11",
+   "kind": "crossing",
+   "length": {
+    "value": 16.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Drawn zebra crossing over the south-east road."
+  },
+  {
+   "id": "e_ne_a",
+   "u": "j10",
+   "v": "wp_ne_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 26.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path south-east between the south-east road and a road to the north-east."
+  },
+  {
+   "id": "e_ne_b",
+   "u": "wp_ne_mid",
+   "v": "wp_ne_end",
+   "kind": "walkway",
+   "length": {
+    "value": 25.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues south-east toward the right edge."
+  },
+  {
+   "id": "e_ne_c",
+   "u": "wp_ne_end",
+   "v": "exit_e",
+   "kind": "walkway",
+   "length": {
+    "value": 6.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path bends and reaches the right frame (way out of the map)."
+  },
+  {
+   "id": "e_rb_a",
+   "u": "j2",
+   "v": "wp_rb_sw",
+   "kind": "walkway",
+   "length": {
+    "value": 17.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Wide path curving south around the west side of the Roundabout, with buildings to the south-west."
+  },
+  {
+   "id": "e_rb_b",
+   "u": "wp_rb_sw",
+   "v": "wp_rb_s",
+   "kind": "walkway",
+   "length": {
+    "value": 16.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path curving around the south-west side of the Roundabout."
+  },
+  {
+   "id": "e_rb_c",
+   "u": "wp_rb_s",
+   "v": "j7",
+   "kind": "walkway",
+   "length": {
+    "value": 15.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path along the south side of the Roundabout to the south-east zebra crossing."
+  },
+  {
+   "id": "e_s_a",
+   "u": "j7",
+   "v": "wp_s_a",
+   "kind": "walkway",
+   "length": {
+    "value": 26.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path south-east along the south-west side of the south-east road, with a grass verge and buildings beyond."
+  },
+  {
+   "id": "e_s_b",
+   "u": "wp_s_a",
+   "v": "j11",
+   "kind": "walkway",
+   "length": {
+    "value": 30.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues south-east to the zebra crossing."
+  },
+  {
+   "id": "e_s_c",
+   "u": "j11",
+   "v": "wp_s_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 36.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues south-east along the road, past the brown-roofed buildings."
+  },
+  {
+   "id": "e_s_d",
+   "u": "wp_s_mid",
+   "v": "wp_s_low",
+   "kind": "walkway",
+   "length": {
+    "value": 20.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path continues past the grey building at the bottom right."
+  },
+  {
+   "id": "e_s_e",
+   "u": "wp_s_low",
+   "v": "exit_s",
+   "kind": "walkway",
+   "length": {
+    "value": 15.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Path turns south to the bottom frame at the down arrow (way out of the map)."
+  },
+  {
+   "id": "e_p1_a",
+   "u": "exit_w_lower",
+   "v": "wp_p1_a",
+   "kind": "walkway",
+   "length": {
+    "value": 20.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath from the left frame south-east, past a small brown-roofed building."
+  },
+  {
+   "id": "e_p1_b",
+   "u": "wp_p1_a",
+   "v": "wp_p1_b",
+   "kind": "walkway",
+   "length": {
+    "value": 32.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath south-east between the north-west road and the small tan building, then the Large building."
+  },
+  {
+   "id": "e_p1_c",
+   "u": "wp_p1_b",
+   "v": "lb_1",
+   "kind": "walkway",
+   "length": {
+    "value": 32.2,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath along the north-east face of the Large building to marker 1."
+  },
+  {
+   "id": "e_p1_d",
+   "u": "lb_1",
+   "v": "j2",
+   "kind": "walkway",
+   "length": {
+    "value": 40.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Footpath continues south-east along the Large building to the Roundabout's north-west crossing."
+  },
+  {
+   "id": "e_sq",
+   "u": "j2",
+   "v": "sq_ne",
+   "kind": "open_area",
+   "length": {
+    "value": 8.5,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No path drawn. Step from the path into the gap between the Large building and the buildings to its south-east, leading toward the SQUARE."
+  },
+  {
+   "id": "e_lawn_l",
+   "u": "ad_n",
+   "v": "lawn_l",
+   "kind": "crossing",
+   "length": {
+    "value": 15.4,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No crossing drawn. Cross the road north of the green triangle to the edge of the LARGE LAWN."
+  },
+  {
+   "id": "e_lcp_p",
+   "u": "lcp_2",
+   "v": "lcp_p",
+   "kind": "open_area",
+   "length": {
+    "value": 23.7,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No path drawn. Walk across the Long car park's lower parking row to the aisle beside the P symbol."
+  },
+  {
+   "id": "e_lawn_s",
+   "u": "ccp_3",
+   "v": "lawn_s",
+   "kind": "crossing",
+   "length": {
+    "value": 25.0,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "No crossing drawn. Go across the parking row next to marker 3 and the road beyond it to the grass margin of the SMALL LAWN."
+  },
+  {
+   "id": "e_ccp_p",
+   "u": "lawn_s",
+   "v": "ccp_p",
+   "kind": "open_area",
+   "length": {
+    "value": 7.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "uncertain",
+   "description": "From the lawn margin onto the parking row with the P symbol; no path drawn."
+  }
+ ],
+ "places": [
+  {
+   "name": "Large building",
+   "nodes": [
+    "lb_1"
+   ],
+   "description": "Large tan building west of the Roundabout. Marker 1 is on the footpath along its north-east face; its name label is on its south-west side, next to the SQUARE label."
+  },
+  {
+   "name": "Long car park",
+   "nodes": [
+    "lcp_2",
+    "j1"
+   ],
+   "description": "Two long parking rows at the upper left. Marker 2 is on the footpath along the south-west side; the label is at the south-east end, near the fork at the green triangle."
+  },
+  {
+   "name": "Compact car park",
+   "nodes": [
+    "ccp_3",
+    "ccp_p"
+   ],
+   "description": "Parking rows south-east of the Roundabout. Marker 3 is on the path beside one row; the label and a P symbol are on a second row on the SMALL LAWN, across a road."
+  },
+  {
+   "name": "Advertising panels",
+   "nodes": [
+    "ad_e",
+    "ad_n"
+   ],
+   "description": "Two advertising panels: marker 4 with an AD panel east of the Roundabout, and an AD panel with the 'Advertising panels' label on the path north of the green triangle."
+  },
+  {
+   "name": "Car park",
+   "nodes": [
+    "lcp_p"
+   ],
+   "description": "P symbol in the Long car park at the upper left."
+  },
+  {
+   "name": "Car park",
+   "nodes": [
+    "ccp_p"
+   ],
+   "description": "P symbol on the Compact car park row lying on the SMALL LAWN, at the right."
+  },
+  {
+   "name": "Advertising panel",
+   "nodes": [
+    "ad_n"
+   ],
+   "description": "AD symbol north of the Roundabout, on the north side of the green triangle beside the 'Advertising panels' label."
+  },
+  {
+   "name": "Advertising panel",
+   "nodes": [
+    "ad_e"
+   ],
+   "description": "AD symbol east of the Roundabout, beside marker 4."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "j4",
+    "j3",
+    "j6",
+    "j7",
+    "j2"
+   ],
+   "description": "Large road roundabout with a green central island in the middle of the map. Walkers stay on the surrounding paths and cross its arms at the zebra crossings; no access to the island is drawn."
+  },
+  {
+   "name": "SQUARE",
+   "nodes": [
+    "sq_ne"
+   ],
+   "description": "Pale open ground at the bottom-left, around the Large building and behind the row of buildings. No drawn path leads into it."
+  },
+  {
+   "name": "LARGE LAWN",
+   "nodes": [
+    "lawn_l"
+   ],
+   "description": "Large lawn with trees covering the upper right, bounded by the Long car park and roads. No drawn path leads into it."
+  },
+  {
+   "name": "SMALL LAWN",
+   "nodes": [
+    "lawn_s"
+   ],
+   "description": "Lawn at the right, ringed by a road loop, carrying the Compact car park row with the P symbol."
+  },
+  {
+   "name": "Way out of the map",
+   "nodes": [
+    "exit_w_upper"
+   ],
+   "description": "Left edge, upper: the footpath along the Long car park leaves the map below the arrow box."
+  },
+  {
+   "name": "Way out of the map",
+   "nodes": [
+    "exit_w_lower"
+   ],
+   "description": "Left edge, lower: the footpath along the Large building leaves the map below the arrow box."
+  },
+  {
+   "name": "Way out of the map",
+   "nodes": [
+    "exit_e"
+   ],
+   "description": "Right edge, lowest arrow: the path north-east of the south-east road leaves the map."
+  },
+  {
+   "name": "Way out of the map",
+   "nodes": [
+    "exit_s"
+   ],
+   "description": "Bottom edge, down arrow: the path south-west of the south-east road leaves the map."
+  }
+ ]
+}

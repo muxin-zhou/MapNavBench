@@ -1,0 +1,12 @@
+{
+ "isaac_python": "~/isaacsim/python.sh",
+ "cli": {"claude": "~/.local/bin/claude", "codex": "~/.local/bin/codex"},
+ "decision_keys": {"typesafe": "~/.config/mapnav/provider_api.key"},
+ "experiments": "~/map2world-experiments",
+ "model_cache": "~/.cache/huggingface/hub",
+ "file_store": "~/.cache/mapnav/files",
+ "scene_store": "~/.cache/mapnav/scenes",
+ "area_store": "~/mapnav-areas/dev",
+ "sealed_area_store": "~/mapnav-areas/sealed",
+ "mapladder_archives": {"2.5.1": "~/mapladder/full_2.5.1"}
+}

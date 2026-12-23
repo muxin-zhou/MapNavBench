@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/reply_rejected.schema.json",
+  "title": "mapnav.events/1 reply_rejected",
+  "description": "A model reply the harness could not use (its parse problems), and what happens next: a re-ask, a fallback, the end of the trip, or 'kept' (the harness goes on with what it could read). Every rejected reply gets one row (mapnav_agent.events.RejectedReplies, on each conversation's exchanges); role names the asking role and cause the reply's model_call end row.",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "reply_rejected"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "problems",
+        "reasks_used",
+        "reasks_left",
+        "next"
+      ],
+      "properties": {
+        "problems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "reasks_used": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reasks_left": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "next": {
+          "enum": [
+            "reask",
+            "fallback",
+            "end_trip",
+            "kept"
+          ]
+        }
+      }
+    }
+  }
+}

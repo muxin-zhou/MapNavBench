@@ -1,0 +1,786 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/envelope.schema.json",
+  "title": "mapnav.events/1 row",
+  "description": "One row of a trip's events.jsonl (append-only, one JSON object per line, flushed per line). Every row names the format (schema_version, 'mapnav.events/1'). kind is one of the closed set of common kinds (each has its own row schema in kinds/, whose data is strict) or '<harness>.<name>' for a harness-only kind, whose data is free. x holds a harness's own extras on any row: shared readers (the runner, the scorer) never read it. Minor 1.1 adds the optional otel (every row its writer, mapnav_agent.events.EventLog, writes): the row's place in the trip's OpenTelemetry trace (mapnav_agent.event_spans); rows without it (1.0) stay valid. Minor 1.2 adds trip_start's optional step_actions (kinds/trip_start.schema.json); trip_start rows without it (1.0, 1.1) stay valid. Minor 1.3 adds a localization's optional map_point (kinds/localization.schema.json); localization rows without it (1.0 to 1.2) stay valid.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "seq",
+    "kind",
+    "utc",
+    "elapsed_s",
+    "stop_id",
+    "data"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "mapnav.events/1",
+      "description": "the format of this row (a reader refuses an unknown major version)"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "0, 1, 2, ... dense within the trip"
+    },
+    "kind": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "trip_start",
+            "trip_end",
+            "model_call",
+            "reply_rejected",
+            "tool_call",
+            "tool_result",
+            "decision",
+            "localization",
+            "views",
+            "action",
+            "check",
+            "arrival_declared",
+            "rollover",
+            "limit",
+            "fallback",
+            "note"
+          ]
+        },
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*\\.[a-z][a-z0-9_]*$",
+          "description": "a harness-only kind: <harness>.<name>"
+        }
+      ]
+    },
+    "utc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?Z$"
+    },
+    "elapsed_s": {
+      "type": "number",
+      "minimum": 0,
+      "description": "monotonic seconds since the trip's start"
+    },
+    "stop_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "kept as today (the init gate records it; hm4's summary and hm_rd's shared counter use it)"
+    },
+    "span": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z][a-z_]*:[0-9]+$",
+      "description": "the unit this row belongs to: stop:7, loc:3, plan:2, walker:12, step:40"
+    },
+    "role": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/role_name"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "the model role concerned; required for model_call, check and rollover"
+    },
+    "cause": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "seq of the earlier row this one answers (tool_result -> tool_call, model_call end -> start, action end -> start, localization -> decision)"
+    },
+    "phase": {
+      "enum": [
+        "start",
+        "end",
+        null
+      ],
+      "description": "for model_call and action only"
+    },
+    "data": {
+      "type": "object"
+    },
+    "x": {
+      "type": "object",
+      "description": "harness-specific extras on any row"
+    },
+    "otel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trace_id",
+        "span_id",
+        "parent_span_id"
+      ],
+      "description": "minor 1.1: the row's span in the trip's OpenTelemetry trace (trip > step > model call, tool call); attribute names are the OpenTelemetry GenAI conventions' (gen_ai.*, error.type) or mapnav.*",
+      "properties": {
+        "trace_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{32}$"
+        },
+        "span_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "parent_span_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attributes": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[a-z_]+(\\.[a-z_]+)+$"
+          },
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "model_call",
+              "action"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "phase"
+        ],
+        "properties": {
+          "phase": {
+            "enum": [
+              "start",
+              "end"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "trip_start",
+              "trip_end",
+              "reply_rejected",
+              "tool_call",
+              "tool_result",
+              "decision",
+              "localization",
+              "views",
+              "check",
+              "arrival_declared",
+              "rollover",
+              "limit",
+              "fallback",
+              "note"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "phase": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "model_call",
+              "check",
+              "rollover"
+            ]
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "role"
+        ],
+        "properties": {
+          "role": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "lower-case hex sha256"
+    },
+    "word": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "a lower-case identifier: a harness, a source, a decision name, a reason word"
+    },
+    "role_name": {
+      "type": "string",
+      "pattern": "^[a-z]+(_[a-z]+)*$",
+      "description": "a model role's name, as design_command.Role checks it"
+    },
+    "error": {
+      "description": "an exception as a trip records it (mapnav_toolkit.trip.error_of / gateway_error_of); kind and record_path for a GatewayError, and provider when its client reported the provider's own error; traceback only where today's record keeps it",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "message"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string"
+        },
+        "kind": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "record_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provider": {
+          "description": "the provider's own error as the model's client reported it (mapnav_agent.gateways.GatewayError.provider: the Claude CLI's result event fields); present only when it reported one",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "api_error_status",
+            "api_error",
+            "api_error_origin"
+          ],
+          "properties": {
+            "api_error_status": {
+              "type": "integer"
+            },
+            "api_error": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "api_error_origin": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "traceback": {
+          "type": "string"
+        }
+      }
+    },
+    "usage_row": {
+      "description": "one frontier-model call's usage row, exactly the gateway's (gateways.base.SessionGateway._usage)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "call_index",
+        "backend",
+        "model"
+      ],
+      "properties": {
+        "call_index": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "backend": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_reported": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "session_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "session_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "first_in_session": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "elapsed_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "input_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_read_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_write_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "output_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "reasoning_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "context_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cost_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cost_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "client_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "the command-line client's version (null: its --version failed); absent for a call through no client"
+        },
+        "model_snapshot": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "the model id the command-line client reported for the requested model (null: none it reported is; mapnav_agent.gateways.ledger.model_snapshot); absent for a call through no client"
+        },
+        "prompt_sha256": {
+          "$ref": "#/definitions/sha256",
+          "description": "sha256 of the call's model-visible text (its prompt.txt)"
+        },
+        "role": {
+          "$ref": "#/definitions/role_name"
+        }
+      }
+    },
+    "totals": {
+      "description": "usage totals of one role: exactly mapnav_agent.events.usage_totals (the one totals function)",
+      "type": "object",
+      "required": [
+        "calls",
+        "errors",
+        "sessions",
+        "input_tokens",
+        "cache_read_tokens",
+        "cache_write_tokens",
+        "output_tokens",
+        "reasoning_tokens",
+        "cost_usd",
+        "elapsed_s",
+        "calls_without_input_tokens",
+        "calls_without_cache_read_tokens",
+        "calls_without_cache_write_tokens",
+        "calls_without_output_tokens",
+        "calls_without_reasoning_tokens",
+        "calls_without_cost_usd",
+        "calls_without_elapsed_s",
+        "cache_read_share"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "errors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sessions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "input_tokens": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cache_read_tokens": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cache_write_tokens": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "output_tokens": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reasoning_tokens": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cost_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "elapsed_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "calls_without_input_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_cache_read_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_cache_write_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_output_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_reasoning_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_cost_usd": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "calls_without_elapsed_s": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cache_read_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "calls_not_sent": {
+          "description": "calls refused before anything was sent (usage rows with sent false): no model call, not in calls; present only when there is one",
+          "type": "integer",
+          "minimum": 1
+        },
+        "client_versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "calls_without_client_version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "models_requested": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "models_reported": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "models_reported_not_requested": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "calls_without_model_reported": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model_snapshots": {
+          "description": "the distinct model snapshots the command-line client reported for the requested model (mapnav_agent.gateways.ledger.client_totals)",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "calls_without_model_snapshot": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "hypothesis": {
+      "description": "one ranked hypothesis (mapnav_toolkit.localization.Hypothesis without its evidence lists, which stay in the decision's x)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank",
+        "region",
+        "facing_toward",
+        "p"
+      ],
+      "properties": {
+        "rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "facing_toward": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "p": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "odom": {
+      "description": "relative odometry of a capture (the adapter's Odom.to_dict); t_s is the simulator clock the evaluation side judges localizations at",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "t_s",
+        "x_m",
+        "y_m",
+        "yaw_rad"
+      ],
+      "properties": {
+        "t_s": {
+          "type": "number"
+        },
+        "x_m": {
+          "type": "number"
+        },
+        "y_m": {
+          "type": "number"
+        },
+        "yaw_rad": {
+          "type": "number"
+        },
+        "frame": {
+          "type": "string"
+        },
+        "yaw_convention": {
+          "type": "string"
+        }
+      }
+    },
+    "view": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "view_id",
+        "bearing_deg",
+        "path"
+      ],
+      "properties": {
+        "view_id": {
+          "type": "string"
+        },
+        "bearing_deg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "target": {
+      "description": "where an action goes: a visible point (view_id, pixel), a bearing, or a node",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "node",
+        "view_id",
+        "pixel",
+        "bearing_deg",
+        "cap_m"
+      ],
+      "properties": {
+        "kind": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "visible_point",
+            "bearing",
+            "node",
+            null
+          ]
+        },
+        "node": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "view_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pixel": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "bearing_deg": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "cap_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "version": "1.3"
+}

@@ -1,0 +1,27 @@
+# map2world_free_tool: attaching an outside MCP tool takes one file like this one: its server, where it sits inside observe's and step's
+# parentheses, and the words the model reads for it. On the scripted endpoint here, so the example runs with no model; a cell for a
+# model leaves out the fake endpoint and its script. mip/tools/map2world/inside.py says what a row holds.
+
+defaults:
+  - map2world_minimal
+  - override api: fake
+  - _self_
+
+agent:
+  tools:
+    word: free_tool
+    inside:
+      servers:
+        signs: {command: [python, mip/tools/map2world/example_outside_tool.py]}
+      observe:
+        - {target: signs, server: signs, tool: read_signs, pass: {views: $look.views}}
+      step:
+        - {kind: go_to, server: signs, tool: go_to, pass: {number: $value}}
+prompts:
+  fragments:
+    tool_observe:
+      more_targets: ' target "signs": the signs a reading tool finds in the last look.'
+    tool_step:
+      more_actions: ' {"go_to": n} = go to the place a tool numbers n.'
+api:
+  gateway_script: '[["observe",{"target":"world"}],["observe",{"target":"signs"}],["step",{"actions":[{"go_to":1}]}],["step",{"actions":[{"declare_arrival":"scripted: no model read this"}]}]]'

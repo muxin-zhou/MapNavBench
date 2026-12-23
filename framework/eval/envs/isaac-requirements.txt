@@ -1,0 +1,5 @@
+# The simulator server's Python environment: the essential versions (Isaac Sim 5.1 runs on Python 3.11).
+# framework/eval/envs/setup_isaac.sh builds it; mapnav_eval was validated with Kit 107.3.3 and NVIDIA driver 580.
+--extra-index-url https://pypi.nvidia.com
+isaacsim[all,extscache]==5.1.0.0     # the simulator: the Isaac backend's physics and render settings are tuned on it
+torch>=2.5                           # loads the Go2 walking policy (not part of this release: data/assets/README.md)

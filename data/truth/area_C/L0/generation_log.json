@@ -1,0 +1,14 @@
+{
+ "area": "area_C",
+ "level": "L0",
+ "updated_utc": "2026-10-13T18:21:02.565206+00:00",
+ "model_calls": 0,
+ "method": "rendered by code (gen/l0.py): the simulator's top-down RGB on the L1 page under the L1 similarity, with the canonical names of Lambda at their true places; no model call",
+ "renderer_sha256": "584219411c0f259ff5895220388fe8271358c5a678b959756566a24a8dd23d9f",
+ "landmarks_file": "truth/area_C/landmarks_proposal.json",
+ "landmarks_sha256": "debf1facc6e87933c5f4c258cd0aa9693f5cff9861bcad828a15356fa1c42a45",
+ "outputs": {
+  "map_png": "1aa49addf3f0fe30a42bb6293ed9f484e1fcf7faac0d48441cb86586a472e6d6",
+  "map_svg": "743afa2102323668f35b298849c871952760949c716c72e2ffced7518b535f8d"
+ }
+}

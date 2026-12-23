@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# The shared runner of this repository: ./mapnav COMMAND, the commands mapnav_runner's __main__ lists (START_HERE.md).
+# MAPNAV_PYTHON names the Python to use (default: the repository's .venv, else python3). The caller's PYTHONPATH comes
+# after this checkout's runner (a --plugin module on it reaches the runner and the simulator server).
+set -euo pipefail
+ROOT=$(cd "$(dirname "$(readlink -f "$0")")" && pwd)
+PY=${MAPNAV_PYTHON:-}
+if [ -z "$PY" ]; then
+  if [ -x "$ROOT/.venv/bin/python" ]; then PY="$ROOT/.venv/bin/python"; else PY=python3; fi
+fi
+PYTHONPATH="$ROOT/framework/runner/src${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -B -m mapnav_runner "$@"

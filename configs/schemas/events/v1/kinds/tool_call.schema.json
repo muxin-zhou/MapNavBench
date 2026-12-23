@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.mapnav.invalid/events/v1/kinds/tool_call.schema.json",
+  "title": "mapnav.events/1 tool_call",
+  "description": "A tool request the model made (before the tool is served): inside a turn's tool round, or an action served outside one (mapnav_agent.actions.ToolCalls, which writes the effect).",
+  "allOf": [
+    {
+      "$ref": "../envelope.schema.json"
+    }
+  ],
+  "properties": {
+    "kind": {
+      "const": "tool_call"
+    },
+    "data": {
+      "$ref": "#/definitions/data"
+    }
+  },
+  "definitions": {
+    "data": {
+      "description": "round counts from 1 within the turn; rounds_left is what remains after this one; effect is the tool's effect class (mapnav_agent.tools.EFFECTS), written by ToolCalls (a row without it is a read tool's tool round)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tool",
+        "args",
+        "round",
+        "rounds_left"
+      ],
+      "properties": {
+        "tool": {
+          "$ref": "../envelope.schema.json#/definitions/word"
+        },
+        "args": {
+          "type": "object"
+        },
+        "round": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rounds_left": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "effect": {
+          "enum": [
+            "read",
+            "move",
+            "end_trip"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mapnav.experiment/1",
+  "title": "One experiment: the harnesses, their models and options, the episodes, the axes and the repeats that ./mapnav plan, run, resume and report read (mapnav_runner.experiment)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "purpose", "mode", "harnesses", "episodes"],
+  "properties": {
+    "schema": {"const": "mapnav.experiment/1"},
+    "name": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]{0,63}$", "description": "default: the file's name without .yaml"},
+    "purpose": {"enum": ["comparison", "diagnostic"], "description": "a comparison file runs only once its sha256 is in experiments/APPROVED (owner decision R3)"},
+    "mode": {"enum": ["full", "placement"]},
+    "settings": {"$ref": "#/$defs/settings", "description": "default [U]"},
+    "repeats": {"type": "integer", "minimum": 1, "description": "default 1"},
+    "episodes": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["ids"],
+         "properties": {"ids": {"type": "array", "items": {"type": "string", "pattern": "^area_[A-Za-z0-9_]+-L[0-9]+-(dev|test)-[0-9]{4}$"}, "minItems": 1, "uniqueItems": true}}},
+        {"type": "object", "additionalProperties": false, "required": ["areas", "splits", "slots"],
+         "properties": {
+           "areas": {"type": "array", "items": {"type": "string", "pattern": "^[A-Za-z0-9_]+$"}, "minItems": 1, "uniqueItems": true},
+           "splits": {"type": "array", "items": {"enum": ["dev", "test"]}, "minItems": 1, "uniqueItems": true},
+           "slots": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 9999}, "minItems": 1, "uniqueItems": true}}}
+      ]
+    },
+    "axes": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "map_level": {"$ref": "#/$defs/rungs"},
+        "execution": {"$ref": "#/$defs/rungs"},
+        "world": {"$ref": "#/$defs/rungs"},
+        "told_robot": {"$ref": "#/$defs/rungs"},
+        "routes": {"$ref": "#/$defs/rungs", "description": "the routes ablation (fw-22): off (every main row), on or on_free; quote off and on in YAML (\"off\"), which reads them bare as booleans"},
+        "weather": {"$ref": "#/$defs/rungs", "description": "the weather (round 3 T19, mapnav_runner.experiment_axes): default (today's light, nothing composed: every main row) or a condition of the machine profile's conditions catalogue (clear_noon, low_sun, misty, overcast, night, or a registered rung; unavailable without a catalogue); a condition's runs are the row <row>/wx:<name>, each with its values drawn from weather_seed, the episode and the repeat, and record the row label part weather <name>@<catalogue sha8>"},
+        "options": {"type": "array", "minItems": 1, "uniqueItems": true,
+                     "description": "the option arms (round 3 T11): each arm none (the main row, the default) or name=value parts joined by + (go_to=point+arrival_mark=depth, map_condition=blank), each a value that gives every harness of the file's runs a row label of their own (a value its contract declares an ablation, its blank_map_option or its map_free_option: mapnav_runner.episode.option_row_labels), never an option of the routes axis, a harness section or the run options; an arm's runs are the row <row>/options:<arm> (its parts sorted by name) and record those row label parts (ablation <name>=<value>, blank map, map withheld); within an episode and repeat the arms run one after the other, episode i of repeat k starting with arm (i + k) mod n",
+                     "items": {"type": "string", "pattern": "^(none|[a-z][a-z0-9_]*=[A-Za-z0-9_.-]+([+][a-z][a-z0-9_]*=[A-Za-z0-9_.-]+)*)$"}}
+      }
+    },
+    "weather_seed": {"type": "integer", "minimum": 0, "description": "the seed every run's weather values are drawn from, with its episode and repeat and nothing else (required beside a weather condition)"},
+    "weather": {"type": "object", "description": "values a condition of axes.weather takes as given instead of drawn, by condition, and the run's choices, never drawn: lamp (on or off, where the condition's robot lamp is optional; off when not given) and exposure (condition, the default, or comparable: the condition's comparable_across_conditions mode)",
+                "additionalProperties": {"type": "object", "additionalProperties": false, "minProperties": 1,
+                                         "properties": {"sky": {"type": "string", "minLength": 1}, "elevation_deg": {"type": "number"},
+                                                        "azimuth_deg": {"type": "number"}, "strength": {"type": "number"},
+                                                        "lamp": {"enum": ["on", "off", true, false], "description": "on or off; YAML reads a bare on / off as true / false, read as on / off"},
+                                                        "exposure": {"enum": ["condition", "comparable"]}}}},
+    "weather_catalogue_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "description": "the sha256 of the conditions catalogue (CONDITIONS.json) the runs compose: a comparison file with a weather condition pins it, and it must be a catalogue the repository pins (data/bim/conditions.json)"},
+    "body": {"type": "string", "description": "the body of every run, when axes.execution is not given"},
+    "rig": {"$ref": "#/$defs/file", "description": "a shipped rig's name, or a mapnav.rig/1 file (a path ending .json, or {path, sha256}; relative to this file; a comparison file pins it)"},
+    "caps": {"enum": ["comparison"], "description": "the cap table every run runs under, checked at plan: the study's one table (owner decisions R5, O42); --caps is then refused"},
+    "harnesses": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/harness"}}
+  },
+  "$defs": {
+    "settings": {"type": "array", "items": {"type": "string", "pattern": "^(U|K|oracle-[a-z0-9_-]+)$"}, "minItems": 1, "uniqueItems": true},
+    "rungs": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1, "uniqueItems": true},
+    "file": {
+      "oneOf": [
+        {"type": "string", "minLength": 1},
+        {"type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+         "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}
+      ]
+    },
+    "model": {
+      "type": "object", "additionalProperties": false, "minProperties": 1,
+      "properties": {"model": {"type": "string"}, "backend": {"type": "string"}, "effort": {"type": "string"}}
+    },
+    "harness": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "cell": {"type": "string", "description": "mip_nav: the MIP cell it runs (its option cell)"},
+        "settings": {"$ref": "#/$defs/settings", "description": "this harness's settings, in place of the file's"},
+        "options": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean"]}},
+        "models": {"type": "object", "additionalProperties": {"$ref": "#/$defs/model"}},
+        "budgets": {"type": "object"},
+        "config": {"$ref": "#/$defs/file"},
+        "variant": {"$ref": "#/$defs/file"}
+      }
+    }
+  }
+}

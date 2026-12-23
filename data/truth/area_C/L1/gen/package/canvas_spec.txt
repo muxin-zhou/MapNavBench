@@ -1,0 +1,9 @@
+Canvas: 2000 x 1760 px. SVG root: width="2000" height="1760" viewBox="0 0 2000 1760". Origin at the top-left corner, x to the right, y down.
+Map frame (the only place where ground is drawn): the square x 40..1640, y 110..1710 (1600 x 1600 px). It shows 250 m x 250 m of ground.
+Scale: 6.4 px = 1 m (1 px = 0.15625 m), the same in every direction. Examples: 10 m = 64 px, 50 m = 320 px, 100 m = 640 px.
+Orientation: canvas up is the world's +y direction, which this package calls north; canvas right is east. A north arrow, if you draw one, points straight up.
+Every coordinate in the layout description and the object list is already in canvas pixels of this canvas (the similarity has been applied for you). Draw each feature at exactly those coordinates.
+Outside the frame: a title band (y 0..100, full width) and a side panel (x 1660..1990, y 110..1710) for the title, legend, scale bar and north arrow. Nothing of the ground may be drawn outside the frame: clip the ground to the frame. Ways that continue beyond the frame end at the frame edge (see the frame exits).
+The map will be rasterized to a PNG of exactly this size with a standard SVG renderer (CairoSVG): use plain SVG 1.1 shapes, paths, text and clip paths; generic font families only (sans-serif, serif); no external files, images, scripts, filters or CSS imports.
+Label budget: at most 16 labels on the ground (the title, legend, scale bar and north arrow do not count).
+Type: place labels at least 18 px high, area labels at least 16 px, the title at least 36 px; dark text with a light halo (draw the same text twice: first with a thick light stroke, then the fill) where it crosses other drawing. The map will also be viewed downscaled to about 1500 px wide, so keep labels and symbols legible at that size.

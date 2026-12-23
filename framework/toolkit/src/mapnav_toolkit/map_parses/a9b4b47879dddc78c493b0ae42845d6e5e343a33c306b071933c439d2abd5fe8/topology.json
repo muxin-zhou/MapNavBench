@@ -1,0 +1,589 @@
+{
+ "schema_version": "wg-topology-1",
+ "map_notes": {
+  "style": "Freehand sketch in blue ink on plain off-white paper. It is a top-down plan, only roughly to scale. Every way is a single wobbly blue line, and the map does not say whether a line is a road or a footpath. A circle labelled 'Roundabout' near the centre is where all four ways meet. A large tilted rectangle on the left is labelled 'Large building'. Two small squares with a 'P' inside are labelled 'Long P' (upper left) and 'Compact P' (right of centre). A small rectangle on a short post, right of the roundabout, is labelled 'Panels'. Arrowheads on the ends of two ways show that they run on beyond the sheet. A wavy scale bar marked '~100 m' is at the lower left.",
+  "scale_bar": {
+   "present": true,
+   "text": "~100 m",
+   "units": "m",
+   "meters_per_image_width": 254
+  },
+  "north_arrow": {
+   "present": false,
+   "direction_deg_cw_from_image_up": null
+  },
+  "legend_items": [],
+  "frame_semantics": "Two ways continue beyond the drawn area, shown by arrowheads on their ends. (1) The way that passes the Large building ends at the left edge, about a fifth of the way down, in a left-pointing arrow: it continues off the map to the left. (2) The long way from the bottom-right side of the roundabout ends near the bottom-right corner in a downward-pointing arrow: it continues off the map downward. The ways to Long P and Compact P stop at those squares. Four more arrows are drawn on their own, joined to no line: one pointing left at the upper left (about 0.14 of the height down), just above the way's own arrow, and three pointing right at the right edge (about 0.65, 0.78 and 0.84 of the height down; the first is level with Compact P). They suggest that something lies beyond the frame in those directions. No way is drawn to them and nothing says where they lead, so they are not part of the network. Everything else shown lies inside the frame.",
+  "floors": [],
+  "distortion_warnings": [
+   "Freehand sketch: lines wobble and things are only roughly placed, so all positions and lengths are approximate.",
+   "The scale bar is itself marked approximate ('~100 m') and drawn as a wavy line, so metre lengths taken from it are rough estimates.",
+   "Ways are single lines with no width. Road or path widths, kerbs and pavements are not shown.",
+   "The 'P' squares, the 'Panels' symbol and the arrows are symbols: their drawn size and shape do not show the real size or extent of what they stand for.",
+   "The way past the Large building is drawn almost on the building's upper-right outline (the two lines touch near the middle of that side), so the real gap between the way and the building is unclear.",
+   "Nothing beyond the arrows is drawn; the length and destination of those continuations are unknown."
+  ],
+  "other": "There is no legend and no north arrow, so all directions in these notes are image directions (up, down, left, right). The scale bar spans about 0.39 of the image width, so the full width represents about 254 m. No distances or walking times are written on the map. The 'P' inside the two squares is the usual parking sign, but the map does not say so. What the 'Panels' are is not explained. No doors or entrances are drawn on the Large building; only its upper-right side faces a way. The roundabout suggests the lines may be roads used by vehicles. No pavements or pedestrian crossings are drawn, so walking along the ways or around the roundabout may mean walking beside traffic. The four ways meet only at the roundabout. The way to Long P and the way past the Large building run roughly side by side but do not meet anywhere else. The way to Compact P runs alongside the long way to the downward arrow, about 5-6 m apart, and the corner of the Compact P square is about 5 m from the long way, yet no link between them is drawn. Apart from the four loose arrows described under frame_semantics, the drawn network is one connected graph."
+ },
+ "nodes": [
+  {
+   "id": "exit_left",
+   "label": "Left-edge arrow (way continues off the map)",
+   "kind": "boundary_exit",
+   "fx": 0.031,
+   "fy": 0.197,
+   "names": [],
+   "description": "Left end of the way that passes the Large building. The line ends in a left-pointing arrow at the left edge (the lower of the two left-pointing arrows there), so the way continues off the map to the left. The ground around is blank.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "wp_left_bend",
+   "label": "Bend next to the left-edge arrow",
+   "kind": "waypoint",
+   "fx": 0.082,
+   "fy": 0.203,
+   "names": [],
+   "description": "The way bends here. Coming from the horizontal arrow, it turns to run diagonally down and to the right, toward the Large building and the roundabout.",
+   "visible_landmarks": [
+    "Long P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_bldg_top",
+   "label": "Way above the top corner of the Large building",
+   "kind": "waypoint",
+   "fx": 0.171,
+   "fy": 0.306,
+   "names": [],
+   "description": "Point on the diagonal way just above the top corner of the tilted 'Large building' rectangle. From here the way runs along the building's upper-right side. The Long P square is a short way up and to the right.",
+   "visible_landmarks": [
+    "Large building",
+    "Long P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "large_bldg",
+   "label": "Large building",
+   "kind": "place",
+   "fx": 0.264,
+   "fy": 0.392,
+   "names": [
+    "Large building"
+   ],
+   "description": "Point on the way beside the middle of the upper-right side of the tilted rectangle labelled 'Large building'. The way is drawn right against the building outline here. No door or entrance is drawn.",
+   "visible_landmarks": [
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_bldg_right",
+   "label": "Way beside the right corner of the Large building",
+   "kind": "waypoint",
+   "fx": 0.358,
+   "fy": 0.461,
+   "names": [],
+   "description": "Point on the way just above the right-hand corner of the Large building outline. From here the way runs on, down and to the right, to the roundabout.",
+   "visible_landmarks": [
+    "Large building",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_l",
+   "label": "Roundabout, left arm (way past the Large building)",
+   "kind": "junction",
+   "fx": 0.447,
+   "fy": 0.52,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Where the way from the left-edge arrow, past the Large building, meets the left side of the roundabout circle.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ul",
+   "label": "Roundabout, upper-left arm (way from Long P)",
+   "kind": "junction",
+   "fx": 0.463,
+   "fy": 0.5,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Where the way from Long P meets the upper-left side of the roundabout circle, a little above the left arm.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_ur",
+   "label": "Roundabout, upper-right side",
+   "kind": "waypoint",
+   "fx": 0.504,
+   "fy": 0.505,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the upper-right part of the roundabout circle, nearest the 'Roundabout' label, which is just up and to the right. No way joins here.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_r",
+   "label": "Roundabout, right arm (way to Compact P)",
+   "kind": "junction",
+   "fx": 0.515,
+   "fy": 0.539,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Where the way to Compact P leaves the lower-right side of the roundabout circle. The Panels symbol stands just to the right.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_br",
+   "label": "Roundabout, bottom-right arm (long way to the downward arrow)",
+   "kind": "junction",
+   "fx": 0.497,
+   "fy": 0.556,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Where the long way to the downward arrow at the bottom right leaves the bottom-right side of the roundabout circle, just below and to the left of the way to Compact P.",
+   "visible_landmarks": [
+    "Roundabout",
+    "Panels"
+   ],
+   "floor": null
+  },
+  {
+   "id": "rb_bl",
+   "label": "Roundabout, lower-left side",
+   "kind": "waypoint",
+   "fx": 0.46,
+   "fy": 0.553,
+   "names": [
+    "Roundabout"
+   ],
+   "description": "Point on the lower-left part of the roundabout circle. No way joins here.",
+   "visible_landmarks": [
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "panels",
+   "label": "Panels",
+   "kind": "place",
+   "fx": 0.531,
+   "fy": 0.549,
+   "names": [
+    "Panels"
+   ],
+   "description": "Point on the way to Compact P just after it leaves the roundabout, nearest the small rectangle-on-a-post symbol labelled 'Panels'. The symbol stands off the way, about 8 m to the upper right, between the roundabout and this way.",
+   "visible_landmarks": [
+    "Panels",
+    "Roundabout"
+   ],
+   "floor": null
+  },
+  {
+   "id": "compact_p",
+   "label": "Compact P",
+   "kind": "place",
+   "fx": 0.638,
+   "fy": 0.661,
+   "names": [
+    "Compact P",
+    "P"
+   ],
+   "description": "End of the way from the roundabout, at the lower-left corner of a small square with 'P' inside, labelled 'Compact P'. The long way to the downward arrow passes about 5 m below and to the left, with no link drawn.",
+   "visible_landmarks": [
+    "Compact P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "long_p",
+   "label": "Long P",
+   "kind": "place",
+   "fx": 0.203,
+   "fy": 0.274,
+   "names": [
+    "Long P",
+    "P"
+   ],
+   "description": "Upper-left end of the way from the roundabout, at the lower-left corner of a small square with 'P' inside, labelled 'Long P'. The way does not continue past the square.",
+   "visible_landmarks": [
+    "Long P",
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_lp_mid",
+   "label": "Midway between Long P and the roundabout",
+   "kind": "waypoint",
+   "fx": 0.33,
+   "fy": 0.386,
+   "names": [],
+   "description": "Point about halfway along the diagonal way from Long P to the roundabout. The way past the Large building runs roughly parallel below and to the left, with the Large building beyond it.",
+   "visible_landmarks": [
+    "Large building"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_by_cp",
+   "label": "Long way beside Compact P",
+   "kind": "waypoint",
+   "fx": 0.624,
+   "fy": 0.674,
+   "names": [],
+   "description": "Point on the long way where it passes about 5 m below and to the left of the lower-left corner of the Compact P square. No link to Compact P is drawn here; Compact P is reached by its own way from the roundabout.",
+   "visible_landmarks": [
+    "Compact P"
+   ],
+   "floor": null
+  },
+  {
+   "id": "wp_long_mid",
+   "label": "Middle of the long way to the downward arrow",
+   "kind": "waypoint",
+   "fx": 0.755,
+   "fy": 0.79,
+   "names": [],
+   "description": "Point along the long, slightly wavy diagonal way between Compact P and the downward arrow. Nothing else is drawn beside it.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "wp_down_bend",
+   "label": "Bend above the downward arrow",
+   "kind": "waypoint",
+   "fx": 0.895,
+   "fy": 0.925,
+   "names": [],
+   "description": "Near the bottom-right corner of the map the diagonal way turns to run straight down into a downward-pointing arrow.",
+   "visible_landmarks": [],
+   "floor": null
+  },
+  {
+   "id": "exit_down",
+   "label": "Downward arrow (way continues off the map)",
+   "kind": "boundary_exit",
+   "fx": 0.896,
+   "fy": 0.955,
+   "names": [],
+   "description": "End of the long way from the roundabout: a downward-pointing arrow near the bottom edge, so the way continues off the map downward.",
+   "visible_landmarks": [],
+   "floor": null
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01",
+   "u": "exit_left",
+   "v": "wp_left_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 13,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "From the left-pointing arrow the way runs right along the arrow's shaft to the bend."
+  },
+  {
+   "id": "e02",
+   "u": "wp_left_bend",
+   "v": "wp_bldg_top",
+   "kind": "walkway",
+   "length": {
+    "value": 37,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The way runs diagonally down and to the right across blank ground toward the top corner of the Large building."
+  },
+  {
+   "id": "e03",
+   "u": "wp_bldg_top",
+   "v": "large_bldg",
+   "kind": "walkway",
+   "length": {
+    "value": 35,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The way continues diagonally down and to the right, closing in on the upper-right side of the Large building."
+  },
+  {
+   "id": "e04",
+   "u": "large_bldg",
+   "v": "wp_bldg_right",
+   "kind": "walkway",
+   "length": {
+    "value": 31,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The way runs right alongside the upper-right side of the Large building, touching its outline, then on past the building's right corner."
+  },
+  {
+   "id": "e05",
+   "u": "wp_bldg_right",
+   "v": "rb_l",
+   "kind": "walkway",
+   "length": {
+    "value": 28,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The way continues down and to the right from beside the building's right corner to the left side of the roundabout."
+  },
+  {
+   "id": "e06",
+   "u": "long_p",
+   "v": "wp_lp_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 46,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Diagonal way running down and to the right from the lower-left corner of the Long P square, across blank ground."
+  },
+  {
+   "id": "e07",
+   "u": "wp_lp_mid",
+   "v": "rb_ul",
+   "kind": "walkway",
+   "length": {
+    "value": 48,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The diagonal way continues down and to the right to the upper-left side of the roundabout."
+  },
+  {
+   "id": "e08",
+   "u": "rb_ul",
+   "v": "rb_l",
+   "kind": "walkway",
+   "length": {
+    "value": 6.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc of the roundabout circle on its upper-left side, between the Long P arm and the left arm."
+  },
+  {
+   "id": "e09",
+   "u": "rb_l",
+   "v": "rb_bl",
+   "kind": "walkway",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc of the roundabout circle round its lower-left side."
+  },
+  {
+   "id": "e10",
+   "u": "rb_bl",
+   "v": "rb_br",
+   "kind": "walkway",
+   "length": {
+    "value": 10.3,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc of the roundabout circle round its bottom to the bottom-right arm."
+  },
+  {
+   "id": "e11",
+   "u": "rb_br",
+   "v": "rb_r",
+   "kind": "walkway",
+   "length": {
+    "value": 6.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Short arc of the roundabout circle on its lower-right side, between the bottom-right arm and the Compact P arm."
+  },
+  {
+   "id": "e12",
+   "u": "rb_r",
+   "v": "rb_ur",
+   "kind": "walkway",
+   "length": {
+    "value": 10.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc of the roundabout circle round its right side, facing the Panels symbol."
+  },
+  {
+   "id": "e13",
+   "u": "rb_ur",
+   "v": "rb_ul",
+   "kind": "walkway",
+   "length": {
+    "value": 10.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Arc of the roundabout circle across its top. The 'Roundabout' label is just above and to the right."
+  },
+  {
+   "id": "e14",
+   "u": "rb_r",
+   "v": "panels",
+   "kind": "walkway",
+   "length": {
+    "value": 4.8,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Start of the way to Compact P as it leaves the roundabout's lower-right side. The Panels symbol is just to the right."
+  },
+  {
+   "id": "e15",
+   "u": "panels",
+   "v": "compact_p",
+   "kind": "walkway",
+   "length": {
+    "value": 43,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The way runs diagonally down and to the right to the lower-left corner of the Compact P square, side by side with the long way just below it."
+  },
+  {
+   "id": "e16",
+   "u": "rb_br",
+   "v": "wp_by_cp",
+   "kind": "walkway",
+   "length": {
+    "value": 48,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The long way leaves the roundabout's bottom-right side and runs diagonally down and to the right, parallel to and just below the way to Compact P, to a point beside the Compact P square."
+  },
+  {
+   "id": "e17",
+   "u": "wp_by_cp",
+   "v": "wp_long_mid",
+   "kind": "walkway",
+   "length": {
+    "value": 48,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The long way continues diagonally down and to the right, past Compact P and across blank ground."
+  },
+  {
+   "id": "e18",
+   "u": "wp_long_mid",
+   "v": "wp_down_bend",
+   "kind": "walkway",
+   "length": {
+    "value": 53,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "The long way continues diagonally down and to the right toward the bottom-right corner of the map."
+  },
+  {
+   "id": "e19",
+   "u": "wp_down_bend",
+   "v": "exit_down",
+   "kind": "walkway",
+   "length": {
+    "value": 8.6,
+    "unit": "m",
+    "source": "scale_bar"
+   },
+   "status": "supported",
+   "description": "Last stretch: the way turns straight down into the downward-pointing arrow."
+  }
+ ],
+ "places": [
+  {
+   "name": "Long P",
+   "nodes": [
+    "long_p"
+   ],
+   "description": "Small square with 'P' inside (the usual parking sign) at the upper-left end of the way that runs up and to the left from the roundabout. It is reached at its lower-left corner."
+  },
+  {
+   "name": "Compact P",
+   "nodes": [
+    "compact_p"
+   ],
+   "description": "Small square with 'P' inside (the usual parking sign) right of centre, at the end of the way that leaves the roundabout's lower-right side. It is reached at its lower-left corner."
+  },
+  {
+   "name": "Large building",
+   "nodes": [
+    "large_bldg"
+   ],
+   "description": "Large tilted rectangle to the left of the roundabout. Its upper-right side lies along the way to the left-edge arrow. No entrance is drawn."
+  },
+  {
+   "name": "Roundabout",
+   "nodes": [
+    "rb_l",
+    "rb_ul",
+    "rb_r",
+    "rb_br"
+   ],
+   "description": "Circle near the centre of the map where all four drawn ways meet."
+  },
+  {
+   "name": "Panels",
+   "nodes": [
+    "panels"
+   ],
+   "description": "Small rectangle-on-a-post symbol just right of the roundabout, beside the start of the way to Compact P."
+  }
+ ]
+}
