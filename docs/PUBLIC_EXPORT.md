@@ -108,7 +108,7 @@ files; this tree holds 336, all of them from the freeze):
   `tests/test_runs_doc.py`, `tests/test_owner_approvals.py`, `tests/test_retired_names.py`,
   `tests/test_ci_workflows.py` and `harnesses/ours/mip_nav/tests/test_map_list.py`;
 - 1 reads the development repository's `experiments/` folder: `tests/test_stage_smoke.py`;
-- 8 test code that is in this tree and were left out with the export: `tests/test_cr_stop_race.py`,
+- 8 test files of code that is in this tree were also left out when the export was made: `tests/test_cr_stop_race.py`,
   `framework/toolkit/tests/test_approach_reaim.py`, `framework/toolkit/tests/test_working_map_now.py`,
   `framework/toolkit/tests/test_working_map_text.py`, `tests/test_perception_pins.py`, `tests/test_run_suites.py`,
   `tests/test_setup_script.py` and `tests/test_suites_layout.py`.

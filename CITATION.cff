@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use MapNavBench, please cite it as below."
+title: "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps"
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Muxin
+  - family-names: Zhang
+    given-names: Lechen
+  - family-names: Song
+    given-names: Dezhen
+url: "https://muxin-zhou.github.io/MapNavBench/"
+repository-code: "https://github.com/muxin-zhou/MapNavBench"
+license: MIT
+date-released: "2026-12-24"
+keywords:
+  - map-guided navigation
+  - vision-language models
+  - sketch map navigation
+  - map-to-world gap
+  - agentic navigation
+  - visual localization
+  - floor-plan navigation
+  - embodied AI
+preferred-citation:
+  type: misc
+  title: "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps"
+  authors:
+    - family-names: Zhou
+      given-names: Muxin
+    - family-names: Zhang
+      given-names: Lechen
+    - family-names: Song
+      given-names: Dezhen
+  year: 2026
+  url: "https://muxin-zhou.github.io/MapNavBench/"
+  notes: "Paper in preparation."

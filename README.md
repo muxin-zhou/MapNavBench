@@ -1,10 +1,28 @@
-# MapNavBench
+<h1 align="center">MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps</h1>
 
-Official code release for **MapNavBench** (*MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps*).
+<p align="center">
+  Muxin Zhou<sup>*</sup> &nbsp;•&nbsp; Lechen Zhang<sup>*</sup> &nbsp;•&nbsp; Dezhen Song<br>
+  Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) &nbsp;·&nbsp; <sup>*</sup>equal contribution
+</p>
 
-**Paper:** in preparation.
+<p align="center">
+  <b><a href="https://muxin-zhou.github.io/MapNavBench/">🌐 Website</a></b> &nbsp;&nbsp;&nbsp;
+  <b>📄 Paper (in preparation)</b> &nbsp;&nbsp;&nbsp;
+  <b><a href="https://huggingface.co/datasets/MuxinZhou/MapNavBench">🤗 Dataset</a></b> &nbsp;&nbsp;&nbsp;
+  <b><a href="#citation">📝 BibTeX</a></b>
+</p>
 
-**Website:** https://muxin-zhou.github.io/MapNavBench/ · **Dataset:** https://huggingface.co/datasets/MuxinZhou/MapNavBench · **Code:** https://github.com/muxin-zhou/MapNavBench
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+</p>
+
+<p align="center">
+  <a href="https://muxin-zhou.github.io/MapNavBench/"><img src="https://muxin-zhou.github.io/MapNavBench/assets/img/v3/fig1.webp" width="100%" alt="MapNavBench in one picture: a home cut open with four robot bodies and one trip; the map ladder M1 to M5; the world ladder W1 to W5; first results of GPT-6 Astra."></a>
+</p>
+
+<p align="center"><sub>Left: one home cut open, with four robot bodies and one trip from the start to the marked spot. Top right: the map ladder draws that home as five maps, M1 to M5. Below it: the world ladder shows one building floor at five moments of its building time, W1 to W5. Bottom right: first results of GPT-6 Astra. The picture is served from the project website and is not part of the MIT-licensed files of this repository; its credits are listed on the website (home from GRScenes, CC BY-NC-SA 4.0; building floor from Sixty5, CC BY 4.0; the robots are illustrations).</sub></p>
+
+**MapNavBench** is a benchmark for map-guided navigation with vision-language models that makes the map-to-world gap measurable: a map ladder redraws one place as five simpler maps (`M1` to `M5`), a world ladder keeps one map while the building changes over time (`W1` to `W5`), and one MCP harness runs every model in the same way. This repository is the official code release. Moving figures, one trip step by step and the first results are on the [website](https://muxin-zhou.github.io/MapNavBench/); the maps and worlds with their ground truth are in the dataset linked above.
 
 **Status:** first public release of the code. The evaluation is running; results and the paper follow.
 
@@ -88,7 +106,7 @@ PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m pytest -q \
   framework/runner/tests/test_trip_set.py
 ```
 
-The 9 quickstart test files pass offline (`391 passed, 42 skipped`). The full suite (`MAPNAV_PYTHON=.venv/bin/python bash scripts/run_suites.sh`, also run by `.github/workflows/offline.yml`) runs offline, without a GPU, model clients or network; it is smaller than the development repository's suite because held-out areas and their files are not included. Tests that need omitted data, the omitted baseline, missing model CLIs, or `.git` metadata skip via registered markers (`needs_held_out_data`, `needs_omitted_baseline`, `needs_model_cli`, `needs_git_checkout`, plus `gpu`).
+The 9 quickstart test files pass offline (`391 passed, 42 skipped`). The full suite (`MAPNAV_PYTHON=.venv/bin/python bash scripts/run_suites.sh`, also run by `.github/workflows/offline.yml`) runs offline, without a GPU, model clients or network (`8391 passed, 1101 skipped, 1 deselected`; the deselected test is the one marked `gpu`); it is smaller than the development repository's suite because held-out areas and their files are not included. Tests that need omitted data, the omitted baseline, missing model CLIs, or `.git` metadata skip via registered markers (`needs_held_out_data`, `needs_omitted_baseline`, `needs_model_cli`, `needs_git_checkout`, plus `gpu`).
 
 ### 2. Run one free conformance episode on the CPU world
 
@@ -189,7 +207,7 @@ Three core source folders are **byte-for-byte identical** to the freeze commit `
 
 The three reference agent folders (`harnesses/reference/*/src`) are also byte-for-byte identical.
 
-The evaluation folder `framework/eval/src` differs intentionally from the freeze: **11 files of held-out or not included areas** are omitted (four held-out GRScenes pin/reached pairs = 8, 1 city-scene pin = 1, and 2 development-building pin/openings files = 2; open practice home `mlH2`'s GRScenes pin/reached pair is kept), and **12 files** replace private local paths, personal account handles, or private Hub dataset names with neutral placeholders (`remote/link.py`, `remote/shim.py`, `scenes/base.py`, `scenes/bim.py`, `scenes/carla.py`, `scenes/navverse.py`, `sim/capabilities.py`, `sim/carrier/bodies/shapes.json`, and the four `sim/carrier/bodies/capsule_*/carrier.json`). Private machine names, the owner's names where used privately, and one data path are replaced by fixed placeholders (`docs/PUBLIC_EXPORT.md` lists the kinds, the files and the two plan files' checksums); among them `scenes/carla.py:50`'s member path of a scene archive that is not public. With these, the walking-policy sentence (`paths.py`, `sim/isaac/backend.py`, `remote/plan.py`), two package READMEs that are placeholders (`probes/README.md`, `remote/README.md`), a made-up login host and lab path (`remote/site.py`, `scenes/bim.py`; `docs/PUBLIC_EXPORT.md`, "Identifiers in test data and records"), comments without counts of earlier development runs (`score/failure.py`, `sim/capabilities.py`), the modification notices of `sim/followers/nav2_rpp.py` and `sim/followers/navverse.py` (now naming the MapNavBench authors) and the N02 line of `scenes/isaac_envs.py`, 23 files of `framework/eval/src` differ from the freeze.
+The evaluation folder `framework/eval/src` differs intentionally from the freeze: **11 files of held-out or not included areas** are omitted (four held-out GRScenes pin/reached pairs = 8, 1 city-scene pin = 1, and 2 development-building pin/openings files = 2; open practice home `mlH2`'s GRScenes pin/reached pair is kept), and **12 files** replace private local paths, personal account handles, or private Hub dataset names with neutral placeholders (`remote/link.py`, `remote/shim.py`, `scenes/base.py`, `scenes/bim.py`, `scenes/carla.py`, `scenes/navverse.py`, `sim/capabilities.py`, `sim/carrier/bodies/shapes.json`, and the four `sim/carrier/bodies/capsule_*/carrier.json`). Private machine names, the authors' names where used privately, and one data path are replaced by fixed placeholders (`docs/PUBLIC_EXPORT.md` lists the kinds, the files and the two plan files' checksums); among them `scenes/carla.py:50`'s member path of a scene archive that is not public. With these, the walking-policy sentence (`paths.py`, `sim/isaac/backend.py`, `remote/plan.py`), two package READMEs that are placeholders (`probes/README.md`, `remote/README.md`), a made-up login host and lab path (`remote/site.py`, `scenes/bim.py`; `docs/PUBLIC_EXPORT.md`, "Identifiers in test data and records"), comments without counts of earlier development runs (`score/failure.py`, `sim/capabilities.py`), the modification notices of `sim/followers/nav2_rpp.py` and `sim/followers/navverse.py` (now naming the MapNavBench authors) and the N02 line of `scenes/isaac_envs.py`, 23 files of `framework/eval/src` differ from the freeze.
 
 Package-level developer documentation is not part of this first release and follows with the paper: the package READMEs are placeholders, and the development documents of the private repository are left out (`docs/PUBLIC_EXPORT.md`, "Development documents that are not part of this release").
 
