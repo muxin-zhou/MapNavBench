@@ -158,6 +158,9 @@ html { scroll-padding-top: 84px; }
 .stk-tag svg { width: 1.05em; height: 1.05em; flex: none; }
 .stk-sheet.is-on .stk-tag { color: #fff; background: var(--steel-ink); border-color: var(--steel-ink); }
 [data-stack="world"] .stk-sheet.is-on .stk-tag { background: var(--coral-ink); border-color: var(--coral-ink); }
+/* the map ladder steps once per 0.8 s: every change-over ends within 0.3 s, so each level stands still at least 0.5 s */
+[data-stack="map"] .stk-sheet, [data-stack="map"] .stk-paper, [data-stack="map"] .stk-sheet > img,
+[data-stack="map"] .stk-tag { transition-duration: 280ms; }
 .stk-tag.is-fixed { display: inline-flex; }
 .stk-sheet.is-on > .stk-tag { transform: translateZ(-20px) rotateZ(40deg) rotateX(-54deg) translate(12px, -50%); }
 .stk-sheet.is-plan > .stk-tag { left: 100%; top: 0; transform: rotateZ(40deg) rotateX(-54deg) translate(14px, -50%); }

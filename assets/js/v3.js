@@ -761,7 +761,7 @@
     function tick() { level = (level + 1) % M.levels.length; render(false); }   /* loops */
     render(true);
     auto = new Auto('the map ladder', $('.lad-stage', root) || root, play,
-                    function () { clearInterval(timer); timer = setInterval(tick, 1900); }, function () { clearInterval(timer); timer = 0; });
+                    function () { clearInterval(timer); timer = setInterval(tick, 800); }, function () { clearInterval(timer); timer = 0; });   /* one level per 0.8 s, as the world time-lapse */
     API.mx = { auto: auto, msw: sw, steps: steps, tabs: tabs, defs: defs, zooms: zooms, world: world, cap: cap, play: play, card: card, tick: tick, level: function () { return level; },
       playing: function () { return auto.on; }, stop: stop, show: function (k) { pick(k); card.set(true); } };
   }
@@ -829,7 +829,7 @@
     function tick() { i = (i + 1) % n; render(false); }   /* loops */
     render(true);
     auto = new Auto('the world ladder', $('.lad-stage', root) || root, play,
-                    function () { clearInterval(timer); timer = setInterval(tick, 1350); }, function () { clearInterval(timer); timer = 0; });
+                    function () { clearInterval(timer); timer = setInterval(tick, 800); }, function () { clearInterval(timer); timer = 0; });   /* one moment per 0.8 s, as the world time-lapse */
     API.wx = { auto: auto, mark: mark, eyeSw: eyeSw, chip: chip, card: card, tick: tick, steps: steps, defs: defs, zooms: zooms, cap: cap, play: play, eye: eye, big: function () { return big; }, sw: sw, playing: function () { return auto.on; }, stop: stop, frame: function () { return i; } };
   }
   /* ---------------- watch a trip ---------------- */
