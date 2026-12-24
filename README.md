@@ -1,4 +1,4 @@
-<h1 align="center">MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps</h1>
+<h1 align="center">MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</h1>
 
 <p align="center">
   Muxin Zhou<sup>*</sup> &nbsp;•&nbsp; Lechen Zhang<sup>*</sup> &nbsp;•&nbsp; Dezhen Song<br>
@@ -241,7 +241,7 @@ The method's prompt tree hash (`mip_code`) is identical in both:
 
 ```bibtex
 @misc{zhou2026mapnavbench,
-  title  = {{MapNavBench}: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps},
+  title  = {{MapNavBench}: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps},
   author = {Zhou, Muxin and Zhang, Lechen and Song, Dezhen},
   year   = {2026},
   howpublished = {\url{https://muxin-zhou.github.io/MapNavBench/}},

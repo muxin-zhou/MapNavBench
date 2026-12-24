@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use MapNavBench, please cite it as below."
-title: "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps"
+title: "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"
 type: software
 authors:
   - family-names: Zhou
@@ -24,7 +24,7 @@ keywords:
   - embodied AI
 preferred-citation:
   type: misc
-  title: "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps"
+  title: "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"
   authors:
     - family-names: Zhou
       given-names: Muxin
