@@ -161,6 +161,7 @@ html { scroll-padding-top: 84px; }
 /* the map ladder steps once per 0.8 s: every change-over ends within 0.3 s, so each level stands still at least 0.5 s */
 [data-stack="map"] .stk-sheet, [data-stack="map"] .stk-paper, [data-stack="map"] .stk-sheet > img,
 [data-stack="map"] .stk-tag { transition-duration: 280ms; }
+.title .t2 .nw { white-space: nowrap; }   /* the heading breaks between words, never inside Vision-Language or Map-to-World */
 .stk-tag.is-fixed { display: inline-flex; }
 .stk-sheet.is-on > .stk-tag { transform: translateZ(-20px) rotateZ(40deg) rotateX(-54deg) translate(12px, -50%); }
 .stk-sheet.is-plan > .stk-tag { left: 100%; top: 0; transform: rotateZ(40deg) rotateX(-54deg) translate(14px, -50%); }

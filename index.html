@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps</title>
+<title>MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
 <meta name="description" content="MapNavBench is a benchmark for map-guided navigation with vision-language models that makes the map-to-world gap measurable: a map ladder redraws one place as five simpler maps, a world ladder keeps one map while the building changes over time, and one MCP harness runs every model in the same way.">
 <meta name="keywords" content="map-guided navigation, vision-language models, VLM agents, sketch maps, floor plans, visitor maps, self-localization, map-to-world gap, Model Context Protocol, MCP, embodied navigation">
 <meta name="author" content="Muxin Zhou, Lechen Zhang, Dezhen Song">
 <link rel="canonical" href="https://muxin-zhou.github.io/MapNavBench/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MapNavBench">
-<meta property="og:title" content="MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps">
+<meta property="og:title" content="MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps">
 <meta property="og:description" content="MapNavBench is a benchmark for map-guided navigation with vision-language models that makes the map-to-world gap measurable: a map ladder redraws one place as five simpler maps, a world ladder keeps one map while the building changes over time, and one MCP harness runs every model in the same way.">
 <meta property="og:url" content="https://muxin-zhou.github.io/MapNavBench/">
 <meta property="og:image" content="https://muxin-zhou.github.io/MapNavBench/assets/img/og.jpg">
@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Figure 1: a robot with a map made for people, the map ladder and the world ladder.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps">
+<meta name="twitter:title" content="MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps">
 <meta name="twitter:description" content="MapNavBench is a benchmark for map-guided navigation with vision-language models that makes the map-to-world gap measurable: a map ladder redraws one place as five simpler maps, a world ladder keeps one map while the building changes over time, and one MCP harness runs every model in the same way.">
 <meta name="twitter:image" content="https://muxin-zhou.github.io/MapNavBench/assets/img/og.jpg">
 <meta name="twitter:image:alt" content="Figure 1: a robot with a map made for people, the map ladder and the world ladder.">
@@ -26,8 +26,8 @@
 {
   "@context": "https://schema.org",
   "@type": "CreativeWork",
-  "name": "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps",
-  "headline": "MapNavBench: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps",
+  "name": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+  "headline": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
   "alternateName": "MapNavBench",
   "abstract": "Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1–M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1–W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and five robot embodiments to cover diverse terrain and application tasks. The agent harness uses the Model Context Protocol (MCP), a modern open standard for agent tool use, to give every model the same atomic tools for looking and moving. First results for GPT-6 Astra: without a map the success rate (SR) is 52%. Given only the map, SR falls from 94% on M1 to 61% on M5, but every level stays above no map. Told its position after every step, SR is at least 94% on every level, which shows that the weak point is grounding, knowing where one is on the map, not reading the map. We release the code and both ladders with ground truth. The paper and the full results follow.",
   "author": [
@@ -193,7 +193,7 @@
       <p class="hx-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#1e293b"/><path d="M11 27c4-9 7-2 10-8s4-6 8-7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="11" cy="27" r="3.2" fill="#df5236"/><circle cx="29" cy="12" r="3" fill="none" stroke="#fff" stroke-width="2.4"/></svg></p>
       <h1 class="title">
         <span class="t1">MapNav<span class="w-map">Bench</span></span><span class="sr-only">: </span>
-        <span class="t2">Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps</span>
+        <span class="t2">Diagnosing Navigation with <span class="nw">Vision-Language</span> Models under <span class="nw">Map-to-World</span> Gaps</span>
       </h1>
       <nav class="hx-pills" aria-label="What the benchmark holds"><a href="#ladders"><b>The gap, defined</b><span>M<sub>1</sub>–M<sub>5</sub> maps × W<sub>1</sub>–W<sub>5</sub> worlds, in words and math</span></a><a href="#map-ladder"><b>75 ladder maps</b><span>15 indoor and outdoor areas, five maps each</span></a><a href="#world-ladder"><b>68 worlds</b><span>Buildings during construction and after earthquakes</span></a><a href="#world-ladder"><b>5 robot bodies</b><span>Where each one can go in every world</span></a><a href="#harness"><b>Built on MCP</b><span>Two atomic tools on one Model Context Protocol server, the same for every model</span></a></nav>
       <div class="byline">
@@ -498,7 +498,7 @@
   <div class="bib">
     <button class="copy" id="copy-bib" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
 <pre id="bibtex">@misc{zhou2026mapnavbench,
-  title  = {{MapNavBench}: Diagnosing Map-Guided Agentic Navigation with Vision-Language Models under Map-to-World Gaps},
+  title  = {{MapNavBench}: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps},
   author = {Zhou, Muxin and Zhang, Lechen and Song, Dezhen},
   year   = {2026},
   howpublished = {\url{https://muxin-zhou.github.io/MapNavBench/}},
