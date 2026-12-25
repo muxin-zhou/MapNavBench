@@ -137,6 +137,7 @@ html { scroll-padding-top: 84px; }
 .stk-sheet > img { position: absolute; left: 5px; top: 5px; width: calc(100% - 10px); height: calc(100% - 10px); object-fit: contain; display: block;
   transition: opacity .6s var(--ease), filter .6s var(--ease); }
 .stk-sheet.is-below > img { opacity: .42; filter: saturate(.2); }
+.stk-sheet > img.is-turned { transform: rotate(180deg); }   /* the block is seen from its far corner: its maps lie turned by the same half turn */
 .stk-sheet.is-below .stk-paper { background: rgba(255,255,255,.72); }
 .stk-sheet.is-above > img { opacity: 0; }
 .stk-sheet.is-above .stk-paper { background: rgba(255,255,255,.1); border: 1px dashed rgba(30,41,59,.38); }
