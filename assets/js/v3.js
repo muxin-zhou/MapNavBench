@@ -703,6 +703,39 @@
     var m = $('[data-stack="map"]'), w = $('[data-stack="world"]');
     if (m) API.stackMap = new Stack(m);
     if (w) API.stackWorld = new Stack(w);
+    /* no card changes its height while a ladder plays (sw36): each caption line keeps the height of the tallest text its card
+       can show at the current width; side by side, both lines keep the taller of the two, so tiles and captions stay level */
+    var all = [API.stackMap, API.stackWorld].filter(function (s) { return s && s.line; }), widths = '';
+    if (!all.length) return;
+    function tallest(s) {
+      var line = s.line, probe = line.cloneNode(false), h = 0;
+      probe.removeAttribute('data-stk-line'); probe.removeAttribute('aria-live'); probe.setAttribute('aria-hidden', 'true');
+      probe.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;width:' + line.getBoundingClientRect().width + 'px';
+      s.root.appendChild(probe);
+      (s.M ? s.M.f.map(function (f) { return f.l; }) : s.btns.map(function (b) { return b.getAttribute('data-line'); })).forEach(function (t) {
+        probe.innerHTML = t; h = Math.max(h, probe.getBoundingClientRect().height);
+      });
+      s.root.removeChild(probe);
+      return h;
+    }
+    function reserve() {
+      var now = all.map(function (s) { return s.root.getBoundingClientRect().width.toFixed(2); }).join(',');
+      if (now === widths) return;
+      widths = now;
+      var hs = all.map(tallest), r = all.map(function (s) { return s.root.getBoundingClientRect().top; });
+      var side = all.length === 2 && Math.abs(r[0] - r[1]) < 1, top = Math.max.apply(null, hs);
+      all.forEach(function (s, i) {
+        var cs = getComputedStyle(s.line), h = side ? top : hs[i];
+        if (cs.boxSizing !== 'border-box') h -= parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth);
+        s.line.style.minHeight = h.toFixed(2) + 'px';
+      });
+    }
+    var queued = 0;
+    function later() { if (!queued) queued = requestAnimationFrame(function () { queued = 0; reserve(); }); }
+    reserve();
+    if (window.ResizeObserver) { var ro = new ResizeObserver(later); all.forEach(function (s) { ro.observe(s.root); }); } else window.addEventListener('resize', later);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { widths = ''; reserve(); });
+    API.reserveLines = function () { widths = ''; reserve(); };
   }
 
   /* ---------------- one definition card under a stepper ---------------- */

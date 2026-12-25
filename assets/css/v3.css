@@ -816,8 +816,26 @@ html { scroll-padding-top: 84px; }
 .wd-tiles.is-map .wd-tile img { object-fit: cover; background: #fff; }
 .wd-tiles.is-map .wd-tile[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--steel); }
 .wd-tiles.is-map .wd-tile[aria-pressed="true"] span { background: var(--steel-ink); }
-.stk-card[data-stack="map"] .stk-view { margin-top: auto; }
-.stk-card[data-stack="map"] .stk-line { margin-bottom: auto; }
+/* the map stack (sw36): its view takes the card's free height and the stage stands centred in it; seen without perspective, so the
+   five sheets are one size and their corners and labels stand on vertical lines; the lift moves the paper and the map, never the label */
+.stk-card[data-stack="map"] .stk-view { flex: 1 1 auto; }
+.stk-card[data-stack="map"] .stk-scene { top: 50%; transform: scale(var(--fit, .66)) translateY(-50%); perspective: none; }
+.stk-card[data-stack="map"] .stk-plane { top: calc(var(--cy) - .88 * (11.5px / max(var(--fit, 1), .64) - 11.14px)); }   /* centred also where the labels grow (narrow screens) */
+[data-stack="map"] .stk-sheet.is-on { transform: translateZ(var(--z)); }
+[data-stack="map"] .stk-sheet.is-on > .stk-tag { transform: rotateZ(40deg) rotateX(-54deg) translate(12px, -50%); }
+[data-stack="map"] .stk-paper { box-shadow: 0 12px 20px -14px rgba(30,41,59,.4);
+  transition: transform 280ms var(--ease), background-color 280ms var(--ease), border-color 280ms, box-shadow 280ms; }
+[data-stack="map"] .stk-sheet > img { transition: transform 280ms var(--ease), opacity 280ms var(--ease), filter 280ms var(--ease); }
+[data-stack="map"] .stk-sheet > img.is-turned { transform: translateZ(0) rotate(180deg); }
+[data-stack="map"] .stk-sheet.is-on > .stk-paper, [data-stack="map"] .stk-sheet.is-on > img { transform: translateZ(20px); }
+[data-stack="map"] .stk-sheet.is-on > img.is-turned { transform: translateZ(20px) rotate(180deg); }
+[data-stack="map"] .stk-sheet.is-below .stk-paper { background: #fff; }
+[data-stack="map"] .stk-sheet.is-below > img { opacity: 1; filter: none; }   /* the lower maps in full colour; the active one has its outline, lift, shadow and label */
+[data-stack="map"] .stk-sheet.is-above .stk-paper { background: none; border: 1px dashed rgba(30,41,59,.3); box-shadow: none; }
+.stk-rail { position: absolute; width: calc(1px / var(--fit, 1)); height: var(--rl); background: rgba(30,41,59,.2); transform-origin: 0 0; pointer-events: none; }
+.stk-rail.is-l { left: calc(var(--sw) / -2); top: calc(var(--sh) / -2); transform: rotateZ(40deg) rotateX(-54deg) translate(calc(-50% + 2px), -100%); }
+.stk-rail.is-r { left: calc(var(--sw) / 2); top: calc(var(--sh) / 2); transform: rotateZ(40deg) rotateX(-54deg) translate(calc(-50% - 2px), -100%); }
+@media (prefers-reduced-motion: reduce) { [data-stack="map"] .stk-paper, [data-stack="map"] .stk-sheet > img { transition: none; } }
 .lad-pic .wx-new[hidden], .blk-new img[hidden] { display: none; }
 .wd-tag.has-zm { justify-content: space-between; gap: 10px; margin-bottom: 6px; }
 .wd-tag.has-zm .zm-ctl { position: static; z-index: auto; box-shadow: none; text-transform: none; letter-spacing: 0; }
