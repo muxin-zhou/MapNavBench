@@ -6,14 +6,10 @@
 </p>
 
 <p align="center">
-  <b><a href="https://muxin-zhou.github.io/MapNavBench/">🌐 Website</a></b> &nbsp;&nbsp;&nbsp;
-  <b>📄 Paper (in preparation)</b> &nbsp;&nbsp;&nbsp;
-  <b><a href="https://huggingface.co/datasets/MuxinZhou/MapNavBench">🤗 Dataset</a></b> &nbsp;&nbsp;&nbsp;
-  <b><a href="#citation">📝 BibTeX</a></b>
-</p>
-
-<p align="center">
   <a href="https://muxin-zhou.github.io/MapNavBench/"><img alt="Project Page: MapNavBench" src="https://img.shields.io/badge/Project%20Page-MapNavBench-blue?style=flat&logo=googlechrome&logoColor=white"></a>
+  <a href="https://huggingface.co/datasets/MuxinZhou/MapNavBench"><img alt="Dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-ffd21e?style=flat&logo=huggingface&logoColor=white"></a>
+  <a href="#citation"><img alt="BibTeX: cite this work" src="https://img.shields.io/badge/BibTeX-cite-blueviolet?style=flat"></a>
+  <br>
   <a href="https://github.com/muxin-zhou/MapNavBench/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/muxin-zhou/MapNavBench?style=flat"></a>
   <a href="https://github.com/muxin-zhou/MapNavBench/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/muxin-zhou/MapNavBench?style=flat&logo=github"></a>
   <img alt="Isaac Sim 5.1" src="https://img.shields.io/badge/Isaac%20Sim-5.1-76B900?style=flat&logo=nvidia">
