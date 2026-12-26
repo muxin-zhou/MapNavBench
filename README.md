@@ -13,7 +13,12 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="https://muxin-zhou.github.io/MapNavBench/"><img alt="Project Page: MapNavBench" src="https://img.shields.io/badge/Project%20Page-MapNavBench-blue?style=flat&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/muxin-zhou/MapNavBench/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/muxin-zhou/MapNavBench?style=flat"></a>
+  <a href="https://github.com/muxin-zhou/MapNavBench/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/muxin-zhou/MapNavBench?style=flat&logo=github"></a>
+  <img alt="Isaac Sim 5.1" src="https://img.shields.io/badge/Isaac%20Sim-5.1-76B900?style=flat&logo=nvidia">
+  <img alt="Python 3.13" src="https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat"></a>
 </p>
 
 <p align="center">
