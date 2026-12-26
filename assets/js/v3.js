@@ -1131,7 +1131,7 @@
     if (window.ResizeObserver) new ResizeObserver(function () { if (Math.abs(self.plot.clientWidth - self.w) > 2) self.draw(); }).observe(this.plot);
   }
   Chart.prototype.nText = function (s) {
-    if (!s.any) return 'no runs yet';
+    if (!s.any) return '';
     return s.uniform !== null ? 'n = ' + s.uniform + ' walks per bar' : 'n differs per bar';
   };
   Chart.prototype.legend = function () {
@@ -1142,7 +1142,7 @@
         self.series.forEach(function (s) { if (s.setting === st) col = s.col; });
         var any = self.series.some(function (s) { return s.setting === st && s.any; }), note = '';
         self.series.forEach(function (s) { if (s.setting === st && s.note) note = s.note; });   /* a setting still running says so */
-        h += '<li' + (any ? '' : ' class="is-none"') + '>' + swatch(col, st) + esc(st) + (st === 'never told' ? ' <span>(core)</span>' : '') + (any ? '' : ' <span>' + esc(note || 'no runs yet') + '</span>') + '</li>';
+        h += '<li' + (any ? '' : ' class="is-none"') + '>' + swatch(col, st) + esc(st) + (st === 'never told' ? ' <span>(core)</span>' : '') + (any || !note ? '' : ' <span>' + esc(note) + '</span>') + '</li>';
       });
     } else {
       this.series.forEach(function (s) { h += '<li' + (s.any ? '' : ' class="is-none"') + '><i style="background:' + s.col + '"></i>' + esc(s.name) + ' <span>' + self.nText(s) + '</span></li>'; });
@@ -1158,7 +1158,7 @@
     order.forEach(function (m) {
       var ss = self.series.filter(function (s) { return s.model === m; });
       var any = ss.filter(function (s) { return s.any; });
-      var meta = !any.length ? 'no runs yet' : (any.every(function (s) { return s.uniform !== null && s.uniform === any[0].uniform; }) ? 'n = ' + any[0].uniform + ' walks per bar' : 'n differs per bar');
+      var meta = !any.length ? '' : (any.every(function (s) { return s.uniform !== null && s.uniform === any[0].uniform; }) ? 'n = ' + any[0].uniform + ' walks per bar' : 'n differs per bar');
       P.push({ title: ss[0].name, meta: meta, series: ss });
     });
     return P;
@@ -1172,7 +1172,7 @@
       var live = P.series.filter(function (s) { return s.any; });
       html += '<div class="ch-panel' + (live.length ? '' : ' is-empty') + '">';
       if (P.title) html += '<p class="ch-ptitle"><b>' + esc(P.title) + '</b> <span>' + P.meta + '</span></p>';
-      html += live.length ? self.svg(live, W) : '<p class="ch-none">No runs yet.</p>';
+      html += live.length ? self.svg(live, W) : '<p class="ch-none">–</p>';
       html += '</div>';
     });
     this.plot.innerHTML = html;
@@ -1208,7 +1208,7 @@
     cats.forEach(function (c, ci) {
       var row = perCat[ci], cx = ml + band * (ci + 0.5), tot = row.length * bw + (row.length - 1) * gap, x0 = cx - tot / 2;
       var allNone = row.length && row.every(function (sr) { return sr.st[ci] === 'none'; });
-      if (allNone) s += '<text class="ch-norun" x="' + cx.toFixed(1) + '" y="' + (base - plotH * 0.5).toFixed(1) + '" text-anchor="middle">no runs yet</text>';
+      if (allNone) s += '<text class="ch-norun" x="' + cx.toFixed(1) + '" y="' + (base - plotH * 0.5).toFixed(1) + '" text-anchor="middle">–</text>';
       row.forEach(function (sr, j) {
         var x = x0 + j * (bw + gap), b = { s: sr, ci: ci, cat: c, x: x, w: bw };
         if (sr.st[ci] === 'ok') {
@@ -1225,7 +1225,7 @@
         } else if (!allNone) {
           b.v = null; b.top = base;
           s += '<line class="ch-nobar" x1="' + x.toFixed(1) + '" x2="' + (x + bw).toFixed(1) + '" y1="' + (base - 1.5) + '" y2="' + (base - 1.5) + '"/>';
-          if (bw + gap >= 40) s += '<text class="ch-norun" x="' + (x + bw / 2).toFixed(1) + '" y="' + (base - 9) + '" text-anchor="middle">no runs yet</text>';
+          if (bw + gap >= 40) s += '<text class="ch-norun" x="' + (x + bw / 2).toFixed(1) + '" y="' + (base - 9) + '" text-anchor="middle">–</text>';
           else s += '<text class="ch-val is-none" x="' + (x + bw / 2).toFixed(1) + '" y="' + (base - 7) + '" text-anchor="middle">–</text>';
         } else { b.v = null; b.top = base; }
         b.id = self.bars.length; self.bars.push(b);
@@ -1264,12 +1264,12 @@
   Chart.prototype.say = function (b) {
     var s = b.s, who = s.name + (this.byModel || this.settings.length > 1 ? ', ' + s.setting : '');
     if (s.st[b.ci] === 'ok') return who + ', ' + b.cat + ': ' + s.k[b.ci] + ' of ' + s.n[b.ci] + ' walks arrive (' + pct(s.k[b.ci], s.n[b.ci]) + ' %)';
-    return who + ', ' + b.cat + ': no runs yet';
+    return who + ', ' + b.cat + ': –';
   };
   Chart.prototype.show = function (b, el) {
     var s = b.s, t = this.tip, hr = this.host.getBoundingClientRect(), r = el.getBoundingClientRect();
     t.innerHTML = '<b>' + (this.byModel ? swatch(s.col, s.setting) : '<i style="background:' + s.col + '"></i>') + esc(s.name) + '</b>' + (this.byModel || this.settings.length > 1 ? '<span>' + esc(s.setting) + '</span>' : '') +
-      '<span>' + esc(b.cat) + ': ' + (s.st[b.ci] === 'ok' ? s.k[b.ci] + ' of ' + s.n[b.ci] + ' walks arrive, ' + pct(s.k[b.ci], s.n[b.ci]) + ' %' : 'no runs yet') + '</span>';
+      '<span>' + esc(b.cat) + ': ' + (s.st[b.ci] === 'ok' ? s.k[b.ci] + ' of ' + s.n[b.ci] + ' walks arrive, ' + pct(s.k[b.ci], s.n[b.ci]) + ' %' : '–') + '</span>';
     t.hidden = false;
     var tw = t.offsetWidth, th = t.offsetHeight, cx = r.left - hr.left + r.width / 2;
     var top = (b.top !== undefined ? r.top - hr.top + (b.top - parseFloat(el.getAttribute('y'))) * (r.height / parseFloat(el.getAttribute('height'))) : r.top - hr.top) - th - 10;
@@ -1286,7 +1286,7 @@
       h += '<tr><th scope="row">' + esc(c) + '</th>';
       this.series.forEach(function (s) {
         var st = s.st[ci];
-        h += '<td>' + (st === 'ok' ? s.k[ci] + ' of ' + s.n[ci] + ' <b>' + pct(s.k[ci], s.n[ci]) + ' %</b>' : st === 'none' ? esc(s.note || 'no runs yet') : '—') + '</td>';
+        h += '<td>' + (st === 'ok' ? s.k[ci] + ' of ' + s.n[ci] + ' <b>' + pct(s.k[ci], s.n[ci]) + ' %</b>' : st === 'none' ? esc(s.note || '–') : '—') + '</td>';
       });
       h += '</tr>';
     }, this);

@@ -925,6 +925,10 @@ html { scroll-padding-top: 84px; }
 .v3 .foot-cr.is-flat { text-align: left; }
 .v3 .foot-cr .foot-cr-h { margin: 0 0 2px; font-weight: 600; color: var(--slate); text-align: center; }
 .v3 .foot-in > p { margin-inline: auto; }   /* the footer lines sit in the middle, like the credit block */
+/* the footer's credits (owner, 26 Dec): one line of sources, then one closed block with every credit and licence */
+.v3 details.foot-cr { margin-top: 2px; }
+.v3 details.foot-cr summary { width: fit-content; margin: 0 auto; padding: 2px 4px; color: var(--slate); }
+.v3 details.foot-cr[open] ul { text-align: left; }
 /* round 18: the first results of the public build; "number follows" marks while the numbers are not in */
 .num-follows { display: inline-block; padding: 0 .35em; border: 1px dashed var(--coral); border-radius: 4px; color: var(--coral-ink, #b5351e); font: 500 .82em/1.5 var(--mono); letter-spacing: .02em; white-space: nowrap; }
 .ch-also { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
