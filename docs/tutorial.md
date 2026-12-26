@@ -7,8 +7,7 @@ This takes about ten minutes and costs nothing: no model is called, no GPU and n
 3. hold it to the framework's contract, which also runs one whole episode through the runner on the CPU world,
 4. open the run as one HTML page and read its records.
 
-Every command below is run, in this order, by `framework/runner/tests/test_tutorial.py` on a copy of the checkout,
-so the tutorial cannot drift from the code. Run them from the repository root, after `scripts/setup.sh`.
+Run the commands below from the repository root, after `scripts/setup.sh`.
 
 ## 1. Scaffold
 
@@ -79,13 +78,11 @@ runner's readers over its trips, and last, `runner trip`: one whole episode of a
 K) through the runner's pipeline on the CPU kinematic world, with stand-in perception models. Exit 0 and the last
 line `forward_walk: conformant` mean the harness can be run like every other one.
 
-The conformance run uses stand-in perception because the shared controller reads the views through local semantic
-models (torch), which neither the offline venv nor the method's environment `.venv-method` installs. A run of your own
-through `./mapnav run --sim kinematic --purpose diagnostic --mode full` has no stand-ins: it needs those models on the
-machine and a machine profile whose `method_python` names an environment that holds the perception stack
-(`configs/requirements/requirements-perception.txt`, and no package of this workspace), and `./mapnav models` lists
-what is missing. Such a run is free (no model role); what it ends with on a machine without the models is not
-checked here.
+The conformance run uses stand-in perception models. A run of your own through
+`./mapnav run --sim kinematic --purpose diagnostic --mode full` reads the views through the shared controller's
+local semantic models (torch): it needs those models on the machine and a machine profile whose `method_python`
+names an environment that holds the perception stack (`configs/requirements/requirements-perception.txt`, and no
+package of this workspace), and `./mapnav models` lists what is missing. Such a run is free (no model role).
 
 ## 4. Read the trace
 

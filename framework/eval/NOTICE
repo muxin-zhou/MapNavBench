@@ -18,7 +18,7 @@ profile) and its WaypointFollower defaults, as listed with their sources by
 
 src/mapnav_eval/scenes/navverse_export.py contains no NavVerse code: it imports NavVerse's scene loading
 (navverse/vln_env_wrapper.py, navverse/robots/base_env_cfg.py, navverse/config.py) from a NavVerse checkout at run
-time and calls it unchanged. NavVerse's scene data is not part of this package.
+time and calls it unchanged.
 
 This package includes software derived from Nav2 (https://github.com/ros-navigation/navigation2, branch jazzy at
 commit 58e4019e):
@@ -40,6 +40,6 @@ commit 58e4019e):
 Constants of the nav2_rpp follower profile are Nav2's defaults except where
 `mapnav_eval.sim.followers.list_followers()` (`./mapnav followers`) lists another source for them.
 
-tests/data/followers/nav2_rpp_reference/stub/tf2/utils.h (a test stand-in, not part of the package) repeats the yaw
+tests/data/followers/nav2_rpp_reference/stub/tf2/utils.h, a test stand-in, repeats the yaw
 arithmetic of geometry2's tf2/impl/utils.hpp (Copyright 2014 Open Source Robotics Foundation, Inc., Apache License
 2.0).

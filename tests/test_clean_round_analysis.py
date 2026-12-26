@@ -35,7 +35,7 @@ CLEAN_COMMIT = "c1ea" * 10                                   # the made-up clean
 ROUND1_COMMIT = "584e7b4a8a33594c4387ac7897f64f517be35ce1"   # round 1's frozen code
 ROUND_COMMIT = "3e95bf12d1e077151f81dbe636f5b969fc8dd0f7"    # the clean round's code (the freeze of 21 Dec 2026)
 ROUND_PLAN_SHA256 = "0661e157483f3f3600f6a65e64dd2855432200c4808dabf14669b6ceb5d22b31"      # the plan the clean round runs: this public copy
-ROUND_PLAN_SHA256_FROZEN = "36f58a7561ae13d1ca5ef05d5fe4779853b1c71002a74aab3ad71a60cdeafe60"   # its frozen original (kept by the authors; docs/PUBLIC_EXPORT.md)
+ROUND_PLAN_SHA256_FROZEN = "36f58a7561ae13d1ca5ef05d5fe4779853b1c71002a74aab3ad71a60cdeafe60"   # its frozen original (kept by the authors; README.md)
 REAL_IDENTITY = T.clean_round_identity
 REAL_CLOSURE_TRIPS = T.plan_closure_trips
 
@@ -439,7 +439,7 @@ def test_the_goal_table_holds_the_driver_s_trips():
     assert order == [{k: str(v) for k, v in r.items()} for r in G.trip_order(derived, G.ORDER_SEED)]
     pinned = HERE / "driver_plan.json"
     assert hashlib.sha256(pinned.read_bytes()).hexdigest() == ROUND_PLAN_SHA256
-    export = (ROOT / "docs" / "PUBLIC_EXPORT.md").read_text()     # both stated, the differences named
+    export = (ROOT / "README.md").read_text()     # both stated
     assert ROUND_PLAN_SHA256 in export and ROUND_PLAN_SHA256_FROZEN in export and ROUND_PLAN_SHA256 != ROUND_PLAN_SHA256_FROZEN
     record, live = json.loads(pinned.read_text()), json.loads((ROOT / "scripts" / "clean_round_plan.json").read_text())
     assert {k for k in set(record) | set(live) if record.get(k) != live.get(k)} == {"watch", "gates", "money"}

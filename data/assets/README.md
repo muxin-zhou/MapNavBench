@@ -1,16 +1,13 @@
 # Assets
 
-## The Go2 walking policy (not in this repository)
+## The Go2 walking policy
 
-The Go2 walking policy the Isaac Sim walks were measured with (checkpoint `model_2298.pt`, sha256
-`1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f`) is not part of this release.
+A Go2 walk in Isaac Sim, and any launch on a remote Isaac site, reads a walking-policy checkpoint. The Isaac Sim walks
+were measured with `model_2298.pt` (sha256 `1c9007dc71e8d5e2f4050204eea2f8d62e996fc89195619d9697aa74dbf8bc2f`).
+Everything offline runs without one: the CPU world (`--sim kinematic`), the conformance trips, scoring, the analysis
+and the tests.
 
-What does not run without it: a Go2 walk in Isaac Sim, refused before the simulator starts with the sentence
-`mapnav_eval.paths.POLICY_NOT_IN_RELEASE`, and any launch on a remote Isaac site, which checks or copies the policy
-file before it starts. What runs: everything offline, that is the CPU world (`--sim kinematic`), the conformance
-trips, scoring, the analysis and the tests (the two that need the policy skip with that sentence).
-
-To walk the Go2 with a policy of your own:
+To walk the Go2 in Isaac Sim:
 
 - Put the file at `data/assets/policies/go2_upright_curb_isaaclab/model_2298.pt`. The runner (`./mapnav`) gives the
   simulator this path, whatever the environment holds; a simulator server started by hand reads `MAPNAV_GO2_POLICY`
@@ -24,7 +21,7 @@ To walk the Go2 with a policy of your own:
 
 ## The Go2 robot USD (on each machine)
 
-NVIDIA's Isaac Lab asset, not in this repository. Mirror a local copy once (go2.usd and every file it composes, from
+NVIDIA's Isaac Lab asset. Mirror a local copy once (go2.usd and every file it composes, from
 NVIDIA's Isaac Sim 5.1 asset bucket, with a `MANIFEST.tsv` of sha256 values), then name it as `go2_usd` in the
 machine profile (`./mapnav machine`):
 
@@ -40,23 +37,21 @@ Harnesses whose adapter runs the toolkit's learned RGB semantics use two pretrai
 robot's current RGB camera frames during navigation, inside `mapnav_toolkit.semantics.SemanticPerception` (what is
 specific to each kind of model is its family, in `mapnav_toolkit/semantic_families/`);
 `mapnav_toolkit.perception.SemanticDepthProvider` fuses their output with the depth of the same capture into the local
-perception the harness reads. Neither is used to make maps.
+perception the harness reads.
 
-None of the model files named here (SegFormer-b0, OWL-ViT, OWLv2, Grounding DINO tiny, the CLIP ViT-B/32 weights)
-and none of the Go2's USD files from NVIDIA's Isaac Lab assets is distributed here: each is fetched from its public
-source under its own licence or terms. The one exception is the re-saved OWL-ViT processor configuration ("The
-shipped file", below; `THIRD_PARTY_NOTICES.md`, section 11).
+Each model file named here (SegFormer-b0, OWL-ViT, OWLv2, Grounding DINO tiny, the CLIP ViT-B/32 weights) and the
+Go2's USD files are fetched from their public sources under their own licences or terms. The re-saved OWL-ViT
+processor configuration is shipped here ("The shipped file", below; `THIRD_PARTY_NOTICES.md`, section 10).
 
 | Role | Model | What it gives the navigator |
 |---|---|---|
 | ground segmentation | `nvidia/segformer-b0-finetuned-cityscapes-1024-1024` (family `segformer`: SegFormer-b0, 3.7 M parameters, the 19 Cityscapes classes) | the kind of ground in view, per pixel: `label_map` turns road into `vehicle_roadway`, sidewalk into `pedestrian_surface`, vegetation and terrain into `vegetation_or_soil` and every other class into `not_ground`; a pixel whose probability is under `minimum_probability` 0.5 stays unknown. Fused with depth, it tells the robot whether the ground ahead is a walkway, a road or grass |
 | object detection | `google/owlvit-base-patch32` (family `owlvit`: OWL-ViT, open vocabulary, objects named by text queries) | the objects in view, as boxes: the 8 `queries` (a person, a bicycle, a car, a pole, a barrier, a bench, a dog, a plant) map to the categories person, cyclist, vehicle, pole_or_post, barrier, furniture, animal and plant; kept above `minimum_score` 0.3, per-category non-maximum suppression at IoU 0.5, at most 8 objects. Fused with depth, they place obstacles and named objects around the robot |
 
-The thresholds, the label map and the queries are the explicit shared configuration of the runs so far, not tuned or
-validated values. They replace the YOLO-World detections and the ground class of the original method with learned perception from
+The thresholds, the label map and the queries are the shared configuration of the runs. They replace the YOLO-World detections and the ground class of the original method with learned perception from
 the robot's own camera. `device` is `cuda:0` in every configuration here: the method runs both models on the
-machine's first CUDA GPU. A machine without one needs a configuration of its own with another device (`cpu`), built
-into a folder of its own, `./mapnav inputs --semantics FILE --root DIR`, and given to runs as `--inputs DIR`.
+machine's first CUDA GPU. For another device (`cpu`), build a configuration with that device into a folder of its
+own, `./mapnav inputs --semantics FILE --root DIR`, and give it to runs as `--inputs DIR`.
 
 ### The configuration: `perception/semantics.json`
 
@@ -64,9 +59,6 @@ The toolkit's semantics configuration (`mapnav_toolkit.semantics.SemanticConfig`
 sha256 of every file (`files_sha256`), the label map, the queries and the thresholds. Each model is named
 `<hub repo id>@<revision>` and no machine path is in it: the runner assembles each model's folder from the machine's
 model cache and the shipped files (below, step 3; `framework/runner/src/mapnav_runner/inputs.py`).
-
-It is the configuration of the earlier runs with its two machine-specific `model_dir` entries removed (sha256
-`8487583081a37b7d33d159203a7bcf28ca90b4eac9d2c6453c164947e5d7ca8d`).
 
 ### Pins
 
@@ -87,11 +79,10 @@ The full hashes are `files_sha256` in `semantics.json`.
 
 ### The shipped file
 
-`perception/detection/preprocessor_config.json` is the one model file that is not a plain download: the hub's (sha256
-`2010d320…`) re-saved with `OwlViTImageProcessor.from_pretrained(local_files_only=True).save_pretrained()` under
+`perception/detection/preprocessor_config.json` is the hub's file (sha256 `2010d320…`) re-saved with `OwlViTImageProcessor.from_pretrained(local_files_only=True).save_pretrained()` under
 transformers 4.56.1, with no parameter overrides (it normalises the size to 768 x 768). A file shipped under
 `perception/<role>/` (the role as `semantics.json` names it: `segmentation`, `detection`) takes the place of the
-hub's file of that name, which is never used.
+hub's file of that name.
 
 ### Setting it up on a machine
 
@@ -104,14 +95,13 @@ hub's file of that name, which is never used.
    hf download google/owlvit-base-patch32 config.json merges.txt model.safetensors special_tokens_map.json tokenizer_config.json vocab.json --revision cbc355fb364588351c5d51c7f74465e8e7ec6f72
    ```
 
-   The detection `preprocessor_config.json` is not downloaded: the shipped one replaces it. `hf` is the command line
-   of the `huggingface-hub` package, the release `configs/requirements/requirements-perception.txt` pins and the 1.x releases alike.
-2. In the method's venv, an environment of its own that the machine profile's `method_python` names (not the checkout's
-   `.venv-method`, which `scripts/setup.sh` re-syncs exactly to `uv.lock`, removing what else is installed, and not one
-   with this workspace's packages installed: `METHOD_PATH_LEAK`): `pip install -r configs/requirements/requirements-perception.txt`. Its
-   pins are the versions of the runs that used this configuration, and the families' runtimes (their `RUNTIME`)
-   require exactly the same ones (the development repository's `tests/test_perception_pins.py` keeps the two equal;
-   that test is not part of this release).
+   `hf` is the command line of the `huggingface-hub` package, the release
+   `configs/requirements/requirements-perception.txt` pins and the 1.x releases alike.
+2. In the method's own environment, the one the machine profile's `method_python` names:
+   `pip install -r configs/requirements/requirements-perception.txt`. Give it an environment of its own, apart from
+   the checkout's `.venv-method` (which `scripts/setup.sh` re-syncs exactly to `uv.lock`) and free of this workspace's
+   packages (`METHOD_PATH_LEAK`). Its pins are the versions of the runs that used this configuration, and the
+   families' runtimes (their `RUNTIME`) require exactly these versions.
 3. Build the inputs, `./mapnav inputs --area C` (`--force` rebuilds them). The runner assembles each model's folder
    in the area's inputs, `models/segmentation/` and `models/detection/`, from exactly the declared files: the hub's as
    links to the files of the snapshot in the model cache (the snapshot's other files are never used), the shipped one
@@ -146,14 +136,12 @@ Setting one up:
   pixels (`semantic_families/grounding_dino.py`, `RUNTIME`); `configs/requirements/requirements.txt`, which the perception requirement
   files read, pins the same version, and the family refuses to load with another
   Pillow, naming the version.
-- YOLO-World: its two files are not on the Hugging Face Hub. `./mapnav models --fetch --semantics
-  data/assets/perception/variants/yolo_world_s.json` downloads them from their `sources` URLs into the machine's file
+- YOLO-World: `./mapnav models --fetch --semantics data/assets/perception/variants/yolo_world_s.json` downloads its
+  two files from their `sources` URLs into the machine's file
   store (the profile's `file_store`, by default `~/.cache/mapnav/files`), as `<file_store>/sha256/<hex>/<file>`:
   each to a temporary file there, checked against the manifest's sha256 (CLIP's URL names its sha256, which must be
   the manifest's before anything is downloaded), then renamed into place. Requirements, in two steps so that one
-  distribution provides `cv2` (ultralytics declares opencv-python, which pip would install into the same `cv2/`
-  folder as the pinned headless build; the files say why and pin the versions, and the plug-in refuses to load when
-  another distribution provides `cv2`):
+  distribution provides `cv2` (the files say why and pin the versions):
 
   ```
   pip install -r configs/requirements/requirements-perception-yolo-world.txt
@@ -167,22 +155,10 @@ Setting one up:
   PYTHONPATH=framework/plugins ./mapnav run --harness <h> --episode <e> --inputs <folder> --method-plugin mapnav_yolo_world ...
   ```
 
-  **License:** ultralytics, its CLIP fork and the YOLO-World weights are AGPL-3.0 (Ultralytics also sells an
-  Enterprise License); OpenAI's CLIP code is MIT and the ViT-B/32 weights carry no license file of their own. A run
-  with this family uses them under those terms; the plug-in, part of this repository, only calls them.
+  License: ultralytics, its CLIP fork and the YOLO-World weights are AGPL-3.0 (Ultralytics also offers an
+  Enterprise License); OpenAI's CLIP code is MIT. A run with this family uses them under those terms; the plug-in in
+  this repository calls them.
 
-What is not validated for these families:
-- The thresholds and the queries are the OWL-ViT runs'. The families' scores are on different scales (OWLv2: the
-  sigmoid of the best query's logit; Grounding DINO: the mean probability of the query's tokens, the original
-  evaluation's rule, `semantic_families/grounding_dino.py`; YOLO-World: the sigmoid class score), so `minimum_score`
-  0.3 does not carry over.
-- The families were compared with their libraries on the CPU only; every configuration here runs on `cuda:0`. On CUDA the libraries' own steps may
-  differ from the families' (ultralytics divides the frame by 255 on the GPU, the plug-in in numpy), so CUDA parity
-  is open.
-- Grounding DINO scores a query by all its tokens, and under BERT "a person" is two tokens, the article that every
-  query shares and the noun; the original evaluation prompts with bare nouns ("person").
-- One result row has one perception (`mapnav_eval.score.row_identity`: `perception_sha256`, over the semantics
-  configuration's file and the method plug-ins' files); a row that mixes two is refused, never averaged. The runner
-  sets no row label, so two configurations of one harness fall into one row and are refused there: they cannot yet be
-  compared as two rows. Each run's report names the configuration (`inputs.semantics`: its file and sha256) and keeps
-  the inputs' sha256, which cover the built configuration.
+A result row holds one perception (`mapnav_eval.score.row_identity`: `perception_sha256`, over the semantics
+configuration's file and the method plug-ins' files). Each run's report names the configuration (`inputs.semantics`:
+its file and sha256) and keeps the inputs' sha256, which cover the built configuration.

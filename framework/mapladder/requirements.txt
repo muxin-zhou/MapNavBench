@@ -1,5 +1,4 @@
-# Python 3.10-3.13 (these pins ship wheels for cp310-cp313); the versions the method was run with (byte-identical
-# reruns hold within one environment).
+# Python 3.10-3.13 (these pins ship wheels for cp310-cp313); the versions the method was run with.
 numpy==2.2.6
 scipy==1.15.3
 pillow==12.3.0
