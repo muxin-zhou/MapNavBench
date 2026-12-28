@@ -66,6 +66,23 @@ This repository contains the experimental framework built around three parts. Th
 
 ---
 
+## Key Results
+
+All numbers below match the submitted paper (`Claude Opus 5.5` and `GPT-6 Astra` under the shared MCP harness):
+
+- **Map Ladder (`W0`, six held-out areas, 1,120 episodes, goal-weighted means):**
+
+  | Setting | `M1` | `M2` | `M3` | `M4` | `M5` | No map |
+  |---|---:|---:|---:|---:|---:|---:|
+  | No pose (SR %) | 90 | 83 | 81 | 60 | 52 | 47 |
+  | Pose told every step (SR %) | 100 | 97 | 93 | 92 | 98 | — |
+
+- **Pose-switch & Goal-only control (`M4, M5`, pooled SR %):** no pose **56%**, start pose **74%**, ask once **77%**, pose every step **95%**, and **goal-only + pose 98%** (mean SPL **0.63** vs. **0.60** on `M5`, reducing API cost by **34%** relative to `M5`).
+- **Corridor-closure probe (pose told):** omitting an open shortcut drops SPL from **86%** (`M1`) to **68%** (`Mo`), whereas depicting a closed branch drops it from **48%** (`Mo`) to **36%** (`M1`). Drawing `M1` wins until closure probability exceeds **`p* = 0.59`**. When closed, agents enter the blocked branch in **25 of 28** runs on stale `M1` (median **9.5 m**, closure visible at **3.3 m**) vs. **10 of 28** (**7.4 m**) on `Mo`.
+- **World-Ladder pilot (one building floor, 28 single-pass no-pose runs; doors open in `W2, W5`, per-run budget cap):** pooled SR rises from **`W1` (12.5%)** through **`W2` (33%)** to **`W4` (67%)** as construction approaches the finished floor plan, then drops back to **`W5` (25%)** after fit-out reopens the map-to-world gap (same trend on both models: Opus 5.5 `25% / 33% / 67% / 25%`, GPT-6 Astra `0% / 33% / 67% / 25%`).
+
+---
+
 ## Installation
 
 **Python 3.13** is the reference interpreter (pinned in `.python-version`; `conftest.py` and the lockfile target 3.13).
