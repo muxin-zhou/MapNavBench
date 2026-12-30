@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.45578"><img alt="Paper on arXiv: 2612.45578" src="https://img.shields.io/badge/arXiv-2612.45578-b31b1b?style=flat&logo=arxiv&logoColor=white"></a>
   <a href="https://muxin-zhou.github.io/MapNavBench/"><img alt="Project Page: MapNavBench" src="https://img.shields.io/badge/Project%20Page-MapNavBench-blue?style=flat&logo=googlechrome&logoColor=white"></a>
   <a href="https://huggingface.co/datasets/MuxinZhou/MapNavBench"><img alt="Dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Hugging%20Face-ffd21e?style=flat&logo=huggingface&logoColor=white"></a>
   <a href="#citation"><img alt="BibTeX: cite this work" src="https://img.shields.io/badge/BibTeX-cite-blueviolet?style=flat"></a>
@@ -68,7 +69,7 @@ This repository contains the experimental framework built around three parts. Th
 
 ## Key Results
 
-All numbers below match the submitted paper (`Claude Opus 5.5` and `GPT-6 Astra` under the shared MCP harness):
+All numbers below match [the paper](https://arxiv.org/abs/2612.45578) (`Claude Opus 5.5` and `GPT-6 Astra` under the shared MCP harness):
 
 - **Map Ladder (`W0`, six held-out areas, 1,120 episodes, goal-weighted means):**
 
@@ -217,7 +218,10 @@ The prompt tree of `mip_nav` (`mip_code`) has the sha256 `c76dcc2bc1a5cd4c856418
   title  = {{MapNavBench}: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps},
   author = {Zhou, Muxin and Zhang, Lechen and Song, Dezhen},
   year   = {2026},
-  howpublished = {\url{https://muxin-zhou.github.io/MapNavBench/}}
+  eprint = {2612.45578},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url    = {https://arxiv.org/abs/2612.45578}
 }
 ```
 

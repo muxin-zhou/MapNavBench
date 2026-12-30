@@ -33,4 +33,8 @@ preferred-citation:
     - family-names: Song
       given-names: Dezhen
   year: 2026
-  url: "https://muxin-zhou.github.io/MapNavBench/"
+  url: "https://arxiv.org/abs/2612.45578"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.45578"
+      description: "arXiv preprint"
