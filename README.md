@@ -213,6 +213,8 @@ The prompt tree of `mip_nav` (`mip_code`) has the sha256 `c76dcc2bc1a5cd4c856418
 
 ## Citation
 
+If you like this work, please give this repository a star and cite the paper:
+
 ```bibtex
 @misc{zhou2026mapnavbench,
   title  = {{MapNavBench}: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps},
