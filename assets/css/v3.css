@@ -375,6 +375,7 @@ html { scroll-padding-top: 84px; }
 .ch-table th, .ch-table td { padding: 7px 8px; border-bottom: 1px solid var(--hair-2); text-align: left; vertical-align: top; }
 .ch-table thead th { font-weight: 600; color: var(--ink); }
 .ch-table thead th span { display: block; font-weight: 400; color: var(--muted); }
+.ch-table thead th span i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 3px; vertical-align: -1px; }   /* the setting's colour in the grid view */
 .ch-table tbody th { font-weight: 500; color: var(--slate); }
 .ch-table td { color: var(--slate); white-space: nowrap; }
 .ch-table td b { font-weight: 600; color: var(--ink); }
@@ -784,7 +785,7 @@ html { scroll-padding-top: 84px; }
 .wt-seg sub { font-size: .7em; }
 .wt-dot { position: absolute; top: 0; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: var(--coral-ink); box-shadow: 0 0 0 3px #fff; transition: left .3s var(--ease); pointer-events: none; }
 .wt-star { position: absolute; top: -18px; transform: translateX(-50%); font: italic 600 11px/1 var(--serif); color: var(--sage-ink); pointer-events: none; }
-.wt-star::after { content: ""; position: absolute; left: 50%; top: 13px; height: 22px; border-left: 1.5px dashed var(--sage); }
+.wt-star::after { content: ""; position: absolute; left: 50%; top: 13px; height: 10px; border-left: 1.5px dashed var(--sage); }   /* W4 holds one moment, so its segment is narrow: the mark stops above the segment's label */
 .wd-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; flex: 1; max-width: 460px; }
 .wd-tile { position: relative; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: #e2eaf4; cursor: pointer; box-shadow: 0 0 0 1px var(--hair); }
 .wd-tile img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }

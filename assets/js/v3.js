@@ -617,7 +617,7 @@
   };
   Blk.prototype.setCloser = function (on) {   /* zoom to the part of the block the scout marked */
     this.cl = on;
-    if (this.closerBtn) { press(this.closerBtn, on); this.closerBtn.textContent = on ? 'Whole storey' : 'Closer'; }
+    if (this.closerBtn) { press(this.closerBtn, on); this.closerBtn.textContent = on ? 'Whole floor' : 'Closer'; }
     this.box.classList.toggle('is-closer', on);
     this.frame();
   };
@@ -824,10 +824,10 @@
     if (wbar) wbar.addEventListener('click', function (e) { var r = wbar.getBoundingClientRect(); stop(); i = clamp(Math.floor((e.clientX - r.left) / r.width * n), 0, n - 1); render(false); });
     function render(instant) {
       var f = W.frames[i], two = !!(f.eye && eye), at = ' at moment ' + (i + 1) + ' of ' + n + ': ' + f.name + '.';
-      sw.to(two && big ? f.eye : f.src, instant, two && big ? 'The robot’s own camera view at the marked spot' + at : 'The whole storey' + at);
+      sw.to(two && big ? f.eye : f.src, instant, two && big ? 'The robot’s own camera view at the marked spot' + at : 'The whole floor' + at);
       if (eye) {
         eye.hidden = !two;
-        if (two) { eyeImg.src = big ? f.src : f.eye; eyeSay.textContent = big ? 'The whole storey' : 'Robot’s eye view at the marked spot'; press(eye, big); }
+        if (two) { eyeImg.src = big ? f.src : f.eye; eyeSay.textContent = big ? 'The whole floor' : 'Robot’s eye view at the marked spot'; press(eye, big); }
       }
       if (eyeSw) {
         eyeSw.to(f.eye || f.src, instant, 'The robot’s own camera view at the marked spot' + at);
@@ -937,7 +937,8 @@
         return m[0] === 'turn' ? 'turns ' + (m[1] < 0 ? 'left ' : 'right ') + Math.round(Math.abs(m[1])) + '°' : 'walks ' + Math.round(m[1]) + ' m';
       });
       var s = parts.length ? 'It ' + parts.join(', then ') : 'It looks again';
-      return k === n - 1 ? s + ' and says: arrived' : s;
+      if (k !== n - 1) return s;
+      return list[cur].arrived === false ? s + ', and the walk ends without reaching the goal' : s + ' and says: arrived';   /* a walk that did not arrive claims no arrival */
     }
     function drawMap() {
       var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
@@ -1067,13 +1068,16 @@
   }
 
   /* the charts draw from window.RESULTS (assets/js/results.data.js, written by the site builder) */
-  /* the teaser's colours (vivid set, 23 Dec), checked with the palette validator on white: never told, told every step, may ask once */
-  var SET_COL = { 'never told': '#1b6fd8', 'told every step': '#8e44ad', 'told once at the start': '#cbd8e8', 'may ask once': '#c08a00' };
+  /* the teaser's colours (vivid set, 23 Dec), checked with the palette validator on white: never told, told every step, may ask once.
+     Told once at the start: a darker step of the page's sage green, 3:1 on white. The two maps of the closed-way probe: the page's
+     coral for the map that draws the corridor, its steel ink for the map that leaves it out (both sets pass the validator) */
+  var SET_COL = { 'never told': '#1b6fd8', 'told every step': '#8e44ad', 'told once at the start': '#0e9f6e', 'may ask once': '#c08a00',
+                  'map draws the corridor': '#df5236', 'map leaves the corridor out': '#124fa3' };
   var HOLLOW = { 'told every step': '#f4ecf7' };   /* as in the teaser: told every step is drawn hollow (outline, pale fill), a second cue next to the colour */
   function swatch(col, setting) {
     return HOLLOW[setting] ? '<i style="background:' + HOLLOW[setting] + ';box-shadow:inset 0 0 0 2px ' + col + '"></i>' : '<i style="background:' + col + '"></i>';
   }
-  var MOD_COL = { opus: '#0b7d53', astra: '#1b6fd8' };
+  var MOD_COL = { opus: '#0b7d53', astra: '#1b6fd8', both: '#1b6fd8' };   /* both models together: the teaser's blue */
   var NOMAP_COL = '#93a3b8';    /* the no-map reference bar: a neutral */
   var MORE_COL = ['#617289', '#124fa3', '#0b7d53', '#b5351e'];
   var SVGNS = 'http://www.w3.org/2000/svg';
@@ -1090,6 +1094,15 @@
     return out;
   }
   function pct(k, n) { return Math.round(100 * k / n); }
+  /* a series carries k of n per bar, or pct: one percent per bar as the paper prints it (both models together) */
+  function val(s, ci) { return s.pc ? s.pct[ci] / 100 : s.k[ci] / s.n[ci]; }
+  function pv(s, ci) { return s.pc ? s.pct[ci] : pct(s.k[ci], s.n[ci]); }
+  /* the words for one bar: a percent series names its measure */
+  function amount(C, s, ci, sep) {
+    if (s.pc) return (C.unit || 'success rate') + ' ' + pv(s, ci) + ' %';
+    var kn = s.k[ci] + ' of ' + s.n[ci] + ' walks arrive';
+    return sep === '(' ? kn + ' (' + pct(s.k[ci], s.n[ci]) + ' %)' : kn + ', ' + pct(s.k[ci], s.n[ci]) + ' %';
+  }
   function catHtml(c) { return esc(c).replace(/^([MW])(\d)$/, '$1<tspan class="ch-sub" dy="3">$2</tspan>'); }
 
   function Chart(host, C, names, models) {
@@ -1101,15 +1114,17 @@
     this.byModel = settings.length > 1;                    /* several settings: one panel per model, colour by setting */
     this.series = C.series.map(function (s, si) {
       var n = Array.isArray(s.n) ? s.n.slice() : cats.map(function () { return s.n; });
+      var pc = Array.isArray(s.pct), vs = pc ? s.pct : s.k;
       var st = cats.map(function (c, ci) {
-        if (s.k === null || s.k === undefined) return 'none';
-        if (s.k[ci] === null || s.k[ci] === undefined) return 'absent';
-        return n[ci] > 0 ? 'ok' : 'none';
+        if (vs === null || vs === undefined) return 'none';
+        if (vs[ci] === null || vs[ci] === undefined) return 'absent';
+        return pc || n[ci] > 0 ? 'ok' : 'none';
       });
       var key = self.byModel ? s.setting : s.model;
       if (!colOf[key]) colOf[key] = (self.byModel ? SET_COL[s.setting] : MOD_COL[s.model]) || MORE_COL[(extra++) % MORE_COL.length];
       var nOk = n.filter(function (v, ci) { return st[ci] !== 'absent'; });
-      return { i: si, model: s.model, name: names[s.model] || s.model, setting: s.setting, note: s.note || '', n: n, k: s.k, st: st, col: colOf[key],
+      return { i: si, model: s.model, name: names[s.model] || s.model, setting: s.setting, note: s.note || '', n: n, k: s.k, pc: pc, pct: pc ? s.pct : null,
+               st: st, col: colOf[key],
                any: st.indexOf('ok') >= 0, uniform: nOk.every(function (v) { return v === nOk[0]; }) ? nOk[0] : null };
     });
     this.settings = settings;
@@ -1131,7 +1146,7 @@
     if (window.ResizeObserver) new ResizeObserver(function () { if (Math.abs(self.plot.clientWidth - self.w) > 2) self.draw(); }).observe(this.plot);
   }
   Chart.prototype.nText = function (s) {
-    if (!s.any) return '';
+    if (!s.any || s.pc) return '';
     return s.uniform !== null ? 'n = ' + s.uniform + ' walks per bar' : 'n differs per bar';
   };
   Chart.prototype.legend = function () {
@@ -1142,13 +1157,14 @@
         self.series.forEach(function (s) { if (s.setting === st) col = s.col; });
         var any = self.series.some(function (s) { return s.setting === st && s.any; }), note = '';
         self.series.forEach(function (s) { if (s.setting === st && s.note) note = s.note; });   /* a setting still running says so */
-        h += '<li' + (any ? '' : ' class="is-none"') + '>' + swatch(col, st) + esc(st) + (st === 'never told' ? ' <span>(core)</span>' : '') + (any || !note ? '' : ' <span>' + esc(note) + '</span>') + '</li>';
+        h += '<li' + (any ? '' : ' class="is-none"') + '>' + swatch(col, st) + esc(st) + (st === 'never told' ? ' <span>(main test)</span>' : '') + (any || !note ? '' : ' <span>' + esc(note) + '</span>') + '</li>';
       });
-    } else {
+    } else if (this.series.length > 1) {          /* one series: no legend; the title and the basis line say what it shows */
       this.series.forEach(function (s) { h += '<li' + (s.any ? '' : ' class="is-none"') + '><i style="background:' + s.col + '"></i>' + esc(s.name) + ' <span>' + self.nText(s) + '</span></li>'; });
       if (this.settings.length === 1) h += '<li class="ch-set">Setting: ' + esc(this.settings[0]) + '</li>';
     }
     this.leg.innerHTML = h;
+    this.leg.style.display = h ? '' : 'none';
   };
   Chart.prototype.panels = function () {
     var self = this;
@@ -1157,9 +1173,10 @@
     this.series.forEach(function (s) { if (order.indexOf(s.model) < 0) order.push(s.model); });
     order.forEach(function (m) {
       var ss = self.series.filter(function (s) { return s.model === m; });
-      var any = ss.filter(function (s) { return s.any; });
+      var any = ss.filter(function (s) { return s.any && !s.pc; });
       var meta = !any.length ? '' : (any.every(function (s) { return s.uniform !== null && s.uniform === any[0].uniform; }) ? 'n = ' + any[0].uniform + ' walks per bar' : 'n differs per bar');
-      P.push({ title: ss[0].name, meta: meta, series: ss });
+      /* a single panel of percent bars has no title: the models are named once, in the line above the list of questions */
+      P.push({ title: order.length > 1 || meta ? ss[0].name : null, meta: meta, series: ss });
     });
     return P;
   };
@@ -1188,18 +1205,21 @@
     var self = this, C = this.C, cats = C.cats, nc = cats.length;
     var two = cats.every(function (c) { return c.split(', ').length === 2; });
     var phone = W < 420, H = phone ? 168 : 196;
-    var ml = 36, mr = 6, mt = 22, plotH;
+    var ml = 36, mr = 6, mt = 22, plotH, ax = C.axis ? 16 : 0;    /* a chart that names its axis (SPL) gets one row on top for the name */
     var band = (W - ml - mr) / nc;
     var perCat = cats.map(function (c, ci) { return live.filter(function (s) { return s.st[ci] !== 'absent'; }); });
     var most = Math.max.apply(null, perCat.map(function (a) { return a.length; }).concat([1]));
-    var gap = 3, bw = clamp((band * 0.78 - gap * (most - 1)) / most, 6, 22), turned = bw + gap < 25;
-    mt = turned ? 36 : 22; plotH = H - mt;                 /* narrow bars: the value stands upright above its bar */
+    /* two or more bars side by side: wider gaps where there is room, and upright values when two values side by side would touch */
+    var gap = most > 1 ? clamp(band * 0.78 / most - 22, 3, 8) : 3, bw = clamp((band * 0.78 - gap * (most - 1)) / most, 6, 22),
+        turned = bw + gap < (most > 1 ? 30 : 25);
+    mt = turned ? 36 : 22; plotH = H - mt; mt += ax;       /* narrow bars: the value stands upright above its bar */
     var labelLines = two ? 2 : (cats.some(function (c) { return c.length * 6.4 > band - 4; }) ? 2 : 1);
-    var nRow = live.some(function (s) { return s.uniform === null; });
+    var nRow = live.some(function (s) { return !s.pc && s.uniform === null; });
     var mb = 10 + labelLines * 14 + (nRow ? 14 : 0) + (two ? 18 : 0);
-    var Ht = H + mb, base = mt + plotH;
+    var Ht = H + ax + mb, base = mt + plotH;
     var y = function (v) { return base - v * plotH; };
-    var s = '<svg class="ch-svg" viewBox="0 0 ' + W + ' ' + Ht + '" width="' + W + '" height="' + Ht + '" role="group" aria-label="' + esc('Bar chart: share of walks that arrive. ' + (C.basis || '')) + '">';
+    var s = '<svg class="ch-svg" viewBox="0 0 ' + W + ' ' + Ht + '" width="' + W + '" height="' + Ht + '" role="group" aria-label="' + esc('Bar chart: ' + (C.title || 'share of walks that arrive') + '. ' + (C.basis || '')) + '">';
+    if (ax) s += '<text class="ch-tick ch-axis" x="0" y="11">' + esc(C.axis) + '</text>';
     [0, 0.25, 0.5, 0.75, 1].forEach(function (v) {
       s += '<line class="ch-grid" x1="' + ml + '" x2="' + (W - mr) + '" y1="' + y(v).toFixed(1) + '" y2="' + y(v).toFixed(1) + '"/>';
       if (v === 0 || v === 0.5 || v === 1) s += '<text class="ch-tick" x="' + (ml - 7) + '" y="' + y(v).toFixed(1) + '" text-anchor="end" dominant-baseline="middle">' + Math.round(v * 100) + '%</text>';
@@ -1212,16 +1232,16 @@
       row.forEach(function (sr, j) {
         var x = x0 + j * (bw + gap), b = { s: sr, ci: ci, cat: c, x: x, w: bw };
         if (sr.st[ci] === 'ok') {
-          var v = sr.k[ci] / sr.n[ci], top = y(v), hgt = base - top, r = Math.min(4, bw / 2, hgt);
+          var v = val(sr, ci), top = y(v), hgt = base - top, r = Math.min(4, bw / 2, hgt);
           b.v = v; b.top = top;
           if (hgt > 0.5) {
             var hol = c !== 'no map' && self.byModel && HOLLOW[sr.setting];
             s += '<path class="ch-bar' + (hol ? ' is-hollow" stroke="' + sr.col + '" stroke-width="2' : '') + '" fill="' + (c === 'no map' ? NOMAP_COL : hol ? HOLLOW[sr.setting] : sr.col) + '" d="M' + x.toFixed(1) + ' ' + base + 'V' + (top + r).toFixed(1) + 'Q' + x.toFixed(1) + ' ' + top.toFixed(1) + ' ' + (x + r).toFixed(1) + ' ' + top.toFixed(1) +
               'H' + (x + bw - r).toFixed(1) + 'Q' + (x + bw).toFixed(1) + ' ' + top.toFixed(1) + ' ' + (x + bw).toFixed(1) + ' ' + (top + r).toFixed(1) + 'V' + base + 'Z"/>';
           }
-          var p = pct(sr.k[ci], sr.n[ci]), lx = (x + bw / 2).toFixed(1), ly = (top - 4).toFixed(1);
-          if (!turned) s += '<text class="ch-val" x="' + lx + '" y="' + (top - 6).toFixed(1) + '" text-anchor="middle">' + p + '%</text>';
-          else s += '<text class="ch-val is-turned" x="' + lx + '" y="' + ly + '" transform="rotate(-90 ' + lx + ' ' + ly + ')" text-anchor="start" dominant-baseline="central">' + p + '%</text>';
+          var p = pv(sr, ci) + '%', lx = (x + bw / 2).toFixed(1), ly = (top - 4).toFixed(1);
+          if (!turned) s += '<text class="ch-val" x="' + lx + '" y="' + (top - 6).toFixed(1) + '" text-anchor="middle">' + p + '</text>';
+          else s += '<text class="ch-val is-turned" x="' + lx + '" y="' + ly + '" transform="rotate(-90 ' + lx + ' ' + ly + ')" text-anchor="start" dominant-baseline="central">' + p + '</text>';
         } else if (!allNone) {
           b.v = null; b.top = base;
           s += '<line class="ch-nobar" x1="' + x.toFixed(1) + '" x2="' + (x + bw).toFixed(1) + '" y1="' + (base - 1.5) + '" y2="' + (base - 1.5) + '"/>';
@@ -1263,13 +1283,13 @@
   }
   Chart.prototype.say = function (b) {
     var s = b.s, who = s.name + (this.byModel || this.settings.length > 1 ? ', ' + s.setting : '');
-    if (s.st[b.ci] === 'ok') return who + ', ' + b.cat + ': ' + s.k[b.ci] + ' of ' + s.n[b.ci] + ' walks arrive (' + pct(s.k[b.ci], s.n[b.ci]) + ' %)';
+    if (s.st[b.ci] === 'ok') return who + ', ' + b.cat + ': ' + amount(this.C, s, b.ci, '(');
     return who + ', ' + b.cat + ': –';
   };
   Chart.prototype.show = function (b, el) {
     var s = b.s, t = this.tip, hr = this.host.getBoundingClientRect(), r = el.getBoundingClientRect();
     t.innerHTML = '<b>' + (this.byModel ? swatch(s.col, s.setting) : '<i style="background:' + s.col + '"></i>') + esc(s.name) + '</b>' + (this.byModel || this.settings.length > 1 ? '<span>' + esc(s.setting) + '</span>' : '') +
-      '<span>' + esc(b.cat) + ': ' + (s.st[b.ci] === 'ok' ? s.k[b.ci] + ' of ' + s.n[b.ci] + ' walks arrive, ' + pct(s.k[b.ci], s.n[b.ci]) + ' %' : '–') + '</span>';
+      '<span>' + esc(b.cat) + ': ' + (s.st[b.ci] === 'ok' ? esc(amount(this.C, s, b.ci, ',')) : '–') + '</span>';
     t.hidden = false;
     var tw = t.offsetWidth, th = t.offsetHeight, cx = r.left - hr.left + r.width / 2;
     var top = (b.top !== undefined ? r.top - hr.top + (b.top - parseFloat(el.getAttribute('y'))) * (r.height / parseFloat(el.getAttribute('height'))) : r.top - hr.top) - th - 10;
@@ -1280,13 +1300,15 @@
   Chart.prototype.hide = function () { this.tip.hidden = true; this.shown = null; };
   Chart.prototype.makeTable = function () {
     var C = this.C, h = '<table><thead><tr><th scope="col">Map or case</th>';
-    this.series.forEach(function (s) { h += '<th scope="col">' + esc(s.name) + '<span>' + esc(s.setting) + '</span></th>'; });
+    var byModel = this.byModel;   /* the colour of each setting follows into the grid view */
+    this.series.forEach(function (s) { h += '<th scope="col">' + esc(s.name) + '<span>' + (byModel ? swatch(s.col, s.setting) : '') + esc(s.setting) + '</span></th>'; });
     h += '</tr></thead><tbody>';
     C.cats.forEach(function (c, ci) {
       h += '<tr><th scope="row">' + esc(c) + '</th>';
       this.series.forEach(function (s) {
         var st = s.st[ci];
-        h += '<td>' + (st === 'ok' ? s.k[ci] + ' of ' + s.n[ci] + ' <b>' + pct(s.k[ci], s.n[ci]) + ' %</b>' : st === 'none' ? esc(s.note || '–') : '—') + '</td>';
+        h += '<td>' + (st === 'ok' ? (s.pc ? '<b>' + pv(s, ci) + ' %</b>' : s.k[ci] + ' of ' + s.n[ci] + ' <b>' + pct(s.k[ci], s.n[ci]) + ' %</b>')
+          : st === 'none' ? esc(s.note || '–') : '—') + '</td>';
       });
       h += '</tr>';
     }, this);
